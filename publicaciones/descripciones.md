@@ -330,6 +330,24 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #Terror #HistoriasDeTerror #Miedo #Creepy
 
+## Planta 13 — parte 1 (73 s, con voz) — `videos/Planta13.mp4`
+
+### Instagram Reels / TikTok
+> **El edificio tiene 12 plantas… pero el ascensor acaba de subir a la 13** 🛗👁️
+>
+> Primera semana como conserje de noche. Una nota del anterior: «si el ascensor sube a la planta 13, no lo llames». A las 2:17 se mueve solo… y en la cámara hay alguien dentro.
+>
+> ¿Habrías cogido el teléfono? 👇 Parte 2 muy pronto.
+>
+> #terror #historiasdeterror #miedo #creepy #historiasanimadas #planta13 #ascensor #paranormal #parati
+
+### Facebook / YouTube Shorts
+> **Planta 13 (parte 1)** 🛗
+>
+> Un conserje de noche, un ascensor que sube a una planta que no existe y una mujer en la cámara que cada vez está más girada.
+>
+> #Terror #HistoriasDeTerror #Miedo #Creepy
+
 ---
 
 ## Consejos para publicar

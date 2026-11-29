@@ -499,8 +499,64 @@ def cerradura():
     return x
 
 
+def telefono():
+    """Teléfono fijo antiguo: dos timbrazos de campanilla (dos tonos alternando a 20 Hz)."""
+    r = _r(109)
+    d = 4.0
+    x = np.zeros(int(d * SR))
+    for t0 in (0.0, 2.2):
+        t = t_(1.3)
+        alterna = (np.sign(np.sin(2 * np.pi * 20 * t)) + 1) / 2
+        campana = sum(b * np.sin(2 * np.pi * f * t) for f, b in [(1150, 1), (2310, 0.4), (3480, 0.2)]) * alterna
+        campana += sum(b * np.sin(2 * np.pi * f * t) for f, b in [(1380, 0.8), (2770, 0.3)]) * (1 - alterna)
+        campana += r.standard_normal(len(t)) * 0.03
+        colocar(x, campana * fundido(np.ones(len(t)), 0.01, 0.08), t0)
+    return x
+
+
+def ascensor(d=6.0):
+    """Motor de ascensor: zumbido grave que arranca, traqueteo de cables y roce."""
+    r = _r(110)
+    t = t_(d)
+    arranque = np.clip(t / 0.8, 0, 1)
+    motor = (seno(48, t) * 0.6 + seno(96, t) * 0.3 + seno(144, t) * 0.12) * (1 + 0.08 * np.sin(2 * np.pi * 3 * t))
+    roce = banda(r.standard_normal(len(t)), 200, 900) * 0.18
+    x = (motor + roce) * arranque
+    for t0 in np.arange(0.4, d - 0.2, 0.9):
+        m = int(0.08 * SR)
+        clac = resonador(r.standard_normal(m) * env(m, 0.0003, 0.004), [(320, 6, 1), (760, 9, 0.5)]) * env(m, 0.0005, 0.03) * 0.5
+        colocar(x, clac, t0 + r.uniform(-0.1, 0.1))
+    return fundido(x, 0.05, 0.4)
+
+
+def ding_ascensor():
+    """Llegada del ascensor: ding-dong suave de dos notas."""
+    x = np.zeros(int(2.4 * SR))
+    for t0, f in [(0, 1318.5), (0.45, 1046.5)]:
+        tt = t_(1.8)
+        nota = sum(b * np.sin(2 * np.pi * f * k * tt) * np.exp(-tt / c) for k, b, c in [(1, 1, 0.9), (2, 0.25, 0.4), (3, 0.1, 0.2)])
+        colocar(x, nota, t0)
+    return x
+
+
+def puertas():
+    """Puertas metálicas del ascensor deslizándose (roce que se abre y golpe al final)."""
+    r = _r(111)
+    d = 1.6
+    t = t_(d)
+    n = len(t)
+    roce = banda(r.standard_normal(n), 300, 2500) * np.sin(np.pi * np.clip(t / 1.2, 0, 1)) * 0.5
+    zumbido_motor = seno(110, t) * 0.15 * np.sin(np.pi * np.clip(t / 1.2, 0, 1))
+    x = roce + zumbido_motor
+    m = int(0.2 * SR)
+    golpe = resonador(r.standard_normal(m) * env(m, 0.0003, 0.005), [(180, 5, 1), (520, 8, 0.4)]) * env(m, 0.0005, 0.08)
+    colocar(x, golpe * 0.8, 1.2)
+    return x
+
+
 TERROR = {"respiracion": respiracion, "cerradura": cerradura, "drone": drone, "zumbido": zumbido, "estatica": estatica, "susto": susto, "campanita": campanita,
-          "toc_cristal": toc_cristal, "latido_rapido": latido_rapido, "rebobinar": rebobinar}
+          "toc_cristal": toc_cristal, "latido_rapido": latido_rapido, "rebobinar": rebobinar,
+          "telefono": telefono, "ascensor": ascensor, "ding_ascensor": ding_ascensor, "puertas": puertas}
 
 
 SONIDOS = {
