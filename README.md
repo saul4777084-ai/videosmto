@@ -332,21 +332,22 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 # Vídeo 7 · ¿Qué le pasa a tu cuerpo si dejas de fumar hoy?
 
-Composición `DejarDeFumar` (1080×1920, 30 fps, 93,2 s) · **vídeo final con voz, música y efectos:
+Composición `DejarDeFumar` (1080×1920, 30 fps, 97,0 s) · **vídeo final con voz, música y efectos:
 `out/dejar-de-fumar-final.mp4`** (−14 LUFS) · sin voz: `out/dejar-de-fumar-efectos.mp4` · solo imagen:
 `out/dejar-de-fumar.mp4` · subtítulos aparte: `out/dejar-de-fumar.srt` (también van grabados) · texto para
 publicar: `out/dejar-de-fumar.txt` · guion con tiempos: `guiones/dejar-de-fumar.md` · texto para grabar o
 para ElevenLabs: `guiones/dejar-de-fumar-elevenlabs.txt`.
 
-La voz actual es **provisional**: Piper sin conexión (voz `es_ES-davefx-medium`), porque no quedaban créditos de
-ElevenLabs. Para cambiarla, graba o genera el texto de `guiones/dejar-de-fumar-elevenlabs.txt` y:
+La voz es de ElevenLabs (voz «Rodrigo», narrador de documental en español de España, modelo
+`eleven_multilingual_v2`): `public/fumar/voz_elevenlabs.mp3`. Para cambiarla, graba o genera el texto de
+`guiones/dejar-de-fumar-elevenlabs.txt` y:
 
 ```bash
 python3 tools/voz_fumar.py tu_audio.mp3      # encaja la voz: tiempos de escenas, frases y palabras
 tools/render_fumar.sh                         # imagen por tramos (WebGL por CPU, ~2,5 h) → out/dejar-de-fumar.mp4
 python3 tools/sintetizar_fumar.py             # música + efectos + voz → out/dejar-de-fumar-final.mp4
 node tools/fotos_fumar.mjs carpeta 24.5 toma:cilios@2   # fotogramas de prueba (un solo empaquetado)
-python3 tools/voz_local_fumar.py              # vuelve a generar la locución provisional (public/fumar/voz_local.wav)
+python3 tools/voz_local_fumar.py              # locución sin conexión con Piper, por si no hay créditos (public/fumar/voz_local.wav)
 ```
 
 Como las tomas y las animaciones se anclan a palabras de la voz (`plan.json` y `VideoFumar.tsx`), con otra voz todo
