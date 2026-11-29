@@ -1,0 +1,13 @@
+¿Qué le pasa a tu cuerpo si dejas de fumar hoy? <break time="0.5s" /> Vamos a verlo por dentro, desde el último cigarrillo.
+<break time="1.5s" />
+Veinte minutos después, tu pulso y tu tensión arterial empiezan a bajar. <break time="0.4s" /> La nicotina acelera el corazón y estrecha los vasos sanguíneos. Sin ella, todo empieza a relajarse.
+<break time="1.5s" />
+Doce horas. El monóxido de carbono del humo baja a niveles normales. <break time="0.4s" /> Este gas se pega a los glóbulos rojos y le quita el sitio al oxígeno. <break time="0.4s" /> Ahora el oxígeno vuelve a llegar a todo tu cuerpo.
+<break time="1.5s" />
+Tres días. Casi toda la nicotina ha salido ya de tu cuerpo, y llega lo más duro. <break time="0.4s" /> Tu cerebro la echa de menos: ansiedad, irritabilidad y muchas ganas de fumar. <break time="0.4s" /> Pero cada ataque de ganas dura solo unos minutos, y cada vez son más débiles.
+<break time="1.5s" />
+Un mes. En tus pulmones, los cilios, unos pelitos que barren la suciedad, empiezan a recuperarse. <break time="0.4s" /> Toses menos, respiras mejor, y subir escaleras ya no cuesta tanto. <break time="0.4s" /> Hasta la comida sabe mejor: el olfato y el gusto vuelven.
+<break time="1.5s" />
+Un año. Tu riesgo de enfermedad del corazón ya es la mitad que el de un fumador. <break time="0.4s" /> Y a los diez años, el riesgo de cáncer de pulmón también se reduce a la mitad.
+<break time="1.5s" />
+Nunca es tarde: tu cuerpo empieza a repararse desde el primer día sin humo. <break time="0.4s" /> Y no tienes que hacerlo solo: con ayuda profesional, tus posibilidades de conseguirlo aumentan mucho. <break time="0.5s" /> El mejor momento para dejarlo es hoy.

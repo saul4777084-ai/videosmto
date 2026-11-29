@@ -1,0 +1,1050 @@
+{
+ "duracion": 91.67,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 8.0
+  },
+  {
+   "id": "m20",
+   "titulo": "20 MINUTOS",
+   "inicio": 8.0,
+   "fin": 19.96
+  },
+  {
+   "id": "h12",
+   "titulo": "12 HORAS",
+   "inicio": 19.96,
+   "fin": 32.49
+  },
+  {
+   "id": "d3",
+   "titulo": "3 DÍAS",
+   "inicio": 32.49,
+   "fin": 48.87
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 48.87,
+   "fin": 65.1
+  },
+  {
+   "id": "ano1",
+   "titulo": "1 AÑO",
+   "inicio": 65.1,
+   "fin": 75.66
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 75.66,
+   "fin": 91.67
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si dejas de fumar hoy?",
+   "voz": "¿Qué le pasa a tu cuerpo si dejas de fumar hoy?",
+   "inicio": 0.6,
+   "fin": 2.52,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.69,
+    0.81,
+    0.95,
+    1.09,
+    1.17,
+    1.39,
+    1.61,
+    1.81,
+    1.97,
+    2.25
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Vamos a verlo por dentro, desde el último cigarrillo.",
+   "voz": "Vamos a verlo por dentro, desde el último cigarrillo.",
+   "inicio": 3.02,
+   "fin": 5.92,
+   "pausa": 0.0,
+   "palabras": [
+    3.05,
+    3.43,
+    3.61,
+    3.87,
+    4.07,
+    4.63,
+    4.77,
+    4.97,
+    5.21
+   ]
+  },
+  {
+   "escena": "m20",
+   "texto": "20 minutos después, tu pulso y tu tensión arterial empiezan a bajar.",
+   "voz": "Veinte minutos después, tu pulso y tu tensión arterial empiezan a bajar.",
+   "inicio": 8.6,
+   "fin": 12.34,
+   "pausa": 0.4,
+   "palabras": [
+    8.63,
+    9.03,
+    9.43,
+    9.77,
+    9.99,
+    10.39,
+    10.55,
+    10.65,
+    10.99,
+    11.37,
+    11.85,
+    11.95
+   ]
+  },
+  {
+   "escena": "m20",
+   "texto": "La nicotina acelera el corazón y estrecha los vasos sanguíneos. Sin ella, todo empieza a relajarse.",
+   "voz": "La nicotina acelera el corazón y estrecha los vasos sanguíneos. Sin ella, todo empieza a relajarse.",
+   "inicio": 12.74,
+   "fin": 19.06,
+   "pausa": 0.0,
+   "palabras": [
+    12.77,
+    12.99,
+    13.43,
+    13.77,
+    13.95,
+    14.31,
+    14.69,
+    15.09,
+    15.27,
+    15.59,
+    16.95,
+    17.23,
+    17.77,
+    17.85,
+    18.23,
+    18.43
+   ]
+  },
+  {
+   "escena": "h12",
+   "texto": "12 horas. El monóxido de carbono del humo baja a niveles normales.",
+   "voz": "Doce horas. El monóxido de carbono del humo baja a niveles normales.",
+   "inicio": 20.56,
+   "fin": 23.91,
+   "pausa": 0.4,
+   "palabras": [
+    20.56,
+    20.575,
+    20.59,
+    20.97,
+    21.47,
+    21.61,
+    21.95,
+    22.21,
+    22.43,
+    22.67,
+    22.85,
+    23.19
+   ]
+  },
+  {
+   "escena": "h12",
+   "texto": "Este gas se pega a los glóbulos rojos y le quita el sitio al oxígeno.",
+   "voz": "Este gas se pega a los glóbulos rojos y le quita el sitio al oxígeno.",
+   "inicio": 24.31,
+   "fin": 28.34,
+   "pausa": 0.4,
+   "palabras": [
+    24.34,
+    24.82,
+    25.04,
+    25.2,
+    25.36,
+    25.52,
+    25.6,
+    26.02,
+    26.42,
+    26.78,
+    26.88,
+    27.14,
+    27.28,
+    27.48,
+    27.66
+   ]
+  },
+  {
+   "escena": "h12",
+   "texto": "Ahora el oxígeno vuelve a llegar a todo tu cuerpo.",
+   "voz": "Ahora el oxígeno vuelve a llegar a todo tu cuerpo.",
+   "inicio": 28.74,
+   "fin": 31.59,
+   "pausa": 0.0,
+   "palabras": [
+    28.77,
+    29.21,
+    29.37,
+    29.89,
+    30.19,
+    30.29,
+    30.51,
+    30.75,
+    30.93,
+    31.09
+   ]
+  },
+  {
+   "escena": "d3",
+   "texto": "3 días. Casi toda la nicotina ha salido ya de tu cuerpo, y llega lo más duro.",
+   "voz": "Tres días. Casi toda la nicotina ha salido ya de tu cuerpo, y llega lo más duro.",
+   "inicio": 33.09,
+   "fin": 38.18,
+   "pausa": 0.4,
+   "palabras": [
+    33.12,
+    33.5,
+    34.66,
+    35.02,
+    35.24,
+    35.42,
+    35.9,
+    36.02,
+    36.28,
+    36.46,
+    36.56,
+    36.68,
+    37.0,
+    37.34,
+    37.58,
+    37.64,
+    37.84
+   ]
+  },
+  {
+   "escena": "d3",
+   "texto": "Tu cerebro la echa de menos: ansiedad, irritabilidad y muchas ganas de fumar.",
+   "voz": "Tu cerebro la echa de menos: ansiedad, irritabilidad y muchas ganas de fumar.",
+   "inicio": 38.58,
+   "fin": 43.22,
+   "pausa": 0.4,
+   "palabras": [
+    38.62,
+    38.86,
+    39.22,
+    39.38,
+    39.54,
+    39.68,
+    40.36,
+    41.28,
+    41.96,
+    42.08,
+    42.3,
+    42.68,
+    42.78
+   ]
+  },
+  {
+   "escena": "d3",
+   "texto": "Pero cada ataque de ganas dura solo unos minutos, y cada vez son más débiles.",
+   "voz": "Pero cada ataque de ganas dura solo unos minutos, y cada vez son más débiles.",
+   "inicio": 43.62,
+   "fin": 47.97,
+   "pausa": 0.0,
+   "palabras": [
+    43.65,
+    43.93,
+    44.17,
+    44.49,
+    44.67,
+    44.99,
+    45.13,
+    45.41,
+    45.61,
+    46.03,
+    46.55,
+    46.75,
+    46.97,
+    47.17,
+    47.39
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. En tus pulmones, los cilios, unos pelitos que barren la suciedad, empiezan a recuperarse.",
+   "voz": "Un mes. En tus pulmones, los cilios, unos pelitos que barren la suciedad, empiezan a recuperarse.",
+   "inicio": 49.47,
+   "fin": 56.26,
+   "pausa": 0.4,
+   "palabras": [
+    49.5,
+    49.98,
+    51.1,
+    51.38,
+    51.56,
+    52.46,
+    52.88,
+    53.3,
+    53.48,
+    53.9,
+    54.1,
+    54.32,
+    54.44,
+    55.1,
+    55.46,
+    55.58
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Toses menos, respiras mejor, y subir escaleras ya no cuesta tanto.",
+   "voz": "Toses menos, respiras mejor, y subir escaleras ya no cuesta tanto.",
+   "inicio": 56.66,
+   "fin": 60.23,
+   "pausa": 0.4,
+   "palabras": [
+    56.66,
+    56.96,
+    57.44,
+    57.8,
+    58.1,
+    58.56,
+    58.76,
+    59.28,
+    59.46,
+    59.56,
+    59.78
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Hasta la comida sabe mejor: el olfato y el gusto vuelven.",
+   "voz": "Hasta la comida sabe mejor: el olfato y el gusto vuelven.",
+   "inicio": 60.63,
+   "fin": 64.2,
+   "pausa": 0.0,
+   "palabras": [
+    60.66,
+    60.9,
+    61.06,
+    61.34,
+    61.66,
+    62.48,
+    62.6,
+    62.94,
+    63.26,
+    63.38,
+    63.6
+   ]
+  },
+  {
+   "escena": "ano1",
+   "texto": "1 año. Tu riesgo de enfermedad del corazón ya es la mitad que el de un fumador.",
+   "voz": "Un año. Tu riesgo de enfermedad del corazón ya es la mitad que el de un fumador.",
+   "inicio": 65.7,
+   "fin": 70.7,
+   "pausa": 0.4,
+   "palabras": [
+    65.73,
+    66.21,
+    67.25,
+    67.39,
+    67.87,
+    68.05,
+    68.51,
+    68.65,
+    68.99,
+    69.23,
+    69.43,
+    69.57,
+    69.73,
+    69.97,
+    70.05,
+    70.11,
+    70.21
+   ]
+  },
+  {
+   "escena": "ano1",
+   "texto": "Y a los 10 años, el riesgo de cáncer de pulmón también se reduce a la mitad.",
+   "voz": "Y a los diez años, el riesgo de cáncer de pulmón también se reduce a la mitad.",
+   "inicio": 71.1,
+   "fin": 74.76,
+   "pausa": 0.0,
+   "palabras": [
+    71.14,
+    71.37,
+    71.6,
+    71.7,
+    71.86,
+    72.14,
+    72.46,
+    72.74,
+    72.86,
+    73.14,
+    73.24,
+    73.52,
+    73.76,
+    73.92,
+    74.16,
+    74.36,
+    74.42
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Nunca es tarde: tu cuerpo empieza a repararse desde el primer día sin humo.",
+   "voz": "Nunca es tarde: tu cuerpo empieza a repararse desde el primer día sin humo.",
+   "inicio": 76.26,
+   "fin": 80.47,
+   "pausa": 0.4,
+   "palabras": [
+    76.29,
+    76.81,
+    77.05,
+    77.61,
+    77.71,
+    77.95,
+    78.33,
+    78.49,
+    78.93,
+    79.09,
+    79.25,
+    79.47,
+    79.73,
+    79.93
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Y no tienes que hacerlo solo: con ayuda profesional, tus posibilidades de conseguirlo aumentan mucho.",
+   "voz": "Y no tienes que hacerlo solo: con ayuda profesional, tus posibilidades de conseguirlo aumentan mucho.",
+   "inicio": 80.87,
+   "fin": 86.41,
+   "pausa": 0.5,
+   "palabras": [
+    80.9,
+    81.32,
+    81.42,
+    81.6,
+    81.72,
+    82.04,
+    82.68,
+    82.76,
+    82.94,
+    84.12,
+    84.18,
+    84.84,
+    84.94,
+    85.54,
+    85.96
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "El mejor momento para dejarlo es hoy.",
+   "voz": "El mejor momento para dejarlo es hoy.",
+   "inicio": 86.91,
+   "fin": 89.07,
+   "pausa": 0.0,
+   "palabras": [
+    86.94,
+    87.12,
+    87.36,
+    87.76,
+    88.04,
+    88.6,
+    88.76
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.39,
+   "palabras": [
+    0.6,
+    0.69,
+    0.81,
+    0.95,
+    1.09,
+    1.17
+   ]
+  },
+  {
+   "texto": "si dejas de fumar hoy?",
+   "inicio": 1.39,
+   "fin": 2.52,
+   "palabras": [
+    1.39,
+    1.61,
+    1.81,
+    1.97,
+    2.25
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro,",
+   "inicio": 3.05,
+   "fin": 4.63,
+   "palabras": [
+    3.05,
+    3.43,
+    3.61,
+    3.87,
+    4.07
+   ]
+  },
+  {
+   "texto": "desde el último cigarrillo.",
+   "inicio": 4.63,
+   "fin": 5.92,
+   "palabras": [
+    4.63,
+    4.77,
+    4.97,
+    5.21
+   ]
+  },
+  {
+   "texto": "20 minutos después,",
+   "inicio": 8.63,
+   "fin": 9.77,
+   "palabras": [
+    8.63,
+    9.03,
+    9.43
+   ]
+  },
+  {
+   "texto": "tu pulso y tu tensión",
+   "inicio": 9.77,
+   "fin": 10.99,
+   "palabras": [
+    9.77,
+    9.99,
+    10.39,
+    10.55,
+    10.65
+   ]
+  },
+  {
+   "texto": "arterial empiezan a bajar.",
+   "inicio": 10.99,
+   "fin": 12.34,
+   "palabras": [
+    10.99,
+    11.37,
+    11.85,
+    11.95
+   ]
+  },
+  {
+   "texto": "La nicotina acelera el corazón",
+   "inicio": 12.77,
+   "fin": 14.31,
+   "palabras": [
+    12.77,
+    12.99,
+    13.43,
+    13.77,
+    13.95
+   ]
+  },
+  {
+   "texto": "y estrecha los vasos sanguíneos.",
+   "inicio": 14.31,
+   "fin": 16.95,
+   "palabras": [
+    14.31,
+    14.69,
+    15.09,
+    15.27,
+    15.59
+   ]
+  },
+  {
+   "texto": "Sin ella, todo empieza a relajarse.",
+   "inicio": 16.95,
+   "fin": 19.06,
+   "palabras": [
+    16.95,
+    17.23,
+    17.77,
+    17.85,
+    18.23,
+    18.43
+   ]
+  },
+  {
+   "texto": "12 horas.",
+   "inicio": 20.56,
+   "fin": 20.59,
+   "palabras": [
+    20.56,
+    20.575
+   ]
+  },
+  {
+   "texto": "El monóxido de carbono",
+   "inicio": 20.59,
+   "fin": 21.95,
+   "palabras": [
+    20.59,
+    20.97,
+    21.47,
+    21.61
+   ]
+  },
+  {
+   "texto": "del humo baja a niveles normales.",
+   "inicio": 21.95,
+   "fin": 23.91,
+   "palabras": [
+    21.95,
+    22.21,
+    22.43,
+    22.67,
+    22.85,
+    23.19
+   ]
+  },
+  {
+   "texto": "Este gas se pega",
+   "inicio": 24.34,
+   "fin": 25.36,
+   "palabras": [
+    24.34,
+    24.82,
+    25.04,
+    25.2
+   ]
+  },
+  {
+   "texto": "a los glóbulos rojos y le",
+   "inicio": 25.36,
+   "fin": 26.88,
+   "palabras": [
+    25.36,
+    25.52,
+    25.6,
+    26.02,
+    26.42,
+    26.78
+   ]
+  },
+  {
+   "texto": "quita el sitio al oxígeno.",
+   "inicio": 26.88,
+   "fin": 28.34,
+   "palabras": [
+    26.88,
+    27.14,
+    27.28,
+    27.48,
+    27.66
+   ]
+  },
+  {
+   "texto": "Ahora el oxígeno vuelve",
+   "inicio": 28.77,
+   "fin": 30.19,
+   "palabras": [
+    28.77,
+    29.21,
+    29.37,
+    29.89
+   ]
+  },
+  {
+   "texto": "a llegar a todo tu cuerpo.",
+   "inicio": 30.19,
+   "fin": 31.59,
+   "palabras": [
+    30.19,
+    30.29,
+    30.51,
+    30.75,
+    30.93,
+    31.09
+   ]
+  },
+  {
+   "texto": "3 días.",
+   "inicio": 33.12,
+   "fin": 34.66,
+   "palabras": [
+    33.12,
+    33.5
+   ]
+  },
+  {
+   "texto": "Casi toda la nicotina ha",
+   "inicio": 34.66,
+   "fin": 36.02,
+   "palabras": [
+    34.66,
+    35.02,
+    35.24,
+    35.42,
+    35.9
+   ]
+  },
+  {
+   "texto": "salido ya de tu cuerpo,",
+   "inicio": 36.02,
+   "fin": 37.0,
+   "palabras": [
+    36.02,
+    36.28,
+    36.46,
+    36.56,
+    36.68
+   ]
+  },
+  {
+   "texto": "y llega lo más duro.",
+   "inicio": 37.0,
+   "fin": 38.18,
+   "palabras": [
+    37.0,
+    37.34,
+    37.58,
+    37.64,
+    37.84
+   ]
+  },
+  {
+   "texto": "Tu cerebro la echa de menos: ansiedad,",
+   "inicio": 38.62,
+   "fin": 41.28,
+   "palabras": [
+    38.62,
+    38.86,
+    39.22,
+    39.38,
+    39.54,
+    39.68,
+    40.36
+   ]
+  },
+  {
+   "texto": "irritabilidad y muchas ganas de fumar.",
+   "inicio": 41.28,
+   "fin": 43.22,
+   "palabras": [
+    41.28,
+    41.96,
+    42.08,
+    42.3,
+    42.68,
+    42.78
+   ]
+  },
+  {
+   "texto": "Pero cada ataque de ganas",
+   "inicio": 43.65,
+   "fin": 44.99,
+   "palabras": [
+    43.65,
+    43.93,
+    44.17,
+    44.49,
+    44.67
+   ]
+  },
+  {
+   "texto": "dura solo unos minutos,",
+   "inicio": 44.99,
+   "fin": 46.03,
+   "palabras": [
+    44.99,
+    45.13,
+    45.41,
+    45.61
+   ]
+  },
+  {
+   "texto": "y cada vez son más débiles.",
+   "inicio": 46.03,
+   "fin": 47.97,
+   "palabras": [
+    46.03,
+    46.55,
+    46.75,
+    46.97,
+    47.17,
+    47.39
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 49.5,
+   "fin": 51.1,
+   "palabras": [
+    49.5,
+    49.98
+   ]
+  },
+  {
+   "texto": "En tus pulmones, los cilios,",
+   "inicio": 51.1,
+   "fin": 53.3,
+   "palabras": [
+    51.1,
+    51.38,
+    51.56,
+    52.46,
+    52.88
+   ]
+  },
+  {
+   "texto": "unos pelitos que barren la suciedad,",
+   "inicio": 53.3,
+   "fin": 55.1,
+   "palabras": [
+    53.3,
+    53.48,
+    53.9,
+    54.1,
+    54.32,
+    54.44
+   ]
+  },
+  {
+   "texto": "empiezan a recuperarse.",
+   "inicio": 55.1,
+   "fin": 56.26,
+   "palabras": [
+    55.1,
+    55.46,
+    55.58
+   ]
+  },
+  {
+   "texto": "Toses menos, respiras mejor,",
+   "inicio": 56.66,
+   "fin": 58.1,
+   "palabras": [
+    56.66,
+    56.96,
+    57.44,
+    57.8
+   ]
+  },
+  {
+   "texto": "y subir escaleras ya no cuesta tanto.",
+   "inicio": 58.1,
+   "fin": 60.23,
+   "palabras": [
+    58.1,
+    58.56,
+    58.76,
+    59.28,
+    59.46,
+    59.56,
+    59.78
+   ]
+  },
+  {
+   "texto": "Hasta la comida sabe mejor:",
+   "inicio": 60.66,
+   "fin": 62.48,
+   "palabras": [
+    60.66,
+    60.9,
+    61.06,
+    61.34,
+    61.66
+   ]
+  },
+  {
+   "texto": "el olfato y el gusto vuelven.",
+   "inicio": 62.48,
+   "fin": 64.2,
+   "palabras": [
+    62.48,
+    62.6,
+    62.94,
+    63.26,
+    63.38,
+    63.6
+   ]
+  },
+  {
+   "texto": "1 año.",
+   "inicio": 65.73,
+   "fin": 67.25,
+   "palabras": [
+    65.73,
+    66.21
+   ]
+  },
+  {
+   "texto": "Tu riesgo de enfermedad del corazón",
+   "inicio": 67.25,
+   "fin": 68.99,
+   "palabras": [
+    67.25,
+    67.39,
+    67.87,
+    68.05,
+    68.51,
+    68.65
+   ]
+  },
+  {
+   "texto": "ya es la mitad",
+   "inicio": 68.99,
+   "fin": 69.73,
+   "palabras": [
+    68.99,
+    69.23,
+    69.43,
+    69.57
+   ]
+  },
+  {
+   "texto": "que el de un fumador.",
+   "inicio": 69.73,
+   "fin": 70.7,
+   "palabras": [
+    69.73,
+    69.97,
+    70.05,
+    70.11,
+    70.21
+   ]
+  },
+  {
+   "texto": "Y a los 10 años,",
+   "inicio": 71.14,
+   "fin": 72.14,
+   "palabras": [
+    71.14,
+    71.37,
+    71.6,
+    71.7,
+    71.86
+   ]
+  },
+  {
+   "texto": "el riesgo de cáncer de pulmón",
+   "inicio": 72.14,
+   "fin": 73.52,
+   "palabras": [
+    72.14,
+    72.46,
+    72.74,
+    72.86,
+    73.14,
+    73.24
+   ]
+  },
+  {
+   "texto": "también se reduce a la mitad.",
+   "inicio": 73.52,
+   "fin": 74.76,
+   "palabras": [
+    73.52,
+    73.76,
+    73.92,
+    74.16,
+    74.36,
+    74.42
+   ]
+  },
+  {
+   "texto": "Nunca es tarde:",
+   "inicio": 76.29,
+   "fin": 77.61,
+   "palabras": [
+    76.29,
+    76.81,
+    77.05
+   ]
+  },
+  {
+   "texto": "tu cuerpo empieza a repararse desde",
+   "inicio": 77.61,
+   "fin": 79.09,
+   "palabras": [
+    77.61,
+    77.71,
+    77.95,
+    78.33,
+    78.49,
+    78.93
+   ]
+  },
+  {
+   "texto": "el primer día sin humo.",
+   "inicio": 79.09,
+   "fin": 80.47,
+   "palabras": [
+    79.09,
+    79.25,
+    79.47,
+    79.73,
+    79.93
+   ]
+  },
+  {
+   "texto": "Y no tienes que hacerlo solo:",
+   "inicio": 80.9,
+   "fin": 82.68,
+   "palabras": [
+    80.9,
+    81.32,
+    81.42,
+    81.6,
+    81.72,
+    82.04
+   ]
+  },
+  {
+   "texto": "con ayuda profesional,",
+   "inicio": 82.68,
+   "fin": 84.12,
+   "palabras": [
+    82.68,
+    82.76,
+    82.94
+   ]
+  },
+  {
+   "texto": "tus posibilidades de conseguirlo aumentan mucho.",
+   "inicio": 84.12,
+   "fin": 86.41,
+   "palabras": [
+    84.12,
+    84.18,
+    84.84,
+    84.94,
+    85.54,
+    85.96
+   ]
+  },
+  {
+   "texto": "El mejor momento para dejarlo es hoy.",
+   "inicio": 86.94,
+   "fin": 89.07,
+   "palabras": [
+    86.94,
+    87.12,
+    87.36,
+    87.76,
+    88.04,
+    88.6,
+    88.76
+   ]
+  }
+ ]
+}

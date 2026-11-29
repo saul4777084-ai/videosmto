@@ -330,6 +330,55 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 7 · ¿Qué le pasa a tu cuerpo si dejas de fumar hoy?
+
+Composición `DejarDeFumar` (1080×1920, 30 fps, 91,7 s) · **vídeo final con voz, música y efectos:
+`out/dejar-de-fumar-final.mp4`** (−14 LUFS) · sin voz: `out/dejar-de-fumar-efectos.mp4` · solo imagen:
+`out/dejar-de-fumar.mp4` · subtítulos aparte: `out/dejar-de-fumar.srt` (también van grabados) · texto para
+publicar: `out/dejar-de-fumar.txt` · guion con tiempos: `guiones/dejar-de-fumar.md` · texto para grabar o
+para ElevenLabs: `guiones/dejar-de-fumar-elevenlabs.txt`.
+
+La voz actual es **provisional**: Piper sin conexión (voz `es_ES-davefx-medium`), porque no quedaban créditos de
+ElevenLabs. Para cambiarla, graba o genera el texto de `guiones/dejar-de-fumar-elevenlabs.txt` y:
+
+```bash
+python3 tools/voz_fumar.py tu_audio.mp3      # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_fumar.sh                         # imagen por tramos (WebGL por CPU, ~2,5 h) → out/dejar-de-fumar.mp4
+python3 tools/sintetizar_fumar.py             # música + efectos + voz → out/dejar-de-fumar-final.mp4
+node tools/fotos_fumar.mjs carpeta 24.5 toma:cilios@2   # fotogramas de prueba (un solo empaquetado)
+python3 tools/voz_local_fumar.py              # vuelve a generar la locución provisional (public/fumar/voz_local.wav)
+```
+
+Como las tomas y las animaciones se anclan a palabras de la voz (`plan.json` y `VideoFumar.tsx`), con otra voz todo
+se vuelve a sincronizar solo; hay que borrar `out/tramos-fumar/` y volver a renderizar.
+
+Escenas (línea de tiempo 20 min · 12 h · 3 días · 1 mes · 1 año): introducción (hombre con un cigarrillo
+encendido; el cuerpo se vuelve transparente y se ven los pulmones grises; la brasa se apaga con «el último
+cigarrillo») · 20 minutos (el corazón se calma, de 88 a 72 lpm; una arteria se estrecha con la nicotina y se
+relaja sin ella) · 12 horas (sangre con monóxido de carbono que se va y oxígeno que vuelve; un glóbulo rojo con el
+CO pegado y el oxígeno rebotando; una ola de oxígeno recorre el cuerpo) · 3 días (la nicotina sale del cuerpo;
+cerebro con ataques de ganas que se debilitan y curva de las ganas de fumar) · 1 mes (pulmones que pasan del gris
+al rosa, cilios que vuelven a crecer y barren la suciedad, respiración honda; menos tos, respiras mejor, olfato y
+gusto) · 1 año (corazón sano; riesgo de enfermedad del corazón al 50 % y de cáncer de pulmón al 50 % a los 10 años)
+· final (el cigarrillo cae y se apaga, consejos y «EL MEJOR MOMENTO ES HOY»).
+
+- Plazos orientativos de la OMS (20 min, 12 h, 2–12 semanas, 1–9 meses, 1 año, 10 años). La nicotina es verde
+  lima, el monóxido de carbono gris oscuro, el oxígeno cian y el tejido sano rosa en todo el vídeo.
+- El sonido usa los mismos instantes que la animación: latidos con el mismo ritmo del corazón, clics del CO al
+  pegarse, golpes en cada ataque de ganas, respiraciones al ritmo de los pulmones y barrido de los cilios.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_fumar.py` (luego vuelve a generar la voz y `tools/voz_fumar.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/fumar/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/fumar/tomas.tsx` |
+| Cigarrillo, humo, pulmones, nicotina, CO, O₂ | `src/videos/fumar/objetos.tsx` |
+| Título, hitos, paneles, consejos, cierre, subtítulos | `src/videos/fumar/hud.tsx` |
+| Música y efectos | `tools/sintetizar_fumar.py` |
+| Sin subtítulos grabados | `--props='{"subtitulos":false}'` |
+
+---
+
 # Vídeo 6 · ¿Qué le pasa a tu cuerpo si tomas 5 cafés al día durante 30 días?
 
 Composición `Cafe30Dias` (1080×1920, 30 fps, 99,2 s) · **vídeo final con voz, música y efectos:

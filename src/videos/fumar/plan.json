@@ -1,0 +1,20 @@
+{
+  "nota": "Tomas de cada escena. Cada toma empieza al inicio de la escena o justo antes de una palabra de la locución (frase, palabra, adelanto en segundos).",
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "m20": [{"toma": "corazon"}, {"toma": "arteria", "frase": "La nicotina", "palabra": "La", "adelanto": 0.35}],
+    "h12": [
+      {"toma": "sangreCO"},
+      {"toma": "globulo", "frase": "Este gas", "palabra": "Este", "adelanto": 0.35},
+      {"toma": "oxigeno", "frase": "Ahora el", "palabra": "Ahora", "adelanto": 0.35}
+    ],
+    "d3": [{"toma": "nicotinaSale"}, {"toma": "ansia", "frase": "Tu cerebro", "palabra": "Tu", "adelanto": 0.35}],
+    "mes1": [
+      {"toma": "pulmones"},
+      {"toma": "cilios", "frase": "1 mes", "palabra": "cilios", "adelanto": 0.3},
+      {"toma": "respira", "frase": "Toses", "palabra": "Toses", "adelanto": 0.35}
+    ],
+    "ano1": [{"toma": "corazonSano"}, {"toma": "pulmonSano", "frase": "Y a los", "palabra": "Y", "adelanto": 0.35}],
+    "final": [{"toma": "final"}]
+  }
+}
