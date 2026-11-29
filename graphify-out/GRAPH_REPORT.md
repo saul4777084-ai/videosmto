@@ -1,7 +1,7 @@
 # Graph Report - videosmto  (2026-11-29)
 
 ## Corpus Check
-- 474 files · ~397,436 words
+- 474 files · ~397,437 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 22 file(s) not represented in the graph (top: .woff2 15, .geojson 4, (none) 3)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9518d54c`
+- Built from commit: `d66717a6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -284,22 +284,22 @@
 4. `ReelBase()` - 47 edges
 5. `framesDe()` - 40 edges
 6. `Chip()` - 39 edges
-7. `lerp()` - 38 edges
-8. `Rotulo()` - 38 edges
+7. `Rotulo()` - 38 edges
+8. `lerp()` - 38 edges
 9. `Rotulo()` - 34 edges
 10. `Mundo()` - 33 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Reglas del proyecto (videos para redes)` --references--> `ReelBase()`  [INFERRED]
   CLAUDE.md → src/comun/ReelBase.tsx
-- `fr()` --calls--> `dur()`  [EXTRACTED]
-  src/Planta13/efectos.ts → src/Planta13/escenas.ts
 - `CORRIENTE` --calls--> `aPantalla()`  [EXTRACTED]
   src/Sahara/Ilustraciones.tsx → src/Sahara/MapaSahara.tsx
+- `LineaPuntos()` --calls--> `lerp()`  [EXTRACTED]
+  .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/anim.ts
+- `fr()` --calls--> `dur()`  [EXTRACTED]
+  src/Planta13/efectos.ts → src/Planta13/escenas.ts
 - `ContadorPill()` --calls--> `alfa()`  [EXTRACTED]
   .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/estilos.ts
-- `PortadaCheck()` --calls--> `Portada()`  [EXTRACTED]
-  .agents/skills/becario-reels/assets/plantilla/src/Root.tsx → .agents/skills/becario-reels/assets/plantilla/src/Portada.tsx
 
 ## Import Cycles
 - None detected.
@@ -1296,7 +1296,7 @@ Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Turno de noche �
 
 ### Community 260 - "Planta 13 — parte 1 (73 s, con voz) — `videos/Planta13.mp4`"
 Cohesion: 0.67
-Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Planta 13 — parte 1 (73 s, con voz) — `videos/Planta13.mp4`
+Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Planta 13 — parte 1 (57 s, voz de Aiden) — `videos/Planta13.mp4`
 
 ## Knowledge Gaps
 - **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
@@ -1305,15 +1305,15 @@ Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Planta 13 — pa
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `@remotion/layout-utils` connect `linea.ts` to `basicas.tsx`, `plantilla/package.json`, `tarjetas.tsx`?**
-  _High betweenness centrality (0.012) - this node is a cross-community bridge._
+  _High betweenness centrality (0.013) - this node is a cross-community bridge._
 - **Should `Colon/Ilustraciones.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.13387755102040816 - nodes in this community are weakly interconnected._
 - **Why does `Dibujo` connect `Colon/Ilustraciones.tsx` to `MillonHoy/escenas.ts`, `ReelBase`, `TurnoNoche2/Ilustraciones.tsx`, `Escenas3D.tsx`, `Mov`, `VueltaMundo/Ilustraciones.tsx`, `Napoleon/Ilustraciones.tsx`, `Paises/Ilustraciones.tsx`, `Lienzo`, `TurnoNoche3/Ilustraciones.tsx`, `Frio/Ilustraciones.tsx`, `MillonHoyV2/Ilustraciones.tsx`, `Sahara/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `comun/tipos.ts`?**
   _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `numpy` be split into smaller, more focused modules?**
   _Cohesion score 0.0722976547346147 - nodes in this community are weakly interconnected._
-- **Why does `topojson-client` connect `package.json` to `Sahara/Ilustraciones.tsx`, `Mapa.tsx`, `MapaSahara.tsx`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **Why does `@remotion/bundler` connect `plantilla/package.json` to `render.mjs`?**
+  _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **Should `tarjetas.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.13197586726998492 - nodes in this community are weakly interconnected._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
