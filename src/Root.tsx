@@ -28,6 +28,8 @@ import { ReelCueva } from "./Cueva/Reel";
 import { DURACION_TOTAL as DURACION_CUEVA } from "./Cueva/escenas";
 import { ReelDeriva } from "./Deriva/Reel";
 import { DURACION_TOTAL as DURACION_DERIVA } from "./Deriva/escenas";
+import { ReelSelva } from "./Selva/Reel";
+import { DURACION_TOTAL as DURACION_SELVA } from "./Selva/escenas";
 import { ReelClima } from "./Clima/Reel";
 import { DURACION_TOTAL as DURACION_CLIMA } from "./Clima/escenas";
 import { ReelSahara } from "./Sahara/Reel";
@@ -154,6 +156,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelDesierto" component={ReelDesierto} durationInFrames={DURACION_DESIERTO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelCueva" component={ReelCueva} durationInFrames={DURACION_CUEVA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelDeriva" component={ReelDeriva} durationInFrames={DURACION_DERIVA} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelSelva" component={ReelSelva} durationInFrames={DURACION_SELVA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelClima" component={ReelClima} durationInFrames={DURACION_CLIMA} fps={FPS} width={1080} height={1920} />
       <Composition
         id="ReelSahara"

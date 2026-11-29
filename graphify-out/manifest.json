@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1795715311.0869033,
-    "seen": 1795715346.992191,
-    "ast_hash": "18637e16fb5f03b15d4302052fac32e4",
+    "mtime": 1795970005.488974,
+    "seen": 1795970140.893726,
+    "ast_hash": "b4be4d31ae6ab190961713d58d1b105f",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1795829307.2539966,
-    "seen": 1795829330.6167862,
-    "ast_hash": "1ee6b17febdbc4f2336386a9d26151dd",
+    "mtime": 1795970104.7114685,
+    "seen": 1795970140.8939753,
+    "ast_hash": "a0c199f9244e6df6212ca347cdfd6c12",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -4722,9 +4722,9 @@
     "semantic_hash": ""
   },
   "src/Alejandro/escenas.ts": {
-    "mtime": 1795715311.0869033,
-    "seen": 1795715346.99203,
-    "ast_hash": "66240d63515619a6725f90cd398ff4c9",
+    "mtime": 1795829337.7887907,
+    "seen": 1795970140.8935578,
+    "ast_hash": "e3e32b2ca2b7ef672e0a20dfea370a59",
     "semantic_hash": ""
   },
   "src/Alejandro/guion.json": {
@@ -4740,9 +4740,9 @@
     "semantic_hash": ""
   },
   "src/Alejandro/tiempos.json": {
-    "mtime": 1795715311.0869033,
-    "seen": 1795715346.9920328,
-    "ast_hash": "9c935b6145104ff729020c3c270f4e48",
+    "mtime": 1795829337.7927907,
+    "seen": 1795970140.8935628,
+    "ast_hash": "8019ebbd94880b101251e984a143e13f",
     "semantic_hash": ""
   },
   "src/Deriva/Ilustraciones.tsx": {
@@ -4800,9 +4800,9 @@
     "semantic_hash": ""
   },
   "videos/reel-alejandro.mp4": {
-    "mtime": 1795716744.4334626,
-    "seen": 1795829330.6170695,
-    "ast_hash": "dd88e7e95e1d45e42c00e1ea9901d9bf",
+    "mtime": 1795969767.3154564,
+    "seen": 1795970140.8941653,
+    "ast_hash": "7fdba2fd505d5bc0b4971c44ad651b34",
     "semantic_hash": ""
   },
   "videos/reel-deriva-voz.mp4": {
@@ -4815,6 +4815,54 @@
     "mtime": 1795716720.5774612,
     "seen": 1795829330.6170826,
     "ast_hash": "b3582b736eb903fb40f776f76b9109c0",
+    "semantic_hash": ""
+  },
+  "src/Selva/Ilustraciones.tsx": {
+    "mtime": 1795970097.0717998,
+    "seen": 1795970140.8937354,
+    "ast_hash": "b444f69cbbe4cf8e1a3f9f87e95031d0",
+    "semantic_hash": ""
+  },
+  "src/Selva/Reel.tsx": {
+    "mtime": 1795970005.4631693,
+    "seen": 1795970140.893737,
+    "ast_hash": "9d6dec901658058051103339a8986efe",
+    "semantic_hash": ""
+  },
+  "src/Selva/efectos.ts": {
+    "mtime": 1795970005.4609962,
+    "seen": 1795970140.893738,
+    "ast_hash": "dfa156741584e6e20afed2b367f4c577",
+    "semantic_hash": ""
+  },
+  "src/Selva/escenas.ts": {
+    "mtime": 1795969781.339373,
+    "seen": 1795970140.8937385,
+    "ast_hash": "d1cb36f5522ea700f557bc4a6bc4b518",
+    "semantic_hash": ""
+  },
+  "src/Selva/guion.json": {
+    "mtime": 1795969767.5195017,
+    "seen": 1795970140.8937392,
+    "ast_hash": "06b5649d7aa5e3bb787d0ca34ad9c69e",
+    "semantic_hash": ""
+  },
+  "src/Selva/tiempos.json": {
+    "mtime": 1795969767.601776,
+    "seen": 1795970140.89374,
+    "ast_hash": "91b9f623dad827d89ae7b1464ced92ad",
+    "semantic_hash": ""
+  },
+  "src/Selva/voz_texto.txt": {
+    "mtime": 1795969767.5667539,
+    "seen": 1795970140.8939886,
+    "ast_hash": "65a196763d19ae99c867079744680337",
+    "semantic_hash": ""
+  },
+  "public/voz/alejandro.mp3": {
+    "mtime": 1795829337.7887907,
+    "seen": 1795970140.8941457,
+    "ast_hash": "3e7026774242cb7e6be4d3070815e46d",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

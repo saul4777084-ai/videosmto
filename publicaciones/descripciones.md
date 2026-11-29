@@ -493,3 +493,29 @@ añade música en la app si lo publicas así.
 > 5 millones de km² en 11 años.
 >
 > #Historia #Mapas #AlejandroMagno #Persia
+
+---
+
+## ¿Qué le pasa a tu cuerpo si te pierdes en la selva amazónica? — `videos/reel-selva.mp4`
+~1:57 sin voz · versión «cine» como la cueva y el mar · avatar en la esquina inferior derecha · final A/B.
+
+### TikTok / Reels
+> **Perdido en la selva, sin comida y sin mapa** 🌴🦟
+>
+> Casi de noche bajo los árboles, el sudor que no se evapora y mosquitos que traen malaria. Juliane Koepcke cayó de un avión
+> y sobrevivió 11 días siguiendo un arroyo… y cuatro hermanos colombianos aguantaron 40 días solos.
+>
+> Oyes un río a lo lejos: ¿vas hacia él (A) o esperas donde estás (B)? Comenta 👇
+>
+> #supervivencia #selva #amazonas #cuerpohumano #datoscuriosos #sabiasque #aprendeentiktok
+
+### Facebook / YouTube Shorts
+> **¿Qué le pasa a tu cuerpo si te pierdes en la selva amazónica?** 🌴
+>
+> Bajo el dosel solo llega un 2 % de la luz, la humedad no deja que el sudor te enfríe y los pies nunca se secan.
+> En 1971, Juliane Koepcke, de 17 años, cayó de un avión sobre Perú y se salvó siguiendo el agua, como le enseñó su padre.
+> Y en 2023, cuatro hermanos colombianos sobrevivieron 40 días tras estrellarse su avioneta.
+>
+> ¿Tú qué harías: ir hacia el río (A) o esperar donde estás (B)?
+>
+> #Supervivencia #Selva #Amazonas #CuerpoHumano #Curiosidades
