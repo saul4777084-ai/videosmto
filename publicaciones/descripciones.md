@@ -330,7 +330,7 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #Terror #HistoriasDeTerror #Miedo #Creepy
 
-## Planta 13 — parte 1 (73 s, con voz) — `videos/Planta13.mp4`
+## Planta 13 — parte 1 (57 s, voz de Aiden) — `videos/Planta13.mp4`
 
 ### Instagram Reels / TikTok
 > **El edificio tiene 12 plantas… pero el ascensor acaba de subir a la 13** 🛗👁️
