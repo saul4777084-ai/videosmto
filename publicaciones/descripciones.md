@@ -497,7 +497,7 @@ añade música en la app si lo publicas así.
 ---
 
 ## ¿Qué le pasa a tu cuerpo si te pierdes en la selva amazónica? — `videos/reel-selva.mp4`
-~1:57 sin voz · versión «cine» como la cueva y el mar · avatar en la esquina inferior derecha · final A/B.
+~1:39 con la voz de Gerardo (ElevenLabs; `videos/reel-selva-voz.mp4`; sin voz: `videos/reel-selva.mp4`) · versión «cine» como la cueva y el mar · avatar en la esquina inferior derecha · final A/B.
 
 ### TikTok / Reels
 > **Perdido en la selva, sin comida y sin mapa** 🌴🦟
