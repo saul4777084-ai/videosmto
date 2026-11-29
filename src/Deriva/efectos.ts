@@ -18,5 +18,5 @@ export const EFECTOS: Record<Ilustracion, Golpe[]> = {
   alvarenga: [[0, "olas", 0.3], [e.alvarenga.en("record"), "golpe", 0.45], [e.alvarenga.en("alvarenga"), "camara", 0.35], [e.alvarenga.en("pescador"), "pop", 0.4], [e.alvarenga.en("438"), "reloj", 0.4], [e.alvarenga.en("pacifico"), "brisa", 0.3]],
   comida: [[e.comida.en("peces"), "pop", 0.45], [e.comida.en("tortugas"), "pop", 0.45], [e.comida.en("pajaros"), "pop", 0.45], [e.comida.en("manos"), "golpe", 0.4], [e.comida.en("lluvia"), "gota", 0.5]],
   llegada: [[e.llegada.en("mexico"), "whoosh", 0.4], [e.llegada.en("marshall"), "pop", 0.4], [e.llegada.en("10000"), "subida", 0.35], [e.llegada.en("vivo"), "exito", 0.55]],
-  final: [[0, "olas", 0.3], [e.final.en("tierra"), "campana", 0.3], [e.final.en("haces"), "golpe", 0.4], [e.final.en("a"), "pop", 0.45], [e.final.en("b"), "pop", 0.45], [e.final.en("comenta"), "tecla", 0.35], [e.final.en("sigueme"), "clic", 0.45], [e.final.en("sigueme") + 8, "notificacion", 0.4]],
+  final: [[0, "olas", 0.3], [e.final.en("tierra"), "campana", 0.3], [e.final.en("haces"), "golpe", 0.4], [e.final.en("a", 2), "pop", 0.45], [e.final.en("b"), "pop", 0.45], [e.final.en("comenta"), "tecla", 0.35], [e.final.en("sigueme"), "clic", 0.45], [e.final.en("sigueme") + 8, "notificacion", 0.4]],
 };

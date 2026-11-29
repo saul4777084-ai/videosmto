@@ -18,5 +18,5 @@ export const EFECTOS: Record<Ilustracion, Golpe[]> = {
   mito2: [[e.mito2.en("mito"), "golpe", 0.45], [e.mito2.en("recta"), "pasos", 0.4], [e.mito2.en("falso"), "error", 0.45], [e.mito2.en("circulos"), "magia", 0.4]],
   ninos: [[e.ninos.en("2023"), "notificacion", 0.4], [e.ninos.en("cuatro"), "pop", 0.4], [e.ninos.en("40"), "reloj", 0.4], [e.ninos.en("avioneta"), "explosion", 0.3]],
   lesly: [[e.lesly.en("lesly"), "camara", 0.35], [e.lesly.en("13"), "pop", 0.4], [e.lesly.en("bebe"), "brillo", 0.35], [e.lesly.en("yuca"), "pop", 0.4], [e.lesly.en("frutas"), "exito", 0.45]],
-  final: [[0, "brisa", 0.3], [e.final.en("rio"), "arroyo", 0.4], [e.final.en("haces"), "golpe", 0.4], [e.final.en("a"), "pop", 0.45], [e.final.en("b"), "pop", 0.45], [e.final.en("comenta"), "tecla", 0.35], [e.final.en("sigueme"), "clic", 0.45], [e.final.en("sigueme") + 8, "notificacion", 0.4]],
+  final: [[0, "brisa", 0.3], [e.final.en("rio"), "arroyo", 0.4], [e.final.en("haces"), "golpe", 0.4], [e.final.en("a", 2), "pop", 0.45], [e.final.en("b"), "pop", 0.45], [e.final.en("comenta"), "tecla", 0.35], [e.final.en("sigueme"), "clic", 0.45], [e.final.en("sigueme") + 8, "notificacion", 0.4]],
 };

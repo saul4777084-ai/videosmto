@@ -827,7 +827,7 @@ const lesly: Fabrica = ({ en, dur }) => ({ f }) => {
 const final: Fabrica = ({ en, dur }) => ({ f }) => {
   const tri = en("rio");
   const tq = en("haces");
-  const ta = en("a");
+  const ta = en("a", 2); // la 1ª «a» es la de «a lo lejos»
   const tb = en("b");
   const tco = en("comenta");
   const ts = en("sigueme");
