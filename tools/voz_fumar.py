@@ -101,6 +101,17 @@ def main():
             raise SystemExit(f'No encuentro la frase {k + 1} en tu audio: "{texto}"')
         a = mapa[(k, js[0])][0]
         b = mapa[(k, js[-1])][1]
+        # si las primeras palabras no se reconocieron (p. ej. «Doce horas» transcrito como otra cosa),
+        # la frase empieza en la primera palabra transcrita que hay tras la frase anterior
+        if js[0] > 0:
+            previo = cortes[-1]['b'] if cortes else 0.0
+            sueltas = [w for w in palabras if w[0] >= previo - 0.02 and w[1] <= a + 0.01 and w[0] < a - 0.05]
+            if sueltas:
+                a0 = sueltas[0][0]
+                for jj in range(js[0]):
+                    ini_j = a0 + (a - a0) * jj / js[0]
+                    mapa[(k, jj)] = (ini_j, ini_j + (a - a0) / js[0])
+                a = a0
         # inicio: retrocede hasta el silencio previo (sin pisar la frase anterior)
         i = int(a * 100)
         lim = int(cortes[-1]['b'] * 100) if cortes else 0

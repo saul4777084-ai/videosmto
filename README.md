@@ -332,7 +332,7 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 # Vídeo 7 · ¿Qué le pasa a tu cuerpo si dejas de fumar hoy?
 
-Composición `DejarDeFumar` (1080×1920, 30 fps, 91,7 s) · **vídeo final con voz, música y efectos:
+Composición `DejarDeFumar` (1080×1920, 30 fps, 93,2 s) · **vídeo final con voz, música y efectos:
 `out/dejar-de-fumar-final.mp4`** (−14 LUFS) · sin voz: `out/dejar-de-fumar-efectos.mp4` · solo imagen:
 `out/dejar-de-fumar.mp4` · subtítulos aparte: `out/dejar-de-fumar.srt` (también van grabados) · texto para
 publicar: `out/dejar-de-fumar.txt` · guion con tiempos: `guiones/dejar-de-fumar.md` · texto para grabar o

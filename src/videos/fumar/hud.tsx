@@ -339,7 +339,8 @@ const CLAVE = /^(fumar|hoy|cigarrillo|20|minutos|pulso|tensión|bajar|nicotina|c
 export const Subtitulos: React.FC<{tAbs: number}> = ({tAbs}) => {
   const s = tiempos.subtitulos.find((x) => tAbs >= x.inicio - 0.05 && tAbs < x.fin + 0.1);
   if (!s) return null;
-  const o = interpolate(tAbs, [s.inicio - 0.05, s.inicio + 0.06, s.fin, s.fin + 0.1], [0, 1, 1, 0], cl);
+  const fin = Math.max(s.fin, s.inicio + 0.12);
+  const o = interpolate(tAbs, [s.inicio - 0.05, s.inicio + 0.06, fin, fin + 0.1], [0, 1, 1, 0], cl);
   const pop = interpolate(tAbs, [s.inicio - 0.05, s.inicio + 0.12], [0.9, 1], cl);
   const palabras = s.texto.split(' ');
   return (

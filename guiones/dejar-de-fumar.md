@@ -1,6 +1,6 @@
 # ¿Qué le pasa a tu cuerpo si dejas de fumar hoy?
 
-Narración (voz masculina grave, natural y expresiva). Duración del vídeo: 91.7 s.
+Narración (voz masculina grave, natural y expresiva). Duración del vídeo: 93.2 s.
 
 El minuto:segundo indica cuándo empieza cada frase en el vídeo.
 
@@ -17,34 +17,34 @@ El minuto:segundo indica cuándo empieza cada frase en el vídeo.
 - **0:08.6** — Veinte minutos después, tu pulso y tu tensión arterial empiezan a bajar.
 - **0:12.7** — La nicotina acelera el corazón y estrecha los vasos sanguíneos. Sin ella, todo empieza a relajarse.
 
-## 12 HORAS  ·  0:20.0 – 0:32.5
+## 12 HORAS  ·  0:20.0 – 0:33.9
 
 - **0:20.6** — Doce horas. El monóxido de carbono del humo baja a niveles normales.
-- **0:24.3** — Este gas se pega a los glóbulos rojos y le quita el sitio al oxígeno.
-- **0:28.7** — Ahora el oxígeno vuelve a llegar a todo tu cuerpo.
+- **0:25.7** — Este gas se pega a los glóbulos rojos y le quita el sitio al oxígeno.
+- **0:30.1** — Ahora el oxígeno vuelve a llegar a todo tu cuerpo.
 
-## 3 DÍAS  ·  0:32.5 – 0:48.9
+## 3 DÍAS  ·  0:33.9 – 0:50.2
 
-- **0:33.1** — Tres días. Casi toda la nicotina ha salido ya de tu cuerpo, y llega lo más duro.
-- **0:38.6** — Tu cerebro la echa de menos: ansiedad, irritabilidad y muchas ganas de fumar.
-- **0:43.6** — Pero cada ataque de ganas dura solo unos minutos, y cada vez son más débiles.
+- **0:34.5** — Tres días. Casi toda la nicotina ha salido ya de tu cuerpo, y llega lo más duro.
+- **0:40.0** — Tu cerebro la echa de menos: ansiedad, irritabilidad y muchas ganas de fumar.
+- **0:45.0** — Pero cada ataque de ganas dura solo unos minutos, y cada vez son más débiles.
 
-## 1 MES  ·  0:48.9 – 1:05.1
+## 1 MES  ·  0:50.2 – 1:06.6
 
-- **0:49.5** — Un mes. En tus pulmones, los cilios, unos pelitos que barren la suciedad, empiezan a recuperarse.
-- **0:56.7** — Toses menos, respiras mejor, y subir escaleras ya no cuesta tanto.
-- **1:00.6** — Hasta la comida sabe mejor: el olfato y el gusto vuelven.
+- **0:50.9** — Un mes. En tus pulmones, los cilios, unos pelitos que barren la suciedad, empiezan a recuperarse.
+- **0:58.0** — Toses menos, respiras mejor, y subir escaleras ya no cuesta tanto.
+- **1:02.1** — Hasta la comida sabe mejor: el olfato y el gusto vuelven.
 
-## 1 AÑO  ·  1:05.1 – 1:15.7
+## 1 AÑO  ·  1:06.6 – 1:17.2
 
-- **1:05.7** — Un año. Tu riesgo de enfermedad del corazón ya es la mitad que el de un fumador.
-- **1:11.1** — Y a los diez años, el riesgo de cáncer de pulmón también se reduce a la mitad.
+- **1:07.2** — Un año. Tu riesgo de enfermedad del corazón ya es la mitad que el de un fumador.
+- **1:12.6** — Y a los diez años, el riesgo de cáncer de pulmón también se reduce a la mitad.
 
-## FINAL  ·  1:15.7 – 1:31.7
+## FINAL  ·  1:17.2 – 1:33.2
 
-- **1:16.3** — Nunca es tarde: tu cuerpo empieza a repararse desde el primer día sin humo.
-- **1:20.9** — Y no tienes que hacerlo solo: con ayuda profesional, tus posibilidades de conseguirlo aumentan mucho.
-- **1:26.9** — El mejor momento para dejarlo es hoy.
+- **1:17.8** — Nunca es tarde: tu cuerpo empieza a repararse desde el primer día sin humo.
+- **1:22.4** — Y no tienes que hacerlo solo: con ayuda profesional, tus posibilidades de conseguirlo aumentan mucho.
+- **1:28.4** — El mejor momento para dejarlo es hoy.
 
 ## Texto completo (para copiar y pegar)
 
