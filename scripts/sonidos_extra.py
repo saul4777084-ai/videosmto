@@ -554,6 +554,125 @@ def puertas():
     return x
 
 
+# ---------------------------------------------------------------- sonidos de escena (Planta 13)
+
+def colgar():
+    """Auricular de plástico que cae de golpe sobre la horquilla: golpe hueco, clac del gancho y rebote."""
+    r = _r(120)
+    x = np.zeros(int(1.0 * SR))
+    for t0, a, fs in [(0.0, 1.0, [(240, 4, 1), (610, 7, 0.6), (1450, 10, 0.3)]), (0.015, 0.7, [(2300, 14, 1), (3900, 18, 0.5)]), (0.13, 0.35, [(260, 5, 1), (640, 8, 0.5)])]:
+        m = int(0.3 * SR)
+        g = resonador(r.standard_normal(m) * env(m, 0.0002, 0.004), fs) * env(m, 0.0003, 0.06) * a
+        colocar(x, g, t0)
+    return x
+
+
+def cajon():
+    """Cajón de madera que se abre: roce que acelera y frena, y objetos que tintinean dentro."""
+    r = _r(121)
+    d = 1.4
+    t = t_(d)
+    vel = np.sin(np.pi * np.clip(t / 0.75, 0, 1)) ** 1.5
+    roce = banda(r.standard_normal(len(t)), 250, 1800) * vel * 0.6
+    tablas = sum(np.sin(2 * np.pi * f * t) * 0.06 for f in (180, 330)) * vel
+    x = roce + tablas
+    m = int(0.25 * SR)
+    colocar(x, resonador(r.standard_normal(m) * env(m, 0.0003, 0.005), [(150, 4, 1), (420, 7, 0.5)]) * env(m, 0.0005, 0.08) * 0.9, 0.74)
+    for t0, f0 in [(0.78, 2600), (0.8, 3400), (0.84, 2200), (0.9, 4100)]:
+        tt = t_(0.3)
+        colocar(x, np.sin(2 * np.pi * f0 * tt) * np.exp(-tt / 0.06) * 0.25, t0)
+    return x
+
+
+def paginas():
+    """Tres hojas de cuaderno que pasan: aleteo de papel y golpe suave al caer."""
+    r = _r(122)
+    x = np.zeros(int(1.6 * SR))
+    for t0 in (0.0, 0.45, 0.9):
+        n = int(0.32 * SR)
+        k = np.arange(n) / n
+        aleteo = banda(r.standard_normal(n), 1500, 9000) * np.sin(np.pi * k) ** 2 * (0.6 + 0.4 * np.sin(2 * np.pi * 38 * k))
+        colocar(x, aleteo * 0.6, t0)
+        m = int(0.08 * SR)
+        colocar(x, banda(r.standard_normal(m), 300, 2500) * env(m, 0.001, 0.02) * 0.5, t0 + 0.28)
+    return x
+
+
+def crt():
+    """Monitor de tubo: pitido agudo de 15,7 kHz (bajo para que se oiga), zumbido de 50 Hz y estática."""
+    r = _r(123)
+    d = 4.0
+    t = t_(d)
+    pitido = seno(7850, t) * 0.05 + seno(15700, t) * 0.03
+    zumb = (seno(50, t) * 0.5 + seno(100, t) * 0.35 + seno(150, t) * 0.15) * 0.35
+    estat = banda(r.standard_normal(len(t)), 2000, 7000) * 0.08 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.7 * t))
+    return fundido(pitido + zumb + estat, 0.1, 0.4)
+
+
+def luces_apagan():
+    """Tres fluorescentes que se apagan: clonc del relé, chispazo y zumbido que muere."""
+    r = _r(124)
+    x = np.zeros(int(2.6 * SR))
+    for t0 in (0.0, 0.55, 1.1):
+        m = int(0.35 * SR)
+        clonc = resonador(r.standard_normal(m) * env(m, 0.0003, 0.006), [(95, 3, 1), (310, 6, 0.6), (1200, 10, 0.25)]) * env(m, 0.0005, 0.09)
+        colocar(x, clonc, t0)
+        n = int(0.5 * SR)
+        tt = np.arange(n) / SR
+        muere = (np.sin(2 * np.pi * 100 * tt) + 0.5 * np.sin(2 * np.pi * 200 * tt)) * np.exp(-tt / 0.12) * 0.25
+        colocar(x, muere, t0 + 0.01)
+        colocar(x, banda(r.standard_normal(int(0.04 * SR)), 3000, 9000) * 0.3, t0)
+    return x
+
+
+def dedos():
+    """Crujido lento de articulaciones huesudas y una uña que roza un cristal."""
+    r = _r(125)
+    x = np.zeros(int(2.4 * SR))
+    for t0 in (0.1, 0.32, 0.5, 1.25, 1.42):
+        m = int(0.05 * SR)
+        crack = resonador(r.standard_normal(m) * env(m, 0.0002, 0.002), [(900, 8, 1), (2100, 12, 0.6), (3600, 16, 0.3)]) * env(m, 0.0003, 0.012)
+        for k in range(3):
+            colocar(x, crack * (0.8 - k * 0.2), t0 + k * 0.012 + r.uniform(0, 0.004))
+    n = int(0.9 * SR)
+    tt = np.arange(n) / SR
+    una = banda(r.standard_normal(n), 2500, 6000) * np.sin(np.pi * tt / tt[-1]) * 0.12 + np.sin(2 * np.pi * (3100 + 300 * tt) * tt) * np.sin(np.pi * tt / tt[-1]) * 0.05
+    colocar(x, una, 1.5)
+    return x
+
+
+def boligrafo():
+    """Bolígrafo que escribe deprisa sobre papel."""
+    r = _r(126)
+    d = 2.4
+    x = np.zeros(int(d * SR))
+    t0 = 0.0
+    while t0 < d - 0.2:
+        largo = r.uniform(0.06, 0.22)
+        n = int(largo * SR)
+        k = np.arange(n) / n
+        trazo = banda(r.standard_normal(n), 1800, 7000) * np.sin(np.pi * k) * (0.6 + 0.4 * np.sin(2 * np.pi * r.uniform(15, 30) * k)) * 0.5
+        colocar(x, trazo, t0)
+        t0 += largo + r.uniform(0.02, 0.09)
+    return x
+
+
+def manos_tiemblan():
+    """Manos temblorosas sobre la mesa: dedos que golpean nerviosos la madera."""
+    r = _r(127)
+    x = np.zeros(int(2.4 * SR))
+    t0 = 0.05
+    while t0 < 2.2:
+        m = int(0.12 * SR)
+        golpecito = resonador(r.standard_normal(m) * env(m, 0.0003, 0.003), [(320, 5, 1), (780, 8, 0.4)]) * env(m, 0.0005, 0.03) * r.uniform(0.3, 0.8)
+        colocar(x, golpecito, t0)
+        t0 += r.uniform(0.06, 0.16)
+    return x
+
+
+ESCENA = {"colgar": colgar, "cajon": cajon, "paginas": paginas, "crt": crt, "luces_apagan": luces_apagan, "dedos": dedos, "boligrafo": boligrafo, "manos_tiemblan": manos_tiemblan}
+
+
 TERROR = {"respiracion": respiracion, "cerradura": cerradura, "drone": drone, "zumbido": zumbido, "estatica": estatica, "susto": susto, "campanita": campanita,
           "toc_cristal": toc_cristal, "latido_rapido": latido_rapido, "rebobinar": rebobinar,
           "telefono": telefono, "ascensor": ascensor, "ding_ascensor": ding_ascensor, "puertas": puertas}
@@ -579,7 +698,7 @@ if __name__ == "__main__":
     carpeta = args[0] if args else "public/sfx"
     os.makedirs(carpeta, exist_ok=True)
     # los de terror tienen semilla propia: se pueden generar solos con "--terror"
-    lista = TERROR if "--terror" in sys.argv else {**SONIDOS, **TERROR}
+    lista = ESCENA if "--escena" in sys.argv else TERROR if "--terror" in sys.argv else {**SONIDOS, **TERROR, **ESCENA}
     for nombre, fn in lista.items():
         guardar(carpeta, nombre, fn())
         print("✓", nombre)

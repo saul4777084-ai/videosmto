@@ -572,7 +572,8 @@ const DebajoPlano: Dibujo = ({ f }) => {
 // ------------------------------------------------------------------ apagón en la portería
 const ApagonPlano: Dibujo = ({ f }) => {
   const D = dur("apagon");
-  const pasos = [0.45, 0.55, 0.65].filter((p) => f >= p * D).length;
+  const s0 = Math.round(0.45 * D);
+  const pasos = [s0, s0 + 17, s0 + 33].filter((p) => f >= p).length; // al ritmo de los tres clonc de "luces_apagan"
   const negro = [0, 0.35, 0.6, 0.88][pasos];
   return (
     <AbsoluteFill style={{ background: "#000" }}>

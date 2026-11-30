@@ -11,21 +11,24 @@ export const SALTO_FINAL = () => Math.round(dur("final") * 0.42); // ella aparec
 const fr = (id: Ilustracion, p: number) => Math.round(p * dur(id));
 
 export const EFECTOS: Record<Ilustracion, Golpe[]> = {
-  descuelga: [[LEVANTA, "clic", 0.9], [LEVANTA + 2, "madera", 0.5]],
-  respiracion: [[2, "respiracion", 1], [0, "estatica", 0.25]],
-  voz: [[0, "estatica", 0.3], [en("voz", "mujer,"), "latido", 0.6]],
-  bajatu: [[0, "respiracion", 0.8], [4, "susto", 0.55]],
-  cuelgo: [[GOLPE_CUELGO, "golpe", 1], [GOLPE_CUELGO, "clic", 0.8], [GOLPE_CUELGO + 4, "latido_rapido", 0.7]],
-  monitor: [[0, "estatica", 0.5], [en("monitor", "vacío."), "latido", 0.5]],
+  // grabación real: la mano levanta el auricular (el clac del gancho cae justo en LEVANTA)
+  descuelga: [[LEVANTA - 4, "r_descolgar", 1]],
+  // grabación real: respiración de mujer a través de la línea
+  respiracion: [[0, "r_respiracion_linea", 1], [0, "estatica", 0.15]],
+  voz: [[0, "r_respiracion_linea", 0.5], [en("voz", "mujer,"), "latido", 0.6]],
+  bajatu: [[0, "respiracion", 0.7], [4, "susto", 0.55]],
+  cuelgo: [[GOLPE_CUELGO, "colgar", 1], [GOLPE_CUELGO + 10, "manos_tiemblan", 0.8], [GOLPE_CUELGO + 4, "latido_rapido", 0.6]],
+  monitor: [[0, "crt", 0.8], [en("monitor", "vacío."), "latido", 0.5]],
   trece: [[0, "zumbido", 0.5], [en("trece", "trece."), "susto", 0.55]],
-  cajon: [[ABRE_CAJON, "madera", 0.9], [ABRE_CAJON + 6, "metal", 0.4], [en("cajon", "cuaderno"), "papel", 0.6]],
-  pagina: PAGINAS.map((t): Golpe => [t, "papel", 0.8]),
-  texto: [[0, "papel", 0.35], [en("texto", "bajes.»"), "latido", 0.6]],
-  debajo: [[en("debajo", "«Ya"), "susto", 0.6], [en("debajo", "«Ya") + 4, "latido", 0.7]],
-  apagon: [[fr("apagon", 0.45), "clic", 0.9], [fr("apagon", 0.55), "clic", 0.9], [fr("apagon", 0.65), "clic", 1], [fr("apagon", 0.66), "golpe", 0.5]],
+  cajon: [[ABRE_CAJON - 4, "cajon", 1], [en("cajon", "cuaderno"), "papel", 0.5]],
+  pagina: [[PAGINAS[0], "paginas", 1]],
+  texto: [[2, "boligrafo", 0.7], [en("texto", "bajes.»"), "latido", 0.6]],
+  debajo: [[en("debajo", "«Ya") - 2, "boligrafo", 0.8], [en("debajo", "«Ya"), "susto", 0.55], [en("debajo", "«Ya") + 4, "latido", 0.7]],
+  apagon: [[fr("apagon", 0.45), "luces_apagan", 1]],
   ding: [[0, "ding_ascensor", 1]],
-  puertas: [[2, "puertas", 1], [en("puertas", "solas."), "latido", 0.5]],
-  boton: [[0, "zumbido", 0.5], [en("boton", "encendido."), "tic", 0.9], [en("boton", "encendido."), "latido", 0.6]],
-  mano: [[0, "respiracion", 0.8], [en("mano", "entre."), "susto", 0.9]],
+  // grabación real: puertas de ascensor antiguo
+  puertas: [[0, "r_puertas_ascensor", 1], [en("puertas", "solas."), "latido", 0.5]],
+  boton: [[0, "zumbido", 0.6], [en("boton", "encendido."), "tic", 0.9], [en("boton", "encendido."), "latido", 0.6]],
+  mano: [[0, "respiracion", 0.7], [en("mano", "mano"), "dedos", 1], [en("mano", "entre."), "susto", 0.9]],
   final: [[0, "estatica", 0.3], [SALTO_FINAL(), "susto", 1], [SALTO_FINAL(), "golpe", 0.6]],
 };
