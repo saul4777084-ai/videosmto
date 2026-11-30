@@ -1,5 +1,5 @@
 // "Aníbal" — mapa plano dibujado (aspecto de Napoleón) con el motor «Tierra». Sin avatar (vídeo de mapas).
-// Sin voz: tiempos.json es "provisional" (scripts/tiempos_sin_voz.py). Si llega una voz, se alinea con alinear_voz.py.
+// Voz: «Gerardo» (ElevenLabs, eleven_v4), alineada con alinear_voz.py sobre guion.json.
 // Datos: Aníbal Barca nace en Cartago en el 247 a. C.; su padre Amílcar le hizo jurar odio a Roma de niño (Polibio, Livio);
 // en el 218 sale de Cartago Nova con 37 elefantes (Polibio); cruza Pirineos, Ródano (38.000 infantes y 8.000 jinetes) y los
 // Alpes en otoño; llega a Italia con unos 26.000 (20.000 + 6.000); vence en Trebia (218) y Trasimeno (217); Cannas (2 de agosto
