@@ -519,3 +519,54 @@ añade música en la app si lo publicas así.
 > ¿Tú qué harías: ir hacia el río (A) o esperar donde estás (B)?
 >
 > #Supervivencia #Selva #Amazonas #CuerpoHumano #Curiosidades
+
+---
+
+## ¿Qué le pasa a tu cuerpo si subes al Everest sin oxígeno? — `videos/reel-everest.mp4`
+~1:44 con la voz de Gerardo (ElevenLabs) · versión «cine» como la selva · avatar en la esquina inferior derecha · final A/B.
+
+### TikTok / Reels
+> **El Everest sin botellas de oxígeno** 🏔️🫁
+>
+> En la cima respiras un tercio del oxígeno, tu sangre se vuelve jarabe y el cerebro se hincha. Aun así, Messner y Habeler
+> lo hicieron en 1978… y Messner repitió solo.
+>
+> A 200 metros de la cima, con dolor de cabeza: ¿sigues (A) o das la vuelta (B)? Comenta 👇
+>
+> #everest #montaña #cuerpohumano #datoscuriosos #sabiasque #supervivencia #aprendeentiktok
+
+### Facebook / YouTube Shorts
+> **¿Qué le pasa a tu cuerpo en la zona de la muerte del Everest?** 🏔️
+>
+> Por encima de los 8.000 metros el cuerpo ya no se adapta: el oxígeno en sangre baja de menos del 70 %, la sangre se espesa,
+> el cerebro y los pulmones se encharcan. En 1978, Reinhold Messner y Peter Habeler subieron sin oxígeno, algo que todos
+> creían imposible. El único remedio de verdad para el mal de altura: bajar.
+>
+> ¿Tú qué harías: seguir hasta la cima (A) o dar la vuelta (B)?
+>
+> #Everest #Montaña #CuerpoHumano #Curiosidades
+
+---
+
+## ¿Qué le pasa a tu cuerpo si pasas 11 días sin dormir? — `videos/reel-insomnio.mp4`
+~1:04 con la voz de Gerardo (ElevenLabs; guion recortado por créditos) · versión «cine» · avatar en la esquina inferior derecha · final A/B.
+
+### TikTok / Reels
+> **11 días sin dormir** 😵‍💫⏰
+>
+> Tras un día despierto tu cerebro va como si hubieras bebido, llegan los microsueños y al tercer día, las alucinaciones.
+> Randy Gardner aguantó 11 días en 1964… y luego durmió 14 horas seguidas.
+>
+> 24 horas sin dormir y tienes que conducir: ¿café y adelante (A) o siesta de 20 minutos (B)? Comenta 👇
+>
+> #sueño #insomnio #cuerpohumano #datoscuriosos #sabiasque #salud #aprendeentiktok
+
+### Facebook / YouTube Shorts
+> **¿Qué le pasa a tu cuerpo si pasas 11 días sin dormir?** ⏰
+>
+> Sin dormir, el cerebro no se limpia, bajan las defensas y aparecen las alucinaciones. En 1964, Randy Gardner, de 17 años,
+> aguantó 11 días despierto para una feria de ciencias. Hoy el libro Guinness ya no da ese récord: es demasiado peligroso.
+>
+> ¿Tú qué harías antes de conducir: un café (A) o una siesta de 20 minutos (B)?
+>
+> #Sueño #Insomnio #CuerpoHumano #Curiosidades
