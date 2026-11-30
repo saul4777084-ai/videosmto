@@ -519,3 +519,25 @@ añade música en la app si lo publicas así.
 > ¿Tú qué harías: ir hacia el río (A) o esperar donde estás (B)?
 >
 > #Supervivencia #Selva #Amazonas #CuerpoHumano #Curiosidades
+
+---
+
+## Aníbal y los elefantes (63 s) — `videos/reel-anibal.mp4`
+
+### TikTok / Reels
+> **Cruzó los Alpes con elefantes para atacar Roma** 🐘🏔️
+>
+> Salió de Hispania con 37 elefantes, perdió casi la mitad del ejército en la nieve… y aun así aplastó a Roma
+> en Trebia, Trasimeno y Cannas. Pero nunca atacó la ciudad, y en Zama todo se acabó.
+>
+> ¿Habría cambiado la historia si hubiera atacado Roma? Comenta 👇
+>
+> #historia #mapas #anibal #roma #cartago #elefantes #alpes #curiosidades #sabiasque
+
+### Facebook / YouTube Shorts
+> **La increíble ruta de Aníbal, paso a paso sobre el mapa** 🗺️
+>
+> De Cartago Nova a los Alpes y de Cannas a Zama: la guerra de Aníbal contra Roma (218–202 a. C.)
+> en un minuto.
+>
+> #Historia #Mapas #Aníbal #Roma
