@@ -10,6 +10,8 @@
 - **Plantilla:** cada video nuevo se hace con `src/comun/ReelBase.tsx` (escenas + subtítulos + avatar + sonidos)
   en su propia carpeta `src/<Video>/` (escenas.ts, Ilustraciones.tsx, efectos.ts, Reel.tsx) y se registra en `src/Root.tsx`.
 - **Formato:** vertical 1080×1920, 30 fps.
+- **Voz de Gerardo:** cuando el usuario pida «la voz de Gerardo» es la de ElevenLabs **«Gerardo - Cool Latin American voice»**
+  (`NDcVpQJv7Naa7ZKrqtEk`, la de Napoleón), NO la «Gerardo» educativa (`gz88C1n3f9jCTEepgJN9`).
 - **Voz:** si el usuario manda un audio, alinéalo con `python3 scripts/alinear_voz.py AUDIO guion.json tiempos.json`
   (modelo Parakeet en `~/.cache/becario-reels/`) y pasa `voz` y `tiempos` a la plantilla. Si pesa más de ~28 MB,
   recomprime el MP4 final con ffmpeg (crf 23 + loudnorm) para que se pueda descargar en el teléfono.

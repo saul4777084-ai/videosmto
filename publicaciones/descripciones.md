@@ -573,7 +573,7 @@ añade música en la app si lo publicas así.
 
 ---
 
-## Aníbal y los elefantes (57 s, con voz de Gerardo) — `videos/reel-anibal.mp4`
+## Aníbal y los elefantes (61 s, con voz de Gerardo) — `videos/reel-anibal.mp4`
 
 ### TikTok / Reels
 > **Cruzó los Alpes con elefantes para atacar Roma** 🐘🏔️
