@@ -348,6 +348,24 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #Terror #HistoriasDeTerror #Miedo #Creepy
 
+## Planta 13 — parte 2 (57 s, voz de Aiden) — `videos/Planta13-2.mp4`
+
+### Instagram Reels / TikTok
+> **Contesté la llamada de la planta 13… y me dijo «baja tú»** 📞🛗
+>
+> El cuaderno del conserje anterior lo dejaba claro: si te llama, no contestes; si contestas, no bajes. Debajo, con otra letra: «Ya ha contestado». Y el ascensor acaba de abrirse solo…
+>
+> ¿Subirías? 👇 Parte 3 muy pronto.
+>
+> #terror #historiasdeterror #miedo #creepy #historiasanimadas #planta13 #parte2 #ascensor #paranormal #parati
+
+### Facebook / YouTube Shorts
+> **Planta 13 (parte 2)** 📞
+>
+> La llamada viene de una planta que no existe. El cuaderno del anterior conserje avisa: si contestas, no bajes. Pero las puertas del ascensor ya se han abierto.
+>
+> #Terror #HistoriasDeTerror #Miedo #Creepy
+
 ---
 
 ## Consejos para publicar

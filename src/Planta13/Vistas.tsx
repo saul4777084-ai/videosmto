@@ -129,7 +129,7 @@ export const PantallaLED: React.FC<{ x: number; y: number; escala?: number; nume
 };
 
 // ------------------------------------------------------------------ interior de la cabina (a través de las puertas)
-const InteriorCabina: React.FC<{ x: number; y: number; w: number; h: number; luz: number }> = ({ x, y, w, h, luz }) => (
+export const InteriorCabina: React.FC<{ x: number; y: number; w: number; h: number; luz: number }> = ({ x, y, w, h, luz }) => (
   <g>
     <rect x={x} y={y} width={w} height={h} fill="#c9c3b2" opacity={0.6 + luz * 0.4} />
     <rect x={x + w * 0.15} y={y + h * 0.06} width={w * 0.7} height={h * 0.5} fill="#7d8a93" />

@@ -16,12 +16,12 @@ const Acabado: React.FC<{ f: number; vineta?: number }> = ({ f, vineta = 0.8 }) 
 );
 
 // enfoque de cámara real: el plano entra desenfocado y se enfoca en unos frames
-const Enfoque: React.FC<{ f: number; children: React.ReactNode; frames?: number; desde?: number }> = ({ f, children, frames = 10, desde = 10 }) => (
+export const Enfoque: React.FC<{ f: number; children: React.ReactNode; frames?: number; desde?: number }> = ({ f, children, frames = 10, desde = 10 }) => (
   <AbsoluteFill style={{ filter: `blur(${lerp(f, [0, frames], [desde, 0])}px)` }}>{children}</AbsoluteFill>
 );
 
 // gotas grandes y desenfocadas delante del objetivo (lluvia de primer plano)
-const GotasObjetivo: React.FC<{ f: number; n?: number }> = ({ f, n = 14 }) => (
+export const GotasObjetivo: React.FC<{ f: number; n?: number }> = ({ f, n = 14 }) => (
   <AbsoluteFill style={{ filter: "blur(3px)" }}>
     <svg viewBox="0 0 1080 1920" style={{ width: "100%", height: "100%" }}>
       {Array.from({ length: n }, (_, i) => {
@@ -225,7 +225,7 @@ const RelojPlano: Dibujo = ({ f }) => {
 };
 
 // el panel LED muy cerca: 10, 11, 12 al ritmo de la voz
-const LEDGrande: React.FC<{ f: number; numero: string; flecha: number; brillo?: number; temblor?: number }> = ({ f, numero, flecha, brillo = 1, temblor = 2 }) => (
+export const LEDGrande: React.FC<{ f: number; numero: string; flecha: number; brillo?: number; temblor?: number }> = ({ f, numero, flecha, brillo = 1, temblor = 2 }) => (
   <Mov f={f} rango={[0, 100]} de={[0, 0, 1]} a={[0, 0, 1]} temblor={temblor}>
     <Lienzo fondo="#05030a">
       <rect width="1080" height="1920" fill="#1a1612" />
