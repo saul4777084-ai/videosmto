@@ -38,6 +38,8 @@ import { DURACION_TOTAL as DURACION_TURNO_NOCHE_2 } from "./TurnoNoche2/escenas"
 import { ReelTurnoNoche3 } from "./TurnoNoche3/Reel";
 import { ReelPlanta13 } from "./Planta13/Reel";
 import { ReelPlanta13b } from "./Planta13b/Reel";
+import { ReelPlanta13c } from "./Planta13c/Reel";
+import { DURACION_TOTAL as DURACION_PLANTA_13C } from "./Planta13c/escenas";
 import { DURACION_TOTAL as DURACION_PLANTA_13B } from "./Planta13b/escenas";
 import { DURACION_TOTAL as DURACION_PLANTA_13 } from "./Planta13/escenas";
 import { DURACION_TOTAL as DURACION_TURNO_NOCHE_3 } from "./TurnoNoche3/escenas";
@@ -213,6 +215,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelTurnoNoche3" component={ReelTurnoNoche3} durationInFrames={DURACION_TURNO_NOCHE_3} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelPlanta13" component={ReelPlanta13} durationInFrames={DURACION_PLANTA_13} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelPlanta13b" component={ReelPlanta13b} durationInFrames={DURACION_PLANTA_13B} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelPlanta13c" component={ReelPlanta13c} durationInFrames={DURACION_PLANTA_13C} fps={FPS} width={1080} height={1920} />
       <Composition
         id="MuestrarioSonidos"
         component={Muestrario}

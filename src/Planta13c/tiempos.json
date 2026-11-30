@@ -1,0 +1,416 @@
+{
+ "duracion": 74.968,
+ "frases": [
+  {
+   "texto": "No entro. Las puertas se cierran despacio.",
+   "palabras": [
+    0.16,
+    0.48,
+    1.6,
+    1.92,
+    2.4,
+    2.56,
+    3.04
+   ],
+   "inicio": 0.0,
+   "segundos": 4.63,
+   "tiempos": [
+    0.16,
+    0.48,
+    1.6,
+    1.92,
+    2.4,
+    2.56,
+    3.04
+   ]
+  },
+  {
+   "texto": "Y el ascensor sube solo hasta la trece.",
+   "palabras": [
+    4.88,
+    5.2,
+    5.44,
+    6.0,
+    6.48,
+    6.72,
+    6.96,
+    7.92
+   ],
+   "inicio": 4.63,
+   "segundos": 4.0,
+   "tiempos": [
+    0.25,
+    0.57,
+    0.81,
+    1.37,
+    1.85,
+    2.09,
+    2.33,
+    3.29
+   ]
+  },
+  {
+   "texto": "En el cuaderno está el número del conserje anterior.",
+   "palabras": [
+    8.88,
+    9.12,
+    9.28,
+    9.92,
+    10.16,
+    10.24,
+    10.56,
+    10.72,
+    11.44
+   ],
+   "inicio": 8.63,
+   "segundos": 4.48,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.65,
+    1.29,
+    1.53,
+    1.61,
+    1.93,
+    2.09,
+    2.81
+   ]
+  },
+  {
+   "texto": "Lo marco con los dedos temblando.",
+   "palabras": [
+    13.36,
+    13.6,
+    14.08,
+    14.24,
+    14.4,
+    14.8
+   ],
+   "inicio": 13.11,
+   "segundos": 3.44,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.97,
+    1.13,
+    1.29,
+    1.69
+   ]
+  },
+  {
+   "texto": "Da señal… y algo empieza a sonar dentro del edificio.",
+   "palabras": [
+    16.8,
+    17.28,
+    17.84,
+    18.08,
+    18.32,
+    18.8,
+    18.96,
+    19.36,
+    19.68,
+    19.92
+   ],
+   "inicio": 16.55,
+   "segundos": 5.04,
+   "tiempos": [
+    0.25,
+    0.73,
+    1.29,
+    1.53,
+    1.77,
+    2.25,
+    2.41,
+    2.81,
+    3.13,
+    3.37
+   ]
+  },
+  {
+   "texto": "Arriba. En la planta trece.",
+   "palabras": [
+    21.84,
+    23.44,
+    23.68,
+    23.92,
+    25.0
+   ],
+   "inicio": 21.59,
+   "segundos": 4.24,
+   "tiempos": [
+    0.25,
+    1.85,
+    2.09,
+    2.33,
+    3.41
+   ]
+  },
+  {
+   "texto": "Alguien descuelga.",
+   "palabras": [
+    26.08,
+    26.72
+   ],
+   "inicio": 25.83,
+   "segundos": 2.64,
+   "tiempos": [
+    0.25,
+    0.89
+   ]
+  },
+  {
+   "texto": "Una voz muy bajita: «No dejes que te vea la cara.»",
+   "palabras": [
+    28.72,
+    29.12,
+    29.44,
+    29.68,
+    30.4,
+    30.56,
+    30.96,
+    31.12,
+    31.28,
+    31.68,
+    31.84
+   ],
+   "inicio": 28.47,
+   "segundos": 4.72,
+   "tiempos": [
+    0.25,
+    0.65,
+    0.97,
+    1.21,
+    1.93,
+    2.09,
+    2.49,
+    2.65,
+    2.81,
+    3.21,
+    3.37
+   ]
+  },
+  {
+   "texto": "Entonces el monitor se enciende solo.",
+   "palabras": [
+    33.44,
+    34.08,
+    34.24,
+    34.8,
+    34.96,
+    35.6
+   ],
+   "inicio": 33.19,
+   "segundos": 3.76,
+   "tiempos": [
+    0.25,
+    0.89,
+    1.05,
+    1.61,
+    1.77,
+    2.41
+   ]
+  },
+  {
+   "texto": "Ella está dentro, de espaldas.",
+   "palabras": [
+    37.2,
+    37.76,
+    37.92,
+    38.56,
+    38.8
+   ],
+   "inicio": 36.95,
+   "segundos": 3.52,
+   "tiempos": [
+    0.25,
+    0.81,
+    0.97,
+    1.61,
+    1.85
+   ]
+  },
+  {
+   "texto": "Y detrás de ella, en la cabina… estoy yo.",
+   "palabras": [
+    40.72,
+    41.04,
+    41.52,
+    41.68,
+    42.24,
+    42.4,
+    42.56,
+    43.36,
+    43.84
+   ],
+   "inicio": 40.47,
+   "segundos": 4.72,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.05,
+    1.21,
+    1.77,
+    1.93,
+    2.09,
+    2.89,
+    3.37
+   ]
+  },
+  {
+   "texto": "Me giro. Sigo en la portería. Solo.",
+   "palabras": [
+    45.44,
+    45.76,
+    47.12,
+    47.6,
+    47.68,
+    47.84,
+    49.44
+   ],
+   "inicio": 45.19,
+   "segundos": 5.84,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.93,
+    2.41,
+    2.49,
+    2.65,
+    4.25
+   ]
+  },
+  {
+   "texto": "Vuelvo a mirar. Ella ya no está de espaldas.",
+   "palabras": [
+    51.28,
+    51.92,
+    52.0,
+    53.12,
+    53.52,
+    53.76,
+    54.0,
+    54.24,
+    54.4
+   ],
+   "inicio": 51.03,
+   "segundos": 5.12,
+   "tiempos": [
+    0.25,
+    0.89,
+    0.97,
+    2.09,
+    2.49,
+    2.73,
+    2.97,
+    3.21,
+    3.37
+   ]
+  },
+  {
+   "texto": "Y la pantalla se apaga.",
+   "palabras": [
+    56.4,
+    56.64,
+    56.8,
+    57.36,
+    57.6
+   ],
+   "inicio": 56.15,
+   "segundos": 3.04,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.65,
+    1.21,
+    1.45
+   ]
+  },
+  {
+   "texto": "Por la mañana, el conserje nuevo encuentra el cuaderno.",
+   "palabras": [
+    59.44,
+    59.68,
+    59.84,
+    60.56,
+    60.8,
+    61.44,
+    61.76,
+    62.24,
+    62.32
+   ],
+   "inicio": 59.19,
+   "segundos": 4.8,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.65,
+    1.37,
+    1.61,
+    2.25,
+    2.57,
+    3.05,
+    3.13
+   ]
+  },
+  {
+   "texto": "En la última página, con mi letra: «Si el ascensor sube a la trece… no lo llames.»",
+   "palabras": [
+    64.24,
+    64.48,
+    64.72,
+    65.2,
+    65.84,
+    66.08,
+    66.24,
+    66.88,
+    67.04,
+    67.2,
+    67.76,
+    68.08,
+    68.16,
+    68.56,
+    68.96,
+    69.12,
+    69.28
+   ],
+   "inicio": 63.99,
+   "segundos": 6.64,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.73,
+    1.21,
+    1.85,
+    2.09,
+    2.25,
+    2.89,
+    3.05,
+    3.21,
+    3.77,
+    4.09,
+    4.17,
+    4.57,
+    4.97,
+    5.13,
+    5.29
+   ]
+  },
+  {
+   "texto": "Fin. ¿Lo habrías adivinado?",
+   "palabras": [
+    70.88,
+    72.48,
+    72.92,
+    73.36
+   ],
+   "inicio": 70.63,
+   "segundos": 4.338,
+   "tiempos": [
+    0.25,
+    1.85,
+    2.29,
+    2.73
+   ]
+  }
+ ]
+}

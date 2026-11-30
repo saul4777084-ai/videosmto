@@ -11,7 +11,8 @@ import React from "react";
 //   "agarrar"  cerrada alrededor de algo (un auricular, un tirador)
 //   "llamar"   índice que se dobla y se estira para decir «ven» (anima con `llamar` 0..1)
 //   "apoyada"  plana sobre una mesa, vista desde arriba (dedos separados, sin flexión)
-export type PoseMano = "abierta" | "relajada" | "agarrar" | "llamar" | "apoyada";
+//   "senalar"  índice estirado (para pulsar un botón o una tecla), el resto recogido
+export type PoseMano = "abierta" | "relajada" | "agarrar" | "llamar" | "apoyada" | "senalar";
 
 type Props = {
   x: number;
@@ -68,6 +69,12 @@ const CURL: Record<PoseMano, [number, number, number][]> = {
     [70, 90, 60],
     [74, 92, 60],
     [78, 92, 60],
+  ],
+  senalar: [
+    [2, 4, 3],
+    [84, 96, 60],
+    [86, 98, 60],
+    [88, 98, 60],
   ],
   apoyada: [
     [0, 2, 2],
@@ -137,8 +144,8 @@ export const ManoRealista: React.FC<Props> = ({
   };
 
   // pulgar: dos falanges desde el lateral de la palma
-  const pulgarAng = pose === "agarrar" ? -18 : pose === "apoyada" ? -62 : pose === "llamar" ? -10 : -44;
-  const pulgarCurl = pose === "agarrar" ? [30, 40] : pose === "llamar" ? [34, 30] : [8, 12];
+  const pulgarAng = pose === "agarrar" || pose === "senalar" ? -18 : pose === "apoyada" ? -62 : pose === "llamar" ? -10 : -44;
+  const pulgarCurl = pose === "agarrar" || pose === "senalar" ? [30, 40] : pose === "llamar" ? [34, 30] : [8, 12];
   const pulgar = (
     <g transform={`translate(-62 -78) rotate(${pulgarAng})`}>
       <g transform={`rotate(${pulgarCurl[0]})`}>

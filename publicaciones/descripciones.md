@@ -366,6 +366,24 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #Terror #HistoriasDeTerror #Miedo #Creepy
 
+## Planta 13 — parte 3, final (77 s, con voz) — `videos/Planta13-3.mp4`
+
+### Instagram Reels / TikTok
+> **Llamé al conserje anterior… y su teléfono sonó en la planta 13** 📞🛗
+>
+> No entré en el ascensor. Pero en la cámara, detrás de ella, estaba yo. Y por la mañana, el conserje nuevo encontró el cuaderno… con mi letra 👁️
+>
+> ¿Lo habrías adivinado? 👇 Final de la historia.
+>
+> #terror #historiasdeterror #miedo #creepy #historiasanimadas #planta13 #final #ascensor #paranormal #parati
+
+### Facebook / YouTube Shorts
+> **Planta 13 (parte 3, final)** 🛗
+>
+> Una llamada que suena en una planta que no existe, una cámara que te enseña donde no estás y un cuaderno que vuelve a empezar.
+>
+> #Terror #HistoriasDeTerror #Miedo #Creepy
+
 ---
 
 ## Consejos para publicar

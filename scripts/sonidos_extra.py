@@ -670,7 +670,70 @@ def manos_tiemblan():
     return x
 
 
-ESCENA = {"colgar": colgar, "cajon": cajon, "paginas": paginas, "crt": crt, "luces_apagan": luces_apagan, "dedos": dedos, "boligrafo": boligrafo, "manos_tiemblan": manos_tiemblan}
+def tono_llamada():
+    """Tono de llamada europeo (425 Hz): dos tonos largos con la línea un poco sucia."""
+    r = _r(128)
+    d = 4.0
+    t = t_(d)
+    on = ((t % 2.5) < 1.2).astype(float)
+    x = seno(425, t) * 0.5 * on + banda(r.standard_normal(len(t)), 300, 3000) * 0.02
+    return pb(x, 3400) * fundido(np.ones(len(t)), 0.01, 0.2)
+
+
+def teclas_marcar():
+    """Nueve tonos DTMF cortos y algo irregulares (alguien marcando nervioso)."""
+    r = _r(129)
+    fil = [697, 770, 852, 941]
+    col = [1209, 1336, 1477]
+    x = np.zeros(int(2.6 * SR))
+    t0 = 0.05
+    for k in [6, 0, 0, 4, 1, 3, 3, 7, 5]:
+        tt = t_(0.11)
+        tono = (np.sin(2 * np.pi * fil[k // 3] * tt) + np.sin(2 * np.pi * col[k % 3] * tt)) * 0.35 * fundido(np.ones(len(tt)), 0.005, 0.01)
+        colocar(x, tono, t0)
+        m = int(0.03 * SR)
+        colocar(x, resonador(r.standard_normal(m) * env(m, 0.0002, 0.002), [(1800, 12, 1)]) * env(m, 0.0003, 0.01) * 0.3, t0)
+        t0 += r.uniform(0.18, 0.32)
+    return x
+
+
+def telefono_lejos():
+    """El teléfono sonando lejos, en otra planta: timbre filtrado y con eco de hueco de escalera."""
+    x = pb(telefono(), 1800, 4)
+    eco = np.zeros(len(x) + int(1.2 * SR))
+    for k, (dt, a) in enumerate([(0, 1), (0.13, 0.45), (0.29, 0.3), (0.47, 0.18), (0.7, 0.1)]):
+        colocar(eco, x * a, dt)
+    return eco * 0.6
+
+
+def crt_enciende():
+    """Monitor de tubo que se enciende: clonc del interruptor, chasquido estático y pitido que sube."""
+    r = _r(130)
+    d = 1.6
+    t = t_(d)
+    x = np.zeros(len(t))
+    m = int(0.2 * SR)
+    colocar(x, resonador(r.standard_normal(m) * env(m, 0.0003, 0.005), [(120, 4, 1), (480, 7, 0.4)]) * env(m, 0.0005, 0.06), 0)
+    colocar(x, banda(r.standard_normal(int(0.25 * SR)), 1500, 9000) * env(int(0.25 * SR), 0.002, 0.08) * 0.6, 0.05)
+    sube = seno(3000 + 4800 * np.clip((t - 0.1) / 0.6, 0, 1), t) * 0.06 * np.clip((t - 0.1) / 0.3, 0, 1)
+    return fundido(x + sube, 0.0, 0.3)
+
+
+def crt_apaga():
+    """Monitor de tubo que se apaga: pitido que cae y chasquido final."""
+    r = _r(131)
+    d = 1.2
+    t = t_(d)
+    cae = seno(7800 - 6500 * np.clip(t / 0.6, 0, 1), t) * 0.07 * (1 - np.clip(t / 0.7, 0, 1))
+    zumb = seno(50, t) * 0.3 * np.exp(-t / 0.15)
+    x = cae + zumb
+    m = int(0.06 * SR)
+    colocar(x, banda(r.standard_normal(m), 1000, 6000) * env(m, 0.001, 0.02) * 0.5, 0.0)
+    return x
+
+
+ESCENA = {"colgar": colgar, "cajon": cajon, "paginas": paginas, "crt": crt, "luces_apagan": luces_apagan, "dedos": dedos, "boligrafo": boligrafo, "manos_tiemblan": manos_tiemblan,
+          "tono_llamada": tono_llamada, "teclas_marcar": teclas_marcar, "telefono_lejos": telefono_lejos, "crt_enciende": crt_enciende, "crt_apaga": crt_apaga}
 
 
 TERROR = {"respiracion": respiracion, "cerradura": cerradura, "drone": drone, "zumbido": zumbido, "estatica": estatica, "susto": susto, "campanita": campanita,

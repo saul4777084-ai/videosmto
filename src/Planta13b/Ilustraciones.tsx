@@ -10,9 +10,9 @@ import { Cabina, InteriorCabina, PantallaLED, Porteria } from "../Planta13/Vista
 import { ABRE_CAJON, GOLPE_CUELGO, LEVANTA, PAGINAS, SALTO_FINAL } from "./efectos";
 import { dur, en, Ilustracion } from "./escenas";
 
-const MANGA = "#2b3445"; // jersey azul marino del conserje
+export const MANGA = "#2b3445"; // jersey azul marino del conserje
 
-const Acabado: React.FC<{ f: number; vineta?: number }> = ({ f, vineta = 0.8 }) => (
+export const Acabado: React.FC<{ f: number; vineta?: number }> = ({ f, vineta = 0.8 }) => (
   <>
     <Vineta fuerza={vineta} />
     <Grano f={f} opacidad={0.07} />
@@ -20,17 +20,17 @@ const Acabado: React.FC<{ f: number; vineta?: number }> = ({ f, vineta = 0.8 }) 
 );
 
 // aberración cromática suave en los bordes (como una lente real)
-const Lente: React.FC = () => (
+export const Lente: React.FC = () => (
   <AbsoluteFill style={{ boxShadow: "inset 0 0 160px rgba(0,0,0,0.55), inset 6px 0 30px rgba(255,0,40,0.06), inset -6px 0 30px rgba(0,180,255,0.06)", pointerEvents: "none" }} />
 );
 
 // fondo desenfocado (profundidad de campo) que se mueve más despacio que el primer plano
-const FondoDesenfocado: React.FC<{ f: number; children: React.ReactNode; blur?: number; mov?: [number, number]; d: number; oscuro?: number }> = ({ f, children, blur = 10, mov = [0, 30], d, oscuro = 0.45 }) => (
+export const FondoDesenfocado: React.FC<{ f: number; children: React.ReactNode; blur?: number; mov?: [number, number]; d: number; oscuro?: number }> = ({ f, children, blur = 10, mov = [0, 30], d, oscuro = 0.45 }) => (
   <AbsoluteFill style={{ filter: `blur(${blur}px) brightness(${1 - oscuro})`, transform: `translateY(${lerp(f, [0, d], mov)}px) scale(1.08)` }}>{children}</AbsoluteFill>
 );
 
 // ------------------------------------------------------------------ mesa de madera
-const Madera: React.FC<{ y?: number; id: string }> = ({ y = 0, id }) => (
+export const Madera: React.FC<{ y?: number; id: string }> = ({ y = 0, id }) => (
   <g>
     <defs>
       <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
@@ -54,7 +54,7 @@ const Madera: React.FC<{ y?: number; id: string }> = ({ y = 0, id }) => (
 );
 
 // ------------------------------------------------------------------ teléfono de portería (beige, años 90)
-const Auricular: React.FC<{ x: number; y: number; giro?: number; escala?: number }> = ({ x, y, giro = 0, escala = 1 }) => (
+export const Auricular: React.FC<{ x: number; y: number; giro?: number; escala?: number }> = ({ x, y, giro = 0, escala = 1 }) => (
   <g transform={`translate(${x} ${y}) rotate(${giro}) scale(${escala})`}>
     <defs>
       <linearGradient id="auricularG" x1="0" y1="0" x2="0" y2="1">
@@ -78,7 +78,7 @@ const Auricular: React.FC<{ x: number; y: number; giro?: number; escala?: number
 );
 
 // cordón rizado entre dos puntos
-const Cordon: React.FC<{ x1: number; y1: number; x2: number; y2: number; f: number; vueltas?: number; tiembla?: number }> = ({ x1, y1, x2, y2, f, vueltas = 28, tiembla = 0 }) => {
+export const Cordon: React.FC<{ x1: number; y1: number; x2: number; y2: number; f: number; vueltas?: number; tiembla?: number }> = ({ x1, y1, x2, y2, f, vueltas = 28, tiembla = 0 }) => {
   const pts: string[] = [];
   const dx = x2 - x1;
   const dy = y2 - y1;
@@ -94,7 +94,7 @@ const Cordon: React.FC<{ x1: number; y1: number; x2: number; y2: number; f: numb
   return <polyline points={pts.join(" ")} fill="none" stroke="#b8ad92" strokeWidth="9" strokeLinejoin="round" style={{ filter: "drop-shadow(0 6px 6px rgba(0,0,0,0.4))" }} />;
 };
 
-const BaseTelefono: React.FC<{ x: number; y: number; escala?: number; lineas: [string, string]; rojo?: boolean; onda?: number; f: number; blurTeclas?: number; luz?: boolean }> = ({
+export const BaseTelefono: React.FC<{ x: number; y: number; escala?: number; lineas: [string, string]; rojo?: boolean; onda?: number; f: number; blurTeclas?: number; luz?: boolean; pulsada?: string }> = ({
   x,
   y,
   escala = 1,
@@ -104,6 +104,7 @@ const BaseTelefono: React.FC<{ x: number; y: number; escala?: number; lineas: [s
   f,
   blurTeclas = 0,
   luz = false,
+  pulsada,
 }) => (
   <g transform={`translate(${x} ${y}) scale(${escala})`}>
     <defs>
@@ -146,8 +147,9 @@ const BaseTelefono: React.FC<{ x: number; y: number; escala?: number; lineas: [s
       {["1", "2", "3", "4", "5", "6", "7", "8", "9", "*", "0", "#"].map((t, i) => {
         const tx = -150 + (i % 3) * 110;
         const ty = 80 + Math.floor(i / 3) * 56;
+        const hundida = pulsada === t;
         return (
-          <g key={t}>
+          <g key={t} transform={hundida ? "translate(0 4)" : undefined} opacity={hundida ? 0.85 : 1}>
             <rect x={tx - 2} y={ty + 6} width="84" height="40" rx="9" fill="#000" opacity="0.25" />
             <rect x={tx} y={ty} width="80" height="40" rx="9" fill="url(#teclaG)" />
             <text x={tx + 40} y={ty + 29} textAnchor="middle" fontFamily="Inter, sans-serif" fontWeight="700" fontSize="22" fill="#5e5644">
@@ -355,7 +357,7 @@ const Trece: Dibujo = ({ f }) => {
 };
 
 // ------------------------------------------------------------------ el cajón y el cuaderno
-const Cuaderno: React.FC<{ x: number; y: number; escala?: number; giro?: number }> = ({ x, y, escala = 1, giro = 0 }) => (
+export const Cuaderno: React.FC<{ x: number; y: number; escala?: number; giro?: number }> = ({ x, y, escala = 1, giro = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${giro}) scale(${escala})`}>
     <g style={{ filter: "drop-shadow(0px 14px 14px rgba(0,0,0,0.6))" }}>
       <rect x="-230" y="-310" width="460" height="620" rx="18" fill="#17181a" />
@@ -474,7 +476,7 @@ const Pagina: React.FC<{ escrito?: number; rojo?: number; viejo?: boolean; f: nu
   );
 };
 
-const DefsPapel: React.FC = () => (
+export const DefsPapel: React.FC = () => (
   <defs>
     <linearGradient id="papelSombra" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stopColor="#000" stopOpacity="0.22" />
