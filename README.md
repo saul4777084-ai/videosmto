@@ -330,6 +330,55 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 8 · ¿Qué le pasa a tu cuerpo si dejas el alcohol durante 30 días?
+
+Composición `DejarElAlcohol` (1080×1920, 30 fps, 96,4 s) · **vídeo final con voz, música y efectos:
+`out/dejar-el-alcohol-final.mp4`** (−14 LUFS) · sin voz: `out/dejar-el-alcohol-efectos.mp4` · solo imagen:
+`out/dejar-el-alcohol.mp4` · subtítulos aparte: `out/dejar-el-alcohol.srt` (también van grabados) · texto para
+publicar: `out/dejar-el-alcohol.txt` · guion con tiempos: `guiones/dejar-el-alcohol.md` · texto para ElevenLabs:
+`guiones/dejar-el-alcohol-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», narrador de documental en español de España, modelo
+`eleven_multilingual_v2`): `public/alcohol/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_alcohol.py public/alcohol/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_alcohol.sh                                          # imagen por tramos (WebGL por CPU, ~2,5 h) → out/dejar-el-alcohol.mp4
+DESDE=0 HASTA=3 tools/render_alcohol.sh                          # o por tandas de tramos (el vídeo se une al tener todos)
+python3 tools/sintetizar_alcohol.py                              # música + efectos + voz → out/dejar-el-alcohol-final.mp4
+node tools/fotos_alcohol.mjs carpeta 15 toma:rinones@2           # fotogramas de prueba (un solo empaquetado)
+```
+
+`src/index-alcohol.ts` es un punto de entrada que solo registra este vídeo (empaqueta más rápido); la composición
+también está en el Studio general.
+
+Escenas (línea de tiempo 24 h · 3 días · 1 semana · 2 semanas · 1 mes): introducción (hombre con una copa de vino;
+el cuerpo se vuelve transparente y se enciende el hígado; con «la última copa» se bebe el vino) · 24 horas (el
+alcohol desaparece del hígado y se calma; el hígado destruye el etanol antes que nada mientras grasas y azúcar
+esperan; los riñones pierden agua hasta que llega la hormona antidiurética) · 3 días (el cerebro nota el cambio;
+neuronas frenadas por el alcohol que después se disparan; aviso médico para quien bebe mucho) · 1 semana (cerebro
+durmiendo con ondas lentas; con alcohol las ondas se entrecortan; hipnograma con y sin alcohol; amanecer con la
+mente clara) · 2 semanas (el estómago irritado se calma; vaso de cerveza ≈ 150 kcal) · 1 mes (la grasa del hígado
+se va; tensión arterial e insulina; la piel vuelve, mejor hidratada) · final (vaso de agua en la mano y «30 DÍAS
+SIN ALCOHOL · ¿TE ATREVES?»).
+
+- Plazos orientativos. Mejoras del mes según un estudio con bebedores moderados (BMJ Open, 2018). El etanol es
+  ámbar, el agua cian, la hormona antidiurética lila y lo sano verde en todo el vídeo.
+- El sonido usa los mismos instantes que la animación: un estallido por cada molécula de etanol que llega al
+  hígado, gotas que dejan de caer cuando llega la hormona, impulsos nerviosos lentos y luego rápidos.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_alcohol.py` (luego vuelve a generar la voz y `tools/voz_alcohol.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/alcohol/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/alcohol/tomas.tsx` |
+| Copa, cerveza, etanol, hormona antidiurética | `src/videos/alcohol/objetos.tsx` |
+| Título, hitos, paneles, aviso, hipnograma, cierre, subtítulos | `src/videos/alcohol/hud.tsx` |
+| Música y efectos | `tools/sintetizar_alcohol.py` |
+| Sin subtítulos grabados | `--props='{"subtitulos":false}'` |
+
+---
+
 # Vídeo 7 · ¿Qué le pasa a tu cuerpo si dejas de fumar hoy?
 
 Composición `DejarDeFumar` (1080×1920, 30 fps, 97,0 s) · **vídeo final con voz, música y efectos:
