@@ -364,7 +364,7 @@ const horas: Fabrica = ({ en, dur }) => ({ f }) => {
         )}
       </Plano>
       {!duerme && f > tdi && (
-        <div style={{ position: "absolute", left: 470, top: 860, padding: "18px 30px", borderRadius: 30, background: "#fff", fontFamily: SANS, fontWeight: 900, fontSize: 48, color: "#222", transform: `scale(${muelle(f, tdi, 10)}) rotate(${Math.sin(f / 3) * 2}deg)` }}>
+        <div style={{ position: "absolute", left: 360, top: 860, padding: "18px 30px", borderRadius: 30, background: "#fff", fontFamily: SANS, fontWeight: 900, fontSize: 42, whiteSpace: "nowrap", color: "#222", transform: `scale(${muelle(f, tdi, 10)}) rotate(${Math.sin(f / 3) * 2}deg)` }}>
           «Eh… yo… ¿qué decía?»
         </div>
       )}
