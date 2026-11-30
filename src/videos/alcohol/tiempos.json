@@ -1,0 +1,1066 @@
+{
+ "duracion": 96.38,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 8.05
+  },
+  {
+   "id": "h24",
+   "titulo": "24 HORAS",
+   "inicio": 8.05,
+   "fin": 24.73
+  },
+  {
+   "id": "d3",
+   "titulo": "3 DÍAS",
+   "inicio": 24.73,
+   "fin": 42.2
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 42.2,
+   "fin": 56.13
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 56.13,
+   "fin": 67.55
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 67.55,
+   "fin": 84.2
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 84.2,
+   "fin": 96.38
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si dejas el alcohol durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si dejas el alcohol durante treinta días?",
+   "inicio": 0.6,
+   "fin": 3.78,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.7,
+    0.8,
+    1.02,
+    1.18,
+    1.28,
+    1.6,
+    1.82,
+    2.1,
+    2.28,
+    2.56,
+    2.9,
+    3.2
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Vamos a verlo por dentro, desde la última copa.",
+   "voz": "Vamos a verlo por dentro, desde la última copa.",
+   "inicio": 4.28,
+   "fin": 7.15,
+   "pausa": 0.0,
+   "palabras": [
+    4.31,
+    4.61,
+    4.83,
+    5.07,
+    5.25,
+    5.85,
+    6.05,
+    6.29,
+    6.61
+   ]
+  },
+  {
+   "escena": "h24",
+   "texto": "24 horas después, tu hígado por fin descansa.",
+   "voz": "Veinticuatro horas después, tu hígado por fin descansa.",
+   "inicio": 8.65,
+   "fin": 12.2,
+   "pausa": 0.4,
+   "palabras": [
+    8.68,
+    9.12,
+    9.58,
+    10.48,
+    10.6,
+    10.84,
+    11.18,
+    11.5
+   ]
+  },
+  {
+   "escena": "h24",
+   "texto": "Mientras hay alcohol en la sangre, el hígado lo elimina antes que nada, porque para él es un tóxico.",
+   "voz": "Mientras hay alcohol en la sangre, el hígado lo elimina antes que nada, porque para él es un tóxico.",
+   "inicio": 12.6,
+   "fin": 18.48,
+   "pausa": 0.4,
+   "palabras": [
+    12.63,
+    12.91,
+    13.15,
+    13.41,
+    13.59,
+    13.69,
+    14.49,
+    14.57,
+    14.81,
+    15.01,
+    15.45,
+    15.77,
+    15.97,
+    16.55,
+    16.83,
+    17.09,
+    17.39,
+    17.73,
+    17.93
+   ]
+  },
+  {
+   "escena": "h24",
+   "texto": "Y tus riñones dejan de perder tanta agua: el alcohol bloquea la hormona que la retiene.",
+   "voz": "Y tus riñones dejan de perder tanta agua: el alcohol bloquea la hormona que la retiene.",
+   "inicio": 18.88,
+   "fin": 23.83,
+   "pausa": 0.0,
+   "palabras": [
+    18.91,
+    18.99,
+    19.11,
+    19.55,
+    19.97,
+    20.11,
+    20.35,
+    20.79,
+    21.69,
+    21.83,
+    22.15,
+    22.65,
+    22.75,
+    23.09,
+    23.27,
+    23.37
+   ]
+  },
+  {
+   "escena": "d3",
+   "texto": "3 días. Si bebías a diario, tu cerebro nota el cambio.",
+   "voz": "Tres días. Si bebías a diario, tu cerebro nota el cambio.",
+   "inicio": 25.33,
+   "fin": 29.5,
+   "pausa": 0.4,
+   "palabras": [
+    25.36,
+    25.96,
+    26.9,
+    27.18,
+    27.48,
+    27.68,
+    28.32,
+    28.36,
+    28.7,
+    28.98,
+    29.12
+   ]
+  },
+  {
+   "escena": "d3",
+   "texto": "El alcohol frena las neuronas, y ahora están demasiado activas: nervios, sudor y mal sueño.",
+   "voz": "El alcohol frena las neuronas, y ahora están demasiado activas: nervios, sudor y mal sueño.",
+   "inicio": 29.9,
+   "fin": 36.07,
+   "pausa": 0.4,
+   "palabras": [
+    29.93,
+    30.05,
+    30.37,
+    30.83,
+    31.01,
+    31.67,
+    31.95,
+    32.15,
+    32.39,
+    32.87,
+    33.93,
+    34.73,
+    35.11,
+    35.49,
+    35.61
+   ]
+  },
+  {
+   "escena": "d3",
+   "texto": "Si bebías mucho, no lo dejes de golpe sin ayuda médica: puede ser peligroso.",
+   "voz": "Si bebías mucho, no lo dejes de golpe sin ayuda médica: puede ser peligroso.",
+   "inicio": 36.47,
+   "fin": 41.3,
+   "pausa": 0.0,
+   "palabras": [
+    36.5,
+    36.68,
+    36.98,
+    37.76,
+    37.84,
+    37.96,
+    38.2,
+    38.34,
+    38.58,
+    38.84,
+    39.08,
+    39.96,
+    40.12,
+    40.34
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Duermes mejor.",
+   "voz": "Una semana. Duermes mejor.",
+   "inicio": 42.8,
+   "fin": 44.79,
+   "pausa": 0.4,
+   "palabras": [
+    42.83,
+    43.03,
+    44.05,
+    44.31
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "El alcohol te ayuda a dormirte, pero rompe el sueño profundo y la fase en la que sueñas.",
+   "voz": "El alcohol te ayuda a dormirte, pero rompe el sueño profundo y la fase en la que sueñas.",
+   "inicio": 45.19,
+   "fin": 50.09,
+   "pausa": 0.4,
+   "palabras": [
+    45.22,
+    45.36,
+    45.64,
+    45.82,
+    46.02,
+    46.18,
+    46.92,
+    47.1,
+    47.48,
+    47.6,
+    47.86,
+    48.44,
+    48.68,
+    48.8,
+    49.14,
+    49.3,
+    49.4,
+    49.5
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Sin él, tu cerebro descansa de verdad, y te levantas con la mente más clara.",
+   "voz": "Sin él, tu cerebro descansa de verdad, y te levantas con la mente más clara.",
+   "inicio": 50.49,
+   "fin": 55.23,
+   "pausa": 0.0,
+   "palabras": [
+    50.52,
+    50.84,
+    51.44,
+    51.5,
+    51.88,
+    52.38,
+    52.56,
+    52.82,
+    53.34,
+    53.46,
+    53.88,
+    54.04,
+    54.18,
+    54.46,
+    54.8
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Tu estómago se calma: menos ardor y menos acidez.",
+   "voz": "Dos semanas. Tu estómago se calma: menos ardor y menos acidez.",
+   "inicio": 56.73,
+   "fin": 61.53,
+   "pausa": 0.4,
+   "palabras": [
+    56.76,
+    57.04,
+    58.06,
+    58.22,
+    58.66,
+    58.84,
+    59.64,
+    59.96,
+    60.36,
+    60.76,
+    61.02
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y dejas de tomar calorías vacías: cada cerveza tiene unas 150.",
+   "voz": "Y dejas de tomar calorías vacías: cada cerveza tiene unas ciento cincuenta.",
+   "inicio": 61.93,
+   "fin": 66.65,
+   "pausa": 0.0,
+   "palabras": [
+    61.96,
+    62.22,
+    62.5,
+    62.64,
+    62.84,
+    63.34,
+    64.36,
+    64.52,
+    65.0,
+    65.32,
+    65.54
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. La grasa de tu hígado empieza a bajar, y el órgano se recupera.",
+   "voz": "Un mes. La grasa de tu hígado empieza a bajar, y el órgano se recupera.",
+   "inicio": 68.15,
+   "fin": 72.92,
+   "pausa": 0.4,
+   "palabras": [
+    68.18,
+    68.58,
+    69.4,
+    69.58,
+    69.8,
+    69.96,
+    70.12,
+    70.34,
+    70.78,
+    71.0,
+    71.4,
+    71.78,
+    71.88,
+    72.12,
+    72.34
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "En estudios con personas que dejaron el alcohol un mes, bajó la tensión arterial y el cuerpo respondió mejor a la insulina.",
+   "voz": "En estudios con personas que dejaron el alcohol un mes, bajó la tensión arterial y el cuerpo respondió mejor a la insulina.",
+   "inicio": 73.32,
+   "fin": 79.95,
+   "pausa": 0.4,
+   "palabras": [
+    73.35,
+    73.51,
+    73.89,
+    74.07,
+    74.47,
+    74.67,
+    75.03,
+    75.15,
+    75.39,
+    75.63,
+    75.93,
+    76.41,
+    76.51,
+    76.83,
+    77.33,
+    77.81,
+    77.89,
+    78.17,
+    78.75,
+    79.07,
+    79.21,
+    79.29
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y tu piel, mejor hidratada, también lo nota.",
+   "voz": "Y tu piel, mejor hidratada, también lo nota.",
+   "inicio": 80.35,
+   "fin": 83.3,
+   "pausa": 0.0,
+   "palabras": [
+    80.35,
+    80.43,
+    80.57,
+    81.09,
+    81.39,
+    82.35,
+    82.67,
+    82.89
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Tu cuerpo es capaz de repararse mucho más de lo que crees.",
+   "voz": "Tu cuerpo es capaz de repararse mucho más de lo que crees.",
+   "inicio": 84.8,
+   "fin": 88.45,
+   "pausa": 0.4,
+   "palabras": [
+    84.83,
+    85.39,
+    85.69,
+    85.89,
+    86.17,
+    86.39,
+    86.93,
+    87.33,
+    87.61,
+    87.75,
+    87.85,
+    87.97
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "30 días sin alcohol bastan para notarlo por dentro.",
+   "voz": "Treinta días sin alcohol bastan para notarlo por dentro.",
+   "inicio": 88.85,
+   "fin": 91.98,
+   "pausa": 0.5,
+   "palabras": [
+    88.88,
+    89.18,
+    89.52,
+    89.76,
+    90.14,
+    90.74,
+    90.92,
+    91.36,
+    91.56
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Te atreves a probarlo?",
+   "voz": "¿Te atreves a probarlo?",
+   "inicio": 92.48,
+   "fin": 93.78,
+   "pausa": 0.0,
+   "palabras": [
+    92.51,
+    92.75,
+    93.13,
+    93.27
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.6,
+   "palabras": [
+    0.6,
+    0.7,
+    0.8,
+    1.02,
+    1.18,
+    1.28
+   ]
+  },
+  {
+   "texto": "si dejas el alcohol durante 30 días?",
+   "inicio": 1.6,
+   "fin": 3.78,
+   "palabras": [
+    1.6,
+    1.82,
+    2.1,
+    2.28,
+    2.56,
+    2.9,
+    3.2
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro,",
+   "inicio": 4.31,
+   "fin": 5.85,
+   "palabras": [
+    4.31,
+    4.61,
+    4.83,
+    5.07,
+    5.25
+   ]
+  },
+  {
+   "texto": "desde la última copa.",
+   "inicio": 5.85,
+   "fin": 7.15,
+   "palabras": [
+    5.85,
+    6.05,
+    6.29,
+    6.61
+   ]
+  },
+  {
+   "texto": "24 horas después,",
+   "inicio": 8.68,
+   "fin": 10.48,
+   "palabras": [
+    8.68,
+    9.12,
+    9.58
+   ]
+  },
+  {
+   "texto": "tu hígado por fin descansa.",
+   "inicio": 10.48,
+   "fin": 12.2,
+   "palabras": [
+    10.48,
+    10.6,
+    10.84,
+    11.18,
+    11.5
+   ]
+  },
+  {
+   "texto": "Mientras hay alcohol en la sangre,",
+   "inicio": 12.63,
+   "fin": 14.49,
+   "palabras": [
+    12.63,
+    12.91,
+    13.15,
+    13.41,
+    13.59,
+    13.69
+   ]
+  },
+  {
+   "texto": "el hígado lo elimina antes que nada,",
+   "inicio": 14.49,
+   "fin": 16.55,
+   "palabras": [
+    14.49,
+    14.57,
+    14.81,
+    15.01,
+    15.45,
+    15.77,
+    15.97
+   ]
+  },
+  {
+   "texto": "porque para él es un tóxico.",
+   "inicio": 16.55,
+   "fin": 18.48,
+   "palabras": [
+    16.55,
+    16.83,
+    17.09,
+    17.39,
+    17.73,
+    17.93
+   ]
+  },
+  {
+   "texto": "Y tus riñones dejan",
+   "inicio": 18.91,
+   "fin": 19.97,
+   "palabras": [
+    18.91,
+    18.99,
+    19.11,
+    19.55
+   ]
+  },
+  {
+   "texto": "de perder tanta agua:",
+   "inicio": 19.97,
+   "fin": 21.69,
+   "palabras": [
+    19.97,
+    20.11,
+    20.35,
+    20.79
+   ]
+  },
+  {
+   "texto": "el alcohol bloquea",
+   "inicio": 21.69,
+   "fin": 22.65,
+   "palabras": [
+    21.69,
+    21.83,
+    22.15
+   ]
+  },
+  {
+   "texto": "la hormona que la retiene.",
+   "inicio": 22.65,
+   "fin": 23.83,
+   "palabras": [
+    22.65,
+    22.75,
+    23.09,
+    23.27,
+    23.37
+   ]
+  },
+  {
+   "texto": "3 días.",
+   "inicio": 25.36,
+   "fin": 26.9,
+   "palabras": [
+    25.36,
+    25.96
+   ]
+  },
+  {
+   "texto": "Si bebías a diario,",
+   "inicio": 26.9,
+   "fin": 28.32,
+   "palabras": [
+    26.9,
+    27.18,
+    27.48,
+    27.68
+   ]
+  },
+  {
+   "texto": "tu cerebro nota el cambio.",
+   "inicio": 28.32,
+   "fin": 29.5,
+   "palabras": [
+    28.32,
+    28.36,
+    28.7,
+    28.98,
+    29.12
+   ]
+  },
+  {
+   "texto": "El alcohol frena las neuronas,",
+   "inicio": 29.93,
+   "fin": 31.67,
+   "palabras": [
+    29.93,
+    30.05,
+    30.37,
+    30.83,
+    31.01
+   ]
+  },
+  {
+   "texto": "y ahora están demasiado activas: nervios,",
+   "inicio": 31.67,
+   "fin": 34.73,
+   "palabras": [
+    31.67,
+    31.95,
+    32.15,
+    32.39,
+    32.87,
+    33.93
+   ]
+  },
+  {
+   "texto": "sudor y mal sueño.",
+   "inicio": 34.73,
+   "fin": 36.07,
+   "palabras": [
+    34.73,
+    35.11,
+    35.49,
+    35.61
+   ]
+  },
+  {
+   "texto": "Si bebías mucho,",
+   "inicio": 36.5,
+   "fin": 37.76,
+   "palabras": [
+    36.5,
+    36.68,
+    36.98
+   ]
+  },
+  {
+   "texto": "no lo dejes",
+   "inicio": 37.76,
+   "fin": 38.2,
+   "palabras": [
+    37.76,
+    37.84,
+    37.96
+   ]
+  },
+  {
+   "texto": "de golpe sin ayuda médica:",
+   "inicio": 38.2,
+   "fin": 39.96,
+   "palabras": [
+    38.2,
+    38.34,
+    38.58,
+    38.84,
+    39.08
+   ]
+  },
+  {
+   "texto": "puede ser peligroso.",
+   "inicio": 39.96,
+   "fin": 41.3,
+   "palabras": [
+    39.96,
+    40.12,
+    40.34
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 42.83,
+   "fin": 44.05,
+   "palabras": [
+    42.83,
+    43.03
+   ]
+  },
+  {
+   "texto": "Duermes mejor.",
+   "inicio": 44.05,
+   "fin": 44.79,
+   "palabras": [
+    44.05,
+    44.31
+   ]
+  },
+  {
+   "texto": "El alcohol te ayuda a dormirte,",
+   "inicio": 45.22,
+   "fin": 46.92,
+   "palabras": [
+    45.22,
+    45.36,
+    45.64,
+    45.82,
+    46.02,
+    46.18
+   ]
+  },
+  {
+   "texto": "pero rompe el sueño profundo",
+   "inicio": 46.92,
+   "fin": 48.44,
+   "palabras": [
+    46.92,
+    47.1,
+    47.48,
+    47.6,
+    47.86
+   ]
+  },
+  {
+   "texto": "y la fase en la que sueñas.",
+   "inicio": 48.44,
+   "fin": 50.09,
+   "palabras": [
+    48.44,
+    48.68,
+    48.8,
+    49.14,
+    49.3,
+    49.4,
+    49.5
+   ]
+  },
+  {
+   "texto": "Sin él, tu cerebro descansa de verdad,",
+   "inicio": 50.52,
+   "fin": 52.82,
+   "palabras": [
+    50.52,
+    50.84,
+    51.44,
+    51.5,
+    51.88,
+    52.38,
+    52.56
+   ]
+  },
+  {
+   "texto": "y te levantas",
+   "inicio": 52.82,
+   "fin": 53.88,
+   "palabras": [
+    52.82,
+    53.34,
+    53.46
+   ]
+  },
+  {
+   "texto": "con la mente más clara.",
+   "inicio": 53.88,
+   "fin": 55.23,
+   "palabras": [
+    53.88,
+    54.04,
+    54.18,
+    54.46,
+    54.8
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 56.76,
+   "fin": 58.06,
+   "palabras": [
+    56.76,
+    57.04
+   ]
+  },
+  {
+   "texto": "Tu estómago se calma:",
+   "inicio": 58.06,
+   "fin": 59.64,
+   "palabras": [
+    58.06,
+    58.22,
+    58.66,
+    58.84
+   ]
+  },
+  {
+   "texto": "menos ardor y menos acidez.",
+   "inicio": 59.64,
+   "fin": 61.53,
+   "palabras": [
+    59.64,
+    59.96,
+    60.36,
+    60.76,
+    61.02
+   ]
+  },
+  {
+   "texto": "Y dejas de tomar calorías vacías:",
+   "inicio": 61.96,
+   "fin": 64.36,
+   "palabras": [
+    61.96,
+    62.22,
+    62.5,
+    62.64,
+    62.84,
+    63.34
+   ]
+  },
+  {
+   "texto": "cada cerveza tiene unas 150.",
+   "inicio": 64.36,
+   "fin": 66.65,
+   "palabras": [
+    64.36,
+    64.52,
+    65.0,
+    65.32,
+    65.54
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 68.18,
+   "fin": 69.4,
+   "palabras": [
+    68.18,
+    68.58
+   ]
+  },
+  {
+   "texto": "La grasa de tu hígado empieza a bajar,",
+   "inicio": 69.4,
+   "fin": 71.4,
+   "palabras": [
+    69.4,
+    69.58,
+    69.8,
+    69.96,
+    70.12,
+    70.34,
+    70.78,
+    71.0
+   ]
+  },
+  {
+   "texto": "y el órgano se recupera.",
+   "inicio": 71.4,
+   "fin": 72.92,
+   "palabras": [
+    71.4,
+    71.78,
+    71.88,
+    72.12,
+    72.34
+   ]
+  },
+  {
+   "texto": "En estudios con personas",
+   "inicio": 73.35,
+   "fin": 74.47,
+   "palabras": [
+    73.35,
+    73.51,
+    73.89,
+    74.07
+   ]
+  },
+  {
+   "texto": "que dejaron el alcohol un mes,",
+   "inicio": 74.47,
+   "fin": 75.93,
+   "palabras": [
+    74.47,
+    74.67,
+    75.03,
+    75.15,
+    75.39,
+    75.63
+   ]
+  },
+  {
+   "texto": "bajó la tensión arterial",
+   "inicio": 75.93,
+   "fin": 77.33,
+   "palabras": [
+    75.93,
+    76.41,
+    76.51,
+    76.83
+   ]
+  },
+  {
+   "texto": "y el cuerpo respondió",
+   "inicio": 77.33,
+   "fin": 78.75,
+   "palabras": [
+    77.33,
+    77.81,
+    77.89,
+    78.17
+   ]
+  },
+  {
+   "texto": "mejor a la insulina.",
+   "inicio": 78.75,
+   "fin": 79.95,
+   "palabras": [
+    78.75,
+    79.07,
+    79.21,
+    79.29
+   ]
+  },
+  {
+   "texto": "Y tu piel, mejor hidratada,",
+   "inicio": 80.35,
+   "fin": 82.35,
+   "palabras": [
+    80.35,
+    80.43,
+    80.57,
+    81.09,
+    81.39
+   ]
+  },
+  {
+   "texto": "también lo nota.",
+   "inicio": 82.35,
+   "fin": 83.3,
+   "palabras": [
+    82.35,
+    82.67,
+    82.89
+   ]
+  },
+  {
+   "texto": "Tu cuerpo es capaz de repararse",
+   "inicio": 84.83,
+   "fin": 86.93,
+   "palabras": [
+    84.83,
+    85.39,
+    85.69,
+    85.89,
+    86.17,
+    86.39
+   ]
+  },
+  {
+   "texto": "mucho más de lo que crees.",
+   "inicio": 86.93,
+   "fin": 88.45,
+   "palabras": [
+    86.93,
+    87.33,
+    87.61,
+    87.75,
+    87.85,
+    87.97
+   ]
+  },
+  {
+   "texto": "30 días sin alcohol bastan",
+   "inicio": 88.88,
+   "fin": 90.74,
+   "palabras": [
+    88.88,
+    89.18,
+    89.52,
+    89.76,
+    90.14
+   ]
+  },
+  {
+   "texto": "para notarlo por dentro.",
+   "inicio": 90.74,
+   "fin": 91.98,
+   "palabras": [
+    90.74,
+    90.92,
+    91.36,
+    91.56
+   ]
+  },
+  {
+   "texto": "¿Te atreves a probarlo?",
+   "inicio": 92.51,
+   "fin": 93.78,
+   "palabras": [
+    92.51,
+    92.75,
+    93.13,
+    93.27
+   ]
+  }
+ ]
+}

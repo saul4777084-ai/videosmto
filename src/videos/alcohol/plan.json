@@ -1,0 +1,28 @@
+{
+  "nota": "Tomas de cada escena. Cada toma empieza al inicio de la escena o justo antes de una palabra de la locución (frase, palabra, adelanto en segundos).",
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "h24": [
+      {"toma": "higado"},
+      {"toma": "etanol", "frase": "Mientras hay", "palabra": "Mientras", "adelanto": 0.35},
+      {"toma": "rinones", "frase": "Y tus riñones", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "d3": [
+      {"toma": "cerebro"},
+      {"toma": "neuronas", "frase": "El alcohol frena", "palabra": "El", "adelanto": 0.35},
+      {"toma": "aviso", "frase": "Si bebías mucho", "palabra": "Si", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "dormir"},
+      {"toma": "suenoRoto", "frase": "El alcohol te", "palabra": "El", "adelanto": 0.35},
+      {"toma": "despierta", "frase": "Sin él", "palabra": "Sin", "adelanto": 0.35}
+    ],
+    "sem2": [{"toma": "estomago"}, {"toma": "cerveza", "frase": "Y dejas", "palabra": "Y", "adelanto": 0.35}],
+    "mes1": [
+      {"toma": "higadoSano"},
+      {"toma": "cuerpoMes", "frase": "En estudios", "palabra": "En", "adelanto": 0.35},
+      {"toma": "piel", "frase": "Y tu piel", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "final": [{"toma": "final"}]
+  }
+}

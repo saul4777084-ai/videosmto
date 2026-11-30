@@ -1,0 +1,13 @@
+¿Qué le pasa a tu cuerpo si dejas el alcohol durante treinta días? <break time="0.5s" /> Vamos a verlo por dentro, desde la última copa.
+<break time="1.5s" />
+Veinticuatro horas después, tu hígado por fin descansa. <break time="0.4s" /> Mientras hay alcohol en la sangre, el hígado lo elimina antes que nada, porque para él es un tóxico. <break time="0.4s" /> Y tus riñones dejan de perder tanta agua: el alcohol bloquea la hormona que la retiene.
+<break time="1.5s" />
+Tres días. Si bebías a diario, tu cerebro nota el cambio. <break time="0.4s" /> El alcohol frena las neuronas, y ahora están demasiado activas: nervios, sudor y mal sueño. <break time="0.4s" /> Si bebías mucho, no lo dejes de golpe sin ayuda médica: puede ser peligroso.
+<break time="1.5s" />
+Una semana. Duermes mejor. <break time="0.4s" /> El alcohol te ayuda a dormirte, pero rompe el sueño profundo y la fase en la que sueñas. <break time="0.4s" /> Sin él, tu cerebro descansa de verdad, y te levantas con la mente más clara.
+<break time="1.5s" />
+Dos semanas. Tu estómago se calma: menos ardor y menos acidez. <break time="0.4s" /> Y dejas de tomar calorías vacías: cada cerveza tiene unas ciento cincuenta.
+<break time="1.5s" />
+Un mes. La grasa de tu hígado empieza a bajar, y el órgano se recupera. <break time="0.4s" /> En estudios con personas que dejaron el alcohol un mes, bajó la tensión arterial y el cuerpo respondió mejor a la insulina. <break time="0.4s" /> Y tu piel, mejor hidratada, también lo nota.
+<break time="1.5s" />
+Tu cuerpo es capaz de repararse mucho más de lo que crees. <break time="0.4s" /> Treinta días sin alcohol bastan para notarlo por dentro. <break time="0.5s" /> ¿Te atreves a probarlo?
