@@ -780,9 +780,9 @@
     "semantic_hash": ""
   },
   "scripts/sonidos_extra.py": {
-    "mtime": 1796010605.0823917,
-    "seen": 1796011146.6148632,
-    "ast_hash": "0622db51a435d35c3661c8538cb14680",
+    "mtime": 1796011891.6212447,
+    "seen": 1796013126.58648,
+    "ast_hash": "d57eca2b7c462d7d59ec1a96d374d563",
     "semantic_hash": ""
   },
   "skills-lock.json": {
@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796009495.5263393,
-    "seen": 1796010201.9860349,
-    "ast_hash": "fa8f06c34ff05dfb5879c0fb344b215b",
+    "mtime": 1796012103.4072351,
+    "seen": 1796013126.5867763,
+    "ast_hash": "24575445cd32d1f1d00aa0c17b34150a",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -1038,9 +1038,9 @@
     "semantic_hash": ""
   },
   "src/comun/tipos.ts": {
-    "mtime": 1796010605.0827718,
-    "seen": 1796011146.6150646,
-    "ast_hash": "61bf11c2705e5eaa5cb9dcb06d21d38b",
+    "mtime": 1796011891.621572,
+    "seen": 1796013126.5869162,
+    "ast_hash": "d596fc108be5d70db8d8dd5509fa49b7",
     "semantic_hash": ""
   },
   "src/index.ts": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796009689.7094436,
-    "seen": 1796010201.9869828,
-    "ast_hash": "4ea10ae35914b8bc4889a71b26e83f72",
+    "mtime": 1796012307.9570374,
+    "seen": 1796013126.5874116,
+    "ast_hash": "f6e4e8b36da128cf967bdf2bd39c8d65",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -4332,9 +4332,9 @@
     "semantic_hash": ""
   },
   "src/Planta13b/Ilustraciones.tsx": {
-    "mtime": 1796010651.7020848,
-    "seen": 1796011146.6149921,
-    "ast_hash": "e04fb1085da09495ad064c357f2f3659",
+    "mtime": 1796011976.8572106,
+    "seen": 1796013126.5867467,
+    "ast_hash": "89f6c5a02bfd3766b1e30b6c82c5a24f",
     "semantic_hash": ""
   },
   "src/Planta13b/Reel.tsx": {
@@ -4368,9 +4368,9 @@
     "semantic_hash": ""
   },
   "src/comun/Terror/ManoRealista.tsx": {
-    "mtime": 1796009680.2431998,
-    "seen": 1796010201.986239,
-    "ast_hash": "23a8f33bf90454d9699a69f575eb6d2f",
+    "mtime": 1796011927.5444376,
+    "seen": 1796013126.5869086,
+    "ast_hash": "91fab00d3d2de718e65c4dfd994b768f",
     "semantic_hash": ""
   },
   "public/voz/planta13-2.mp3": {
@@ -4386,50 +4386,50 @@
     "semantic_hash": ""
   },
   "public/sfx/boligrafo.wav": {
-    "mtime": 1796010609.7440565,
-    "seen": 1796011146.615427,
+    "mtime": 1796011892.9427557,
+    "seen": 1796013126.5876083,
     "ast_hash": "7f498cf069502a996917286846e19ad0",
     "semantic_hash": ""
   },
   "public/sfx/cajon.wav": {
-    "mtime": 1796010609.6601965,
-    "seen": 1796011146.6154366,
+    "mtime": 1796011892.8555877,
+    "seen": 1796013126.587624,
     "ast_hash": "1d740780d735dbc2b99b299e7710e52f",
     "semantic_hash": ""
   },
   "public/sfx/colgar.wav": {
-    "mtime": 1796010609.651192,
-    "seen": 1796011146.6154456,
+    "mtime": 1796011892.8452866,
+    "seen": 1796013126.587639,
     "ast_hash": "fa45385bc31daa91855ba77de5a63d90",
     "semantic_hash": ""
   },
   "public/sfx/crt.wav": {
-    "mtime": 1796010609.70219,
-    "seen": 1796011146.6154506,
+    "mtime": 1796011892.892759,
+    "seen": 1796013126.5876486,
     "ast_hash": "2df69ee9836dac065a099c304bc9f6e8",
     "semantic_hash": ""
   },
   "public/sfx/dedos.wav": {
-    "mtime": 1796010609.7308524,
-    "seen": 1796011146.6154532,
+    "mtime": 1796011892.925661,
+    "seen": 1796013126.587658,
     "ast_hash": "8bb00867a80165f2ee0b86ce886204b9",
     "semantic_hash": ""
   },
   "public/sfx/luces_apagan.wav": {
-    "mtime": 1796010609.7170374,
-    "seen": 1796011146.6154723,
+    "mtime": 1796011892.9102511,
+    "seen": 1796013126.5876944,
     "ast_hash": "4e211f3172c33ad828873e9406a7dc1e",
     "semantic_hash": ""
   },
   "public/sfx/manos_tiemblan.wav": {
-    "mtime": 1796010609.775959,
-    "seen": 1796011146.6154761,
+    "mtime": 1796011892.9917378,
+    "seen": 1796013126.58773,
     "ast_hash": "6370d14c245b8a63e532ac7138be4ae7",
     "semantic_hash": ""
   },
   "public/sfx/paginas.wav": {
-    "mtime": 1796010609.6702013,
-    "seen": 1796011146.6154866,
+    "mtime": 1796011892.8631966,
+    "seen": 1796013126.5877495,
     "ast_hash": "fc89400f1f43f8bd57fb37c496f00d1c",
     "semantic_hash": ""
   },
@@ -4449,6 +4449,90 @@
     "mtime": 1796010574.1921945,
     "seen": 1796011146.6154983,
     "ast_hash": "63918faea31d4a915cb2accc5915efa9",
+    "semantic_hash": ""
+  },
+  "src/Planta13c/Ilustraciones.tsx": {
+    "mtime": 1796012261.3410711,
+    "seen": 1796013126.5867636,
+    "ast_hash": "b6286e475f3767b1e598730cf8bf516c",
+    "semantic_hash": ""
+  },
+  "src/Planta13c/Reel.tsx": {
+    "mtime": 1796012001.6669307,
+    "seen": 1796013126.5867662,
+    "ast_hash": "f68dd9d04f87425ef5e6e33aa21e48ba",
+    "semantic_hash": ""
+  },
+  "src/Planta13c/efectos.ts": {
+    "mtime": 1796012001.6626904,
+    "seen": 1796013126.5867684,
+    "ast_hash": "733b9a6ae99e1de73562024ed07e8f99",
+    "semantic_hash": ""
+  },
+  "src/Planta13c/escenas.ts": {
+    "mtime": 1796011839.0085094,
+    "seen": 1796013126.5867705,
+    "ast_hash": "c9224edef275f8701878604b1662f7cb",
+    "semantic_hash": ""
+  },
+  "src/Planta13c/guion.json": {
+    "mtime": 1796011839.0306807,
+    "seen": 1796013126.5867722,
+    "ast_hash": "0485c62e87f01ae4b5fddff2bbb4ec54",
+    "semantic_hash": ""
+  },
+  "src/Planta13c/tiempos.json": {
+    "mtime": 1796011873.1031504,
+    "seen": 1796013126.5867743,
+    "ast_hash": "bab41ac53a50207a39ccd23129aacb89",
+    "semantic_hash": ""
+  },
+  "src/comun/Terror/Conserje.tsx": {
+    "mtime": 1796011927.546686,
+    "seen": 1796013126.586903,
+    "ast_hash": "f102f466cdda3078e2ba8e0bfe2456a6",
+    "semantic_hash": ""
+  },
+  "public/sfx/crt_apaga.wav": {
+    "mtime": 1796011893.1000047,
+    "seen": 1796013126.5876505,
+    "ast_hash": "37bc61fe20272d563fc13e97a5f47a89",
+    "semantic_hash": ""
+  },
+  "public/sfx/crt_enciende.wav": {
+    "mtime": 1796011893.094246,
+    "seen": 1796013126.587653,
+    "ast_hash": "c6f105d9c93055f6f7639c3109750f99",
+    "semantic_hash": ""
+  },
+  "public/sfx/teclas_marcar.wav": {
+    "mtime": 1796011893.0316622,
+    "seen": 1796013126.587794,
+    "ast_hash": "61b8b530cb9c1342af89a01c9267f11c",
+    "semantic_hash": ""
+  },
+  "public/sfx/telefono_lejos.wav": {
+    "mtime": 1796011893.0826838,
+    "seen": 1796013126.587799,
+    "ast_hash": "2860a1b109d1206bd430782b22580a06",
+    "semantic_hash": ""
+  },
+  "public/sfx/tono_llamada.wav": {
+    "mtime": 1796011893.0148928,
+    "seen": 1796013126.5878158,
+    "ast_hash": "c678819f00af1ca264f5ed6434b4628c",
+    "semantic_hash": ""
+  },
+  "public/voz/planta13-3.mp3": {
+    "mtime": 1796011860.0746818,
+    "seen": 1796013126.5878527,
+    "ast_hash": "2a75c18fa94db37fb418a8cd35226273",
+    "semantic_hash": ""
+  },
+  "videos/Planta13-3.mp4": {
+    "mtime": 1796013119.5227568,
+    "seen": 1796013126.5878713,
+    "ast_hash": "a93c1d6deb1ed45f4f863338890ac2cc",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
