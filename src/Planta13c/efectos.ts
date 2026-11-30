@@ -13,7 +13,7 @@ export const APAGA = () => en("apaga", "apaga.") - 2;
 const fr = (id: Ilustracion, p: number) => Math.round(p * dur(id));
 
 export const EFECTOS: Record<Ilustracion, Golpe[]> = {
-  cierran: [[CIERRA[0] - 26, "r_puertas_ascensor", 1], [en("cierran", "entro."), "latido", 0.5]],
+  cierran: [[Math.max(0, CIERRA[0] - 26), "r_puertas_ascensor", 1], [en("cierran", "entro."), "latido", 0.5]],
   sube: [[0, "ascensor", 0.9], [en("sube", "trece."), "ding_ascensor", 0.6]],
   numero: [[0, "papel", 0.5], [fr("numero", 0.4), "latido", 0.4]],
   marca: [[PRIMERA_TECLA - 1, "teclas_marcar", 0.9], [0, "manos_tiemblan", 0.35]],

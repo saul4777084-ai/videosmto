@@ -366,7 +366,7 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #Terror #HistoriasDeTerror #Miedo #Creepy
 
-## Planta 13 — parte 3, final (77 s, con voz) — `videos/Planta13-3.mp4`
+## Planta 13 — parte 3, final (64 s, voz de Aiden) — `videos/Planta13-3.mp4`
 
 ### Instagram Reels / TikTok
 > **Llamé al conserje anterior… y su teléfono sonó en la planta 13** 📞🛗
