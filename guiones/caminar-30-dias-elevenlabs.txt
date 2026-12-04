@@ -1,0 +1,13 @@
+¿Qué le pasa a tu cuerpo si caminas treinta minutos al día durante treinta días? <break time="0.5s" /> Vamos a verlo por dentro, desde el primer paso.
+<break time="1.5s" />
+Diez minutos después, tu corazón late más rápido y bombea más sangre. <break time="0.4s" /> Los músculos de tus piernas piden energía, y empiezan a tomar el azúcar de la sangre. <break time="0.4s" /> Por eso caminar después de comer ayuda a bajar el pico de glucosa.
+<break time="1.5s" />
+Treinta minutos. Tu cerebro recibe más sangre y más oxígeno. <break time="0.4s" /> Se liberan sustancias que mejoran el ánimo, y el estrés baja. <break time="0.4s" /> Y tu cuerpo usa cada vez más grasa como combustible.
+<break time="1.5s" />
+Una semana. Duermes mejor: te duermes antes y con un sueño más profundo. <break time="0.4s" /> Y tus músculos responden mejor a la insulina: necesitan menos para guardar el azúcar.
+<break time="1.5s" />
+Dos semanas. Tus músculos empiezan a fabricar más mitocondrias, las centrales de energía de cada célula. <break time="0.4s" /> Por eso, al subir escaleras, te cansas menos.
+<break time="1.5s" />
+Un mes. Tus arterias se vuelven más flexibles, y tu tensión puede bajar unos puntos. <break time="0.4s" /> Cada paso también estimula tus huesos, que se mantienen más fuertes. <break time="0.4s" /> Y a largo plazo, caminar a diario se asocia con menos infartos y menos diabetes.
+<break time="1.5s" />
+No necesitas gimnasio ni material especial. <break time="0.4s" /> Solo treinta minutos al día, y tu cuerpo empieza a cambiar por dentro. <break time="0.5s" /> ¿Empiezas hoy?

@@ -1,0 +1,358 @@
+{
+ "audio": "voz_elevenlabs.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si caminas 30 minutos al día durante 30 días?",
+   "a": 0.05,
+   "b": 4.41,
+   "dur": 4.36,
+   "palabras": [
+    0,
+    0.09,
+    0.21,
+    0.41,
+    0.59,
+    0.69,
+    1.03,
+    1.23,
+    1.57,
+    1.95,
+    2.43,
+    2.71,
+    2.91,
+    3.19,
+    3.77
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro, desde el primer paso.",
+   "a": 5.13,
+   "b": 7.87,
+   "dur": 2.74,
+   "palabras": [
+    0.03,
+    0.25,
+    0.45,
+    0.71,
+    0.89,
+    1.55,
+    1.79,
+    2.01,
+    2.27
+   ]
+  },
+  {
+   "texto": "10 minutos después, tu corazón late más rápido y bombea más sangre.",
+   "a": 9.53,
+   "b": 14.27,
+   "dur": 4.74,
+   "palabras": [
+    0.03,
+    0.33,
+    0.63,
+    1.51,
+    1.65,
+    1.99,
+    2.33,
+    2.61,
+    3.07,
+    3.39,
+    3.89,
+    4.19
+   ]
+  },
+  {
+   "texto": "Los músculos de tus piernas piden energía, y empiezan a tomar el azúcar de la sangre.",
+   "a": 14.87,
+   "b": 19.62,
+   "dur": 4.75,
+   "palabras": [
+    0.03,
+    0.17,
+    0.59,
+    0.77,
+    0.91,
+    1.33,
+    1.73,
+    2.21,
+    2.81,
+    3.23,
+    3.35,
+    3.55,
+    3.73,
+    4.03,
+    4.21,
+    4.31
+   ]
+  },
+  {
+   "texto": "Por eso caminar después de comer ayuda a bajar el pico de glucosa.",
+   "a": 20.13,
+   "b": 24.12,
+   "dur": 3.99,
+   "palabras": [
+    0.03,
+    0.31,
+    0.47,
+    0.85,
+    1.17,
+    1.41,
+    1.69,
+    2.29,
+    2.51,
+    2.83,
+    2.99,
+    3.25,
+    3.37
+   ]
+  },
+  {
+   "texto": "30 minutos. Tu cerebro recibe más sangre y más oxígeno.",
+   "a": 25.45,
+   "b": 30.62,
+   "dur": 5.17,
+   "palabras": [
+    0.03,
+    0.71,
+    1.81,
+    2.31,
+    2.67,
+    3.09,
+    3.39,
+    3.83,
+    4.01,
+    4.23
+   ]
+  },
+  {
+   "texto": "Se liberan sustancias que mejoran el ánimo, y el estrés baja.",
+   "a": 30.79,
+   "b": 34.4,
+   "dur": 3.61,
+   "palabras": [
+    0.03,
+    0.35,
+    0.67,
+    1.23,
+    1.43,
+    1.87,
+    1.99,
+    2.33,
+    2.65,
+    2.75,
+    3.05
+   ]
+  },
+  {
+   "texto": "Y tu cuerpo usa cada vez más grasa como combustible.",
+   "a": 34.94,
+   "b": 38.01,
+   "dur": 3.07,
+   "palabras": [
+    0,
+    0.08,
+    0.2,
+    0.46,
+    0.84,
+    1.16,
+    1.42,
+    1.64,
+    2.02,
+    2.34
+   ]
+  },
+  {
+   "texto": "1 semana. Duermes mejor: te duermes antes y con un sueño más profundo.",
+   "a": 39.71,
+   "b": 45.52,
+   "dur": 5.81,
+   "palabras": [
+    0.03,
+    0.39,
+    1.75,
+    2.17,
+    2.99,
+    3.07,
+    3.39,
+    3.75,
+    4.15,
+    4.31,
+    4.47,
+    4.81,
+    5.09
+   ]
+  },
+  {
+   "texto": "Y tus músculos responden mejor a la insulina: necesitan menos para guardar el azúcar.",
+   "a": 46.08,
+   "b": 50.91,
+   "dur": 4.83,
+   "palabras": [
+    0,
+    0.08,
+    0.22,
+    0.64,
+    1.22,
+    1.54,
+    1.66,
+    1.76,
+    2.7,
+    3.24,
+    3.58,
+    3.9,
+    4.28,
+    4.38
+   ]
+  },
+  {
+   "texto": "2 semanas. Tus músculos empiezan a fabricar más mitocondrias, las centrales de energía de cada célula.",
+   "a": 52.19,
+   "b": 59.28,
+   "dur": 7.09,
+   "palabras": [
+    0.03,
+    0.67,
+    1.69,
+    1.85,
+    2.33,
+    2.85,
+    2.97,
+    3.39,
+    3.65,
+    4.93,
+    5.05,
+    5.59,
+    5.71,
+    6.09,
+    6.29,
+    6.51
+   ]
+  },
+  {
+   "texto": "Por eso, al subir escaleras, te cansas menos.",
+   "a": 59.87,
+   "b": 62.82,
+   "dur": 2.95,
+   "palabras": [
+    0.03,
+    0.21,
+    0.75,
+    0.85,
+    1.07,
+    2.05,
+    2.13,
+    2.45
+   ]
+  },
+  {
+   "texto": "1 mes. Tus arterias se vuelven más flexibles, y tu tensión puede bajar unos puntos.",
+   "a": 64.59,
+   "b": 69.98,
+   "dur": 5.39,
+   "palabras": [
+    0.03,
+    0.25,
+    1.07,
+    1.17,
+    1.67,
+    1.87,
+    2.15,
+    2.39,
+    2.97,
+    3.45,
+    3.57,
+    3.97,
+    4.25,
+    4.61,
+    4.75
+   ]
+  },
+  {
+   "texto": "Cada paso también estimula tus huesos, que se mantienen más fuertes.",
+   "a": 70.47,
+   "b": 74.58,
+   "dur": 4.11,
+   "palabras": [
+    0.03,
+    0.25,
+    0.57,
+    1.07,
+    1.63,
+    1.81,
+    2.61,
+    2.71,
+    2.83,
+    3.17,
+    3.49
+   ]
+  },
+  {
+   "texto": "Y a largo plazo, caminar a diario se asocia con menos infartos y menos diabetes.",
+   "a": 74.97,
+   "b": 80.09,
+   "dur": 5.12,
+   "palabras": [
+    0.03,
+    0.27,
+    0.33,
+    0.53,
+    0.93,
+    1.63,
+    1.75,
+    2.07,
+    2.31,
+    2.69,
+    2.91,
+    3.17,
+    3.89,
+    4.13,
+    4.41
+   ]
+  },
+  {
+   "texto": "No necesitas gimnasio ni material especial.",
+   "a": 81.2,
+   "b": 84.34,
+   "dur": 3.14,
+   "palabras": [
+    0.04,
+    0.68,
+    1.16,
+    1.84,
+    2.12,
+    2.54
+   ]
+  },
+  {
+   "texto": "Solo 30 minutos al día, y tu cuerpo empieza a cambiar por dentro.",
+   "a": 84.75,
+   "b": 88.62,
+   "dur": 3.87,
+   "palabras": [
+    0.03,
+    0.39,
+    0.81,
+    1.25,
+    1.49,
+    1.71,
+    1.99,
+    2.11,
+    2.41,
+    2.77,
+    2.97,
+    3.19,
+    3.43
+   ]
+  },
+  {
+   "texto": "¿Empiezas hoy?",
+   "a": 89.45,
+   "b": 90.22,
+   "dur": 0.77,
+   "palabras": [
+    0.03,
+    0.45
+   ]
+  }
+ ]
+}
