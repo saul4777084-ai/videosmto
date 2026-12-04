@@ -592,3 +592,24 @@ añade música en la app si lo publicas así.
 > en un minuto.
 >
 > #Historia #Mapas #Aníbal #Roma
+
+---
+
+## Zenitsu vs Kizaru (81 s) — `videos/reel-zenitsu-kizaru.mp4`
+
+### TikTok / Reels
+> **Zenitsu vs Kizaru: ¿el trueno puede con la luz?** ⚡✨
+>
+> El trueno de Demon Slayer contra el almirante de luz de One Piece. Para ganar, Zenitsu tiene que resolver
+> tres problemas: la velocidad, cortarlo y aguantar… y el veredicto no le gusta nada.
+>
+> ¿A: gana Kizaru o B: Zenitsu lo sorprende dormido? Comenta 👇
+>
+> #anime #zenitsu #kizaru #demonslayer #kimetsunoyaiba #onepiece #versus #quiengana #animeedit
+
+### Facebook / YouTube Shorts
+> **¿Quién gana: Zenitsu o Kizaru?** ⚔️
+>
+> Respiración del Trueno contra la fruta Pika Pika: velocidad, logia, haki y el Dios del Trueno Llameante.
+>
+> #Anime #Zenitsu #Kizaru #OnePiece #DemonSlayer

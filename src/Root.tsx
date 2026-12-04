@@ -33,6 +33,8 @@ import { DURACION_TOTAL as DURACION_SELVA } from "./Selva/escenas";
 import { ReelEverest } from "./Everest/Reel";
 import { DURACION_TOTAL as DURACION_EVEREST } from "./Everest/escenas";
 import { ReelInsomnio } from "./Insomnio/Reel";
+import { ReelZenitsu } from "./Zenitsu/Reel";
+import { DURACION_TOTAL as DURACION_ZENITSU } from "./Zenitsu/escenas";
 import { DURACION_TOTAL as DURACION_INSOMNIO } from "./Insomnio/escenas";
 import { ReelClima } from "./Clima/Reel";
 import { DURACION_TOTAL as DURACION_CLIMA } from "./Clima/escenas";
@@ -165,6 +167,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelSelva" component={ReelSelva} durationInFrames={DURACION_SELVA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelEverest" component={ReelEverest} durationInFrames={DURACION_EVEREST} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInsomnio" component={ReelInsomnio} durationInFrames={DURACION_INSOMNIO} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelZenitsu" component={ReelZenitsu} durationInFrames={DURACION_ZENITSU} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelClima" component={ReelClima} durationInFrames={DURACION_CLIMA} fps={FPS} width={1080} height={1920} />
       <Composition
         id="ReelSahara"

@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796009641.0269566,
-    "seen": 1796009788.54067,
-    "ast_hash": "d6fd9f9e2ad41b667661ed689c1bed2c",
+    "mtime": 1796348443.7514732,
+    "seen": 1796348614.3757076,
+    "ast_hash": "81721f3cccce81376a137b10828328d6",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796009762.344048,
-    "seen": 1796009788.5409214,
-    "ast_hash": "beeb89a8061c03da00453cd9a9517c4b",
+    "mtime": 1796348576.72472,
+    "seen": 1796348614.3759677,
+    "ast_hash": "0ad3e51852540364dccc030dec656d79",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -4902,9 +4902,9 @@
     "semantic_hash": ""
   },
   "src/Insomnio/Ilustraciones.tsx": {
-    "mtime": 1796009640.984226,
-    "seen": 1796009788.5406077,
-    "ast_hash": "b7e1ac7ec9d4c9b9da84cafdd0cd485b",
+    "mtime": 1796010793.4807281,
+    "seen": 1796348614.3756337,
+    "ast_hash": "2171b12b97a2a385a4d23b3ae13371d2",
     "semantic_hash": ""
   },
   "src/Insomnio/Reel.tsx": {
@@ -4977,6 +4977,132 @@
     "mtime": 1795972301.467547,
     "seen": 1796009788.5411854,
     "ast_hash": "547a35c3065db4954c90af8aa7cb10ee",
+    "semantic_hash": ""
+  },
+  "src/Anibal/Ilustraciones.tsx": {
+    "mtime": 1796009789.8420837,
+    "seen": 1796348614.3754952,
+    "ast_hash": "aaf9fefc26fcca2f2a142238fb5c8965",
+    "semantic_hash": ""
+  },
+  "src/Anibal/Reel.tsx": {
+    "mtime": 1796009789.8431368,
+    "seen": 1796348614.3754976,
+    "ast_hash": "2ec5e5a9ec019f903445262027c83a7a",
+    "semantic_hash": ""
+  },
+  "src/Anibal/efectos.ts": {
+    "mtime": 1796009789.8431368,
+    "seen": 1796348614.3754985,
+    "ast_hash": "19114ae4830b2a7044260e9eeed76df1",
+    "semantic_hash": ""
+  },
+  "src/Anibal/escenas.ts": {
+    "mtime": 1796009789.8431368,
+    "seen": 1796348614.3754992,
+    "ast_hash": "435c5edb208c02cb8e43edc108558cb1",
+    "semantic_hash": ""
+  },
+  "src/Anibal/guion.json": {
+    "mtime": 1796009789.8431368,
+    "seen": 1796348614.3755,
+    "ast_hash": "2a0303518aea89b24efd76870cb9174a",
+    "semantic_hash": ""
+  },
+  "src/Anibal/guion_voz.json": {
+    "mtime": 1796009789.8431368,
+    "seen": 1796348614.3755012,
+    "ast_hash": "bdaf686ba16398b47a88ad06b0afc9f4",
+    "semantic_hash": ""
+  },
+  "src/Anibal/tiempos.json": {
+    "mtime": 1796009789.8431368,
+    "seen": 1796348614.3755023,
+    "ast_hash": "e2b754d8831e36686d5dba4c0c20b14a",
+    "semantic_hash": ""
+  },
+  "src/Zenitsu/Ilustraciones.tsx": {
+    "mtime": 1796348526.9206676,
+    "seen": 1796348614.375738,
+    "ast_hash": "7780c60340b909c86ed3a08264c2fb3b",
+    "semantic_hash": ""
+  },
+  "src/Zenitsu/Personajes.tsx": {
+    "mtime": 1796348526.920232,
+    "seen": 1796348614.375739,
+    "ast_hash": "6c8ba214288d3be8babe33d78a4ffe32",
+    "semantic_hash": ""
+  },
+  "src/Zenitsu/Reel.tsx": {
+    "mtime": 1796348222.257001,
+    "seen": 1796348614.3757398,
+    "ast_hash": "098d6edad5eea4c627652a6ec18657e6",
+    "semantic_hash": ""
+  },
+  "src/Zenitsu/efectos.ts": {
+    "mtime": 1796348222.2558172,
+    "seen": 1796348614.375741,
+    "ast_hash": "529ad62975ca9342fa95283acb2b2a86",
+    "semantic_hash": ""
+  },
+  "src/Zenitsu/escenas.ts": {
+    "mtime": 1796348222.2545764,
+    "seen": 1796348614.3757422,
+    "ast_hash": "cf974372d3f2b122d2a858dd00fd3052",
+    "semantic_hash": ""
+  },
+  "src/Zenitsu/guion.json": {
+    "mtime": 1796347666.9846876,
+    "seen": 1796348614.3757432,
+    "ast_hash": "9502744f8b86d31db13b5cfb8a00774c",
+    "semantic_hash": ""
+  },
+  "src/Zenitsu/tiempos.json": {
+    "mtime": 1796347676.8166878,
+    "seen": 1796348614.3757443,
+    "ast_hash": "411554d50e9894989f1fec3bd61d464e",
+    "semantic_hash": ""
+  },
+  "src/Anibal/voz_texto.txt": {
+    "mtime": 1796009789.8431368,
+    "seen": 1796348614.37597,
+    "ast_hash": "022fee90844d26dbeabfc9accaaf97cf",
+    "semantic_hash": ""
+  },
+  "public/zenitsu/bosque.jpg": {
+    "mtime": 1796347700.1625247,
+    "seen": 1796348614.3761156,
+    "ast_hash": "f40c99b72e6e9e08d960f05e862adfdc",
+    "semantic_hash": ""
+  },
+  "public/zenitsu/fortaleza.jpg": {
+    "mtime": 1796347700.443057,
+    "seen": 1796348614.3761168,
+    "ast_hash": "897861fe4c94fc26b601d26af9aa571e",
+    "semantic_hash": ""
+  },
+  "public/voz/zenitsu.mp3": {
+    "mtime": 1796347659.3606873,
+    "seen": 1796348614.3762734,
+    "ast_hash": "c3c91b3258ce2482f754b3ce547f8e8f",
+    "semantic_hash": ""
+  },
+  "videos/reel-anibal.mp4": {
+    "mtime": 1796010801.6640851,
+    "seen": 1796348614.376277,
+    "ast_hash": "68c70fcb0421229f8a60e14f30188f58",
+    "semantic_hash": ""
+  },
+  "videos/reel-everest.mp4": {
+    "mtime": 1796010377.1014225,
+    "seen": 1796348614.3762941,
+    "ast_hash": "54125bb5a2ca8351d158f411f5af964f",
+    "semantic_hash": ""
+  },
+  "videos/reel-insomnio.mp4": {
+    "mtime": 1796011170.3801153,
+    "seen": 1796348614.3762982,
+    "ast_hash": "d19589edb25e34566af96b9451b1d7fc",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
