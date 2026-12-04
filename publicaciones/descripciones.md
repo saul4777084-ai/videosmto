@@ -384,6 +384,24 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #Terror #HistoriasDeTerror #Miedo #Creepy
 
+## Las caras de Bélmez — caso real (72 s, voz de Aiden) — `videos/Belmez.mp4`
+
+### Instagram Reels / TikTok
+> **En 1971 empezaron a salir caras en el suelo de una cocina de Jaén… y nadie pudo pararlas** 👁️🏚️
+>
+> Rompieron el suelo, echaron cemento nuevo… y volvieron a salir. Excavaron debajo y aparecieron huesos humanos. Durante más de 30 años, la casa de Bélmez fue el mayor misterio de España.
+>
+> ¿Paranormal o pintura? 👇 Te leo.
+>
+> #casosreales #misterio #belmez #lascarasdebelmez #paranormal #terror #historiasreales #españa #jaen #parati
+
+### Facebook / YouTube Shorts
+> **Las caras de Bélmez (caso real)** 👁️
+>
+> Bélmez de la Moraleda, 1971: unas caras aparecen en el suelo de una cocina, vuelven tras borrarlas y bajo la casa aparecen huesos. Más de 50 años después, sigue el debate.
+>
+> #CasosReales #Misterio #Bélmez #Paranormal
+
 ---
 
 ## Consejos para publicar

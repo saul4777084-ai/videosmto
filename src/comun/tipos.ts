@@ -43,7 +43,7 @@ export const EFECTOS_DISPONIBLES = {
   terror: ["drone", "zumbido", "estatica", "susto", "campanita", "toc_cristal", "latido_rapido", "rebobinar", "respiracion", "cerradura", "telefono", "ascensor", "ding_ascensor", "puertas"],
   escena: ["colgar", "cajon", "paginas", "crt", "luces_apagan", "dedos", "boligrafo", "manos_tiemblan", "tono_llamada", "teclas_marcar", "telefono_lejos", "crt_enciende", "crt_apaga"],
   // grabaciones reales (ElevenLabs Sound Effects)
-  reales: ["r_descolgar", "r_respiracion_linea", "r_puertas_ascensor"],
+  reales: ["r_descolgar", "r_respiracion_linea", "r_puertas_ascensor", "r_campanas", "r_pico", "r_paleta", "r_gentio", "r_pala", "r_huesos", "r_maquina", "r_flash", "r_sello", "r_noche_pueblo"],
 } as const;
 
 export type Efecto = (typeof EFECTOS_DISPONIBLES)[keyof typeof EFECTOS_DISPONIBLES][number];
