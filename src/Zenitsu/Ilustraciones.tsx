@@ -1,12 +1,13 @@
-// «Zenitsu vs Kizaru» — fondos realistas (ElevenLabs, sin personajes) + personajes dibujados en SVG (Personajes.tsx),
+// «Zenitsu vs Kizaru» — fondos anime animados (Fondos.tsx) + personajes dibujados en SVG (Personajes.tsx),
 // cámara siempre en movimiento, rayos procedurales, luz, viñeta y grano. Cada elemento entra en su palabra.
 // Zonas: subtítulos arriba (y≈190–430), rótulos debajo (y≈450–640), avatar abajo a la izquierda (x < 380, y > 1420).
 import React from "react";
-import { AbsoluteFill, Img, interpolate, random, staticFile } from "remotion";
+import { AbsoluteFill, interpolate, random } from "remotion";
 import { Cam, Cine, mover, Opcion, Plano } from "../Desierto/Ilustraciones";
 import { MONTSERRAT } from "../comun/fuentes";
 import { Dibujo } from "../comun/tipos";
 import { clamp, H, muelle, ROJO, Sello, tramo, W } from "../Frio/Piezas";
+import { FondoAnime, TipoFondo } from "./Fondos";
 import { Kizaru, Zenitsu } from "./Personajes";
 import type { Escenario, Ilustracion } from "./escenas";
 
@@ -17,11 +18,12 @@ const LUZ = "#fff3b8";
 const KANJI = "'WenQuanYi Zen Hei', 'Noto Sans CJK JP', sans-serif";
 const SUELO = 1800; // pies de los personajes
 
-// ---------- fondo realista con paralaje ----------
-const ANCHO_IMG = 3413; // las imágenes miden 3413×1920
-const Fondo: React.FC<{ src: "bosque" | "fortaleza"; cam: Cam; x?: number; filtro?: string }> = ({ src, cam, x = 0, filtro }) => (
+// ---------- fondo anime animado con paralaje (Fondos.tsx) ----------
+const Fondo: React.FC<{ tipo: TipoFondo; f: number; cam: Cam; x?: number; filtro?: string }> = ({ tipo, f, cam, x = 0, filtro }) => (
   <Plano cam={cam} prof={0.55}>
-    <Img src={staticFile(`zenitsu/${src}.jpg`)} style={{ position: "absolute", height: H * 1.08, top: -H * 0.04, left: (W - ANCHO_IMG * 1.08) / 2 + x, filter: filtro }} />
+    <AbsoluteFill style={{ transform: `translateX(${x}px) scale(1.08)`, filter: filtro }}>
+      <FondoAnime tipo={tipo} f={f} />
+    </AbsoluteFill>
   </Plano>
 );
 
@@ -95,7 +97,7 @@ const Nombre: React.FC<{ f: number; inicio: number; kanji: string; texto: string
       >
         {texto}
       </div>
-      <div style={{ fontFamily: MONTSERRAT, fontWeight: 800, fontSize: 30, letterSpacing: 8, color: "rgba(255,255,255,0.85)", marginTop: 6 }}>{sub}</div>
+      <div style={{ fontFamily: MONTSERRAT, fontWeight: 800, fontSize: 30, letterSpacing: 8, color: "rgba(255,255,255,0.9)", marginTop: 6, textShadow: "0 0 10px #000, 0 2px 4px #000" }}>{sub}</div>
     </div>
   );
 };
@@ -251,13 +253,13 @@ const gancho: Fabrica = ({ en, dur }) => ({ f }) => {
   return (
     <AbsoluteFill style={{ background: "#05060f" }}>
       <AbsoluteFill style={{ clipPath: "polygon(0 0, 620px 0, 470px 1920px, 0 1920px)" }}>
-        <Fondo src="bosque" cam={cam} x={420} />
+        <Fondo tipo="bambu" f={f} cam={cam} x={150} />
         <Plano cam={cam} prof={1}>
           <Zenitsu id="g1z" f={f} x={300} y={SUELO} alto={1060} brillo={0.6} luzBorde="#ffe066" />
         </Plano>
       </AbsoluteFill>
       <AbsoluteFill style={{ clipPath: "polygon(620px 0, 1080px 0, 1080px 1920px, 470px 1920px)" }}>
-        <Fondo src="fortaleza" cam={cam} x={-300} filtro="brightness(0.85)" />
+        <Fondo tipo="fortaleza" f={f} cam={cam} x={-180} />
         <Plano cam={cam} prof={1}>
           <Kizaru id="g1k" f={f} x={810 + (1 - entraK) * 400} y={SUELO} alto={1120} luz={0.35} />
         </Plano>
@@ -303,7 +305,7 @@ const zenitsu: Fabrica = ({ en, dur }) => ({ f }) => {
   const brillo = tramo(f, tt - 6, tt + 4);
   return (
     <AbsoluteFill>
-      <Fondo src="bosque" cam={camB} />
+      <Fondo tipo="bambu" f={f} cam={camB} />
       <Motas f={f} n={24} color="#d8ff9a" semilla="luc" sube={0.4} />
       <Plano cam={camB} prof={1}>
         {f < tc && <Zenitsu id="z2" f={f} x={570} y={SUELO} alto={1080} brillo={brillo} luzBorde={brillo > 0.5 ? "#ffe066" : "#9fc8ff"} />}
@@ -333,7 +335,7 @@ const kizaru: Fabrica = ({ en, dur }) => ({ f }) => {
   const luz = 0.08 + 0.9 * tramo(f, tl - 4, tl + 8);
   return (
     <AbsoluteFill>
-      <Fondo src="fortaleza" cam={cam} filtro={`brightness(${0.85 + 0.25 * luz})`} />
+      <Fondo tipo="fortaleza" f={f} cam={cam} filtro={`brightness(${0.95 + 0.2 * luz})`} />
       <RayosLuz f={f} x={600} y={1150} fuerza={tramo(f, tl - 2, tl + 10)} />
       <Plano cam={cam} prof={1}>
         <Kizaru id="k3" f={f} x={600} y={SUELO} alto={1160} luz={luz} />
@@ -367,7 +369,7 @@ const tres: Fabrica = ({ en, dur }) => ({ f }) => {
   const pulso = f >= tp ? 0.5 + 0.5 * Math.sin((f - tp) / 3) : 0;
   return (
     <AbsoluteFill>
-      <Fondo src="bosque" cam={cam} filtro="brightness(0.38) blur(5px)" />
+      <Fondo tipo="noche" f={f} cam={cam} filtro="brightness(0.55) blur(4px)" />
       <Plano cam={cam} prof={1}>
         <Zenitsu id="z4" f={f} x={830} y={SUELO + 20} alto={820} ojos="susto" />
       </Plano>
@@ -433,7 +435,7 @@ const velocidad: Fabrica = ({ en, dur }) => ({ f }) => {
   };
   return (
     <AbsoluteFill>
-      <Fondo src="bosque" cam={cam} filtro="brightness(0.3) saturate(0.7)" />
+      <Fondo tipo="noche" f={f} cam={cam} filtro="brightness(0.6)" />
       <Motas f={f} n={30} color="#9fd8ff" semilla="vel" sube={2} />
       <Encabezado f={f} n={1} nombre="VELOCIDAD" color={CIAN} />
       {/* meta */}
@@ -463,7 +465,7 @@ const patada: Fabrica = ({ en, dur }) => ({ f }) => {
   const onda = tramo(f, tm, tm + 24);
   return (
     <AbsoluteFill style={{ transform: `translate(${sacude.x}px, ${sacude.y}px)` }}>
-      <Fondo src="fortaleza" cam={cam} filtro="brightness(0.42) saturate(1.3) hue-rotate(-12deg)" />
+      <Fondo tipo="fortaleza" f={f} cam={cam} filtro="brightness(0.5) saturate(1.2) hue-rotate(-15deg)" />
       <Plano cam={cam} prof={1}>
         <Kizaru id="k6" f={f} x={cerca ? 560 : 760} y={cerca ? SUELO + 40 : 1620} alto={cerca ? 1250 : 820} luz={0.75} />
       </Plano>
@@ -508,7 +510,7 @@ const cortar: Fabrica = ({ en, dur }) => ({ f }) => {
   const hueco = Math.max(pulso(tc + 2), pulso(ta + 2), pulso(th) * 0.8);
   return (
     <AbsoluteFill>
-      <Fondo src="bosque" cam={cam} filtro="brightness(0.62)" />
+      <Fondo tipo="bambu" f={f} cam={cam} />
       <Plano cam={cam} prof={1}>
         <Kizaru id="k7" f={f} x={730} y={SUELO} alto={1100} luz={0.45 + 0.4 * hueco} hueco={hueco} />
         {f >= tc && <Zenitsu id="z7" f={f} x={300} y={SUELO} alto={1050} espada="fuera" espejo brillo={0.7} luzBorde="#ffe066" />}
@@ -551,7 +553,7 @@ const haki: Fabrica = ({ en, dur }) => ({ f }) => {
   const s = muelle(f, th, 12);
   return (
     <AbsoluteFill>
-      <Fondo src="bosque" cam={cam} filtro="brightness(0.45) saturate(0.8)" />
+      <Fondo tipo="noche" f={f} cam={cam} filtro="brightness(0.8)" />
       <Plano cam={cam} prof={1}>
         <Zenitsu id="z8" f={f} x={600} y={SUELO} alto={1080} ojos={f >= tn ? "llorando" : "susto"} />
       </Plano>
@@ -603,7 +605,7 @@ const aguantar: Fabrica = ({ en, dur }) => ({ f }) => {
   const sacude = temblor(f, tb + 10, 16);
   return (
     <AbsoluteFill style={{ transform: `translate(${sacude.x}px, ${sacude.y}px)` }}>
-      <Fondo src="bosque" cam={cam} filtro="brightness(0.32) sepia(0.5) hue-rotate(-35deg) saturate(1.6)" />
+      <Fondo tipo="tormenta" f={f} cam={cam} />
       <Motas f={f} n={34} color="#ff9a5a" semilla="brasa" sube={1.2} />
       <Plano cam={cam} prof={1}>
         <Zenitsu id="z9" f={f} x={420} y={SUELO} alto={1060} rodilla ojos={f >= tpi ? "llorando" : "susto"} heridas={heridas} luzBorde="#ff9a6a" />
@@ -696,7 +698,7 @@ const carta: Fabrica = ({ en, dur }) => ({ f }) => {
   const entraK = muelle(f, tpe - 3, 14);
   return (
     <AbsoluteFill>
-      <Fondo src="bosque" cam={cam} filtro="brightness(0.4) saturate(1.2)" />
+      <Fondo tipo="tormenta" f={f} cam={cam} filtro="hue-rotate(-25deg) saturate(1.2)" />
       <Motas f={f} n={30} color="#ffb05a" semilla="fue" sube={1.4} />
       <Plano cam={cam} prof={1}>
         {f >= tpe - 3 && <Kizaru id="k10" f={f} x={840} y={SUELO} alto={1080} luz={0.55 + 0.4 * hueco} hueco={hueco} opacidad={Math.min(1, entraK * 1.4)} />}
@@ -719,7 +721,7 @@ const veredicto: Fabrica = ({ en, dur }) => ({ f }) => {
   const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.08, x: -10, y: 30 });
   return (
     <AbsoluteFill>
-      <Fondo src="fortaleza" cam={cam} />
+      <Fondo tipo="fortaleza" f={f} cam={cam} />
       <RayosLuz f={f} x={660} y={1150} fuerza={0.6 * tramo(f, tk - 3, tk + 10)} />
       <Plano cam={cam} prof={1}>
         <Zenitsu id="z11" f={f} x={300} y={1560} alto={760} ojos="llorando" opacidad={0.85} luzBorde="#ffcf9a" />
@@ -747,7 +749,7 @@ const final: Fabrica = ({ en, dur }) => ({ f }) => {
   const s = muelle(f, tsg, 8);
   return (
     <AbsoluteFill>
-      <Fondo src="bosque" cam={cam} filtro="brightness(0.6)" />
+      <Fondo tipo="noche" f={f} cam={cam} />
       <Motas f={f} n={24} color="#d8ff9a" semilla="fin" sube={0.4} />
       <Plano cam={cam} prof={1}>
         <Zenitsu id="z12" f={f} x={860} y={SUELO} alto={1050} ojos="cerrados" brillo={f >= td ? 0.5 + 0.3 * Math.sin(f / 6) : 0} luzBorde="#ffe066" />
