@@ -1,6 +1,7 @@
 import React from "react";
 import { random } from "remotion";
-import { Caja, Hueco, Olivo, PersonaIso, Tejado, Vista, iso, matrizSuelo, pts, tono } from "../comun/Iso";
+import { Caja, Hueco, Olivo, Tejado, Vista, iso, matrizSuelo, pts, tono } from "../comun/Iso";
+import { AccionPersona, PersonaRealista } from "../comun/Terror/PersonaRealista";
 
 // Escenarios de "Las caras de Bélmez" en SVG 1080×1920 (dentro de <Lienzo>).
 
@@ -284,4 +285,15 @@ export const Monton: React.FC<{ v: Vista; x: number; y: number; s: number }> = (
   );
 };
 
-export const Maria: React.FC<{ v: Vista; x: number; y: number; accion?: "quieta" | "mirar"; mira?: number }> = ({ v, x, y, accion = "quieta", mira = 0 }) => <PersonaIso v={v} x={x} y={y} {...MARIA} accion={accion} mira={mira} />;
+// persona realista colocada en un punto del mundo isométrico (escala según el tamaño de la vista)
+export const PersonaEnIso: React.FC<Omit<React.ComponentProps<typeof PersonaRealista>, "x" | "y" | "escala"> & { v: Vista; wx: number; wy: number; wz?: number }> = ({ v, wx, wy, wz = 0, ...p }) => {
+  const [sx, sy] = iso(v, wx, wy, wz);
+  return <PersonaRealista {...p} x={sx} y={sy} escala={(1.7 * v.u) / 640} />;
+};
+
+export const Maria: React.FC<{ v: Vista; x: number; y: number; accion?: AccionPersona; f?: number; susto?: number }> = ({ v, x, y, accion = "quieta", f = 0, susto = 0 }) => (
+  <PersonaEnIso v={v} wx={x} wy={y} id="maria" ropa="#2e2e36" piel={MARIA.piel} falda delantal mayor accion={accion} f={f} susto={susto} />
+);
+export const Hijo: React.FC<{ v: Vista; x: number; y: number; z?: number; accion?: AccionPersona; fase?: number; f?: number }> = ({ v, x, y, z = 0, accion = "quieta", fase = 0, f = 0 }) => (
+  <PersonaEnIso v={v} wx={x} wy={y} wz={z} id="hijo" ropa="#6a5a3a" pantalon="#2e3440" piel="#d0a07a" pelo="#1e1610" bigote accion={accion} fase={fase} f={f} />
+);

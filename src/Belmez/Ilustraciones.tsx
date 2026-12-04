@@ -1,11 +1,12 @@
 import React from "react";
 import { AbsoluteFill, interpolate, random } from "remotion";
 import { Grano, Iris, Lienzo, Mov, Polvo, Relampago, Vineta, lerp } from "../comun/Terror/Efectos";
-import { PersonaIso, Vista, iso, matrizSuelo } from "../comun/Iso";
+import { Vista, iso } from "../comun/Iso";
+import { ManoRealista } from "../comun/Terror/ManoRealista";
 import { Dibujo } from "../comun/tipos";
-import { ARRANQUE_PICO, FLASHES, GOLPES_PICO, SELLO } from "./efectos";
+import { FLASHES, GOLPES_PICO, SELLO } from "./efectos";
 import { dur, en, Ilustracion } from "./escenas";
-import { CASA_MARIA, Casa, CasaCorte, Cielo, Maria, Monton, Pueblo, Subsuelo } from "./Vistas";
+import { CASA_MARIA, Casa, CasaCorte, Cielo, Hijo, Maria, Monton, PersonaEnIso, Pueblo, Subsuelo } from "./Vistas";
 
 // ------------------------------------------------------------------ acabados de cámara
 const Acabado: React.FC<{ f: number; vineta?: number }> = ({ f, vineta = 0.75 }) => (
@@ -17,7 +18,10 @@ const Acabado: React.FC<{ f: number; vineta?: number }> = ({ f, vineta = 0.75 })
 );
 // tono de película de los 70 (cálido, algo lavado)
 const Pelicula70: React.FC<{ o?: number }> = ({ o = 1 }) => (
-  <AbsoluteFill style={{ background: "linear-gradient(rgba(255,170,90,0.10), rgba(60,40,90,0.12))", mixBlendMode: "soft-light", opacity: o, pointerEvents: "none" }} />
+  <>
+    <AbsoluteFill style={{ background: "linear-gradient(rgba(255,170,90,0.10), rgba(60,40,90,0.12))", mixBlendMode: "soft-light", opacity: o, pointerEvents: "none" }} />
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 70% 55% at 45% 40%, rgba(0,0,0,0) 30%, rgba(5,6,16,0.55) 100%)", mixBlendMode: "multiply", pointerEvents: "none" }} />
+  </>
 );
 
 // vista isométrica de la casa en corte (centrada)
@@ -93,7 +97,7 @@ const CaraRealista: React.FC<{ o: number; cx?: number; cy?: number; s?: number; 
   </g>
 );
 
-const CaraPrimerPlano: React.FC<{ f: number; d: number; o: number; fresco?: boolean; semilla?: number; de?: [number, number, number]; a?: [number, number, number]; ojos?: number; humedad?: number }> = ({
+const CaraPrimerPlano: React.FC<{ f: number; d: number; o: number; fresco?: boolean; semilla?: number; de?: [number, number, number]; a?: [number, number, number]; ojos?: number; humedad?: number; extra?: React.ReactNode }> = ({
   f,
   d,
   o,
@@ -103,6 +107,7 @@ const CaraPrimerPlano: React.FC<{ f: number; d: number; o: number; fresco?: bool
   a = [0, 0, 1.2],
   ojos = 0,
   humedad = 0,
+  extra,
 }) => (
   <AbsoluteFill style={{ background: "#7c776d" }}>
     <Mov f={f} rango={[0, d]} de={de} a={a} temblor={2}>
@@ -110,6 +115,7 @@ const CaraPrimerPlano: React.FC<{ f: number; d: number; o: number; fresco?: bool
         <Cemento semilla={semilla} fresco={fresco} />
         {humedad > 0 && <ellipse cx="540" cy="960" rx="420" ry="520" fill="#3a3a33" opacity={humedad * 0.25} style={{ filter: "blur(40px)" }} />}
         <CaraRealista o={o} id={`p${semilla}`} ojos={ojos} />
+        {extra}
       </Lienzo>
     </Mov>
     {/* luz rasante de una bombilla desde arriba a la izquierda */}
@@ -155,7 +161,7 @@ const CasaPlano: Dibujo = ({ f }) => {
         <Lienzo fondo="#14110e">
           <rect width="1080" height="1920" fill="#1a1612" />
           <CasaCorte v={v} f={f}>
-            <Maria v={v} x={2.6} y={2.6} />
+            <Maria v={v} x={2.6} y={2.6} f={f} />
           </CasaCorte>
           <Polvo f={f} n={30} color="#ffe6a8" />
         </Lienzo>
@@ -177,7 +183,7 @@ const CocinaPlano: Dibujo = ({ f }) => {
         <Lienzo fondo="#14110e">
           <rect width="1080" height="1920" fill="#1a1612" />
           <CasaCorte v={v} f={f} mancha={lerp(f, [t - 30, t + 10], [0, 1])}>
-            <Maria v={v} x={3.3} y={3.7} accion={f > t - 10 ? "mirar" : "quieta"} />
+            <Maria v={v} x={3.3} y={3.7} accion={f > t - 10 ? "mirar" : "quieta"} f={f} susto={lerp(f, [t - 6, t + 6], [0, 1])} />
           </CasaCorte>
         </Lienzo>
       </Mov>
@@ -190,82 +196,118 @@ const CocinaPlano: Dibujo = ({ f }) => {
 const CaraPlanoEscena: Dibujo = ({ f }) => {
   const D = dur("cara");
   const t = en("cara", "cara.");
-  return <CaraPrimerPlano f={f} d={D} o={lerp(f, [0, t + 6], [0.25, 1])} de={[0, 0, 1.25]} a={[0, 20, f > t ? 1.45 : 1.35]} />;
+  const acerca = lerp(f, [0, D * 0.7], [0, 1]);
+  const retira = lerp(f, [t, t + 8], [0, 1]);
+  return (
+    <CaraPrimerPlano
+      f={f}
+      d={D}
+      o={lerp(f, [0, t + 6], [0.25, 1])}
+      de={[0, 0, 1.15]}
+      a={[0, 20, f > t ? 1.3 : 1.22]}
+      extra={<ManoRealista id="mMaria" x={interpolate(acerca - retira * 0.4, [0, 1], [1120, 800])} y={interpolate(acerca - retira * 0.4, [0, 1], [1900, 1330])} escala={1.25} giro={-38} pose="relajada" manga="#2e2e36" temblor={1.6} f={f} />}
+    />
+  );
 };
 
-// el hijo rompe el suelo con el pico: cada golpe coincide con la grabación
+// primer plano: las manos agarran el pico y lo clavan en la cara del cemento; cada golpe va con la grabación
+const angPico = (f: number) => {
+  let ang = -40;
+  for (const g of GOLPES_PICO) {
+    if (f >= g - 14 && f < g) ang = lerp(f, [g - 14, g], [-40, 0], (k) => k * k);
+    else if (f >= g && f < g + 4) ang = 0;
+    else if (f >= g + 4 && f < g + 16) ang = lerp(f, [g + 4, g + 16], [0, -40]);
+  }
+  return ang;
+};
 const PicoPlano: Dibujo = ({ f }) => {
   const D = dur("pico");
-  const v = VCASA(170, 700, 900);
-  const golpe = GOLPES_PICO.findIndex((g, i) => f < g || i === GOLPES_PICO.length - 1);
-  const g0 = GOLPES_PICO[Math.max(0, golpe - 1)] ?? 0;
-  const g1 = GOLPES_PICO[golpe] ?? D;
-  const fase = f >= GOLPES_PICO[GOLPES_PICO.length - 1] ? Math.min(1, 0.7 + (f - GOLPES_PICO[GOLPES_PICO.length - 1]) / 40) : lerp(f, [f < GOLPES_PICO[0] ? ARRANQUE_PICO - 10 : g0, g1], [0, 1], (k) => (k < 0.7 ? k : 0.7 + (k - 0.7)));
   const impactos = GOLPES_PICO.filter((g) => f >= g).length;
-  const temblor = GOLPES_PICO.some((g) => f >= g && f < g + 5) ? 10 : 1;
+  const temblor = GOLPES_PICO.some((g) => f >= g && f < g + 5) ? 16 : 2;
+  const ang = angPico(f);
+  const C0: [number, number] = [540, 1000];
   return (
-    <AbsoluteFill style={{ background: "#14110e" }}>
-      <Mov f={f} rango={[0, D]} de={[-40, -20, 1.1]} a={[-60, -40, 1.2]} temblor={temblor}>
-        <Lienzo fondo="#14110e">
-          <rect width="1080" height="1920" fill="#1a1612" />
-          <CasaCorte v={v} f={f} mancha={Math.max(0, 1 - impactos * 0.34)}>
-            {/* grietas y cascotes en el suelo */}
-            <g transform={matrizSuelo(v, 0, 0, 0)}>
-              <g transform="translate(2.4 3.2)">
-              {Array.from({ length: impactos * 5 }, (_, i) => (
-                <path key={i} d={`M0 0 l${(random(`gk${i}`) - 0.5) * 0.9} ${(random(`gl${i}`) - 0.5) * 0.9}`} stroke="#2a241e" strokeWidth="0.025" transform={`translate(${0.1 * (random(`gm${i}`) - 0.5)} ${0.1 * (random(`gn${i}`) - 0.5)})`} />
-              ))}
-              {Array.from({ length: impactos * 8 }, (_, i) => (
-                <rect key={`r${i}`} x={(random(`ca${i}`) - 0.5) * 1.4} y={(random(`cb${i}`) - 0.5) * 1.2} width={0.06 + random(`cc${i}`) * 0.1} height={0.05 + random(`cd${i}`) * 0.08} fill="#8f897d" stroke="#5a554c" strokeWidth="0.01" />
-              ))}
-              </g>
-            </g>
-            <PersonaIso v={v} x={3.3} y={3.9} ropa="#6a5a3a" pantalon="#2e3440" piel="#d0a07a" pelo="#1e1610" accion="pico" fase={fase} />
-            <Maria v={v} x={4.2} y={2.4} />
-          </CasaCorte>
-          {/* polvo que salta en cada golpe */}
+    <AbsoluteFill style={{ background: "#7c776d" }}>
+      <Mov f={f} rango={[0, D]} de={[0, 0, 1.05]} a={[0, 0, 1.15]} temblor={temblor}>
+        <Lienzo fondo="#7c776d">
+          <Cemento semilla={3} />
+          <CaraRealista o={Math.max(0.15, 1 - impactos * 0.3)} id="pico" />
+          {/* grietas que salen del punto de impacto */}
+          {Array.from({ length: impactos * 6 }, (_, i) => {
+            const a2 = random(`ga${i}`) * Math.PI * 2;
+            const l = 120 + random(`gl${i}`) * 300;
+            const mx = C0[0] + Math.cos(a2) * l * 0.5 + (random(`gm${i}`) - 0.5) * 60;
+            const my = C0[1] + Math.sin(a2) * l * 0.5 + (random(`gn${i}`) - 0.5) * 60;
+            return <path key={i} d={`M${C0[0]} ${C0[1]} L${mx} ${my} L${C0[0] + Math.cos(a2) * l} ${C0[1] + Math.sin(a2) * l}`} stroke="#211d18" strokeWidth={6 - (i % 3) * 1.5} fill="none" strokeLinejoin="round" />;
+          })}
+          {impactos > 0 && <ellipse cx={C0[0]} cy={C0[1]} rx={40 + impactos * 28} ry={30 + impactos * 20} fill="#2a241e" opacity="0.85" />}
+          {Array.from({ length: impactos * 10 }, (_, i) => (
+            <polygon key={`c${i}`} points={`0,0 ${18 + random(`ca${i}`) * 30},${4} ${12},${20 + random(`cb${i}`) * 20}`} fill="#9a9488" stroke="#5a554c" strokeWidth="2" transform={`translate(${C0[0] + (random(`cx${i}`) - 0.5) * 520} ${C0[1] + (random(`cy${i}`) - 0.5) * 380}) rotate(${random(`cr${i}`) * 360})`} />
+          ))}
+          {/* el pico gira desde arriba; las manos del hijo agarran el mango */}
+          <g transform={`rotate(${ang} ${C0[0]} -420)`}>
+            <rect x={C0[0] - 16} y={-420} width="32" height={C0[1] + 300} rx="12" fill="#6b4a2c" />
+            <rect x={C0[0] - 16} y={-420} width="10" height={C0[1] + 300} fill="#8a6440" />
+            <path d={`M${C0[0] - 260} ${C0[1] - 40} C${C0[0] - 120} ${C0[1] - 90} ${C0[0] + 120} ${C0[1] - 90} ${C0[0] + 260} ${C0[1] - 40} L${C0[0] + 250} ${C0[1] - 10} C${C0[0] + 120} ${C0[1] - 50} ${C0[0] - 120} ${C0[1] - 50} ${C0[0] - 250} ${C0[1] - 10} Z`} fill="#6f757e" />
+            <path d={`M${C0[0] - 20} ${C0[1] - 80} L${C0[0] + 20} ${C0[1] - 80} L${C0[0]} ${C0[1] + 10} Z`} fill="#8a9098" />
+            <ManoRealista id="mPico1" x={C0[0] + 120} y={260} escala={1.1} giro={-95} pose="agarrar" manga="#6a5a3a" f={f} />
+            <ManoRealista id="mPico2" x={C0[0] - 120} y={430} escala={1.1} giro={95} espejo pose="agarrar" manga="#6a5a3a" f={f} />
+          </g>
+          {/* polvo en cada golpe */}
           {GOLPES_PICO.map((g, i) =>
-            f >= g && f < g + 22 ? (
+            f >= g && f < g + 24 ? (
               <g key={i}>
-                {Array.from({ length: 14 }, (_, k) => {
-                  const t = (f - g) / 22;
-                  const [ox, oy] = iso(v, 2.4, 3.2, 0);
-                  return <circle key={k} cx={ox + (random(`p${i}${k}`) - 0.5) * 220 * t} cy={oy - 120 * t * random(`q${i}${k}`) + 60 * t * t} r={3 + random(`r${i}${k}`) * 5} fill="#cfc7b6" opacity={0.7 * (1 - t)} />;
+                {Array.from({ length: 18 }, (_, k) => {
+                  const t2 = (f - g) / 24;
+                  return <circle key={k} cx={C0[0] + (random(`p${i}${k}`) - 0.5) * 600 * t2} cy={C0[1] - 260 * t2 * random(`q${i}${k}`) + 140 * t2 * t2} r={5 + random(`r${i}${k}`) * 9} fill="#d2cabb" opacity={0.75 * (1 - t2)} />;
                 })}
-                <ellipse cx={iso(v, 2.4, 3.2, 0)[0]} cy={iso(v, 2.4, 3.2, 0)[1]} rx={140 * ((f - g) / 22)} ry={70 * ((f - g) / 22)} fill="#d9d2c2" opacity={0.25 * (1 - (f - g) / 22)} style={{ filter: "blur(10px)" }} />
+                <ellipse cx={C0[0]} cy={C0[1]} rx={320 * ((f - g) / 24)} ry={200 * ((f - g) / 24)} fill="#ddd6c6" opacity={0.3 * (1 - (f - g) / 24)} style={{ filter: "blur(18px)" }} />
               </g>
             ) : null,
           )}
         </Lienzo>
       </Mov>
-      <Pelicula70 />
-      <Acabado f={f} vineta={0.8} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 60% at 30% 25%, rgba(255,226,170,0.2), rgba(0,0,0,0) 60%)", mixBlendMode: "screen" }} />
+      <Acabado f={f} vineta={0.85} />
     </AbsoluteFill>
   );
 };
 
-// cemento nuevo: la capa húmeda avanza por el suelo
+// primer plano: la llana extiende el cemento fresco y la cara desaparece debajo
 const CementoPlano: Dibujo = ({ f }) => {
   const D = dur("cemento");
-  const v = VCASA(170, 700, 900);
-  const avance = lerp(f, [0, D * 0.9], [0, 4.5]);
+  const X = lerp(f, [2, D * 0.92], [-80, 1180], (k) => k);
+  const sube = Math.sin(f / 5) * 160;
   return (
-    <AbsoluteFill style={{ background: "#14110e" }}>
-      <Mov f={f} rango={[0, D]} de={[-60, -40, 1.2]} a={[-40, -20, 1.12]} temblor={1}>
-        <Lienzo fondo="#14110e">
-          <rect width="1080" height="1920" fill="#1a1612" />
-          <CasaCorte v={v} f={f}>
-            <g transform={matrizSuelo(v, 0, 0, 0.01)}>
-              <rect x="0" y="0" width={avance} height="6" fill="#77746c" />
-              <rect x="0" y="0" width={avance} height="6" fill="#fff" opacity="0.08" />
-              <path d={`M${avance} 0 q0.1 3 0 6`} stroke="#5f5b54" strokeWidth="0.05" fill="none" />
-            </g>
-            <PersonaIso v={v} x={Math.min(4.2, avance + 0.6)} y={3.2} ropa="#6a5a3a" pantalon="#2e3440" piel="#d0a07a" pelo="#1e1610" accion="pala" fase={f / 18} />
-          </CasaCorte>
+    <AbsoluteFill style={{ background: "#7c776d" }}>
+      <Mov f={f} rango={[0, D]} de={[0, 0, 1.12]} a={[0, 0, 1.2]} temblor={2}>
+        <Lienzo fondo="#7c776d">
+          <defs>
+            <linearGradient id="fresco" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stopColor="#77736a" />
+              <stop offset="0.5" stopColor="#8a867c" />
+              <stop offset="1" stopColor="#6c685f" />
+            </linearGradient>
+          </defs>
+          <Cemento semilla={7} />
+          <CaraRealista o={1} id="cemC" />
+          {/* capa fresca con el borde irregular */}
+          <path d={`M-20 -20 L${X} -20 ${Array.from({ length: 21 }, (_, i) => `L${X + Math.sin(i * 1.7 + f / 6) * 26} ${i * 97}`).join(" ")} L-20 1960 Z`} fill="url(#fresco)" />
+          {Array.from({ length: 14 }, (_, i) => (
+            <path key={i} d={`M-20 ${i * 140 + 40} C${X * 0.3} ${i * 140 + 10} ${X * 0.7} ${i * 140 + 70} ${X - 30} ${i * 140 + 40}`} stroke="#fff" strokeOpacity="0.07" strokeWidth="14" fill="none" />
+          ))}
+          <path d={`M${X} 0 ${Array.from({ length: 21 }, (_, i) => `L${X + Math.sin(i * 1.7 + f / 6) * 26} ${i * 97}`).join(" ")}`} stroke="#4f4b44" strokeWidth="8" fill="none" opacity="0.6" />
+          {/* la llana con la mano */}
+          <g transform={`translate(${X + 40} ${960 + sube}) rotate(-8)`}>
+            <path d="M-60 -220 L60 -220 L70 220 L-70 220 Z" fill="#a2a8b0" style={{ filter: "drop-shadow(10px 18px 14px rgba(0,0,0,0.5))" }} />
+            <path d="M-60 -220 L-40 -220 L-50 220 L-70 220 Z" fill="#fff" opacity="0.25" />
+            <rect x="60" y="-30" width="160" height="40" rx="18" fill="#6b4a2c" />
+            <ManoRealista id="mLlana" x={330} y={40} escala={1.05} giro={-100} pose="agarrar" manga="#6a5a3a" f={f} />
+          </g>
         </Lienzo>
       </Mov>
-      <Pelicula70 />
-      <Acabado f={f} vineta={0.8} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 60% at 30% 25%, rgba(255,226,170,0.2), rgba(0,0,0,0) 60%)", mixBlendMode: "screen" }} />
+      <Acabado f={f} vineta={0.85} />
     </AbsoluteFill>
   );
 };
@@ -325,18 +367,20 @@ const CuriososPlano: Dibujo = ({ f }) => {
             const x = -4 + Math.floor(i / 2) * 0.9 + (random(`cx${i}`) - 0.5) * 0.3;
             const y = 4.8 + fila * 0.9 + (random(`cy${i}`) - 0.5) * 0.3;
             return (
-              <PersonaIso
+              <PersonaEnIso
                 key={i}
+                id={`vec${i}`}
                 v={v}
-                x={x}
-                y={y}
+                wx={x}
+                wy={y}
                 ropa={ROPAS[i % ROPAS.length]}
                 pantalon={i % 3 ? "#2a2c30" : "#4a4030"}
                 falda={i % 4 === 1}
                 piel={["#d6a47e", "#c48c66", "#e0b48e"][i % 3]}
                 pelo={["#2a1c12", "#5a4030", "#1a1410", "#8a8a8a"][i % 4]}
-                accion={i < 4 ? "andar" : "quieta"}
-                fase={f / 20 + i * 0.3}
+                mayor={i % 5 === 2}
+                bigote={i % 6 === 3}
+                f={f + i * 7}
               />
             );
           })}
@@ -472,10 +516,10 @@ const ExcavanPlano: Dibujo = ({ f }) => {
               <polygon points={[iso(v, HOYO.x, HOYO.y, 0), iso(v, HOYO.x + HOYO.w, HOYO.y, 0), iso(v, HOYO.x + HOYO.w, HOYO.y, -prof), iso(v, HOYO.x, HOYO.y, -prof)].map((p) => p.join(",")).join(" ")} fill="#4a3220" />
               <polygon points={[iso(v, HOYO.x, HOYO.y, 0), iso(v, HOYO.x, HOYO.y + HOYO.d, 0), iso(v, HOYO.x, HOYO.y + HOYO.d, -prof), iso(v, HOYO.x, HOYO.y, -prof)].map((p) => p.join(",")).join(" ")} fill="#3a2618" />
               <polygon points={[iso(v, HOYO.x, HOYO.y, -prof), iso(v, HOYO.x + HOYO.w, HOYO.y, -prof), iso(v, HOYO.x + HOYO.w, HOYO.y + HOYO.d, -prof), iso(v, HOYO.x, HOYO.y + HOYO.d, -prof)].map((p) => p.join(",")).join(" ")} fill="#5a3e28" />
-              <PersonaIso v={v} x={HOYO.x + 1.2} y={HOYO.y + 1.2} z={-prof} ropa="#6a5a3a" pantalon="#2e3440" accion="pala" fase={f / 16} />
+              <Hijo v={v} x={HOYO.x + 1.2} y={HOYO.y + 1.2} z={-prof} accion="pala" fase={f / 16} f={f} />
             </g>
             <Monton v={v} x={3.6} y={3.6} s={lerp(f, [0, D], [0.5, 1.1])} />
-            <PersonaIso v={v} x={3.4} y={1.0} ropa="#3a4a6a" accion="quieta" />
+            <PersonaEnIso v={v} wx={3.4} wy={1.0} id="vecinoExc" ropa="#3a4a6a" mayor f={f} />
           </CasaCorte>
         </Lienzo>
       </Mov>
@@ -583,7 +627,7 @@ const CementerioPlano: Dibujo = ({ f }) => {
           <rect width="1080" height="1920" fill="#0d1018" />
           <Subsuelo v={v} prof={2.8} hoyo={HOYO} tumbas={lerp(f, [t - 30, t + 10], [0, 1])} f={f} />
           <CasaCorte v={v} f={f}>
-            <Maria v={v} x={3.2} y={3.4} />
+            <Maria v={v} x={3.2} y={3.4} f={f} />
           </CasaCorte>
         </Lienzo>
       </Mov>
