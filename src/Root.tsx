@@ -27,6 +27,7 @@ import {TOMAS as TOMAS_MOVIL_C} from './videos/movil/VideoMovil';
 import {DURACION_CAFE, FPS_CAFE, TOMAS as TOMAS_CAFE_C, TOMAS_CAFE, VideoCafe} from './videos/cafe/VideoCafe';
 import {DURACION_FUMAR, FPS_FUMAR, TOMAS as TOMAS_FUMAR_C, TOMAS_FUMAR, VideoFumar} from './videos/fumar/VideoFumar';
 import {ComposicionesAlcohol} from './RootAlcohol';
+import {ComposicionesCaminar} from './RootCaminar';
 import {calcularMetadatosResumen, FPS_RESUMEN, ResumenPelicula} from './videos/resumen/ResumenPelicula';
 import type {PropsResumen} from './videos/resumen/tipos';
 import EJEMPLO_RESUMEN from '../resumenes/nosferatu/props.json';
@@ -115,6 +116,8 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
       {/* ¿Qué le pasa a tu cuerpo si dejas el alcohol durante 30 días? */}
       <ComposicionesAlcohol />
+      {/* ¿Qué le pasa a tu cuerpo si caminas 30 minutos al día durante 30 días? */}
+      <ComposicionesCaminar />
       {/* ¿Qué sucede dentro de tu cuerpo si pasas 7 días sin comer? (3D médico) */}
       <Composition id="SieteDiasSinComer" component={VideoAyuno} durationInFrames={Math.round(DURACION_AYUNO * FPS_AYUNO)} fps={FPS_AYUNO} width={1080} height={1920} />
       {/* Solo el avatar, con fondo transparente, para componerlo sobre un vídeo ya renderizado */}
