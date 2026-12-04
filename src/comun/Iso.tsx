@@ -81,11 +81,27 @@ export const Tejado: React.FC<{ v: Vista; x: number; y: number; z: number; w: nu
       {/* faldón de atrás (solo asoma el borde) */}
       <polygon points={pts(v, [[x0, y0, z], [x1, y0, z], [x1, ym, z + alto], [x0, ym, z + alto]])} fill={tono(color, 0.15)} />
       <polygon points={pts(v, [[x0, y1, z], [x1, y1, z], [x1, ym, z + alto], [x0, ym, z + alto]])} fill={tono(color, -0.05)} />
-      {/* tejas: líneas en el faldón delantero */}
-      {Array.from({ length: Math.max(2, Math.round((x1 - x0) / 0.35)) }, (_, i) => {
-        const xi = x0 + (i + 0.5) * ((x1 - x0) / Math.max(2, Math.round((x1 - x0) / 0.35)));
-        return <polyline key={i} points={pts(v, [[xi, y1, z], [xi, ym, z + alto]])} stroke={tono(color, -0.35)} strokeWidth="1" strokeOpacity="0.5" fill="none" />;
-      })}
+      {/* tejas árabes: filas de canales con sombra, dibujadas en el plano del faldón */}
+      {(() => {
+        const [tx, ty] = iso(v, x0, ym, z + alto);
+        const [bx2, by2] = iso(v, x0, y1, z);
+        const ax = C * v.u;
+        const ay = S * v.u;
+        const filas = 7;
+        return (
+          <g transform={`matrix(${ax} ${ay} ${bx2 - tx} ${by2 - ty} ${tx} ${ty})`}>
+            {Array.from({ length: filas }, (_, r) => (
+              <g key={r}>
+                <rect x="0" y={r / filas} width={x1 - x0} height={1 / filas} fill={tono(color, r % 2 ? -0.08 : 0.02)} />
+                {Array.from({ length: Math.round((x1 - x0) / 0.24) }, (_, c) => (
+                  <path key={c} d={`M${c * 0.24} ${(r + 1) / filas} q0.12 ${-0.9 / filas} 0.24 0`} fill={tono(color, 0.12)} stroke={tono(color, -0.4)} strokeWidth="0.012" />
+                ))}
+                <rect x="0" y={(r + 1) / filas - 0.015} width={x1 - x0} height="0.03" fill="#000" opacity="0.25" />
+              </g>
+            ))}
+          </g>
+        );
+      })()}
       <polyline points={pts(v, [[x0, ym, z + alto], [x1, ym, z + alto]])} stroke={tono(color, -0.4)} strokeWidth="2" fill="none" />
     </g>
   );

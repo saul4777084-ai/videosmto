@@ -130,10 +130,10 @@ const PuebloPlano: Dibujo = ({ f }) => {
   const D = dur("pueblo");
   const v: Vista = { u: 19, ox: 540, oy: 860 };
   const [mx, my] = iso(v, CASA_MARIA.x + 2.5, CASA_MARIA.y + 2, 1.5);
-  const z = lerp(f, [0, D], [1.0, 1.9]);
+  const z = lerp(f, [0, D], [1.0, 3.4]);
   return (
     <AbsoluteFill style={{ background: "#2a2350" }}>
-      <AbsoluteFill style={{ transform: `translate(${lerp(f, [0, D], [0, (540 - mx) * 1.9])}px, ${lerp(f, [0, D], [-220, (960 - my) * 1.9])}px) scale(${z})` }}>
+      <AbsoluteFill style={{ transform: `translate(${(540 - mx) * (z - 1) * lerp(f, [0, D], [0, 1])}px, ${lerp(f, [0, D], [-220, (960 - my) * 3.4 - 120])}px) scale(${z})`, transformOrigin: "50% 50%" }}>
         <Lienzo fondo="#2a2350">
           <Cielo />
           <Pueblo v={v} f={f} luz={0.7} resalta={lerp(f, [D * 0.55, D * 0.8], [0, 1])} />
@@ -154,10 +154,10 @@ const PuebloPlano: Dibujo = ({ f }) => {
 // la casa abierta en corte, con María en la cocina
 const CasaPlano: Dibujo = ({ f }) => {
   const D = dur("casa");
-  const v = VCASA(95);
+  const v = VCASA(128, 540, 1020);
   return (
     <AbsoluteFill style={{ background: "#14110e" }}>
-      <Mov f={f} rango={[0, D]} de={[0, 60, 0.9]} a={[0, 0, 1.05]} temblor={1}>
+      <Mov f={f} rango={[0, D]} de={[0, 40, 1.0]} a={[-40, 0, 1.12]} temblor={1}>
         <Lienzo fondo="#14110e">
           <rect width="1080" height="1920" fill="#1a1612" />
           <CasaCorte v={v} f={f}>
@@ -351,7 +351,7 @@ const MasPlano: Dibujo = ({ f }) => {
 const ROPAS = ["#3a4a6a", "#6a3a3a", "#4a5a3a", "#5a4a6a", "#2a2a2a", "#7a6a4a", "#3a5a5a", "#6a5a5a"];
 const CuriososPlano: Dibujo = ({ f }) => {
   const D = dur("curiosos");
-  const v: Vista = { u: 62, ox: 470, oy: 760 };
+  const v: Vista = { u: 82, ox: 470, oy: 700 };
   const flash = FLASHES.some((t) => f >= t && f < t + 3);
   return (
     <AbsoluteFill style={{ background: "#2a2350" }}>
@@ -705,10 +705,10 @@ const SiguenPlano: Dibujo = ({ f }) => {
 // hoy, de noche: la casa de las caras
 const HoyPlano: Dibujo = ({ f }) => {
   const D = dur("hoy");
-  const v: Vista = { u: 90, ox: 520, oy: 820 };
+  const v: Vista = { u: 125, ox: 600, oy: 780 };
   return (
     <AbsoluteFill style={{ background: "#070a18" }}>
-      <Mov f={f} rango={[0, D]} de={[0, 120, 1.0]} a={[0, 40, 1.12]} temblor={1}>
+      <Mov f={f} rango={[0, D]} de={[0, 60, 1.0]} a={[-30, 20, 1.15]} temblor={1}>
         <Lienzo fondo="#070a18">
           <Cielo noche={1} />
           <circle cx="840" cy="300" r="60" fill="#f2efe2" style={{ filter: "drop-shadow(0 0 40px #cfd8ff)" }} />
@@ -716,7 +716,7 @@ const HoyPlano: Dibujo = ({ f }) => {
           <polygon points={[iso(v, -4, 4.3), iso(v, 9, 4.3), iso(v, 9, 6.6), iso(v, -4, 6.6)].map((p) => p.join(",")).join(" ")} fill="#2a2622" />
           <Casa v={v} x={0} y={0} w={5} d={4.2} luz={0.9} semilla="hoy" />
           {/* placa junto a la puerta */}
-          <polygon points={[iso(v, 2.6, 4.2, 1.5), iso(v, 3.3, 4.2, 1.5), iso(v, 3.3, 4.2, 1.9), iso(v, 2.6, 4.2, 1.9)].map((p) => p.join(",")).join(" ")} fill="#c9a43e" />
+          <polygon points={[iso(v, 3.05, 4.2, 1.35), iso(v, 3.5, 4.2, 1.35), iso(v, 3.5, 4.2, 1.65), iso(v, 3.05, 4.2, 1.65)].map((p) => p.join(",")).join(" ")} fill="#c9a43e" stroke="#7a6020" strokeWidth="2" />
           {/* farola */}
           <line x1={iso(v, 6.4, 5.2, 0)[0]} y1={iso(v, 6.4, 5.2, 0)[1]} x2={iso(v, 6.4, 5.2, 4)[0]} y2={iso(v, 6.4, 5.2, 4)[1]} stroke="#1a1a1a" strokeWidth="8" />
           <circle cx={iso(v, 6.4, 5.2, 4)[0]} cy={iso(v, 6.4, 5.2, 4)[1]} r="12" fill="#ffd890" style={{ filter: "drop-shadow(0 0 30px #ffb84a)" }} />
