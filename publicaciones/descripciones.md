@@ -595,7 +595,7 @@ añade música en la app si lo publicas así.
 
 ---
 
-## Zenitsu vs Kizaru (81 s) — `videos/reel-zenitsu-kizaru.mp4`
+## Zenitsu vs Kizaru (81 s, 23 MB) — `videos/reel-zenitsu-kizaru.mp4`
 
 ### TikTok / Reels
 > **Zenitsu vs Kizaru: ¿el trueno puede con la luz?** ⚡✨
