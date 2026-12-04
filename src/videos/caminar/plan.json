@@ -1,0 +1,29 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "min10": [
+      {"toma": "corazon"},
+      {"toma": "piernas", "frase": "Los músculos", "palabra": "Los", "adelanto": 0.35},
+      {"toma": "fibras", "frase": "Por eso caminar", "palabra": "Por", "adelanto": 0.35}
+    ],
+    "min30": [
+      {"toma": "cerebro"},
+      {"toma": "animo", "frase": "Se liberan", "palabra": "Se", "adelanto": 0.35},
+      {"toma": "grasa", "frase": "Y tu cuerpo usa", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "dormir"},
+      {"toma": "insulina", "frase": "Y tus músculos", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "sem2": [
+      {"toma": "mitocondrias"},
+      {"toma": "escaleras", "frase": "Por eso, al", "palabra": "Por", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "arteria"},
+      {"toma": "huesos", "frase": "Cada paso", "palabra": "Cada", "adelanto": 0.35},
+      {"toma": "cuerpoMes", "frase": "Y a largo", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "final": [{"toma": "final"}]
+  }
+}
