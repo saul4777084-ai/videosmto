@@ -330,6 +330,55 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 9 · ¿Qué le pasa a tu cuerpo si caminas 30 minutos al día durante 30 días?
+
+Composición `Caminar30Dias` (1080×1920, 30 fps, 92,3 s) · **vídeo final con voz, música y efectos:
+`out/caminar-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/caminar-30-dias-efectos.mp4` · solo imagen:
+`out/caminar-30-dias.mp4` · subtítulos aparte: `out/caminar-30-dias.srt` (también van grabados) · texto para
+publicar: `out/caminar-30-dias.txt` · guion con tiempos: `guiones/caminar-30-dias.md` · texto para ElevenLabs:
+`guiones/caminar-30-dias-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», narrador de documental en español de España, modelo
+`eleven_multilingual_v2`): `public/caminar/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_caminar.py public/caminar/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_caminar.sh                                          # imagen por tramos (WebGL por CPU) → out/caminar-30-dias.mp4
+DESDE=0 HASTA=4 tools/render_caminar.sh                          # o por tandas de tramos (el vídeo se une al tener todos)
+python3 tools/sintetizar_caminar.py                              # música + efectos + voz → out/caminar-30-dias-final.mp4
+node tools/fotos_caminar.mjs carpeta 15 toma:piernas@2           # fotogramas de prueba (un solo empaquetado)
+```
+
+`src/index-caminar.ts` es un punto de entrada que solo registra este vídeo (empaqueta más rápido).
+
+Escenas (línea de tiempo 10 min · 30 min · 1 semana · 2 semanas · 1 mes): introducción (empieza en los pies que
+caminan sobre una cinta de luz con huellas; el cuerpo se vuelve holograma) · 10 minutos (el corazón acelera y
+bombea más sangre; los músculos de las piernas se encienden y toman el azúcar que baja por las arterias; fibras
+musculares que absorben glucosa y gráfica del pico de azúcar tras comer, sentado frente a caminando) · 30 minutos
+(más sangre y oxígeno en el cerebro; neuronas con sustancias del ánimo mientras el estrés se apaga; ácidos grasos
+que van de una célula de grasa a las mitocondrias y se queman) · 1 semana (cerebro durmiendo con ondas lentas;
+la insulina abre los canales de la célula y entra la glucosa) · 2 semanas (aparecen nuevas mitocondrias; subiendo
+escaleras con menos esfuerzo) · 1 mes (arteria que se vuelve flexible con el pulso; onda de luz que sube por los
+huesos en cada pisada; cuerpo completo con corazón y páncreas) · final («30 MINUTOS AL DÍA · ¿EMPIEZAS HOY?»).
+
+- Plazos orientativos; efectos habituales del ejercicio moderado regular. Lo de los infartos y la diabetes es una
+  asociación en estudios de población (se dice así en la voz y en el panel).
+- La música va a 108 ppm, el mismo ritmo que las pisadas (1,8 pasos por segundo): cada pisada suena cuando la
+  cinta apoya un pie, los latidos del corazón se aceleran a la vez que la animación y cada mitocondria nueva
+  aparece con su sonido.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_caminar.py` (luego vuelve a generar la voz y `tools/voz_caminar.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/caminar/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/caminar/tomas.tsx` |
+| Cinta de pasos, escalera, onda del paso | `src/videos/caminar/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/caminar/hud.tsx` |
+| Música y efectos | `tools/sintetizar_caminar.py` |
+| Sin subtítulos grabados | `--props='{"subtitulos":false}'` |
+
+---
+
 # Vídeo 8 · ¿Qué le pasa a tu cuerpo si dejas el alcohol durante 30 días?
 
 Composición `DejarElAlcohol` (1080×1920, 30 fps, 96,4 s) · **vídeo final con voz, música y efectos:
