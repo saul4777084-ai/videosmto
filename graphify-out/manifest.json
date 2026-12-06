@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796348650.220864,
-    "seen": 1796348865.5716166,
-    "ast_hash": "81721f3cccce81376a137b10828328d6",
+    "mtime": 1796595487.8551996,
+    "seen": 1796595667.7968307,
+    "ast_hash": "b87b3f47a6c8576bc5e026341506fd62",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -5022,15 +5022,15 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Ilustraciones.tsx": {
-    "mtime": 1796592278.5553527,
-    "seen": 1796592325.9675858,
-    "ast_hash": "d0c7fde16d8c6d801f1f87a68fc35e73",
+    "mtime": 1796595238.2090702,
+    "seen": 1796595667.7968853,
+    "ast_hash": "b7d6b90f1c31dd591e202d1ba9c8968c",
     "semantic_hash": ""
   },
   "src/Zenitsu/Personajes.tsx": {
-    "mtime": 1796348650.2237158,
-    "seen": 1796348865.5716436,
-    "ast_hash": "6c8ba214288d3be8babe33d78a4ffe32",
+    "mtime": 1796595183.534183,
+    "seen": 1796595667.7968867,
+    "ast_hash": "ec9a1d3d39071bd7240ec067bcd74702",
     "semantic_hash": ""
   },
   "src/Zenitsu/Reel.tsx": {
@@ -5094,9 +5094,9 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Fondos.tsx": {
-    "mtime": 1796348840.652569,
-    "seen": 1796348865.5716414,
-    "ast_hash": "b3c7514ab0dce0133ce7431479ef754a",
+    "mtime": 1796595238.2079175,
+    "seen": 1796595667.796883,
+    "ast_hash": "0640139acd53e889bcfc3b8892192f72",
     "semantic_hash": ""
   },
   "public/voz/anibal.mp3": {
@@ -5109,6 +5109,54 @@
     "mtime": 1796353805.140907,
     "seen": 1796592325.968279,
     "ast_hash": "9fb4c4ad3d4eef3f1539b42f67ed6dfd",
+    "semantic_hash": ""
+  },
+  "src/TanjiroZoro/Ilustraciones.tsx": {
+    "mtime": 1796595510.749061,
+    "seen": 1796595667.7968552,
+    "ast_hash": "464c3167631165d49f43788c1f934a40",
+    "semantic_hash": ""
+  },
+  "src/TanjiroZoro/Reel.tsx": {
+    "mtime": 1796595340.7013035,
+    "seen": 1796595667.7968574,
+    "ast_hash": "9a0d4a36cf48b593f15722125d69bed1",
+    "semantic_hash": ""
+  },
+  "src/TanjiroZoro/Zoro.tsx": {
+    "mtime": 1796595183.5347564,
+    "seen": 1796595667.7968585,
+    "ast_hash": "88be474566371ed148808d2be95593b2",
+    "semantic_hash": ""
+  },
+  "src/TanjiroZoro/efectos.ts": {
+    "mtime": 1796595340.6995676,
+    "seen": 1796595667.7968597,
+    "ast_hash": "7b99ee3216bc9535ae11a492841f7b8f",
+    "semantic_hash": ""
+  },
+  "src/TanjiroZoro/escenas.ts": {
+    "mtime": 1796595340.6956851,
+    "seen": 1796595667.7968607,
+    "ast_hash": "425ae1d401b6450a3ce5f962ff018fe6",
+    "semantic_hash": ""
+  },
+  "src/TanjiroZoro/guion.json": {
+    "mtime": 1796594989.4851692,
+    "seen": 1796595667.7968616,
+    "ast_hash": "4ebd4c6011d5df7c9f2c30e450468043",
+    "semantic_hash": ""
+  },
+  "src/TanjiroZoro/tiempos.json": {
+    "mtime": 1796595027.7931714,
+    "seen": 1796595667.796863,
+    "ast_hash": "b4aa6376de7e4221af4f82d03b43ee2f",
+    "semantic_hash": ""
+  },
+  "public/voz/tanjiro-zoro.mp3": {
+    "mtime": 1796594989.4771693,
+    "seen": 1796595667.7974358,
+    "ast_hash": "f0df124743b6f8b3b3d672736cac6099",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

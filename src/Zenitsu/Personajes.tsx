@@ -2,7 +2,7 @@
 // semirrealistas. Cada uno se coloca por el punto entre los pies (x, y) y su altura en píxeles (alto).
 import React from "react";
 
-const pts = (p: number[][]) => p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
+export const pts = (p: number[][]) => p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
 
 // contorno de pelo en punta alrededor de (cx, cy); las puntas crecen hacia abajo y hacia fuera
 const puntas = (cx: number, cy: number, rx: number, ry: number, n: number, largo: number, f: number, desde = -200, hasta = 20) => {
@@ -20,7 +20,7 @@ const puntas = (cx: number, cy: number, rx: number, ry: number, n: number, largo
 
 
 // iluminación de volumen: relieve a partir de la silueta (luz arriba a la izquierda) + brillo especular
-const Volumen: React.FC<{ id: string; fuerza?: number; borde?: number }> = ({ id, fuerza = 1, borde = 12 }) => (
+export const Volumen: React.FC<{ id: string; fuerza?: number; borde?: number }> = ({ id, fuerza = 1, borde = 12 }) => (
   <filter id={id} x="-10%" y="-10%" width="120%" height="120%" colorInterpolationFilters="sRGB">
     <feGaussianBlur in="SourceAlpha" stdDeviation={borde} result="b" />
     <feDiffuseLighting in="b" surfaceScale={5 * fuerza} diffuseConstant="1" lightingColor="#fff" result="d">
@@ -37,7 +37,7 @@ const Volumen: React.FC<{ id: string; fuerza?: number; borde?: number }> = ({ id
 );
 
 // puño cerrado: palma + cuatro nudillos + pulgar
-const Puno: React.FC<{ x: number; y: number; r: number; fill: string; giro?: number; filtro?: string }> = ({ x, y, r, fill, giro = 0, filtro }) => (
+export const Puno: React.FC<{ x: number; y: number; r: number; fill: string; giro?: number; filtro?: string }> = ({ x, y, r, fill, giro = 0, filtro }) => (
   <g transform={`translate(${x} ${y}) rotate(${giro})`} filter={filtro}>
     <rect x={-r} y={-r * 0.8} width={r * 2} height={r * 1.7} rx={r * 0.6} fill={fill} />
     {[-0.7, -0.23, 0.23, 0.7].map((d) => (
@@ -67,9 +67,12 @@ export const Zenitsu: React.FC<{
   opacidad?: number;
   espejo?: boolean;
   luzBorde?: string; // color de la luz de contorno (luna, rayo…)
-}> = ({ id, f, x, y, alto, ojos = "serio", espada = "envainada", rodilla = false, brillo = 0, heridas = 0, opacidad = 1, espejo, luzBorde = "#9fc8ff" }) => {
+  tanjiro?: boolean; // mismo cuerpo con el aspecto de Tanjiro (pelo granate, cicatriz, pendientes, haori de cuadros)
+  aura?: string;
+}> = ({ id, f, x, y, alto, ojos = "serio", espada = "envainada", rodilla = false, brillo = 0, heridas = 0, opacidad = 1, espejo, luzBorde = "#9fc8ff", tanjiro = false, aura }) => {
+  const T = tanjiro;
   const k = alto / 1320;
-  const AURA = "#ffd84a";
+  const AURA = aura ?? (T ? "#5ab8ff" : "#ffd84a");
   const resp = Math.sin(f / 18) * 4; // respiración
   const ondea = Math.sin(f / 11) * 6; // las mangas y el haori se mueven
   const caida = rodilla ? 250 : 0;
@@ -103,24 +106,31 @@ export const Zenitsu: React.FC<{
           <stop offset="1" stopColor="#c7896b" />
         </radialGradient>
         <linearGradient id={`${id}pelo`} x1="0" y1="0" x2="0.25" y2="1">
-          <stop offset="0" stopColor="#fff5b8" />
-          <stop offset="0.3" stopColor="#ffd83e" />
-          <stop offset="0.7" stopColor="#f5a41e" />
-          <stop offset="1" stopColor="#df600d" />
+          <stop offset="0" stopColor={T ? "#8a3428" : "#fff5b8"} />
+          <stop offset="0.3" stopColor={T ? "#4e1610" : "#ffd83e"} />
+          <stop offset="0.7" stopColor={T ? "#2e0a08" : "#f5a41e"} />
+          <stop offset="1" stopColor={T ? "#b8361f" : "#df600d"} />
         </linearGradient>
         <linearGradient id={`${id}haori`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#ffd94c" />
-          <stop offset="0.55" stopColor="#f7a826" />
-          <stop offset="1" stopColor="#ea7012" />
+          <stop offset="0" stopColor={T ? "#3cb879" : "#ffd94c"} />
+          <stop offset="0.55" stopColor={T ? "#26935c" : "#f7a826"} />
+          <stop offset="1" stopColor={T ? "#176a40" : "#ea7012"} />
         </linearGradient>
         {/* sombra general del haori: luz arriba a la izquierda, sombra abajo a la derecha */}
         <linearGradient id={`${id}sombraH`} x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#fff" stopOpacity="0.18" />
           <stop offset="0.5" stopColor="#000" stopOpacity="0" />
-          <stop offset="1" stopColor="#5a1a00" stopOpacity="0.4" />
+          <stop offset="1" stopColor={T ? "#00200e" : "#5a1a00"} stopOpacity="0.4" />
         </linearGradient>
         <pattern id={`${id}esc`} width="34" height="30" patternUnits="userSpaceOnUse">
-          <polygon points="1,29 17,2 33,29" fill="#fffbec" opacity="0.88" />
+          {T ? (
+            <>
+              <rect width="17" height="15" fill="#101014" />
+              <rect x="17" y="15" width="17" height="15" fill="#101014" />
+            </>
+          ) : (
+            <polygon points="1,29 17,2 33,29" fill="#fffbec" opacity="0.88" />
+          )}
         </pattern>
         <linearGradient id={`${id}negro`} x1="0" y1="0" x2="1" y2="0">
           <stop offset="0" stopColor="#3c4058" />
@@ -129,9 +139,9 @@ export const Zenitsu: React.FC<{
           <stop offset="1" stopColor="#262a3e" />
         </linearGradient>
         <radialGradient id={`${id}iris`} cx="50%" cy="30%" r="70%">
-          <stop offset="0" stopColor="#fff0a8" />
-          <stop offset="0.45" stopColor="#f0a828" />
-          <stop offset="1" stopColor="#6a3006" />
+          <stop offset="0" stopColor={T ? "#ffb0a0" : "#fff0a8"} />
+          <stop offset="0.45" stopColor={T ? "#c43a32" : "#f0a828"} />
+          <stop offset="1" stopColor={T ? "#3a0808" : "#6a3006"} />
         </radialGradient>
         <filter id={`${id}glow`} x="-50%" y="-50%" width="200%" height="200%">
           <feGaussianBlur stdDeviation="14" />
@@ -249,10 +259,10 @@ export const Zenitsu: React.FC<{
             </g>
           ) : (
             <g>
-              <path d="M 160 640 L -420 520" stroke="#fff8cc" strokeWidth="20" strokeLinecap="round" opacity="0.55" filter={u("glow")} />
-              <path d="M 156 640 L -420 520" stroke="#dfe7f2" strokeWidth="11" strokeLinecap="round" />
+              <path d="M 160 640 L -420 520" stroke={T ? "#9ad8ff" : "#fff8cc"} strokeWidth="20" strokeLinecap="round" opacity="0.55" filter={u("glow")} />
+              <path d="M 156 640 L -420 520" stroke={T ? "#1c1c24" : "#dfe7f2"} strokeWidth="11" strokeLinecap="round" />
               <path d="M 156 636 L -420 516" stroke="#ffffff" strokeWidth="3" />
-              <path d="M 156 644 L -420 524" stroke="#ffd23a" strokeWidth="2.5" opacity="0.9" />
+              <path d="M 156 644 L -420 524" stroke={T ? "#7ad0ff" : "#ffd23a"} strokeWidth="2.5" opacity="0.9" />
               <rect x="150" y="620" width="16" height="44" rx="6" fill="#d8b24a" transform="rotate(12 158 642)" />
               <path d="M 168 645 L 232 658" stroke="#f4f1e6" strokeWidth="22" strokeLinecap="round" />
               <Puno x={196} y={648} r={28} fill={u("piel")} giro={100} filtro={u("volC")} />
@@ -302,8 +312,8 @@ export const Zenitsu: React.FC<{
                 <path d={`M 344 222 q 8 ${30 + ((f + 9) % 20)} -4 ${44 + ((f + 9) % 20)} q -10 -10 0 -44 Z`} />
               </g>
             )}
-            <path d={ojos === "serio" ? "M 230 178 L 278 188" : "M 230 182 Q 254 166 278 178"} stroke="#c0761a" strokeWidth="7" strokeLinecap="round" />
-            <path d={ojos === "serio" ? "M 350 178 L 302 188" : "M 350 182 Q 326 166 302 178"} stroke="#c0761a" strokeWidth="7" strokeLinecap="round" />
+            <path d={ojos === "serio" ? "M 230 178 L 278 188" : "M 230 182 Q 254 166 278 178"} stroke={T ? "#4a1410" : "#c0761a"} strokeWidth="7" strokeLinecap="round" />
+            <path d={ojos === "serio" ? "M 350 178 L 302 188" : "M 350 182 Q 326 166 302 178"} stroke={T ? "#4a1410" : "#c0761a"} strokeWidth="7" strokeLinecap="round" />
             <path d="M 293 226 q 6 12 -4 17" stroke="#a8684e" strokeWidth="3" fill="none" />
             {ojos === "llorando" || ojos === "susto" ? (
               <path d="M 268 262 Q 290 248 312 262 Q 290 286 268 262 Z" fill="#5a1818" />
@@ -318,7 +328,22 @@ export const Zenitsu: React.FC<{
                 fill={u("pelo")}
               />
             </g>
-            <path d="M 244 92 Q 280 72 322 86 M 236 118 Q 270 102 302 108 M 330 104 Q 348 114 356 134" stroke="#fffbe0" strokeWidth="5" opacity="0.7" fill="none" strokeLinecap="round" />
+            <path d="M 244 92 Q 280 72 322 86 M 236 118 Q 270 102 302 108 M 330 104 Q 348 114 356 134" stroke={T ? "#c0605a" : "#fffbe0"} strokeWidth="5" opacity="0.7" fill="none" strokeLinecap="round" />
+            {T && (
+              <g>
+                {/* cicatriz en la frente (lado izquierdo de la imagen) */}
+                <path d="M 236 156 Q 250 140 266 150 Q 258 158 270 168 Q 252 172 240 166 Z" fill="#a8302a" opacity="0.85" />
+                {/* pendientes hanafuda: tablilla blanca con sol rojo */}
+                {[221, 359].map((ex, i) => (
+                  <g key={ex} transform={`rotate(${Math.sin(f / 16 + i) * 6} ${ex} 228)`}>
+                    <path d={`M ${ex} 228 L ${ex} 238`} stroke="#3a2a1a" strokeWidth="2" />
+                    <rect x={ex - 11} y="238" width="22" height="36" rx="2" fill="#f6f2e6" stroke="#5a4a3a" strokeWidth="1.5" />
+                    <circle cx={ex} cy="250" r="7" fill="#d8322a" />
+                    <path d={`M ${ex - 9} 262 h 18 M ${ex - 9} 268 h 18`} stroke="#3a3a3a" strokeWidth="2" />
+                  </g>
+                ))}
+              </g>
+            )}
           </g>
         </g>
       </g>
@@ -334,7 +359,7 @@ export const Zenitsu: React.FC<{
           const d = Array.from({ length: 6 }, (_, j) => `${j ? "L" : "M"} ${x0 + j * 20 + (r(3 + j) - 0.5) * 34} ${y0 + (r(9 + j) - 0.5) * 70}`).join(" ");
           return (
             <g key={i} opacity={brillo}>
-              <path d={d} stroke="#ffe066" strokeWidth="12" fill="none" opacity="0.35" />
+              <path d={d} stroke={AURA} strokeWidth="12" fill="none" opacity="0.35" />
               <path d={d} stroke="#fffbe0" strokeWidth="4" fill="none" />
             </g>
           );

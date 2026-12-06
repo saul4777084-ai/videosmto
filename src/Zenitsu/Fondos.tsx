@@ -5,7 +5,7 @@ import { AbsoluteFill, random } from "remotion";
 
 const W = 1080;
 const H = 1920;
-export type TipoFondo = "bambu" | "noche" | "fortaleza" | "tormenta";
+export type TipoFondo = "bambu" | "noche" | "fortaleza" | "tormenta" | "barco";
 
 const Estrellas: React.FC<{ f: number; n?: number; hasta?: number }> = ({ f, n = 90, hasta = 1000 }) => (
   <g>
@@ -295,11 +295,77 @@ const FondoTormenta: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
+
+// ---------- cubierta de un barco en alta mar, de día ----------
+const FondoBarco: React.FC<{ f: number }> = ({ f }) => (
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
+    <Defs halo="#fff6d0" />
+    <linearGradient id="cieloM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stopColor="#1f6fd0" />
+      <stop offset="0.45" stopColor="#5aaef0" />
+      <stop offset="0.6" stopColor="#bfe6ff" />
+    </linearGradient>
+    <rect width={W} height={H} fill="url(#cieloM)" />
+    <circle cx={850} cy={330} r={260} fill="url(#halo)" />
+    <circle cx={850} cy={330} r={80} fill="#fffbe8" />
+    {[
+      [150, 380, 1.3, 0.3],
+      [700, 620, 1.0, 0.45],
+      [300, 860, 0.8, 0.6],
+      [950, 980, 0.6, 0.75],
+    ].map(([x, y, s, v], i) => (
+      <Nube key={i} x={((x + f * v) % 1500) - 200} y={y} s={s} luz="#ffffff" sombra="#a8c8f0" />
+    ))}
+    {/* mar con olas que se mueven */}
+    <linearGradient id="marM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stopColor="#2a8ad8" />
+      <stop offset="1" stopColor="#0c3a8a" />
+    </linearGradient>
+    <rect y={1100} width={W} height={400} fill="url(#marM)" />
+    {Array.from({ length: 9 }, (_, j) => {
+      const y = 1120 + j * 40;
+      const fase = f / (12 - j * 0.6) + j;
+      const d = Array.from({ length: 13 }, (_, i) => `${i ? "L" : "M"} ${i * 90 - 60 + ((f * (1 + j * 0.3)) % 90)} ${y + Math.sin(fase + i) * (4 + j)}`).join(" ");
+      return <path key={j} d={d} stroke="#d8f0ff" strokeWidth={3 + j * 0.4} fill="none" opacity={0.55} />;
+    })}
+    {Array.from({ length: 14 }, (_, i) => (
+      <rect key={i} x={760 + Math.sin(f / 8 + i) * 30 - i * 8} y={1110 + i * 12} width={60 + i * 10} height={4} rx={2} fill="#fffbe0" opacity={0.6 * Math.abs(Math.sin(f / 6 + i))} />
+    ))}
+    {/* barandilla y cubierta de madera */}
+    <rect y={1330} width={W} height={30} fill="#7a4a24" />
+    {Array.from({ length: 12 }, (_, i) => (
+      <rect key={i} x={i * 96 + 20} y={1360} width={22} height={110} fill="#8a5a2e" />
+    ))}
+    <rect y={1460} width={W} height={34} fill="#6a3e1c" />
+    <linearGradient id="cubierta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stopColor="#c08a54" />
+      <stop offset="1" stopColor="#8a5a30" />
+    </linearGradient>
+    <rect y={1494} width={W} height={430} fill="url(#cubierta)" />
+    {Array.from({ length: 13 }, (_, i) => (
+      <path key={i} d={`M ${540 + (i - 6) * 60} 1494 L ${540 + (i - 6) * 260} 1920`} stroke="#6a4020" strokeWidth={3} opacity={0.6} />
+    ))}
+    {/* mástil y vela que ondea */}
+    <rect x={70} y={-50} width={44} height={1550} fill="#7a4a24" />
+    <rect x={80} y={-50} width={10} height={1550} fill="#a8703c" />
+    <path d={`M 114 120 Q ${360 + Math.sin(f / 9) * 30} ${380} ${330 + Math.sin(f / 9) * 20} 760 L 114 800 Z`} fill="#fbf6ea" />
+    <path d={`M 114 120 Q ${300 + Math.sin(f / 9) * 30} ${400} ${280 + Math.sin(f / 9) * 20} 760`} stroke="#d8cdb8" strokeWidth={6} fill="none" />
+    {/* gaviotas */}
+    {Array.from({ length: 3 }, (_, i) => {
+      const x = ((i * 380 + f * (1.4 + i * 0.3)) % 1400) - 150;
+      const y = 560 + i * 110 + Math.sin(f / 20 + i) * 20;
+      const ala = Math.sin(f / 4 + i) * 10;
+      return <path key={i} d={`M ${x - 22} ${y - ala} Q ${x - 10} ${y - 10} ${x} ${y} Q ${x + 10} ${y - 10} ${x + 22} ${y - ala}`} stroke="#ffffff" strokeWidth={4} fill="none" />;
+    })}
+  </svg>
+);
+
 export const FondoAnime: React.FC<{ tipo: TipoFondo; f: number }> = ({ tipo, f }) => (
   <AbsoluteFill>
     {tipo === "bambu" && <FondoBambu f={f} />}
     {tipo === "noche" && <FondoNoche f={f} />}
     {tipo === "fortaleza" && <FondoFortaleza f={f} />}
     {tipo === "tormenta" && <FondoTormenta f={f} />}
+    {tipo === "barco" && <FondoBarco f={f} />}
   </AbsoluteFill>
 );

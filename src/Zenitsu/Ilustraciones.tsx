@@ -12,14 +12,14 @@ import { Kizaru, Zenitsu } from "./Personajes";
 import type { Escenario, Ilustracion } from "./escenas";
 
 type Fabrica = (e: Escenario) => Dibujo;
-const ORO = "#ffc83d";
-const CIAN = "#4fd2ff";
-const LUZ = "#fff3b8";
-const KANJI = "'WenQuanYi Zen Hei', 'Noto Sans CJK JP', sans-serif";
-const SUELO = 1800; // pies de los personajes
+export const ORO = "#ffc83d";
+export const CIAN = "#4fd2ff";
+export const LUZ = "#fff3b8";
+export const KANJI = "'WenQuanYi Zen Hei', 'Noto Sans CJK JP', sans-serif";
+export const SUELO = 1800; // pies de los personajes
 
 // ---------- fondo anime animado con paralaje (Fondos.tsx) ----------
-const Fondo: React.FC<{ tipo: TipoFondo; f: number; cam: Cam; x?: number; filtro?: string }> = ({ tipo, f, cam, x = 0, filtro }) => (
+export const Fondo: React.FC<{ tipo: TipoFondo; f: number; cam: Cam; x?: number; filtro?: string }> = ({ tipo, f, cam, x = 0, filtro }) => (
   <Plano cam={cam} prof={0.55}>
     <AbsoluteFill style={{ transform: `translateX(${x}px) scale(1.08)`, filter: filtro }}>
       <FondoAnime tipo={tipo} f={f} />
@@ -38,7 +38,7 @@ const trazo = (semilla: string, x1: number, y1: number, x2: number, y2: number, 
     return `${i ? "L" : "M"} ${(x1 + (x2 - x1) * t + (nx / l) * d).toFixed(1)} ${(y1 + (y2 - y1) * t + (ny / l) * d).toFixed(1)}`;
   }).join(" ");
 };
-const Rayo: React.FC<{ f: number; x1: number; y1: number; x2: number; y2: number; semilla: string; color?: string; grosor?: number; n?: number; amp?: number; opacidad?: number }> = ({
+export const Rayo: React.FC<{ f: number; x1: number; y1: number; x2: number; y2: number; semilla: string; color?: string; grosor?: number; n?: number; amp?: number; opacidad?: number }> = ({
   f,
   x1,
   y1,
@@ -67,17 +67,17 @@ const Rayo: React.FC<{ f: number; x1: number; y1: number; x2: number; y2: number
 };
 
 // destello blanco que se apaga
-const Fogonazo: React.FC<{ f: number; en: number; color?: string; fuerza?: number }> = ({ f, en, color = "#fff", fuerza = 0.85 }) => {
+export const Fogonazo: React.FC<{ f: number; en: number; color?: string; fuerza?: number }> = ({ f, en, color = "#fff", fuerza = 0.85 }) => {
   const o = interpolate(f, [en - 1, en + 1, en + 12], [0, fuerza, 0], clamp);
   return o > 0 ? <AbsoluteFill style={{ background: color, opacity: o, mixBlendMode: "screen" }} /> : null;
 };
-const temblor = (f: number, en: number, fuerza = 30) => {
+export const temblor = (f: number, en: number, fuerza = 30) => {
   const k = interpolate(f, [en, en + 22], [1, 0], clamp) * (f >= en ? 1 : 0);
   return { x: (random(`tx${f}`) - 0.5) * fuerza * k, y: (random(`ty${f}`) - 0.5) * fuerza * k };
 };
 
 // ---------- rótulos ----------
-const Nombre: React.FC<{ f: number; inicio: number; kanji: string; texto: string; sub: string; color: string; y?: number; tam?: number }> = ({ f, inicio, kanji, texto, sub, color, y = 450, tam = 104 }) => {
+export const Nombre: React.FC<{ f: number; inicio: number; kanji: string; texto: string; sub: string; color: string; y?: number; tam?: number }> = ({ f, inicio, kanji, texto, sub, color, y = 450, tam = 104 }) => {
   if (f < inicio) return null;
   const s = muelle(f, inicio, 12);
   return (
@@ -102,7 +102,7 @@ const Nombre: React.FC<{ f: number; inicio: number; kanji: string; texto: string
   );
 };
 
-const Chip: React.FC<{ f: number; inicio: number; texto: string; y: number; x?: number; color?: string; tam?: number }> = ({ f, inicio, texto, y, x = W / 2 + 120, color = ORO, tam = 38 }) => {
+export const Chip: React.FC<{ f: number; inicio: number; texto: string; y: number; x?: number; color?: string; tam?: number }> = ({ f, inicio, texto, y, x = W / 2 + 120, color = ORO, tam = 38 }) => {
   if (f < inicio) return null;
   const s = muelle(f, inicio, 12);
   return (
@@ -131,7 +131,7 @@ const Chip: React.FC<{ f: number; inicio: number; texto: string; y: number; x?: 
   );
 };
 
-const Titulo: React.FC<{ f: number; inicio: number; texto: string; y: number; tam?: number; color?: string; brillo?: string }> = ({ f, inicio, texto, y, tam = 90, color = "#fff", brillo = ORO }) => {
+export const Titulo: React.FC<{ f: number; inicio: number; texto: string; y: number; tam?: number; color?: string; brillo?: string }> = ({ f, inicio, texto, y, tam = 90, color = "#fff", brillo = ORO }) => {
   if (f < inicio) return null;
   const s = muelle(f, inicio, 9);
   return (
@@ -165,7 +165,7 @@ const Icono: React.FC<{ x: number; y: number; encendido: boolean; color: string 
     <path d="M 40 4 L 14 40 L 32 40 L 26 66 L 56 26 L 38 26 Z" fill={encendido ? color : "rgba(255,255,255,0.12)"} stroke={encendido ? "#fff" : "rgba(255,255,255,0.35)"} strokeWidth={3} strokeLinejoin="round" />
   </svg>
 );
-const Encabezado: React.FC<{ f: number; n: 1 | 2 | 3; nombre: string; color: string }> = ({ f, n, nombre, color }) => {
+export const Encabezado: React.FC<{ f: number; n: 1 | 2 | 3; nombre: string; color: string }> = ({ f, n, nombre, color }) => {
   const s = muelle(f, 0, 12);
   return (
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, opacity: s, transform: `translateY(${(1 - s) * -30}px)` }}>
@@ -187,7 +187,7 @@ const Retrato: React.FC<{ quien: "z" | "k"; f: number; x: number; y: number; col
 );
 
 // rayos de luz que salen del cuerpo de Kizaru
-const RayosLuz: React.FC<{ f: number; x: number; y: number; fuerza: number }> = ({ f, x, y, fuerza }) =>
+export const RayosLuz: React.FC<{ f: number; x: number; y: number; fuerza: number }> = ({ f, x, y, fuerza }) =>
   fuerza <= 0 ? null : (
     <svg width={W} height={H} style={{ position: "absolute", inset: 0, mixBlendMode: "screen", opacity: fuerza }}>
       <defs>
@@ -205,7 +205,7 @@ const RayosLuz: React.FC<{ f: number; x: number; y: number; fuerza: number }> = 
   );
 
 // partículas que flotan (luciérnagas, chispas o brasas)
-const Motas: React.FC<{ f: number; n?: number; color?: string; semilla?: string; sube?: number }> = ({ f, n = 30, color = "#ffe9a0", semilla = "m", sube = 1 }) => (
+export const Motas: React.FC<{ f: number; n?: number; color?: string; semilla?: string; sube?: number }> = ({ f, n = 30, color = "#ffe9a0", semilla = "m", sube = 1 }) => (
   <svg width={W} height={H} style={{ position: "absolute", inset: 0, mixBlendMode: "screen" }}>
     {Array.from({ length: n }, (_, i) => {
       const r = (k: string) => random(`${semilla}${i}${k}`);
@@ -216,7 +216,7 @@ const Motas: React.FC<{ f: number; n?: number; color?: string; semilla?: string;
 );
 
 // estela de rayo horizontal (Zenitsu cruzando)
-const Estela: React.FC<{ f: number; inicio: number; x1: number; x2: number; y: number; dur?: number }> = ({ f, inicio, x1, x2, y, dur = 6 }) => {
+export const Estela: React.FC<{ f: number; inicio: number; x1: number; x2: number; y: number; dur?: number }> = ({ f, inicio, x1, x2, y, dur = 6 }) => {
   if (f < inicio || f > inicio + dur + 14) return null;
   const p = tramo(f, inicio, inicio + dur);
   const o = interpolate(f, [inicio + dur, inicio + dur + 14], [1, 0], clamp);
@@ -231,7 +231,7 @@ const Estela: React.FC<{ f: number; inicio: number; x1: number; x2: number; y: n
 };
 
 // corte luminoso en arco
-const Tajo: React.FC<{ f: number; inicio: number; x: number; y: number; ancho?: number; color?: string }> = ({ f, inicio, x, y, ancho = 760, color = "#ffe066" }) => {
+export const Tajo: React.FC<{ f: number; inicio: number; x: number; y: number; ancho?: number; color?: string }> = ({ f, inicio, x, y, ancho = 760, color = "#ffe066" }) => {
   if (f < inicio || f > inicio + 20) return null;
   const p = tramo(f, inicio, inicio + 5);
   const o = interpolate(f, [inicio + 5, inicio + 20], [1, 0], clamp);
@@ -351,7 +351,7 @@ const kizaru: Fabrica = ({ en, dur }) => ({ f }) => {
 };
 
 // ---------- 4 · tres problemas ----------
-const Candado: React.FC<{ color: string }> = ({ color }) => (
+export const Candado: React.FC<{ color: string }> = ({ color }) => (
   <svg width={44} height={52} viewBox="0 0 44 52">
     <path d="M 10 24 L 10 15 Q 10 4 22 4 Q 34 4 34 15 L 34 24" stroke={color} strokeWidth={6} fill="none" />
     <rect x={4} y={22} width={36} height={28} rx={6} fill={color} />
