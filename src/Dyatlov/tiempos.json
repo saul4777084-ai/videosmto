@@ -1,0 +1,505 @@
+{
+ "duracion": 78.3,
+ "frases": [
+  {
+   "texto": "Febrero de 1959. Montes Urales, Rusia.",
+   "palabras": [
+    0.0,
+    0.56,
+    0.72,
+    2.64,
+    3.12,
+    4.0
+   ],
+   "inicio": 0.0,
+   "segundos": 5.11,
+   "tiempos": [
+    0.0,
+    0.56,
+    0.72,
+    2.64,
+    3.12,
+    4.0
+   ]
+  },
+  {
+   "texto": "Nueve jóvenes montañeros acampan en una ladera helada.",
+   "palabras": [
+    5.36,
+    5.92,
+    6.32,
+    7.12,
+    7.6,
+    7.76,
+    7.92,
+    8.48
+   ],
+   "inicio": 5.11,
+   "segundos": 4.24,
+   "tiempos": [
+    0.25,
+    0.81,
+    1.21,
+    2.01,
+    2.49,
+    2.65,
+    2.81,
+    3.37
+   ]
+  },
+  {
+   "texto": "Un décimo se había vuelto a casa enfermo. Eso le salvó la vida.",
+   "palabras": [
+    9.6,
+    9.92,
+    10.48,
+    10.64,
+    10.88,
+    11.2,
+    11.36,
+    11.68,
+    12.4,
+    12.72,
+    12.88,
+    13.36,
+    13.6
+   ],
+   "inicio": 9.35,
+   "segundos": 4.96,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.13,
+    1.29,
+    1.53,
+    1.85,
+    2.01,
+    2.33,
+    3.05,
+    3.37,
+    3.53,
+    4.01,
+    4.25
+   ]
+  },
+  {
+   "texto": "Esa noche, algo les hace huir de la tienda.",
+   "palabras": [
+    14.56,
+    15.12,
+    15.76,
+    16.08,
+    16.32,
+    16.64,
+    17.04,
+    17.2,
+    17.36
+   ],
+   "inicio": 14.31,
+   "segundos": 3.92,
+   "tiempos": [
+    0.25,
+    0.81,
+    1.45,
+    1.77,
+    2.01,
+    2.33,
+    2.73,
+    2.89,
+    3.05
+   ]
+  },
+  {
+   "texto": "Rajan la lona con cuchillos… desde dentro.",
+   "palabras": [
+    18.48,
+    19.12,
+    19.4,
+    19.68,
+    19.84,
+    20.8,
+    21.28
+   ],
+   "inicio": 18.23,
+   "segundos": 4.24,
+   "tiempos": [
+    0.25,
+    0.89,
+    1.17,
+    1.45,
+    1.61,
+    2.57,
+    3.05
+   ]
+  },
+  {
+   "texto": "Salen a unos treinta grados bajo cero. Descalzos o en calcetines.",
+   "palabras": [
+    22.72,
+    23.2,
+    23.36,
+    23.72,
+    24.08,
+    24.48,
+    24.8,
+    25.36,
+    26.08,
+    26.24,
+    26.4
+   ],
+   "inicio": 22.47,
+   "segundos": 5.2,
+   "tiempos": [
+    0.25,
+    0.73,
+    0.89,
+    1.25,
+    1.61,
+    2.01,
+    2.33,
+    2.89,
+    3.61,
+    3.77,
+    3.93
+   ]
+  },
+  {
+   "texto": "Semanas después, llegan los rescatadores.",
+   "palabras": [
+    27.92,
+    28.56,
+    29.12,
+    29.6,
+    29.76
+   ],
+   "inicio": 27.67,
+   "segundos": 3.28,
+   "tiempos": [
+    0.25,
+    0.89,
+    1.45,
+    1.93,
+    2.09
+   ]
+  },
+  {
+   "texto": "La tienda sigue allí, medio enterrada en la nieve.",
+   "palabras": [
+    31.2,
+    31.44,
+    31.84,
+    32.24,
+    32.72,
+    33.04,
+    33.6,
+    33.76,
+    33.84
+   ],
+   "inicio": 30.95,
+   "segundos": 3.68,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.89,
+    1.29,
+    1.77,
+    2.09,
+    2.65,
+    2.81,
+    2.89
+   ]
+  },
+  {
+   "texto": "Dentro están sus botas, su comida… y sus abrigos.",
+   "palabras": [
+    34.88,
+    35.52,
+    35.76,
+    36.08,
+    36.8,
+    37.04,
+    37.6,
+    37.84,
+    38.08
+   ],
+   "inicio": 34.63,
+   "segundos": 4.72,
+   "tiempos": [
+    0.25,
+    0.89,
+    1.13,
+    1.45,
+    2.17,
+    2.41,
+    2.97,
+    3.21,
+    3.45
+   ]
+  },
+  {
+   "texto": "Las huellas bajan hacia el bosque, a más de un kilómetro.",
+   "palabras": [
+    39.6,
+    39.92,
+    40.48,
+    40.88,
+    41.12,
+    41.2,
+    41.76,
+    41.92,
+    42.08,
+    42.24,
+    42.4
+   ],
+   "inicio": 39.35,
+   "segundos": 4.08,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.13,
+    1.53,
+    1.77,
+    1.85,
+    2.41,
+    2.57,
+    2.73,
+    2.89,
+    3.05
+   ]
+  },
+  {
+   "texto": "Bajo un gran cedro, los restos de una hoguera.",
+   "palabras": [
+    43.68,
+    44.08,
+    44.24,
+    44.56,
+    45.28,
+    45.44,
+    45.84,
+    46.0,
+    46.24
+   ],
+   "inicio": 43.43,
+   "segundos": 3.76,
+   "tiempos": [
+    0.25,
+    0.65,
+    0.81,
+    1.13,
+    1.85,
+    2.01,
+    2.41,
+    2.57,
+    2.81
+   ]
+  },
+  {
+   "texto": "Y dos de ellos, casi sin ropa.",
+   "palabras": [
+    47.44,
+    47.68,
+    48.0,
+    48.16,
+    48.72,
+    49.2,
+    49.52
+   ],
+   "inicio": 47.19,
+   "segundos": 3.2,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.81,
+    0.97,
+    1.53,
+    2.01,
+    2.33
+   ]
+  },
+  {
+   "texto": "Otros tres murieron intentando volver a la tienda.",
+   "palabras": [
+    50.64,
+    51.12,
+    51.52,
+    52.08,
+    52.64,
+    53.04,
+    53.12,
+    53.36
+   ],
+   "inicio": 50.39,
+   "segundos": 3.76,
+   "tiempos": [
+    0.25,
+    0.73,
+    1.13,
+    1.69,
+    2.25,
+    2.65,
+    2.73,
+    2.97
+   ]
+  },
+  {
+   "texto": "Los últimos cuatro no aparecen hasta mayo, en un barranco.",
+   "palabras": [
+    54.4,
+    54.72,
+    55.2,
+    55.6,
+    55.76,
+    56.32,
+    56.56,
+    57.12,
+    57.28,
+    57.44
+   ],
+   "inicio": 54.15,
+   "segundos": 4.24,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.05,
+    1.45,
+    1.61,
+    2.17,
+    2.41,
+    2.97,
+    3.13,
+    3.29
+   ]
+  },
+  {
+   "texto": "Algunos con heridas terribles… y casi sin marcas por fuera.",
+   "palabras": [
+    58.64,
+    59.28,
+    59.52,
+    60.08,
+    60.88,
+    61.12,
+    61.52,
+    61.76,
+    62.24,
+    62.48
+   ],
+   "inicio": 58.39,
+   "segundos": 4.96,
+   "tiempos": [
+    0.25,
+    0.89,
+    1.13,
+    1.69,
+    2.49,
+    2.73,
+    3.13,
+    3.37,
+    3.85,
+    4.09
+   ]
+  },
+  {
+   "texto": "El informe oficial habló de una «fuerza natural irresistible».",
+   "palabras": [
+    63.6,
+    63.92,
+    64.4,
+    64.88,
+    65.28,
+    65.44,
+    65.68,
+    66.16,
+    66.72
+   ],
+   "inicio": 63.35,
+   "segundos": 4.72,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.05,
+    1.53,
+    1.93,
+    2.09,
+    2.33,
+    2.81,
+    3.37
+   ]
+  },
+  {
+   "texto": "Hoy se cree que fue un alud. Pero hay quien no está convencido.",
+   "palabras": [
+    68.32,
+    68.8,
+    68.96,
+    69.28,
+    69.44,
+    69.76,
+    70.08,
+    70.4,
+    70.72,
+    70.96,
+    71.28,
+    71.52,
+    71.76
+   ],
+   "inicio": 68.07,
+   "segundos": 4.96,
+   "tiempos": [
+    0.25,
+    0.73,
+    0.89,
+    1.21,
+    1.37,
+    1.69,
+    2.01,
+    2.33,
+    2.65,
+    2.89,
+    3.21,
+    3.45,
+    3.69
+   ]
+  },
+  {
+   "texto": "Ese lugar se llama ya para siempre el Paso Dyatlov. ¿Tú qué crees que pasó?",
+   "palabras": [
+    73.28,
+    73.6,
+    74.0,
+    74.08,
+    74.48,
+    74.72,
+    74.96,
+    75.36,
+    75.6,
+    76.28,
+    76.96,
+    77.2,
+    77.36,
+    77.68,
+    77.84
+   ],
+   "inicio": 73.03,
+   "segundos": 5.27,
+   "tiempos": [
+    0.25,
+    0.57,
+    0.97,
+    1.05,
+    1.45,
+    1.69,
+    1.93,
+    2.33,
+    2.57,
+    3.25,
+    3.93,
+    4.17,
+    4.33,
+    4.65,
+    4.81
+   ]
+  }
+ ]
+}

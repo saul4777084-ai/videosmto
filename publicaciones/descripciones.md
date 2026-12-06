@@ -402,6 +402,24 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #CasosReales #Misterio #Bélmez #Paranormal
 
+## El Paso Dyatlov — caso real (80 s, voz de Aiden) — `videos/Dyatlov.mp4`
+
+### Instagram Reels / TikTok
+> **Nueve montañeros rajaron su tienda desde dentro y huyeron descalzos a -30 °C** 🏔️❄️
+>
+> Montes Urales, 1959. Los encontraron semanas después, repartidos entre la tienda y el bosque. Algunos con heridas terribles y casi sin marcas por fuera. El informe oficial habló de una «fuerza natural irresistible».
+>
+> ¿Alud o algo más? 👇 Te leo.
+>
+> #casosreales #pasodyatlov #misterio #urales #historiasreales #terror #paranormal #parati
+
+### Facebook / YouTube Shorts
+> **El incidente del Paso Dyatlov (caso real)** ❄️
+>
+> 1959: nueve jóvenes montañeros mueren en los Urales tras huir de su tienda en plena noche. Hoy se cree que fue un alud, pero muchos no están convencidos.
+>
+> #CasosReales #Misterio #PasoDyatlov
+
 ---
 
 ## Consejos para publicar
