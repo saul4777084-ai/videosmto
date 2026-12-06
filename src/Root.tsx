@@ -42,6 +42,7 @@ import { ReelPlanta13c } from "./Planta13c/Reel";
 import { ReelBelmez } from "./Belmez/Reel";
 import { ReelDyatlov } from "./Dyatlov/Reel";
 import { CatalogoManos, CatalogoPersonaje2D, CatalogoPersonajesTerror } from "./Catalogo/Catalogo";
+import { DemoLago, DemoLinterna, DemoLluviaCristal, DemoLobo, DemoNuevosPersonajes, DemoVHS, DemoVela } from "./Catalogo/Novedades";
 import { DURACION_TOTAL as DURACION_DYATLOV } from "./Dyatlov/escenas";
 import { DURACION_TOTAL as DURACION_BELMEZ } from "./Belmez/escenas";
 import { DURACION_TOTAL as DURACION_PLANTA_13C } from "./Planta13c/escenas";
@@ -226,6 +227,13 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CatalogoTerror" component={CatalogoPersonajesTerror} durationInFrames={60} fps={FPS} width={1080} height={1920} />
       <Composition id="CatalogoManos" component={CatalogoManos} durationInFrames={60} fps={FPS} width={1080} height={1920} />
       <Composition id="CatalogoPersonaje2D" component={CatalogoPersonaje2D} durationInFrames={60} fps={FPS} width={1080} height={1920} />
+      <Composition id="DemoVela" component={DemoVela} durationInFrames={150} fps={FPS} width={1080} height={1920} />
+      <Composition id="DemoLinterna" component={DemoLinterna} durationInFrames={150} fps={FPS} width={1080} height={1920} />
+      <Composition id="DemoLluviaCristal" component={DemoLluviaCristal} durationInFrames={150} fps={FPS} width={1080} height={1920} />
+      <Composition id="DemoVHS" component={DemoVHS} durationInFrames={150} fps={FPS} width={1080} height={1920} />
+      <Composition id="DemoLago" component={DemoLago} durationInFrames={150} fps={FPS} width={1080} height={1920} />
+      <Composition id="DemoLobo" component={DemoLobo} durationInFrames={150} fps={FPS} width={1080} height={1920} />
+      <Composition id="DemoNuevosPersonajes" component={DemoNuevosPersonajes} durationInFrames={150} fps={FPS} width={1080} height={1920} />
       <Composition
         id="MuestrarioSonidos"
         component={Muestrario}
