@@ -41,6 +41,7 @@ import { ReelPlanta13b } from "./Planta13b/Reel";
 import { ReelPlanta13c } from "./Planta13c/Reel";
 import { ReelBelmez } from "./Belmez/Reel";
 import { ReelDyatlov } from "./Dyatlov/Reel";
+import { CatalogoManos, CatalogoPersonaje2D, CatalogoPersonajesTerror } from "./Catalogo/Catalogo";
 import { DURACION_TOTAL as DURACION_DYATLOV } from "./Dyatlov/escenas";
 import { DURACION_TOTAL as DURACION_BELMEZ } from "./Belmez/escenas";
 import { DURACION_TOTAL as DURACION_PLANTA_13C } from "./Planta13c/escenas";
@@ -222,6 +223,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelPlanta13c" component={ReelPlanta13c} durationInFrames={DURACION_PLANTA_13C} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelBelmez" component={ReelBelmez} durationInFrames={DURACION_BELMEZ} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelDyatlov" component={ReelDyatlov} durationInFrames={DURACION_DYATLOV} fps={FPS} width={1080} height={1920} />
+      <Composition id="CatalogoTerror" component={CatalogoPersonajesTerror} durationInFrames={60} fps={FPS} width={1080} height={1920} />
+      <Composition id="CatalogoManos" component={CatalogoManos} durationInFrames={60} fps={FPS} width={1080} height={1920} />
+      <Composition id="CatalogoPersonaje2D" component={CatalogoPersonaje2D} durationInFrames={60} fps={FPS} width={1080} height={1920} />
       <Composition
         id="MuestrarioSonidos"
         component={Muestrario}
