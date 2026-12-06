@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796348650.220864,
-    "seen": 1796348865.571851,
-    "ast_hash": "3e3eab80c5eae04da84df84792e2c70f",
+    "mtime": 1796353826.4195857,
+    "seen": 1796592325.967919,
+    "ast_hash": "26776a576752538af2ad9d08e07da31a",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -5022,9 +5022,9 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Ilustraciones.tsx": {
-    "mtime": 1796348840.6545439,
-    "seen": 1796348865.5716429,
-    "ast_hash": "1f2649ec5c002016d2ec99515a812189",
+    "mtime": 1796592278.5553527,
+    "seen": 1796592325.9675858,
+    "ast_hash": "d0c7fde16d8c6d801f1f87a68fc35e73",
     "semantic_hash": ""
   },
   "src/Zenitsu/Personajes.tsx": {
@@ -5034,9 +5034,9 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Reel.tsx": {
-    "mtime": 1796348650.2237158,
-    "seen": 1796348865.5716443,
-    "ast_hash": "098d6edad5eea4c627652a6ec18657e6",
+    "mtime": 1796592195.777003,
+    "seen": 1796592325.9675896,
+    "ast_hash": "c5f540d9622b800375d8bf7d40bbc769",
     "semantic_hash": ""
   },
   "src/Zenitsu/efectos.ts": {
@@ -5103,6 +5103,12 @@
     "mtime": 1796348650.0927227,
     "seen": 1796348865.5720096,
     "ast_hash": "931fb2111f1f164526fb8c6f944e8499",
+    "semantic_hash": ""
+  },
+  "videos/reel-zenitsu-kizaru.mp4": {
+    "mtime": 1796353805.140907,
+    "seen": 1796592325.968279,
+    "ast_hash": "9fb4c4ad3d4eef3f1539b42f67ed6dfd",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

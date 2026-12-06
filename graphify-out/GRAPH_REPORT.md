@@ -1,7 +1,7 @@
-# Graph Report - videosmto  (2026-12-04)
+# Graph Report - videosmto  (2026-12-06)
 
 ## Corpus Check
-- 543 files · ~492,605 words
+- 543 files · ~492,612 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 25 file(s) not represented in the graph (top: .woff2 18, .geojson 4, (none) 3)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `421b5347`
+- Built from commit: `490ab47a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -329,8 +329,8 @@
   .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/anim.ts
 - `RAU` --calls--> `aPantalla()`  [EXTRACTED]
   src/Paises/Ilustraciones.tsx → src/comun/Globo.tsx
-- `ESCENARIOS` --calls--> `framesDe()`  [EXTRACTED]
-  src/Anibal/escenas.ts → src/comun/tipos.ts
+- `Fondo()` --calls--> `Plano()`  [EXTRACTED]
+  src/Zenitsu/Ilustraciones.tsx → src/Desierto/Ilustraciones.tsx
 
 ## Import Cycles
 - None detected.
@@ -1435,7 +1435,7 @@ Nodes (3): Facebook / YouTube Shorts, Países que ya no existen (75 s) — `vide
 
 ### Community 288 - "Zenitsu vs Kizaru (81 s) — `videos/reel-zenitsu-kizaru.mp4`"
 Cohesion: 0.67
-Nodes (3): Facebook / YouTube Shorts, TikTok / Reels, Zenitsu vs Kizaru (81 s) — `videos/reel-zenitsu-kizaru.mp4`
+Nodes (3): Facebook / YouTube Shorts, TikTok / Reels, Zenitsu vs Kizaru (81 s, 23 MB) — `videos/reel-zenitsu-kizaru.mp4`
 
 ## Knowledge Gaps
 - **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
@@ -1444,15 +1444,15 @@ Nodes (3): Facebook / YouTube Shorts, TikTok / Reels, Zenitsu vs Kizaru (81 s) �
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `@remotion/layout-utils` connect `motor/Subtitulos.tsx` to `basicas.tsx`, `plantilla/package.json`, `tarjetas.tsx`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+  _High betweenness centrality (0.013) - this node is a cross-community bridge._
 - **Should `Colon/Ilustraciones.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.09778672032193159 - nodes in this community are weakly interconnected._
-- **Why does `@remotion/bundler` connect `fotos.mjs` to `render.mjs`, `plantilla/package.json`?**
+- **Why does `Dibujo` connect `Desierto/Ilustraciones.tsx` to `Colon/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `Escenas3D.tsx`, `Deshielo/Ilustraciones.tsx`, `Mongoles/Ilustraciones.tsx`, `VueltaMundo/Ilustraciones.tsx`, `comun/tipos.ts`, `muelle`, `Napoleon/Ilustraciones.tsx`, `Zenitsu/Ilustraciones.tsx`, `Alejandro/Ilustraciones.tsx`, `Anibal/Ilustraciones.tsx`, `Rotulo`, `Cortes/Ilustraciones.tsx`, `MillonHoyV2/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `Deriva/Ilustraciones.tsx`, `Sahara/Ilustraciones.tsx`?**
   _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **Should `tarjetas.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.13800904977375567 - nodes in this community are weakly interconnected._
-- **Why does `@remotion/renderer` connect `plantilla/package.json` to `render.mjs`, `fotos.mjs`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Why does `@remotion/eslint-config-flat` connect `devDependencies` to `package.json`?**
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
   _Cohesion score 0.038461538461538464 - nodes in this community are weakly interconnected._
 - **Should `linea.ts` be split into smaller, more focused modules?**

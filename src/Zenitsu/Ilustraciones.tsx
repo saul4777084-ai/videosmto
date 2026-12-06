@@ -322,7 +322,7 @@ const zenitsu: Fabrica = ({ en, dur }) => ({ f }) => {
       <Fogonazo f={f} en={tc} color="#fff4b0" />
       <Fogonazo f={f} en={vuelve} fuerza={0.4} color="#ffe066" />
       <Nombre f={f} inicio={0} kanji="善逸" texto="ZENITSU" sub="DEMON SLAYER" color={ORO} />
-      <Chip f={f} inicio={en("Respiración")} texto="RESPIRACIÓN DEL TRUENO · 1.ª" y={1460} x={660} />
+      <Chip f={f} inicio={en("Respiración")} texto="RESPIRACIÓN DEL TRUENO · 1.ª" y={1460} x={470} />
       <Cine f={f} vineta={0.7} />
     </AbsoluteFill>
   );
@@ -343,8 +343,8 @@ const kizaru: Fabrica = ({ en, dur }) => ({ f }) => {
       {luz > 0.5 && <Motas f={f} n={40} color={LUZ} semilla="kl" sube={1.4} />}
       <Fogonazo f={f} en={tl} color="#fff6c8" />
       <Nombre f={f} inicio={0} kanji="黄猿" texto="KIZARU" sub="ONE PIECE" color="#ffe8a0" />
-      <Chip f={f} inicio={en("almirante")} texto="ALMIRANTE DE LA MARINA" y={1420} x={640} color="#e8eefc" />
-      <Chip f={f} inicio={en("Pika")} texto="LOGIA · PIKA PIKA NO MI" y={1530} x={660} />
+      <Chip f={f} inicio={en("almirante")} texto="ALMIRANTE DE LA MARINA" y={1420} x={470} color="#e8eefc" />
+      <Chip f={f} inicio={en("Pika")} texto="LOGIA · PIKA PIKA NO MI" y={1530} x={470} />
       <Cine f={f} vineta={0.6} />
     </AbsoluteFill>
   );
@@ -493,7 +493,7 @@ const patada: Fabrica = ({ en, dur }) => ({ f }) => {
       )}
       <Fogonazo f={f} en={tpr} fuerza={0.5} color="#fff6c8" />
       <Fogonazo f={f} en={tm} fuerza={0.95} />
-      <Chip f={f} inicio={tpa} texto="LA VELOCIDAD ES PESO" y={1430} x={640} />
+      <Chip f={f} inicio={tpa} texto="LA VELOCIDAD ES PESO" y={1430} x={470} />
       <Titulo f={f} inicio={tm + 2} texto="= METEORITO" y={560} tam={92} brillo="#ff9a3c" />
       <Cine f={f} vineta={0.7} />
     </AbsoluteFill>
@@ -520,7 +520,7 @@ const cortar: Fabrica = ({ en, dur }) => ({ f }) => {
       <Tajo f={f} inicio={ta} x={730} y={1160} color="#fff1a0" />
       {f >= th && <Motas f={f} n={30} color={LUZ} semilla="humo" sube={2} />}
       <Encabezado f={f} n={2} nombre="CORTARLO" color={ORO} />
-      <Chip f={f} inicio={en("logia:")} texto="LOGIA: CUERPO DE LUZ" y={1450} x={660} />
+      <Chip f={f} inicio={en("logia:")} texto="LOGIA: CUERPO DE LUZ" y={1450} x={470} />
       <Titulo f={f} inicio={th} texto="0 DAÑO" y={620} tam={96} brillo={ROJO} />
       <Cine f={f} vineta={0.65} />
     </AbsoluteFill>
@@ -648,7 +648,7 @@ const aguantar: Fabrica = ({ en, dur }) => ({ f }) => {
           <div style={{ width: `${piernas}%`, height: "100%", borderRadius: 11, background: piernas < 40 ? ROJO : "#38e07b", boxShadow: `0 0 18px ${piernas < 40 ? ROJO : "#38e07b"}` }} />
         </div>
       </div>
-      <Chip f={f} inicio={tc} texto="ENERGÍA DE KIZARU: ∞" y={1440} x={680} color="#fff1b0" />
+      <Chip f={f} inicio={tc} texto="ENERGÍA DE KIZARU: ∞" y={1440} x={470} color="#fff1b0" />
       <Cine f={f} vineta={0.75} />
     </AbsoluteFill>
   );
@@ -708,7 +708,7 @@ const carta: Fabrica = ({ en, dur }) => ({ f }) => {
       <Dragon f={f} inicio={ta} x0={300} y0={1180} largo={1000} semilla="b" />
       <Fogonazo f={f} en={tll} fuerza={0.5} color="#ffb03a" />
       <Nombre f={f} inicio={ts} kanji="漆ノ型 · 火雷神" texto="7.º MOVIMIENTO" sub="DIOS DEL TRUENO LLAMEANTE" color="#ff8a2a" tam={92} />
-      <Chip f={f} inicio={en("inventó.")} texto="TÉCNICA PROPIA" y={1450} x={700} color="#ff8a2a" />
+      <Chip f={f} inicio={en("inventó.")} texto="TÉCNICA PROPIA" y={1450} x={470} color="#ff8a2a" />
       <Sello f={f} inicio={en("luz.")} x={840} y={1150} texto="SIN EFECTO" tam={92} />
       <Cine f={f} vineta={0.7} />
     </AbsoluteFill>
@@ -730,8 +730,8 @@ const veredicto: Fabrica = ({ en, dur }) => ({ f }) => {
       {f >= tk && <Motas f={f} n={40} color={LUZ} semilla="ver" sube={1.2} />}
       <Nombre f={f} inicio={0} kanji="判決" texto="VEREDICTO" sub="" color={ORO} />
       <Titulo f={f} inicio={tk} texto="GANA KIZARU" y={640} tam={100} color={ORO} brillo="#000" />
-      <Chip f={f} inicio={en("demonios,")} texto="ENTRENÓ PARA: DEMONIOS" y={1400} x={680} color="#38e07b" />
-      <Chip f={f} inicio={en("luz.")} texto="NO PARA: CORTAR LA LUZ" y={1510} x={680} color={ROJO} />
+      <Chip f={f} inicio={en("demonios,")} texto="ENTRENÓ PARA: DEMONIOS" y={1400} x={470} color="#38e07b" />
+      <Chip f={f} inicio={en("luz.")} texto="NO PARA: CORTAR LA LUZ" y={1510} x={470} color={ROJO} />
       <Fogonazo f={f} en={tk} fuerza={0.5} color="#fff6c8" />
       <Cine f={f} vineta={0.55} />
     </AbsoluteFill>
