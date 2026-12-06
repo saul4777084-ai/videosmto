@@ -613,3 +613,24 @@ añade música en la app si lo publicas así.
 > Respiración del Trueno contra la fruta Pika Pika: velocidad, logia, haki y el Dios del Trueno Llameante.
 >
 > #Anime #Zenitsu #Kizaru #OnePiece #DemonSlayer
+
+---
+
+## Pizarro y la caída del Imperio inca (65 s, con voz de Gerardo) — `videos/reel-pizarro.mp4`
+
+### TikTok / Reels
+> **168 españoles contra el imperio más grande de América** ⚔️🗺️
+>
+> La raya en la arena de la isla del Gallo, la guerra civil entre Atahualpa y Huáscar, la emboscada de Cajamarca
+> y una habitación llena de oro… que no le salvó la vida al inca.
+>
+> ¿Cómo pudieron tan pocos derrotar a todo un imperio? Comenta 👇
+>
+> #historia #mapas #pizarro #incas #atahualpa #peru #cuzco #curiosidades #sabiasque
+
+### Facebook / YouTube Shorts
+> **Cómo cayó el Imperio inca, paso a paso sobre el mapa** 🗺️
+>
+> De Panamá a Cajamarca y de Cuzco a Lima: la conquista de Francisco Pizarro entre 1524 y 1541, en un minuto.
+>
+> #Historia #Mapas #Incas #Pizarro

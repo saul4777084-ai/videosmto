@@ -55,6 +55,8 @@ import { ReelDeshielo } from "./Deshielo/Reel";
 import { ReelMongoles } from "./Mongoles/Reel";
 import { ReelAlejandro } from "./Alejandro/Reel";
 import { ReelAnibal } from "./Anibal/Reel";
+import { ReelPizarro } from "./Pizarro/Reel";
+import { DURACION_TOTAL as DURACION_PIZARRO } from "./Pizarro/escenas";
 import { DURACION_TOTAL as DURACION_ANIBAL } from "./Anibal/escenas";
 import { DURACION_TOTAL as DURACION_ALEJANDRO } from "./Alejandro/escenas";
 import { ReelCortes } from "./Cortes/Reel";
@@ -198,6 +200,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelMongoles" component={ReelMongoles} durationInFrames={DURACION_MONGOLES} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelAlejandro" component={ReelAlejandro} durationInFrames={DURACION_ALEJANDRO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelAnibal" component={ReelAnibal} durationInFrames={DURACION_ANIBAL} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelPizarro" component={ReelPizarro} durationInFrames={DURACION_PIZARRO} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasEstilos" component={MuestrasEstilos} durationInFrames={MUESTRAS_ESTILOS * 30} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasMapas" component={MuestrasMapas} durationInFrames={MUESTRAS * 30} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestraDeshielo" component={MuestraDeshielo} durationInFrames={180} fps={FPS} width={1080} height={1920} />
