@@ -595,6 +595,27 @@ añade música en la app si lo publicas así.
 
 ---
 
+## Tanjiro vs Zoro (~80 s, con voz de Gerardo) — `videos/reel-tanjiro-zoro.mp4`
+
+### TikTok / Reels
+> **Tanjiro vs Zoro: ¿el agua puede con las tres espadas?** 🌊⚔️
+>
+> El cazador de demonios contra el espadachín de los Sombrero de Paja. Para ganar, Tanjiro tiene que resolver
+> tres problemas: la fuerza, las tres espadas y el haki… y Zoro le hizo una cicatriz a Kaido.
+>
+> ¿A: gana Zoro o B: Zoro se pierde y nunca llega al combate? Comenta 👇
+>
+> #anime #tanjiro #zoro #demonslayer #kimetsunoyaiba #onepiece #versus #quiengana #animeedit
+
+### Facebook / YouTube Shorts
+> **¿Quién gana: Tanjiro o Zoro?** ⚔️
+>
+> Respiración del Agua y Danza del Dios del Fuego contra Santoryu y haki de armadura.
+>
+> #Anime #Tanjiro #Zoro #OnePiece #DemonSlayer
+
+---
+
 ## Zenitsu vs Kizaru (81 s, 23 MB) — `videos/reel-zenitsu-kizaru.mp4`
 
 ### TikTok / Reels
