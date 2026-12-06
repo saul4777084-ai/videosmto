@@ -5,6 +5,8 @@ import { LonLat } from "../comun/Globo";
 import { CamaraT, mezclarT, Tierra } from "../comun/Tierra";
 import { AMARILLO, Caja, Capa, Ciudad, Creditos, FlechaG, Linea, NARANJA, Rotulo, Sello, SERIF, Titular, Zona } from "../comun/PiezasNapoleon";
 import type { Escenario, Ilustracion } from "./escenas";
+import { Barco, Bandera, GuerreroInca, Iglesia, Inca, Llama, Pizarro, SoldadoEsp } from "./Personajes";
+import { Espadas } from "../Napoleon/Ilustraciones";
 
 // Aspecto de Napoleón: mapa dibujado (tierra verde, mar azul), el Imperio inca en naranja dorado, lo conquistado por
 // los españoles en rojo, Huáscar en morado; etiquetas azul marino, años dorados con letra serif, chips y sellos.
@@ -20,8 +22,8 @@ const camino = (f: number, desde: number, hasta: number, a: CamaraT, b: CamaraT)
 const k = (f: number, desde: number, dur = 30) => interpolate(f, [desde, desde + dur], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
 
 const Vineta = () => <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 52%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)" }} />;
-const Anio: React.FC<{ f: number; inicio: number; texto: string; y?: number }> = ({ f, inicio, texto, y = 1640 }) => (
-  <Caja f={f} inicio={inicio} texto={texto} y={y} tam={72} />
+const Anio: React.FC<{ f: number; inicio: number; texto: string; y?: number; x?: number }> = ({ f, inicio, texto, y = 1640, x = 540 }) => (
+  <Caja f={f} inicio={inicio} texto={texto} y={y} x={x} tam={72} />
 );
 
 // ---------- territorios (aproximados; se recortan con la costa real) ----------
@@ -80,7 +82,7 @@ const Habitacion: React.FC<{ f: number; inicio: number; nivel: number }> = ({ f,
   const H = 440;
   const lleno = H * 0.86 * nivel;
   return (
-    <div style={{ position: "absolute", left: 540 - W / 2, top: 640, width: W, height: H, transform: `scale(${s})`, filter: "drop-shadow(0 18px 30px rgba(0,0,0,0.6))" }}>
+    <div style={{ position: "absolute", left: 540 - W / 2, top: 480, width: W, height: H, transform: `scale(${s})`, filter: "drop-shadow(0 18px 30px rgba(0,0,0,0.6))" }}>
       <svg width={W} height={H}>
         <defs>
           <linearGradient id="oro" x1="0" y1="0" x2="0" y2="1">
@@ -112,17 +114,6 @@ const Habitacion: React.FC<{ f: number; inicio: number; nivel: number }> = ({ f,
   );
 };
 
-// la raya en la arena
-const Raya: React.FC<{ x: number; y: number; f: number; inicio: number }> = ({ x, y, f, inicio }) => {
-  if (f < inicio) return null;
-  const t = k(f, inicio, 18);
-  return (
-    <g style={{ filter: "drop-shadow(0 4px 6px rgba(0,0,0,0.6))" }}>
-      <line x1={x - 170} y1={y} x2={x - 170 + 340 * t} y2={y} stroke="#fff4d6" strokeWidth={12} strokeLinecap="round" />
-    </g>
-  );
-};
-
 // número que cuenta hacia arriba
 const Contador: React.FC<{ f: number; inicio: number; hasta: number; texto: string; y: number; tam?: number; color?: string }> = ({ f, inicio, hasta, texto, y, tam = 108, color = AMARILLO }) => {
   if (f < inicio) return null;
@@ -138,13 +129,46 @@ const Mapa: React.FC<React.ComponentProps<typeof Tierra>> = (props) => <Tierra e
 
 // ---------- escenas ----------
 
+// capa de dibujo a pantalla completa para los personajes (como en Napoleón)
+const Escenario2D: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+    {children}
+  </svg>
+);
+// sube desde abajo al aparecer
+const sube = (f: number, inicio: number) => (1 - k(f, inicio, 16)) * 700;
+// punto de una ruta en el tramo t (para colocar el barco)
+const puntoRuta = (ruta: LonLat[], t: number): LonLat => {
+  const tramos = ruta.slice(1).map((b, i) => Math.hypot(b[0] - ruta[i][0], b[1] - ruta[i][1]));
+  let resto = Math.max(0, Math.min(1, t)) * tramos.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < tramos.length; i++) {
+    if (resto <= tramos[i]) {
+      const q = tramos[i] ? resto / tramos[i] : 0;
+      return [ruta[i][0] + (ruta[i + 1][0] - ruta[i][0]) * q, ruta[i][1] + (ruta[i + 1][1] - ruta[i][1]) * q];
+    }
+    resto -= tramos[i];
+  }
+  return ruta[ruta.length - 1];
+};
+const ATAHUALPA = { color: "#b23a1e", capa: "#e0952a" };
+const HUASCAR = { color: "#6a2a9a", capa: "#b48ad8" };
+
 export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<Ilustracion, Dibujo> => ({
   gancho: ({ f }) => {
-    const cam = P(-73.5, interpolate(f, [0, 114], [-14, -15]), interpolate(f, [0, 114], [2.5, 2.7]), 1150);
+    const cam = P(-73.5, interpolate(f, [0, 114], [-14, -15]), interpolate(f, [0, 114], [2.5, 2.7]), 1080);
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>{(_p, trazo) => <Zona trazo={trazo} cam={cam} capas={[capa(INCA_TODO, k(f, 4, 44), L.cuzco)]} />}</Mapa>
         <Vineta />
+        <Escenario2D>
+          {[0, 1, 2, 3, 4].map((i) => (
+            <SoldadoEsp key={i} x={60 + i * 62} y={1890 + sube(f, 6 + i * 2)} escala={0.62} f={f + i * 5} paso={0} />
+          ))}
+          {Array.from({ length: 16 }, (_, i) => {
+            const fila = i % 2;
+            return <GuerreroInca key={i} x={520 + Math.floor(i / 2) * 68 + fila * 30} y={1830 + fila * 70 + sube(f, 14 + i)} escala={0.5 + fila * 0.08} f={f} />;
+          })}
+        </Escenario2D>
         <Contador f={f} inicio={2} hasta={168} texto="ESPAÑOLES" y={230} tam={96} />
         <Titular f={f} inicio={14} texto="CONTRA UN IMPERIO" y={360} tam={84} />
         <Caja f={f} inicio={28} texto="el más grande de América" y={520} fondo="#c62828" tam={48} giro={-3} />
@@ -157,20 +181,29 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
     const e = esc.zarpa;
     const cam = camino(f, 0, e.dur, P(-79.5, 7.8, 5.0), P(-78.8, 5.0, 4.6));
     const pa = e.en("Panama");
+    const pz = e.en("Pizarro");
+    const t = k(f, pa + 4, e.dur - pa - 8);
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
-          {() => (
-            <>
-              <Ciudad cam={cam} ll={L.panama} nombre="Panamá" f={f} inicio={pa} lado="der" />
-              <FlechaG cam={cam} ruta={R_SUR} t={k(f, pa + 4, e.dur - pa - 8)} />
-              <Rotulo cam={cam} ll={[-83.5, 5.2]} texto="Océano Pacífico" f={f} inicio={pa + 10} tam={58} />
-            </>
-          )}
+          {(proy) => {
+            const b = proy(puntoRuta(R_SUR, t)) as [number, number];
+            return (
+              <>
+                <Ciudad cam={cam} ll={L.panama} nombre="Panamá" f={f} inicio={pa} lado="der" />
+                <FlechaG cam={cam} ruta={R_SUR} t={t} />
+                {f >= pa && <Barco x={b[0]} y={b[1] - 10} escala={0.6} f={f} angulo={90} />}
+                <Rotulo cam={cam} ll={[-83.5, 5.2]} texto="Océano Pacífico" f={f} inicio={pa + 10} tam={58} />
+              </>
+            );
+          }}
         </Mapa>
         <Vineta />
-        <Titular f={f} inicio={e.en("Pizarro")} texto={"FRANCISCO\nPIZARRO"} y={1250} tam={100} />
-        <Anio f={f} inicio={e.en("1524")} texto="1524" />
+        <Escenario2D>
+          <Pizarro x={880} y={1910 + sube(f, pz - 6)} escala={0.72} f={f} voltear brazo={interpolate(f, [pa, pa + 10], [0, -95], clamp)} />
+        </Escenario2D>
+        <Titular f={f} inicio={pz} texto={"FRANCISCO\nPIZARRO"} y={1190} tam={92} />
+        <Anio f={f} inicio={e.en("1524")} texto="1524" x={300} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -181,24 +214,34 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
     const cam = camino(f, 0, 40, P(-78.8, 4.6, 4.6), P(-78.3, 2.5, 7.0));
     const ra = e.en("raya");
     const tr = e.en("13");
+    const traza = k(f, ra - 4, 22);
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
-          {(proy) => {
-            const p = proy(L.gallo) as [number, number];
-            return (
-              <>
-                <FlechaG cam={cam} ruta={R_SUR} t={1} />
-                <Ciudad cam={cam} ll={L.gallo} nombre="Isla del Gallo" f={f} inicio={6} lado="izq" />
-                <Raya x={p[0]} y={p[1] + 120} f={f} inicio={ra} />
-              </>
-            );
-          }}
+          {() => (
+            <>
+              <FlechaG cam={cam} ruta={R_SUR} t={1} />
+              <Ciudad cam={cam} ll={L.gallo} nombre="Isla del Gallo" f={f} inicio={6} lado="izq" />
+            </>
+          )}
         </Mapa>
         <Vineta />
-        <Contador f={f} inicio={tr} hasta={13} texto="HOMBRES" y={1260} tam={104} />
-        <Sello f={f} inicio={tr + 10} texto="Los Trece de la Fama" x={540} y={1470} tam={58} giro={-7} color="#2e7d32" />
-        <Anio f={f} inicio={ra} texto="1527" />
+        <AbsoluteFill style={{ top: 1740, background: "linear-gradient(rgba(229,207,156,0), rgba(229,207,156,0.95) 30%)" }} />
+        <Escenario2D>
+          {/* la raya en la arena, trazada con la espada */}
+          <line x1={200} y1={1850} x2={200 + 820 * traza} y2={1850} stroke="#7a5a30" strokeWidth={10} strokeLinecap="round" opacity={traza > 0 ? 1 : 0} />
+          <Pizarro x={250} y={1900 + sube(f, 0)} escala={0.72} f={f} espada={1} brazo={interpolate(f, [0, ra - 4, ra + 14], [-150, -150, -25], clamp)} />
+          {Array.from({ length: 13 }, (_, i) => {
+            const ini = tr + i * 2;
+            if (f < ini) return null;
+            const fila = i % 2;
+            const xx = 560 + Math.floor(i / 2) * 72 + fila * 34;
+            return <SoldadoEsp key={i} x={xx - (1 - k(f, ini, 12)) * 120} y={1820 + fila * 70} escala={0.4 + fila * 0.05} f={f + i * 4} paso={f < ini + 12 ? 0.6 : 0} />;
+          })}
+        </Escenario2D>
+        <Contador f={f} inicio={tr} hasta={13} texto="HOMBRES" y={1060} tam={100} />
+        <Sello f={f} inicio={tr + 10} texto="Los Trece de la Fama" x={600} y={1250} tam={54} giro={-7} color="#2e7d32" />
+        <Anio f={f} inicio={ra} texto="1527" x={800} y={1450} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -221,8 +264,12 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
-        <Contador f={f} inicio={km} hasta={4000} texto="KM" y={1310} />
-        <Caja f={f} inicio={mi} texto="10 millones de habitantes" y={1530} fondo={NARANJA_CAJA} tam={48} giro={-2} />
+        <Escenario2D>
+          <Llama x={interpolate(f, [0, e.dur], [1180, 760])} y={1895} escala={1.05} f={f} />
+          {f >= mi && [0, 1, 2].map((i) => <GuerreroInca key={i} x={130 + i * 90} y={1890 + sube(f, mi + i * 3)} escala={0.5} f={f} />)}
+        </Escenario2D>
+        <Contador f={f} inicio={km} hasta={4000} texto="KM" y={1250} />
+        <Caja f={f} inicio={mi} texto="10 millones de habitantes" y={1470} fondo={NARANJA_CAJA} tam={48} giro={-2} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -234,6 +281,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
     const gu = e.en("guerra");
     const at = e.en("Atahualpa");
     const hu = e.en("Huascar");
+    const golpe = (ini: number) => interpolate(f, [ini, ini + 8, ini + 16], [-20, -150, -120], clamp);
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
@@ -246,7 +294,11 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
-        <Sello f={f} inicio={gu} texto="guerra civil" x={540} y={1450} tam={78} giro={-8} />
+        <Escenario2D>
+          {f >= at - 6 && <Inca x={260} y={1905 + sube(f, at - 6)} escala={0.7} f={f} {...ATAHUALPA} brazo={golpe(at)} />}
+          {f >= hu - 6 && <Inca x={820} y={1905 + sube(f, hu - 6)} escala={0.7} f={f} {...HUASCAR} voltear brazo={golpe(hu)} />}
+        </Escenario2D>
+        <Sello f={f} inicio={gu} texto="guerra civil" x={540} y={1130} tam={78} giro={-8} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -257,20 +309,32 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
     const cam = camino(f, 0, e.dur, P(-79.8, -1.5, 5.0), P(-79.2, -5.3, 5.2));
     const tu = e.en("Tumbes");
     const an = e.en("Andes");
+    const su = e.en("subio");
+    const tb = k(f, 0, tu + 4);
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
-          {(_p, trazo) => (
-            <>
-              <Zona trazo={trazo} cam={cam} capas={[capa(INCA_NORTE), capa(INCA_SUR, undefined, undefined, MORADO)]} />
-              <FlechaG cam={cam} ruta={R_TUMBES} t={k(f, 0, tu + 4)} />
-              <Ciudad cam={cam} ll={L.tumbes} nombre="Tumbes" f={f} inicio={tu} lado="izq" />
-              <FlechaG cam={cam} ruta={R_ANDES} t={interpolate(f, [tu + 6, an + 10], [0, 0.75], clamp)} />
-              <Rotulo cam={cam} ll={[-76.6, -4.6]} texto="Andes" f={f} inicio={an} tam={70} />
-            </>
-          )}
+          {(proy, trazo) => {
+            const b = proy(puntoRuta(R_TUMBES, tb)) as [number, number];
+            return (
+              <>
+                <Zona trazo={trazo} cam={cam} capas={[capa(INCA_NORTE), capa(INCA_SUR, undefined, undefined, MORADO)]} />
+                <FlechaG cam={cam} ruta={R_TUMBES} t={tb} />
+                <Barco x={b[0] - 40} y={b[1]} escala={0.9} f={f} angulo={70} />
+                <Ciudad cam={cam} ll={L.tumbes} nombre="Tumbes" f={f} inicio={tu} lado="izq" />
+                <FlechaG cam={cam} ruta={R_ANDES} t={interpolate(f, [tu + 6, an + 10], [0, 0.75], clamp)} />
+                <Rotulo cam={cam} ll={[-76.6, -4.6]} texto="Andes" f={f} inicio={an} tam={70} />
+              </>
+            );
+          }}
         </Mapa>
         <Vineta />
+        <Escenario2D>
+          {f >= su &&
+            [0, 1, 2, 3, 4, 5].map((i) => (
+              <SoldadoEsp key={i} x={-80 + i * 95 + (f - su) * 4} y={1895 - (f - su) * 0.6 - i * 6} escala={0.5} f={f + i * 6} paso={0.5} />
+            ))}
+        </Escenario2D>
         <Anio f={f} inicio={e.en("1532")} texto="1532" />
         <Creditos />
       </AbsoluteFill>
@@ -279,7 +343,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
 
   cajamarca: ({ f }) => {
     const e = esc.cajamarca;
-    const cam = camino(f, 0, e.dur, P(-79.2, -6.0, 5.6), P(-78.6, -7.1, 7.0));
+    const cam = camino(f, 0, e.dur, P(-79.2, -6.0, 5.6), P(-78.6, -7.1, 7.0, 760));
     const ca = e.en("Cajamarca");
     const cp = e.en("capturo");
     return (
@@ -294,9 +358,12 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
-        <Contador f={f} inicio={e.en("168")} hasta={168} texto="HOMBRES" y={1250} tam={100} />
-        <Sello f={f} inicio={cp} texto="Atahualpa capturado" x={540} y={1460} tam={60} giro={-7} />
-        <Anio f={f} inicio={ca} texto="1532" />
+        <Escenario2D>
+          <Pizarro x={250} y={1905 + sube(f, 0)} escala={0.72} f={f} espada={k(f, cp - 10, 8)} brazo={interpolate(f, [cp - 10, cp], [0, -145], clamp)} />
+          <Inca x={830} y={1905 + sube(f, 4)} escala={0.7} f={f} {...ATAHUALPA} voltear atado={k(f, cp, 14)} brazoIzq={interpolate(f, [cp, cp + 10], [0, 20], clamp)} />
+        </Escenario2D>
+        <Contador f={f} inicio={e.en("168")} hasta={168} texto="HOMBRES" y={1000} tam={92} />
+        <Sello f={f} inicio={cp} texto="Atahualpa capturado" x={560} y={1150} tam={56} giro={-7} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -304,18 +371,22 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
 
   oro: ({ f }) => {
     const e = esc.oro;
-    const cam = P(-78.6, -7.1, interpolate(f, [0, e.dur], [7.0, 7.6]));
+    const cam = P(-78.6, -7.1, interpolate(f, [0, e.dur], [7.0, 7.6]), 760);
     const ha = e.en("habitacion");
+    const pr = e.en("prometio");
     const nivel = interpolate(f, [e.en("llenar"), e.dur + 20], [0, 1], { ...clamp, easing: Easing.inOut(Easing.quad) });
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
-          {() => <Ciudad cam={cam} ll={L.cajamarca} nombre="Cajamarca" f={f} inicio={0} hundida={0} lado="izq" />}
+          {() => null}
         </Mapa>
         <AbsoluteFill style={{ background: "rgba(0,0,0,0.35)" }} />
         <Vineta />
         <Habitacion f={f} inicio={ha - 10} nivel={nivel} />
-        <Caja f={f} inicio={ha} texto="una habitación llena de oro" y={1300} fondo={NARANJA_CAJA} tam={46} giro={-2} />
+        <Escenario2D>
+          <Inca x={260} y={1905} escala={0.7} f={f} {...ATAHUALPA} atado={1} brazo={interpolate(f, [pr, pr + 12], [0, -175], clamp)} />
+        </Escenario2D>
+        <Caja f={f} inicio={ha} texto="una habitación llena de oro" y={1080} x={560} fondo={NARANJA_CAJA} tam={44} giro={-2} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -323,21 +394,25 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
 
   rescate: ({ f }) => {
     const e = esc.rescate;
-    const cam = P(-78.6, -7.1, interpolate(f, [0, e.dur], [7.6, 6.8]));
+    const cam = P(-78.6, -7.1, interpolate(f, [0, e.dur], [7.6, 6.8]), 760);
     const to = e.en("6");
     const ej = e.en("ejecutaron");
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
-          {() => <Ciudad cam={cam} ll={L.cajamarca} nombre="Cajamarca" f={f} inicio={0} hundida={0} lado="izq" />}
+          {() => null}
         </Mapa>
         <AbsoluteFill style={{ background: "rgba(0,0,0,0.35)" }} />
         <Vineta />
         <Habitacion f={f} inicio={0} nivel={1} />
-        <Contador f={f} inicio={to} hasta={6} texto="TONELADAS" y={1180} tam={104} />
-        <Linea f={f} inicio={to + 6} texto="de oro" y={1310} tam={64} />
-        <Sello f={f} inicio={ej} texto="Atahualpa ejecutado" x={540} y={1500} tam={60} giro={-7} />
-        <Anio f={f} inicio={ej} texto="1533" y={1680} />
+        <Escenario2D>
+          <Inca x={260} y={1905} escala={0.7} f={f} {...ATAHUALPA} atado={1} brazo={interpolate(f, [0, 12], [-175, 0], clamp)} apagado={k(f, ej, 24)} />
+          <Pizarro x={900} y={1905 + sube(f, to)} escala={0.62} f={f} voltear brazo={-40} />
+        </Escenario2D>
+        <Contador f={f} inicio={to} hasta={6} texto="TONELADAS" y={970} tam={100} />
+        <Linea f={f} inicio={to + 6} texto="de oro" y={1090} tam={60} />
+        <Sello f={f} inicio={ej} texto="Atahualpa ejecutado" x={560} y={1230} tam={56} giro={-7} />
+        <Anio f={f} inicio={ej} texto="1533" x={580} y={1400} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -350,15 +425,24 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
-          {(_p, trazo) => (
-            <>
-              <Zona trazo={trazo} cam={cam} capas={[capa(INCA_TODO), capa(ESPANA_1533, k(f, 6, cu + 10), L.cajamarca, ESPANA)]} />
-              <FlechaG cam={cam} ruta={R_CUZCO} t={k(f, 0, cu + 4)} />
-              <Ciudad cam={cam} ll={L.cuzco} nombre="Cuzco" f={f} inicio={cu} hundida={cu + 6} lado="der" />
-            </>
-          )}
+          {(proy, trazo) => {
+            const c = proy(L.cuzco) as [number, number];
+            return (
+              <>
+                <Zona trazo={trazo} cam={cam} capas={[capa(INCA_TODO), capa(ESPANA_1533, k(f, 6, cu + 10), L.cajamarca, ESPANA)]} />
+                <FlechaG cam={cam} ruta={R_CUZCO} t={k(f, 0, cu + 4)} />
+                <Ciudad cam={cam} ll={L.cuzco} nombre="Cuzco" f={f} inicio={cu} hundida={cu + 6} lado="der" />
+                {f >= cu + 4 && <Bandera x={c[0] - 6} y={c[1] - 14} escala={0.7} f={f} sube={k(f, cu + 4, 16)} />}
+              </>
+            );
+          }}
         </Mapa>
         <Vineta />
+        <Escenario2D>
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <SoldadoEsp key={i} x={-120 + i * 95 + f * 3.2} y={1895} escala={0.5} f={f + i * 6} paso={0.5} />
+          ))}
+        </Escenario2D>
         <Caja f={f} inicio={e.en("capital")} texto="la capital inca" y={1440} fondo={NARANJA_CAJA} tam={52} giro={-2} />
         <Anio f={f} inicio={e.en("1533")} texto="1533" />
         <Creditos />
@@ -373,17 +457,24 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
-          {(_p, trazo) => (
-            <>
-              <Zona trazo={trazo} cam={cam} capas={[capa(INCA_TODO), capa(ESPANA_1533, undefined, undefined, ESPANA)]} />
-              <Ciudad cam={cam} ll={L.cuzco} nombre="Cuzco" f={f} inicio={0} lado="der" />
-              <Ciudad cam={cam} ll={L.lima} nombre="Lima" f={f} inicio={li} salvada={li} lado="izq" />
-            </>
-          )}
+          {(proy, trazo) => {
+            const l = proy(L.lima) as [number, number];
+            return (
+              <>
+                <Zona trazo={trazo} cam={cam} capas={[capa(INCA_TODO), capa(ESPANA_1533, undefined, undefined, ESPANA)]} />
+                <Ciudad cam={cam} ll={L.cuzco} nombre="Cuzco" f={f} inicio={0} lado="der" />
+                {f >= li - 4 && <Iglesia x={l[0] + 70} y={l[1] - 20} escala={0.5} s={k(f, li - 4, 24)} />}
+                <Ciudad cam={cam} ll={L.lima} nombre="Lima" f={f} inicio={li} salvada={li} lado="izq" />
+              </>
+            );
+          }}
         </Mapa>
         <Vineta />
-        <Linea f={f} inicio={li + 8} texto="«Ciudad de los Reyes»" y={1400} tam={52} />
-        <Anio f={f} inicio={li} texto="1535" />
+        <Escenario2D>
+          <Pizarro x={820} y={1905 + sube(f, 0)} escala={0.72} f={f} voltear brazo={interpolate(f, [li - 6, li + 6], [0, -100], clamp)} pergamino={k(f, li - 6, 12)} />
+        </Escenario2D>
+        <Linea f={f} inicio={li + 8} texto="«Ciudad de los Reyes»" y={1140} tam={52} />
+        <Anio f={f} inicio={li} texto="1535" x={300} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -404,16 +495,20 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
-        <Sello f={f} inicio={as} texto="Pizarro asesinado" x={540} y={1360} tam={64} giro={-7} />
-        <Caja f={f} inicio={e.en("Almagro")} texto="por los seguidores de Almagro" y={1520} tam={42} />
-        <Anio f={f} inicio={e.en("1541")} texto="1541" />
+        <Escenario2D>
+          <Pizarro x={640} y={1905 - k(f, as + 2, 20) * 110} escala={0.68} f={f} espada={1 - k(f, as, 6)} brazo={-30} caida={k(f, as + 2, 20)} />
+          {f >= as - 2 && <Espadas x={860} y={1450} s={1.3 * k(f, as - 2, 10)} />}
+        </Escenario2D>
+        <Sello f={f} inicio={as} texto="Pizarro asesinado" x={540} y={1080} tam={64} giro={-7} />
+        <Caja f={f} inicio={e.en("Almagro")} texto="por los seguidores de Almagro" y={1230} tam={42} />
+        <Anio f={f} inicio={e.en("1541")} texto="1541" x={860} y={1700} />
         <Creditos />
       </AbsoluteFill>
     );
   },
 
   final: ({ f }) => {
-    const cam = P(-73.5, interpolate(f, [0, 150], [-12, -14]), 2.7, 1080);
+    const cam = P(-73.5, interpolate(f, [0, 150], [-12, -14]), 2.7, 1050);
     return (
       <AbsoluteFill>
         <Mapa camara={cam} f={f}>
@@ -425,9 +520,13 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <Escenario2D>
+          <Pizarro x={220} y={1905 + sube(f, 4)} escala={0.62} f={f} espada={1} brazo={-120} />
+          <Inca x={860} y={1905 + sube(f, 10)} escala={0.6} f={f} {...ATAHUALPA} voltear brazo={-110} />
+        </Escenario2D>
         <Linea f={f} inicio={2} texto="¿Cómo pudieron tan pocos" y={260} tam={58} />
         <Titular f={f} inicio={12} texto={"DERROTAR A\nUN IMPERIO?"} y={340} tam={96} />
-        <Caja f={f} inicio={56} texto="Comenta" y={1680} fondo={NARANJA_CAJA} tam={62} />
+        <Caja f={f} inicio={56} texto="Comenta" y={1700} fondo={NARANJA_CAJA} tam={62} />
         <Creditos />
       </AbsoluteFill>
     );
