@@ -595,7 +595,7 @@ añade música en la app si lo publicas así.
 
 ---
 
-## Tanjiro vs Zoro (~80 s, con voz de Gerardo) — `videos/reel-tanjiro-zoro.mp4`
+## Tanjiro vs Zoro (82 s, 25 MB, con voz de Gerardo) — `videos/reel-tanjiro-zoro.mp4`
 
 ### TikTok / Reels
 > **Tanjiro vs Zoro: ¿el agua puede con las tres espadas?** 🌊⚔️
