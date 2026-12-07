@@ -28,6 +28,22 @@
 - **Mapas:** `src/Colon/Mapa.tsx` (fronteras reales con world-atlas + d3-geo, cámara, niebla, rutas).
   Para el mundo entero: `src/comun/Globo.tsx` (globo terráqueo que gira, países pintados, rutas que se recortan
   en la cara oculta; ejemplo: `src/VueltaMundo`).
+- **Terror realista (kit):** `src/comun/Terror/` — `Mujer` (fantasma que gira 0..1, ojos), `Conserje`, `PersonaRealista`
+  (genérica: falda/delantal/mayor/bigote; acciones quieta, mirar, pico, pala), `ManoRealista` (falanges, uñas, venas;
+  poses abierta, relajada, agarrar, senalar, llamar, apoyada; tono normal o pálido), `NuevosPersonajes` (Encapuchado,
+  Lobo con ciclo de andar, NiñaFantasma), cámara de seguridad (`Camara.tsx`) y efectos (`Efectos.tsx`).
+  Ejemplos: `src/Planta13`, `src/Planta13b`, `src/Planta13c`.
+- **Isométrico:** `src/comun/Iso.tsx` (cajas, tejados con tejas, huecos, suelos y paredes donde dibujar en perspectiva,
+  personas, olivos). Ejemplo: `src/Belmez` (casa en corte, excavación).
+- **Realista cinematográfico (nieve/montaña):** `src/Dyatlov/Vistas.tsx` (cielo con aurora, cordilleras con relieve,
+  nieve, ventisca, tienda de lona, abetos, huellas, montañeros).
+- **Catálogo:** composiciones `CatalogoTerror`, `CatalogoManos`, `CatalogoPersonaje2D` y demos `DemoVela`,
+  `DemoLinterna`, `DemoLluviaCristal`, `DemoVHS`, `DemoLago`, `DemoLobo` (`src/Catalogo/`). Imágenes en `catalogo/`.
+- **Voz preferida:** Aiden de ElevenLabs (voice_id `6xnxeygeMfFgAqKpWy1A`, modelo eleven_v4). Procesarla (highpass,
+  compresor, loudnorm −13 LUFS), meter pausas entre frases, alinear con `alinear_voz.py` y dejar efectos/música bajos
+  (volumenEfectos 0.32, música 0.12–0.14) para que la voz destaque. Sin créditos: voz Edge `es-MX-JorgeNeural`.
+- **Sonidos reales:** generados con ElevenLabs Sound Effects, guardados como `public/sfx/r_*.wav` (lista `reales` en
+  `EFECTOS_DISPONIBLES`); los sintéticos de escena con `python3 scripts/sonidos_extra.py public/sfx --escena`.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 

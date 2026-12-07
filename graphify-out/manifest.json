@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796595267.3696947,
-    "seen": 1796596492.9695714,
-    "ast_hash": "7c7ba2a8fd0f52df3f5f5f3f903fe5a5",
+    "mtime": 1796601023.692353,
+    "seen": 1796608149.2892263,
+    "ast_hash": "8baee048a99d482987cfaa6b91b252cb",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1795719368.1600614,
-    "seen": 1795829072.8749423,
-    "ast_hash": "8ee5c78d45a29192f2adda788e778789",
+    "mtime": 1796608125.4788272,
+    "seen": 1796608149.2898846,
+    "ast_hash": "a0e05c4da29c63d0deb1582c80da68a9",
     "semantic_hash": ""
   },
   "README.md": {
@@ -4755,6 +4755,54 @@
     "mtime": 1796596476.251498,
     "seen": 1796596492.97062,
     "ast_hash": "de0b0a3207d7e750ab81566b52e63da8",
+    "semantic_hash": ""
+  },
+  "src/Catalogo/Catalogo.tsx": {
+    "mtime": 1796599419.789818,
+    "seen": 1796608149.2889702,
+    "ast_hash": "b26f76ed0f3d7b8145988c1c68a052fa",
+    "semantic_hash": ""
+  },
+  "src/Catalogo/Novedades.tsx": {
+    "mtime": 1796601268.3159387,
+    "seen": 1796608149.2889736,
+    "ast_hash": "96d552758028904981a2ee9de149ecaa",
+    "semantic_hash": ""
+  },
+  "src/comun/Terror/NuevosPersonajes.tsx": {
+    "mtime": 1796601090.271648,
+    "seen": 1796608149.2894154,
+    "ast_hash": "dcad6c82a797a6e5e1f199b4edde5dc2",
+    "semantic_hash": ""
+  },
+  "catalogo/catalogo_1_estilos.jpg": {
+    "mtime": 1796608107.2131484,
+    "seen": 1796608149.2899818,
+    "ast_hash": "f364d3b46f07e33d3152b562240ab4db",
+    "semantic_hash": ""
+  },
+  "catalogo/catalogo_2_personajes.jpg": {
+    "mtime": 1796608107.4411483,
+    "seen": 1796608149.2899845,
+    "ast_hash": "149ab37935b113b9005ccea5c7e751dc",
+    "semantic_hash": ""
+  },
+  "catalogo/catalogo_3_movimientos.jpg": {
+    "mtime": 1796608107.4891484,
+    "seen": 1796608149.2899866,
+    "ast_hash": "e85a09136c8ff95bdb4024b2278f8365",
+    "semantic_hash": ""
+  },
+  "catalogo/novedades_1_efectos.jpg": {
+    "mtime": 1796608107.6411483,
+    "seen": 1796608149.2899885,
+    "ast_hash": "f347cae53667ea780ca406c7864d27e3",
+    "semantic_hash": ""
+  },
+  "catalogo/novedades_2_personajes_movimientos.jpg": {
+    "mtime": 1796608107.9451482,
+    "seen": 1796608149.28999,
+    "ast_hash": "27371909724b232d1b0af652fae7529c",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
