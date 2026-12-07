@@ -52,6 +52,173 @@ export const Puno: React.FC<{ x: number; y: number; r: number; fill: string; gir
 
 type Ojos = "serio" | "cerrados" | "llorando" | "susto";
 
+// cabeza detallada de Tanjiro: ojos granate en capas, cicatriz en llama, pelo oscuro con puntas rojas y pendientes hanafuda
+const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f, ojos }) => {
+  const u = (s: string) => `url(#${id}${s})`;
+  const cerrados = ojos === "cerrados" || (ojos === "serio" && f % 97 < 3); // parpadeo
+  const asustado = ojos === "susto" || ojos === "llorando";
+  // s = -1 ojo izquierdo de la imagen, +1 derecho; d = distancia al centro de la cara (290)
+  const X = (s: number, d: number) => (290 + s * d).toFixed(1);
+  const ojo = (s: number) =>
+    `M ${X(s, 60)} 216 C ${X(s, 54)} 200 ${X(s, 30)} 194 ${X(s, 12)} 204 C ${X(s, 7)} 212 ${X(s, 9)} 222 ${X(s, 18)} 228 C ${X(s, 32)} 234 ${X(s, 50)} 228 ${X(s, 60)} 216 Z`;
+  const espiga = (x0: number, y0: number, tx: number, ty: number, w: number) =>
+    `M ${x0 - w} ${y0} Q ${(x0 - w + tx) / 2 - 5} ${(y0 + ty) / 2} ${tx} ${ty} Q ${(x0 + w + tx) / 2 + 5} ${(y0 + ty) / 2} ${x0 + w} ${y0} Z`;
+  const v = (i: number) => Math.sin(f / 15 + i) * 2; // vaivén de los mechones
+  const flequillo: [number, number, number, number, number][] = [
+    [220, 130, 200 + v(1), 216, 18],
+    [236, 118, 220 + v(2), 200, 22],
+    [256, 110, 246 + v(3), 146, 20],
+    [280, 104, 278 + v(4), 192, 26],
+    [306, 104, 302 + v(5), 198, 24],
+    [330, 108, 342 + v(6), 186, 22],
+    [350, 118, 364 + v(7), 202, 20],
+    [362, 130, 382 + v(8), 218, 16],
+  ];
+  return (
+    <g>
+      <defs>
+        <radialGradient id={`${id}tpelo`} gradientUnits="userSpaceOnUse" cx="290" cy="170" r="150">
+          <stop offset="0" stopColor="#150605" />
+          <stop offset="0.5" stopColor="#2a0b09" />
+          <stop offset="0.74" stopColor="#5a1810" />
+          <stop offset="0.9" stopColor="#a52c1a" />
+          <stop offset="1" stopColor="#dc4a2c" />
+        </radialGradient>
+        <linearGradient id={`${id}tiris`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#220405" />
+          <stop offset="0.38" stopColor="#6e1520" />
+          <stop offset="0.75" stopColor="#c03a3e" />
+          <stop offset="1" stopColor="#f2906e" />
+        </linearGradient>
+        <linearGradient id={`${id}tcic`} x1="0" y1="1" x2="0.4" y2="0">
+          <stop offset="0" stopColor="#7a1210" />
+          <stop offset="1" stopColor="#c8452e" />
+        </linearGradient>
+        {[-1, 1].map((s) => (
+          <clipPath key={s} id={`${id}tojo${s}`}>
+            <path d={ojo(s)} />
+          </clipPath>
+        ))}
+      </defs>
+      {/* cuello con la sombra de la barbilla */}
+      <path d="M 262 258 L 318 258 L 322 318 Q 290 330 258 318 Z" fill="#d9a284" />
+      <path d="M 260 266 Q 290 314 320 266 L 321 296 Q 290 320 259 296 Z" fill="#8a4a36" opacity="0.45" />
+      {/* melena de atrás en punta */}
+      <polygon
+        points={pts(
+          // puntas de largo irregular para que no parezca un sol
+          puntas(290, 160, 114, 110, 10, 58, f, -208, 28).map(([px, py], i) => {
+            const e = i % 2 ? 1 + 0.22 * Math.sin(i * 2.3) : 1;
+            return [290 + (px - 290) * e, 160 + (py - 160) * e];
+          }),
+        )}
+        fill={u("tpelo")}
+        filter={u("vol")}
+      />
+      {/* orejas */}
+      <g filter={u("volC")}>
+        <ellipse cx="221" cy="212" rx="13" ry="22" fill={u("piel")} />
+        <ellipse cx="359" cy="212" rx="13" ry="22" fill={u("piel")} />
+      </g>
+      <path d="M 218 200 q -5 12 2 24 M 362 200 q 5 12 -2 24" stroke="#b0705a" strokeWidth="2.5" fill="none" />
+      {/* cara */}
+      <path
+        d="M 222 150 C 220 200 226 236 244 262 C 258 284 274 298 290 302 C 306 298 322 284 336 262 C 354 236 360 200 358 150 C 356 110 326 86 290 86 C 254 86 224 110 222 150 Z"
+        fill={u("piel")}
+        filter={u("volC")}
+      />
+      <path d="M 344 150 C 358 200 352 238 336 262 C 322 284 306 298 290 302 C 314 280 336 240 344 150 Z" fill="#b0684e" opacity="0.32" />
+      <ellipse cx="244" cy="246" rx="16" ry="8" fill="#ff8a78" opacity="0.3" />
+      <ellipse cx="336" cy="246" rx="16" ry="8" fill="#ff8a78" opacity="0.3" />
+      {/* ojos */}
+      {[-1, 1].map((s) =>
+        cerrados ? (
+          <path key={s} d={`M ${X(s, 58)} 214 Q ${X(s, 34)} 228 ${X(s, 10)} 214`} stroke="#1e0c08" strokeWidth="5.5" fill="none" strokeLinecap="round" />
+        ) : (
+          <g key={s}>
+            <path d={ojo(s)} fill="#fffaf4" />
+            <g clipPath={`url(#${id}tojo${s})`}>
+              <ellipse cx={X(s, 31)} cy="216" rx={asustado ? 9 : 14.5} ry={asustado ? 11 : 17} fill={u("tiris")} />
+              <ellipse cx={X(s, 31)} cy="216" rx={asustado ? 9 : 14.5} ry={asustado ? 11 : 17} fill="none" stroke="#2a0506" strokeWidth="2" />
+              <ellipse cx={X(s, 31)} cy="217" rx={asustado ? 3.5 : 5.5} ry={asustado ? 4.5 : 7.5} fill="#160304" />
+              <path d={`M ${X(s, 62)} 196 L ${X(s, 6)} 196 L ${X(s, 6)} 207 Q ${X(s, 32)} 200 ${X(s, 62)} 210 Z`} fill="#6a2a20" opacity="0.35" />
+              <circle cx={X(s, 31 + 5 * s)} cy="209" r={asustado ? 3 : 4.5} fill="#fff" />
+              <circle cx={X(s, 31 - 5 * s)} cy="224" r="2" fill="#fff" opacity="0.85" />
+            </g>
+            {/* línea de pestañas superior con el rabillo y pestañas inferiores */}
+            <path d={`M ${X(s, 63)} 218 C ${X(s, 56)} 198 ${X(s, 30)} 190 ${X(s, 9)} 203`} stroke="#1e0c08" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <path d={`M ${X(s, 64)} 219 L ${X(s, 70)} 208 L ${X(s, 58)} 210 Z`} fill="#1e0c08" />
+            <path d={`M ${X(s, 52)} 225 Q ${X(s, 36)} 235 ${X(s, 20)} 230`} stroke="#5a2a20" strokeWidth="2.2" fill="none" />
+            <path d={`M ${X(s, 54)} 195 Q ${X(s, 32)} 184 ${X(s, 12)} 194`} stroke="#9a5a46" strokeWidth="2" fill="none" opacity="0.6" />
+          </g>
+        ),
+      )}
+      {ojos === "llorando" && (
+        <g fill="#c4ecff" opacity="0.85">
+          <path d={`M 238 228 q -8 ${30 + (f % 20)} 4 ${44 + (f % 20)} q 10 -10 0 -44 Z`} />
+          <path d={`M 342 228 q 8 ${30 + ((f + 9) % 20)} -4 ${44 + ((f + 9) % 20)} q -10 -10 0 -44 Z`} />
+        </g>
+      )}
+      {/* cejas */}
+      {[-1, 1].map((s) => (
+        <path
+          key={s}
+          d={
+            asustado
+              ? `M ${X(s, 60)} 188 Q ${X(s, 36)} 172 ${X(s, 12)} 170 L ${X(s, 14)} 177 Q ${X(s, 36)} 180 ${X(s, 58)} 194 Z`
+              : `M ${X(s, 60)} 186 Q ${X(s, 36)} 175 ${X(s, 12)} 188 L ${X(s, 14)} 195 Q ${X(s, 36)} 184 ${X(s, 58)} 193 Z`
+          }
+          fill="#3a0e0a"
+        />
+      ))}
+      {/* nariz y boca */}
+      <path d="M 296 230 Q 300 244 292 250" stroke="#b0705a" strokeWidth="3" fill="none" strokeLinecap="round" />
+      <circle cx="287" cy="244" r="2" fill="#fff" opacity="0.6" />
+      {asustado ? (
+        <g>
+          <path d="M 272 268 Q 290 260 308 268 Q 302 290 290 292 Q 278 290 272 268 Z" fill="#4a1414" />
+          <path d="M 275 268 Q 290 263 305 268 L 304 272 Q 290 268 276 272 Z" fill="#fff" />
+          <ellipse cx="290" cy="285" rx="9" ry="4" fill="#c0504a" />
+        </g>
+      ) : (
+        <g>
+          <path d="M 277 272 Q 290 269 303 272" stroke="#7a3a2e" strokeWidth="3.5" fill="none" strokeLinecap="round" />
+          <path d="M 282 279 Q 290 282 298 279" stroke="#c88070" strokeWidth="2" fill="none" opacity="0.7" />
+        </g>
+      )}
+      {/* cicatriz en forma de llama en la frente */}
+      <path d="M 236 170 Q 232 152 246 140 Q 246 152 256 150 Q 254 140 268 134 Q 266 150 276 158 Q 262 174 236 170 Z" fill={u("tcic")} opacity="0.92" />
+      <path d="M 244 162 Q 252 156 262 160" stroke="#e8705a" strokeWidth="2" fill="none" opacity="0.7" />
+      {/* sombra del flequillo sobre la frente */}
+      <path d="M 224 150 Q 290 120 356 150 L 356 172 Q 330 158 304 196 Q 292 170 278 192 Q 262 158 224 176 Z" fill="#6a2a20" opacity="0.28" filter={u("sua")} />
+      {/* casquete y flequillo en punta */}
+      <g filter={u("vol")}>
+        <path d="M 214 170 Q 208 92 290 72 Q 372 92 366 170 Q 340 136 290 132 Q 240 136 214 170 Z" fill={u("tpelo")} />
+        {flequillo.map(([x0, y0, tx, ty, w], i) => (
+          <path key={i} d={espiga(x0, y0, tx, ty, w)} fill={u("tpelo")} />
+        ))}
+      </g>
+      <g fill="none" strokeLinecap="round">
+        <path d="M 252 96 Q 262 88 274 86 M 300 82 Q 312 84 322 90 M 336 100 Q 342 106 346 114" stroke="#ff8a60" strokeWidth="4" opacity="0.35" />
+        {flequillo.map(([x0, y0, tx, ty], i) => (
+          <path key={i} d={`M ${x0} ${y0 + 6} Q ${(x0 + tx) / 2 + 3} ${(y0 + ty) / 2} ${tx + (x0 - tx) * 0.2} ${ty - (ty - y0) * 0.2}`} stroke="#d0462c" strokeWidth="1.8" opacity="0.4" />
+        ))}
+        <path d="M 244 110 Q 252 96 266 92 M 290 90 L 292 104 M 320 96 Q 330 102 334 112" stroke="#7a2416" strokeWidth="2.5" opacity="0.6" />
+      </g>
+      {/* pendientes hanafuda: tablilla con el sol rojo y franjas */}
+      {[221, 359].map((ex, i) => (
+        <g key={ex} transform={`rotate(${Math.sin(f / 16 + i) * 6} ${ex} 232)`}>
+          <path d={`M ${ex} 232 L ${ex} 242`} stroke="#3a2a1a" strokeWidth="2" />
+          <rect x={ex - 12} y="242" width="24" height="40" rx="2.5" fill="#f8f4e8" stroke="#5a4a3a" strokeWidth="1.5" />
+          <circle cx={ex} cy="255" r="8" fill="#d8322a" stroke="#8a1a14" strokeWidth="1" />
+          <path d={`M ${ex - 10} 268 Q ${ex} 264 ${ex + 10} 268 M ${ex - 10} 274 Q ${ex} 270 ${ex + 10} 274`} stroke="#2a2a2a" strokeWidth="2" fill="none" />
+          <rect x={ex - 12} y="242" width="6" height="40" fill="#fff" opacity="0.35" />
+        </g>
+      ))}
+    </g>
+  );
+};
+
 // ---------------- ZENITSU (580 × 1320) ----------------
 export const Zenitsu: React.FC<{
   id: string;
@@ -228,10 +395,10 @@ export const Zenitsu: React.FC<{
             <g>
               <path d="M 352 606 L 560 870" stroke="#16121a" strokeWidth="26" strokeLinecap="round" />
               <path d="M 356 600 L 556 858" stroke="#6a5a80" strokeWidth="5" opacity="0.6" />
-              <ellipse cx="346" cy="594" rx="30" ry="14" fill="#d8b24a" stroke="#6a4a0a" strokeWidth="4" transform="rotate(-38 346 594)" />
-              <path d="M 338 586 L 262 492" stroke="#f4f1e6" strokeWidth="22" strokeLinecap="round" />
+              <ellipse cx="346" cy="594" rx="30" ry="14" fill={T ? "#1a1a1e" : "#d8b24a"} stroke={T ? "#55555e" : "#6a4a0a"} strokeWidth="4" transform="rotate(-38 346 594)" />
+              <path d="M 338 586 L 262 492" stroke={T ? "#1c1c26" : "#f4f1e6"} strokeWidth="22" strokeLinecap="round" />
               {[0, 1, 2, 3].map((i) => (
-                <path key={i} d={`M ${272 + i * 16} ${506 + i * 20 - 8} l 12 12 m -12 0 l 12 -12`} stroke="#3a2a14" strokeWidth="4" />
+                <path key={i} d={`M ${272 + i * 16} ${506 + i * 20 - 8} l 12 12 m -12 0 l 12 -12`} stroke={T ? "#8a8a9a" : "#3a2a14"} strokeWidth="4" />
               ))}
             </g>
           )}
@@ -263,14 +430,18 @@ export const Zenitsu: React.FC<{
               <path d="M 156 640 L -420 520" stroke={T ? "#1c1c24" : "#dfe7f2"} strokeWidth="11" strokeLinecap="round" />
               <path d="M 156 636 L -420 516" stroke="#ffffff" strokeWidth="3" />
               <path d="M 156 644 L -420 524" stroke={T ? "#7ad0ff" : "#ffd23a"} strokeWidth="2.5" opacity="0.9" />
-              <rect x="150" y="620" width="16" height="44" rx="6" fill="#d8b24a" transform="rotate(12 158 642)" />
-              <path d="M 168 645 L 232 658" stroke="#f4f1e6" strokeWidth="22" strokeLinecap="round" />
+              <rect x="150" y="620" width="16" height="44" rx="6" fill={T ? "#1a1a1e" : "#d8b24a"} transform="rotate(12 158 642)" />
+              <path d="M 168 645 L 232 658" stroke={T ? "#1c1c26" : "#f4f1e6"} strokeWidth="22" strokeLinecap="round" />
               <Puno x={196} y={648} r={28} fill={u("piel")} giro={100} filtro={u("volC")} />
             </g>
           )}
 
           {/* ---- cabeza ---- */}
           <g transform={`translate(0 ${resp / 2}) rotate(${rodilla ? 9 : 0} 290 300)`}>
+            {T ? (
+              <CabezaTanjiro id={id} f={f} ojos={ojos} />
+            ) : (
+              <>
             <polygon points={pts(puntas(290, 172, 112, 118, 13, 36, f, -212, 32))} fill={u("pelo")} filter={u("vol")} />
             <path d="M 262 258 L 318 258 L 322 312 Q 290 322 258 312 Z" fill="#d49c80" />
             <path d="M 262 280 Q 290 300 318 280 L 318 300 Q 290 312 262 300 Z" fill="#a86c52" opacity="0.5" />
@@ -329,20 +500,7 @@ export const Zenitsu: React.FC<{
               />
             </g>
             <path d="M 244 92 Q 280 72 322 86 M 236 118 Q 270 102 302 108 M 330 104 Q 348 114 356 134" stroke={T ? "#c0605a" : "#fffbe0"} strokeWidth="5" opacity="0.7" fill="none" strokeLinecap="round" />
-            {T && (
-              <g>
-                {/* cicatriz en la frente (lado izquierdo de la imagen) */}
-                <path d="M 236 156 Q 250 140 266 150 Q 258 158 270 168 Q 252 172 240 166 Z" fill="#a8302a" opacity="0.85" />
-                {/* pendientes hanafuda: tablilla blanca con sol rojo */}
-                {[221, 359].map((ex, i) => (
-                  <g key={ex} transform={`rotate(${Math.sin(f / 16 + i) * 6} ${ex} 228)`}>
-                    <path d={`M ${ex} 228 L ${ex} 238`} stroke="#3a2a1a" strokeWidth="2" />
-                    <rect x={ex - 11} y="238" width="22" height="36" rx="2" fill="#f6f2e6" stroke="#5a4a3a" strokeWidth="1.5" />
-                    <circle cx={ex} cy="250" r="7" fill="#d8322a" />
-                    <path d={`M ${ex - 9} 262 h 18 M ${ex - 9} 268 h 18`} stroke="#3a3a3a" strokeWidth="2" />
-                  </g>
-                ))}
-              </g>
+              </>
             )}
           </g>
         </g>
