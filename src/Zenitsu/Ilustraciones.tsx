@@ -21,7 +21,8 @@ export const SUELO = 1800; // pies de los personajes
 // ---------- fondo anime animado con paralaje (Fondos.tsx) ----------
 export const Fondo: React.FC<{ tipo: TipoFondo; f: number; cam: Cam; x?: number; filtro?: string }> = ({ tipo, f, cam, x = 0, filtro }) => (
   <Plano cam={cam} prof={0.55}>
-    <AbsoluteFill style={{ transform: `translateX(${x}px) scale(1.08)`, filter: filtro }}>
+    {/* se agranda lo que haga falta para que el desplazamiento y la cámara nunca dejen ver bordes negros */}
+    <AbsoluteFill style={{ transform: `translateX(${x}px) scale(${1.08 + (Math.abs(x) + Math.abs(cam.x) * 0.55) / 540 + (Math.abs(cam.y) * 0.55) / 960})`, filter: filtro }}>
       <FondoAnime tipo={tipo} f={f} />
     </AbsoluteFill>
   </Plano>

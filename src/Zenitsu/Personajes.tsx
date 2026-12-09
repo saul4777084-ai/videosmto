@@ -19,17 +19,46 @@ const puntas = (cx: number, cy: number, rx: number, ry: number, n: number, largo
 };
 
 
+const CEL = "0.55 0.55 0.55 0.55 0.55 0.55 0.77 0.77 0.77 0.86";
+const CEL_B = "0.62 0.62 0.62 0.62 0.62 0.62 0.77 0.77 0.77 0.86"; // la sombra tira un poco a azul, como en el anime
+
+// tinta de anime: contorno oscuro en todas las formas rellenas del personaje (las líneas, brillos y capas
+// semitransparentes no llevan) y una silueta exterior más gruesa
+export const Tinta: React.FC<{ id: string; grosor?: number }> = ({ id, grosor = 5 }) => (
+  <>
+    <style>{`#${id}cuerpo :is(path,ellipse,polygon,rect,circle):not([stroke]):not([opacity]):not([fill="#fff"]):not(.sin){stroke:#1a0e0b;stroke-width:${grosor}px;stroke-linejoin:round;paint-order:stroke}`}</style>
+    <filter id={`${id}tinta`} x="-10%" y="-10%" width="120%" height="120%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius={grosor * 0.7} result="g" />
+      <feFlood floodColor="#140a08" />
+      <feComposite in2="g" operator="in" result="c" />
+      <feMerge>
+        <feMergeNode in="c" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </>
+);
+
 // iluminación de volumen: relieve a partir de la silueta (luz arriba a la izquierda) + brillo especular
 export const Volumen: React.FC<{ id: string; fuerza?: number; borde?: number }> = ({ id, fuerza = 1, borde = 12 }) => (
   <filter id={id} x="-10%" y="-10%" width="120%" height="120%" colorInterpolationFilters="sRGB">
     <feGaussianBlur in="SourceAlpha" stdDeviation={borde} result="b" />
-    <feDiffuseLighting in="b" surfaceScale={5 * fuerza} diffuseConstant="1" lightingColor="#fff" result="d">
+    <feDiffuseLighting in="b" surfaceScale={5 * fuerza} diffuseConstant="1" lightingColor="#fff" result="d0">
       <feDistantLight azimuth="225" elevation="48" />
     </feDiffuseLighting>
+    {/* sombreado de anime (cel shading): la luz se reduce a tres tonos de corte duro */}
+    <feComponentTransfer in="d0" result="d">
+      <feFuncR type="discrete" tableValues={CEL} />
+      <feFuncG type="discrete" tableValues={CEL} />
+      <feFuncB type="discrete" tableValues={CEL_B} />
+    </feComponentTransfer>
     <feComposite in="SourceGraphic" in2="d" operator="arithmetic" k1="1.3" k2="0" k3="0" k4="0" result="m" />
-    <feSpecularLighting in="b" surfaceScale={5 * fuerza} specularConstant="0.55" specularExponent="22" lightingColor="#fff" result="s">
+    <feSpecularLighting in="b" surfaceScale={5 * fuerza} specularConstant="0.55" specularExponent="22" lightingColor="#fff" result="s0">
       <feDistantLight azimuth="225" elevation="48" />
     </feSpecularLighting>
+    <feComponentTransfer in="s0" result="s">
+      <feFuncA type="discrete" tableValues="0 0 0 0.7" />
+    </feComponentTransfer>
     <feComposite in="s" in2="SourceAlpha" operator="in" result="s2" />
     <feComposite in="m" in2="s2" operator="arithmetic" k1="0" k2="1" k3="0.55" k4="0" result="t" />
     <feComposite in="t" in2="SourceAlpha" operator="in" />
@@ -77,12 +106,12 @@ const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f,
   return (
     <g>
       <defs>
-        <radialGradient id={`${id}tpelo`} gradientUnits="userSpaceOnUse" cx="290" cy="170" r="150">
-          <stop offset="0" stopColor="#150605" />
-          <stop offset="0.5" stopColor="#2a0b09" />
-          <stop offset="0.74" stopColor="#5a1810" />
-          <stop offset="0.9" stopColor="#a52c1a" />
-          <stop offset="1" stopColor="#dc4a2c" />
+        <radialGradient id={`${id}tpelo`} gradientUnits="userSpaceOnUse" cx="290" cy="166" r="160">
+          <stop offset="0" stopColor="#140605" />
+          <stop offset="0.55" stopColor="#260a08" />
+          <stop offset="0.8" stopColor="#401210" />
+          <stop offset="0.92" stopColor="#8e2818" />
+          <stop offset="1" stopColor="#d4462a" />
         </radialGradient>
         <linearGradient id={`${id}tiris`} x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#220405" />
@@ -107,7 +136,7 @@ const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f,
       <polygon
         points={pts(
           // puntas de largo irregular para que no parezca un sol
-          puntas(290, 160, 114, 110, 10, 58, f, -208, 28).map(([px, py], i) => {
+          puntas(290, 158, 112, 108, 13, 40, f, -212, 32).map(([px, py], i) => {
             const e = i % 2 ? 1 + 0.22 * Math.sin(i * 2.3) : 1;
             return [290 + (px - 290) * e, 160 + (py - 160) * e];
           }),
@@ -193,7 +222,7 @@ const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f,
       <path d="M 224 150 Q 290 120 356 150 L 356 172 Q 330 158 304 196 Q 292 170 278 192 Q 262 158 224 176 Z" fill="#6a2a20" opacity="0.28" filter={u("sua")} />
       {/* casquete y flequillo en punta */}
       <g filter={u("vol")}>
-        <path d="M 214 170 Q 208 92 290 72 Q 372 92 366 170 Q 340 136 290 132 Q 240 136 214 170 Z" fill={u("tpelo")} />
+        <path className="sin" d="M 214 170 Q 208 92 290 72 Q 372 92 366 170 Q 340 136 290 132 Q 240 136 214 170 Z" fill={u("tpelo")} />
         {flequillo.map(([x0, y0, tx, ty, w], i) => (
           <path key={i} d={espiga(x0, y0, tx, ty, w)} fill={u("tpelo")} />
         ))}
@@ -331,12 +360,13 @@ export const Zenitsu: React.FC<{
         </filter>
         <Volumen id={`${id}vol`} />
         <Volumen id={`${id}volC`} borde={7} fuerza={0.8} />
+        <Tinta id={id} />
       </defs>
 
       <ellipse cx="290" cy="1300" rx="240" ry="26" fill="#000" opacity="0.5" filter={u("sua")} />
 
       {brillo > 0 && <use href={`#${id}cuerpo`} filter={u("aura")} opacity={1.4 * brillo * (0.75 + 0.25 * Math.sin(f / 2))} style={{ mixBlendMode: "screen" }} />}
-      <g id={`${id}cuerpo`}>
+      <g id={`${id}cuerpo`} filter={u("tinta")}>
         {/* ---- piernas ---- */}
         <g filter={u("vol")}>
           {!rodilla ? (
@@ -612,7 +642,7 @@ export const Kizaru: React.FC<{
       <ellipse cx="300" cy="1385" rx="220" ry="24" fill="#000" opacity={0.45 * (1 - luz * 0.6)} filter={u("sua")} />
 
       <g mask={hueco > 0 ? u("corte") : undefined}>
-      <g id={`${id}cuerpo`}>
+      <g id={`${id}cuerpo`} filter={u("tinta")}>
         {/* abrigo de la Marina sobre los hombros (detrás) */}
         <path d={`M 160 352 Q 112 420 104 560 Q 80 900 ${44 + ondea} ${1190 + resp} Q 130 ${1212 + resp} 210 ${1176 + resp} L 390 ${1176 + resp} Q 470 ${1212 + resp} ${556 + ondea} ${1190 + resp} Q 520 900 496 560 Q 488 420 440 352 Z`} fill={u("abrigo")} filter={u("vol")} />
         <path d={`M 130 700 Q 110 950 96 ${1180 + resp} M 470 700 Q 490 950 504 ${1180 + resp} M 160 820 Q 160 1000 170 ${1176 + resp}`} stroke="#8a96ac" strokeWidth="6" opacity="0.4" fill="none" />

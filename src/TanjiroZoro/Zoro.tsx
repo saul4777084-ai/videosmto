@@ -3,7 +3,7 @@
 // cicatriz de Mihawk en el pecho, ojo izquierdo cerrado con cicatriz, pelo verde corto, tres pendientes de oro y
 // tres espadas (Wado blanca en la boca, Kitetsu roja, Enma morada).
 import React from "react";
-import { Puno, Volumen } from "../Zenitsu/Personajes";
+import { Puno, Tinta, Volumen } from "../Zenitsu/Personajes";
 
 export const Zoro: React.FC<{
   id: string;
@@ -102,12 +102,13 @@ export const Zoro: React.FC<{
         </filter>
         <Volumen id={`${id}vol`} />
         <Volumen id={`${id}volC`} borde={7} fuerza={0.8} />
+        <Tinta id={id} />
       </defs>
 
       <ellipse cx="300" cy="1385" rx="240" ry="26" fill="#000" opacity="0.5" filter={u("sua")} />
       {brillo > 0 && <use href={`#${id}cuerpo`} filter={u("aura")} opacity={1.4 * brillo * (0.75 + 0.25 * Math.sin(f / 3))} style={{ mixBlendMode: "screen" }} />}
 
-      <g id={`${id}cuerpo`}>
+      <g id={`${id}cuerpo`} filter={u("tinta")}>
         {/* piernas y botas (asoman bajo la túnica) */}
         <g filter={u("vol")}>
           <path d="M 215 760 L 385 760 Q 400 1000 410 1250 L 318 1255 L 300 920 L 282 1255 L 190 1250 Q 200 1000 215 760 Z" fill={u("negro")} />
@@ -298,20 +299,19 @@ export const Zoro: React.FC<{
           {/* sombra del pelo sobre la frente */}
           <path d="M 238 154 L 248 170 L 258 148 L 270 166 L 282 144 L 294 162 L 306 142 L 318 164 L 330 144 L 340 166 L 350 150 L 358 170 L 366 154 L 366 176 Q 300 186 238 176 Z" fill="#6a3a20" opacity="0.3" />
           {/* pelo verde corto, rapado a los lados, con mechones */}
-          <path d="M 232 150 L 238 150 L 238 204 L 231 198 Z M 368 150 L 362 150 L 362 204 L 369 198 Z" fill="#24582a" />
           <path
             d="M 222 186 Q 210 128 232 100 Q 258 66 300 62 Q 344 62 368 98 Q 390 128 378 186 Q 374 164 366 150 L 358 166 L 350 146 L 340 162 L 330 140 L 318 160 L 306 138 L 294 158 L 282 140 L 270 162 L 258 144 L 248 166 L 238 150 Q 226 164 222 186 Z"
             fill={u("pelo")}
             filter={u("vol")}
           />
           <g fill="none" strokeLinecap="round">
-            {Array.from({ length: 22 }, (_, i) => {
-              const t = i / 21;
+            {Array.from({ length: 14 }, (_, i) => {
+              const t = (i + 0.5 * Math.sin(i * 3.7)) / 13;
               const x0 = 236 + t * 128;
               const y0 = 74 + Math.abs(t - 0.5) * 50;
               const dx = (t - 0.5) * 34;
               return (
-                <path key={i} d={`M ${x0} ${y0} Q ${x0 + dx * 0.6} ${y0 + 34} ${x0 + dx} ${y0 + 62 + (i % 3) * 8}`} stroke={i % 4 === 1 ? "#b8ee96" : "#22602a"} strokeWidth={i % 4 === 1 ? 2.5 : 3} opacity={i % 4 === 1 ? 0.5 : 0.4} />
+                <path key={i} d={`M ${x0} ${y0} Q ${x0 + dx * 0.6} ${y0 + 34} ${x0 + dx} ${y0 + 44 + ((i * 5) % 4) * 9}`} stroke={i % 4 === 1 ? "#b8ee96" : "#22602a"} strokeWidth={i % 4 === 1 ? 2.5 : 3} opacity={i % 4 === 1 ? 0.5 : 0.4} />
               );
             })}
             <path d="M 252 98 Q 290 80 340 94" stroke="#d4ffb8" strokeWidth="5" opacity="0.45" />

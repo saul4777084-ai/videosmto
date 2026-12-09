@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796601646.9639423,
-    "seen": 1796608525.4413831,
-    "ast_hash": "d33f91553a5b5d32108198a61e7cbf4f",
+    "mtime": 1796609648.3895397,
+    "seen": 1796831531.442117,
+    "ast_hash": "6ce238cb09e63feca311d308fb633025",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -5022,15 +5022,15 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Ilustraciones.tsx": {
-    "mtime": 1796595677.8867342,
-    "seen": 1796608525.4411113,
-    "ast_hash": "b7d6b90f1c31dd591e202d1ba9c8968c",
+    "mtime": 1796831313.3711073,
+    "seen": 1796831531.4418163,
+    "ast_hash": "4d442a48160ff39c0e35476d119013c3",
     "semantic_hash": ""
   },
   "src/Zenitsu/Personajes.tsx": {
-    "mtime": 1796608415.7228673,
-    "seen": 1796608525.4411125,
-    "ast_hash": "e2dc3fef7805f41a5c26ad0439934f9e",
+    "mtime": 1796831433.9185343,
+    "seen": 1796831531.4418178,
+    "ast_hash": "b06079b3ed712a7bfe43a1ba27d45d4c",
     "semantic_hash": ""
   },
   "src/Zenitsu/Reel.tsx": {
@@ -5124,9 +5124,9 @@
     "semantic_hash": ""
   },
   "src/TanjiroZoro/Zoro.tsx": {
-    "mtime": 1796608415.723446,
-    "seen": 1796608525.4410834,
-    "ast_hash": "98921ae434aedc41b3ae0037af99cd9b",
+    "mtime": 1796831433.9263968,
+    "seen": 1796831531.441795,
+    "ast_hash": "252101b6514dcca0f7521f4c1da343a2",
     "semantic_hash": ""
   },
   "src/TanjiroZoro/efectos.ts": {
@@ -5226,9 +5226,9 @@
     "semantic_hash": ""
   },
   "videos/reel-tanjiro-zoro.mp4": {
-    "mtime": 1796601647.0495648,
-    "seen": 1796608525.4417114,
-    "ast_hash": "74131f861f95456f685a6816f0ec0e7f",
+    "mtime": 1796609648.377617,
+    "seen": 1796831531.4424047,
+    "ast_hash": "d60704207eccd71420ba36c49294e75a",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
