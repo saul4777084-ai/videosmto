@@ -595,7 +595,7 @@ añade música en la app si lo publicas así.
 
 ---
 
-## Naruto vs Gojo (85 s, con voz de Gerardo) — `videos/reel-naruto-gojo.mp4`
+## Naruto vs Gojo (85 s, 26 MB, con voz de Gerardo) — `videos/reel-naruto-gojo.mp4`
 
 ### TikTok / Reels
 > **Naruto vs Gojo: ¿se puede ganar a quien no puedes tocar?** 🍥♾️
