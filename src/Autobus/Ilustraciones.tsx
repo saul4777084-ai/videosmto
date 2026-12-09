@@ -25,7 +25,7 @@ const Noche: Dibujo = ({ f }) => {
   const D = dur("noche");
   return (
     <AbsoluteFill style={{ background: "#03050a" }}>
-      <Mov f={f} rango={[0, D]} de={[120, 0, 1.0]} a={[-80, -20, 1.1]}>
+      <Mov f={f} rango={[0, D]} de={[60, 0, 1.0]} a={[-60, -20, 1.06]} temblor={2}>
         <Lienzo fondo="#03050a">
           <rect width="1080" height="1920" fill="#060a12" />
           {Array.from({ length: 4 }, (_, i) => (
@@ -36,7 +36,7 @@ const Noche: Dibujo = ({ f }) => {
           {Array.from({ length: 8 }, (_, i) => (
             <rect key={i} x={((i * 180 - f * 14) % 1440) + 1440 - 360} y="1500" width="100" height="10" fill="#d8c98a" opacity="0.7" />
           ))}
-          <g transform={`translate(${lerp(f, [0, D], [460, 620])} 1460) scale(0.62)`}>
+          <g transform={`translate(${lerp(f, [0, D], [240, 420])} 1500) scale(0.8)`}>
             <BusLateral f={f} />
           </g>
           <Lluvia f={f} n={160} opacidad={0.38} semilla="busn" />
@@ -418,7 +418,7 @@ const Final: Dibujo = ({ f }) => {
       <Lienzo fondo="#03050a">
         <rect width="1080" height="1920" fill="#060a12" />
         <rect y="1180" width="1080" height="740" fill="#0e1218" />
-        <g transform={`translate(${lerp(f, [0, D], [540, 1300])} 1460) scale(${lerp(f, [0, D], [0.62, 0.3])})`}>
+        <g transform={`translate(${lerp(f, [0, D], [480, 1250])} 1500) scale(${lerp(f, [0, D], [0.95, 0.4])})`}>
           <BusLateral f={f} />
           {/* silueta en la última ventanilla */}
           <g transform="translate(-440 -300) scale(0.32)">

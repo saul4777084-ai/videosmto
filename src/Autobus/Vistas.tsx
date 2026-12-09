@@ -2,6 +2,7 @@ import React from "react";
 import { random } from "remotion";
 import { ManoRealista } from "../comun/Terror/ManoRealista";
 import { Mujer } from "../comun/Terror/Mujer";
+import { Destello, LluviaEnHaz, ReflejoMojado } from "../comun/Terror/Luz";
 
 // Escenarios de "El último autobús" en SVG 1080×1920 (dentro de <Lienzo>).
 
@@ -97,6 +98,10 @@ export const Marquesina: React.FC<{ f: number; mujer?: boolean; giro?: number }>
     <rect x="296" y="-920" width="14" height="920" fill="#2a2e34" />
     <path d="M303 -920 C303 -960 260 -970 230 -960" stroke="#2a2e34" strokeWidth="12" fill="none" />
     <rect x="200" y="-968" width="56" height="16" rx="6" fill="#ffe6b0" style={{ filter: "drop-shadow(0 0 20px #ffcc70)" }} />
+    <LluviaEnHaz puntos="228,-955 560,0 -100,0" f={f} n={60} color="#ffe2a8" id="lhMarq" />
+    <Destello x={228} y={-958} r={18} color="#ffd99a" id="dMarq" />
+    <ReflejoMojado x={228} y0={20} y1={420} ancho={90} color="#ffd99a" f={f} id="rMarq" />
+    <ReflejoMojado x={-245} y0={20} y1={300} ancho={70} color="#f2c27a" intensidad={0.6} f={f} id="rAnuncio" />
     {/* estructura */}
     <rect x="-320" y="-560" width="560" height="560" fill="url(#cristalM)" stroke="#8a929c" strokeWidth="10" />
     <rect x="-340" y="-600" width="620" height="44" fill="#3a4048" />
@@ -124,58 +129,99 @@ export const Marquesina: React.FC<{ f: number; mujer?: boolean; giro?: number }>
   </g>
 );
 
-// ------------------------------------------------------------------ autobús de lado (origen: centro del suelo)
-export const BusLateral: React.FC<{ f: number; luz?: number }> = ({ f, luz = 1 }) => (
+// ------------------------------------------------------------------ autobús de lado (origen: centro del suelo), realista
+export const BusLateral: React.FC<{ f: number; luz?: number; id?: string }> = ({ f, luz = 1, id = "bl" }) => (
   <g>
     <defs>
-      <linearGradient id="carroceria" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor="#e9ecef" />
-        <stop offset="0.6" stopColor="#c9ced4" />
-        <stop offset="1" stopColor="#8a9098" />
+      <linearGradient id={`${id}Car`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#f2f4f6" />
+        <stop offset="0.08" stopColor="#d9dde2" />
+        <stop offset="0.55" stopColor="#c2c7cd" />
+        <stop offset="0.85" stopColor="#8a9098" />
+        <stop offset="1" stopColor="#5a6068" />
       </linearGradient>
-      <linearGradient id="ventanaBus" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor="#ffdca0" />
-        <stop offset="1" stopColor="#c99a5a" />
+      <linearGradient id={`${id}Vid`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#fff0c8" />
+        <stop offset="1" stopColor="#d9a860" />
       </linearGradient>
+      <linearGradient id={`${id}Refl`} x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stopColor="#ffffff" stopOpacity="0.28" />
+        <stop offset="0.4" stopColor="#ffffff" stopOpacity="0" />
+        <stop offset="0.7" stopColor="#ffffff" stopOpacity="0.08" />
+        <stop offset="1" stopColor="#ffffff" stopOpacity="0" />
+      </linearGradient>
+      <radialGradient id={`${id}Spray`}>
+        <stop offset="0" stopColor="#d9e4f2" stopOpacity="0.5" />
+        <stop offset="1" stopColor="#d9e4f2" stopOpacity="0" />
+      </radialGradient>
     </defs>
-    {/* reflejo en el asfalto mojado */}
-    <g transform="translate(0 30) scale(1 -0.4)" opacity="0.12" style={{ filter: "blur(10px)" }}>
+    {/* sombra y reflejo difuso en el asfalto mojado */}
+    <ellipse cx="0" cy="8" rx="640" ry="40" fill="#000" opacity="0.6" style={{ filter: "blur(8px)" }} />
+    <g transform="translate(0 30) scale(1 -0.42)" opacity="0.14" style={{ filter: "blur(10px)" }}>
       <rect x="-600" y="-560" width="1200" height="520" rx="40" fill="#c9ced4" />
       <rect x="-540" y="-520" width="1000" height="200" fill="#ffdca0" />
     </g>
-    <rect x="-600" y="-580" width="1200" height="540" rx="44" fill="url(#carroceria)" />
-    <rect x="-600" y="-180" width="1200" height="40" fill="#c0262c" />
-    {/* ventanillas iluminadas con asientos */}
-    {Array.from({ length: 6 }, (_, i) => (
-      <g key={i}>
-        <rect x={-520 + i * 170} y="-520" width="150" height="220" rx="10" fill="url(#ventanaBus)" opacity={0.4 + luz * 0.6} />
-        <rect x={-500 + i * 170} y="-380" width="60" height="80" rx="10" fill="#2a3a6a" opacity="0.8" />
-        <rect x={-430 + i * 170} y="-380" width="60" height="80" rx="10" fill="#2a3a6a" opacity="0.8" />
-        {Array.from({ length: 6 }, (_, k) => (
-          <line key={k} x1={-520 + i * 170 + random(`vb${i}${k}`) * 150} y1={-520 + ((random(`vc${i}${k}`) * 220 + f * 4) % 220)} x2={-520 + i * 170 + random(`vb${i}${k}`) * 150 - 6} y2={-500 + ((random(`vc${i}${k}`) * 220 + f * 4) % 220)} stroke="#e9f0fa" strokeOpacity="0.5" strokeWidth="2" />
-        ))}
-      </g>
-    ))}
+    <ReflejoMojado x={590} y0={20} y1={420} ancho={70} f={f} id={`${id}rf`} />
+    <ReflejoMojado x={-594} y0={20} y1={300} ancho={44} color="#ff3020" f={f} id={`${id}rt`} />
+    {/* carrocería */}
+    <rect x="-600" y="-580" width="1200" height="540" rx="44" fill={`url(#${id}Car)`} />
+    <rect x="-600" y="-580" width="1200" height="14" rx="7" fill="#fff" opacity="0.5" />
+    <rect x="-600" y="-200" width="1200" height="44" fill="#b8222a" />
+    <rect x="-600" y="-200" width="1200" height="8" fill="#ff6a6a" opacity="0.4" />
+    <rect x="-600" y="-110" width="1200" height="10" fill="#000" opacity="0.25" />
+    {/* ventanillas: interior iluminado con asientos, barras y fluorescentes */}
+    {Array.from({ length: 6 }, (_, i) => {
+      const vx = -520 + i * 170;
+      return (
+        <g key={i}>
+          <rect x={vx - 6} y="-526" width="162" height="232" rx="14" fill="#141414" />
+          <rect x={vx} y="-520" width="150" height="220" rx="10" fill={`url(#${id}Vid)`} opacity={0.35 + luz * 0.65} />
+          <rect x={vx + 10} y="-516" width="130" height="10" rx="5" fill="#ffffff" opacity={0.6 * luz} />
+          <rect x={vx + 66} y="-510" width="10" height="210" fill="#e6b820" opacity="0.85" />
+          <path d={`M${vx + 8} -300 L${vx + 8} -380 Q${vx + 8} -400 ${vx + 30} -400 L${vx + 56} -400 Q${vx + 62} -400 ${vx + 62} -380 L${vx + 62} -300 Z`} fill="#2a3a7a" />
+          <path d={`M${vx + 86} -300 L${vx + 86} -380 Q${vx + 86} -400 ${vx + 108} -400 L${vx + 134} -400 Q${vx + 140} -400 ${vx + 140} -380 L${vx + 140} -300 Z`} fill="#2a3a7a" />
+          {/* reflejo del cristal y gotas resbalando */}
+          <rect x={vx} y="-520" width="150" height="220" rx="10" fill={`url(#${id}Refl)`} />
+          {Array.from({ length: 5 }, (_, k) => {
+            const gy = -520 + ((random(`vg${i}${k}`) * 220 + f * (2 + k)) % 220);
+            const gx = vx + 10 + random(`vh${i}${k}`) * 130;
+            return <line key={k} x1={gx} y1={gy - 18} x2={gx} y2={gy} stroke="#e9f0fa" strokeOpacity="0.45" strokeWidth="2.5" />;
+          })}
+        </g>
+      );
+    })}
     {/* letrero de destino */}
-    <rect x="380" y="-570" width="200" height="44" rx="6" fill="#141414" />
-    <text x="480" y="-538" textAnchor="middle" fontFamily="'DejaVu Sans Mono', monospace" fontWeight="700" fontSize="26" fill="#ffa02a" style={{ filter: "drop-shadow(0 0 6px #ff8a00)" }}>
+    <rect x="370" y="-574" width="210" height="48" rx="6" fill="#0c0c0c" />
+    <text x="475" y="-540" textAnchor="middle" fontFamily="'DejaVu Sans Mono', monospace" fontWeight="700" fontSize="26" fill="#ffa02a" style={{ filter: "drop-shadow(0 0 6px #ff8a00)" }}>
       N14 NOCTURNO
     </text>
-    {/* puerta delantera */}
-    <rect x="420" y="-520" width="130" height="470" rx="8" fill="#1a1f26" />
-    <rect x="484" y="-520" width="4" height="470" fill="#8a9098" />
-    {/* faros y su haz */}
-    <path d="M600 -150 L1400 -260 L1400 60 Z" fill="#fff2cc" opacity="0.18" />
-    <rect x="580" y="-170" width="24" height="40" rx="6" fill="#fff6dc" style={{ filter: "drop-shadow(0 0 16px #fff0c0)" }} />
-    <rect x="-604" y="-170" width="20" height="40" rx="6" fill="#ff3020" style={{ filter: "drop-shadow(0 0 12px #ff2010)" }} />
-    {/* ruedas */}
-    {[-360, 380].map((wx) => (
-      <g key={wx} transform={`translate(${wx} -40) rotate(${f * 12})`}>
-        <circle r="78" fill="#111" />
-        <circle r="40" fill="#5a6068" />
-        {[0, 72, 144, 216, 288].map((a) => (
-          <rect key={a} x="-4" y="-36" width="8" height="30" fill="#2a2e34" transform={`rotate(${a})`} />
-        ))}
+    {/* puerta delantera con su luz interior */}
+    <rect x="414" y="-526" width="142" height="480" rx="10" fill="#141414" />
+    <rect x="420" y="-520" width="130" height="470" rx="8" fill="#2a2a24" />
+    <rect x="420" y="-520" width="130" height="470" rx="8" fill={`url(#${id}Refl)`} />
+    <rect x="482" y="-520" width="6" height="470" fill="#8a9098" />
+    {/* haz de los faros con lluvia iluminada */}
+    <path d="M600 -150 L1500 -300 L1500 80 Z" fill="#fff2cc" opacity="0.12" />
+    <LluviaEnHaz puntos="600,-150 1500,-300 1500,80" f={f} n={50} id={`${id}lh`} />
+    <Destello x={592} y={-150} r={22} id={`${id}df`} />
+    <Destello x={-594} y={-150} r={14} color="#ff3020" raya={false} id={`${id}dt`} />
+    {/* paso de rueda, ruedas y salpicaduras */}
+    {[-360, 380].map((wx, k) => (
+      <g key={wx}>
+        <path d={`M${wx - 110} -40 A110 110 0 0 1 ${wx + 110} -40 Z`} fill="#0e0e10" />
+        <g transform={`translate(${wx} -40) rotate(${f * 12})`}>
+          <circle r="82" fill="#0a0a0a" />
+          <circle r="80" fill="none" stroke="#1e1e1e" strokeWidth="10" />
+          <circle r="44" fill="#6a7078" />
+          <circle r="44" fill="none" stroke="#9aa0a8" strokeWidth="3" />
+          {[0, 72, 144, 216, 288].map((a) => (
+            <circle key={a} cx="0" cy="-28" r="5" fill="#2a2e34" transform={`rotate(${a})`} />
+          ))}
+        </g>
+        {Array.from({ length: 8 }, (_, i) => {
+          const t = ((f * 2 + i * 9 + k * 5) % 30) / 30;
+          return <ellipse key={i} cx={wx - 100 - t * 160} cy={-20 - t * 60 + t * t * 80} rx={20 + t * 40} ry={10 + t * 20} fill={`url(#${id}Spray)`} opacity={0.7 * (1 - t)} />;
+        })}
       </g>
     ))}
   </g>
@@ -222,6 +268,14 @@ export const Interior: React.FC<{ f: number; mujer?: number; parpadeo?: number }
         const y = VY - (520 - random(`iy${i}`) * 480) / z + ((f * 3) % 40) / z;
         return <line key={i} x1={x} y1={y} x2={x - l * 30 / z} y2={y + 8 / z} stroke="#9fb4d0" strokeOpacity="0.35" strokeWidth={3 / z + 1} />;
       })}
+      {/* reflejo de los fluorescentes en las ventanillas negras */}
+      {[1.3, 2.6, 3.9, 5.2].map((z) =>
+        [-1, 1].map((l) => <rect key={`${z}${l}`} x={X(l * 0.985, z) - (l < 0 ? 0 : 60 / z)} y={VY - 470 / z} width={60 / z} height={14 / z} fill="#f6fbff" opacity="0.35" />),
+      )}
+      {/* franja de anuncios sobre las ventanillas */}
+      {[-1, 1].map((l) => (
+        <polygon key={`an${l}`} points={`${X(l, 1)},${VY - 640} ${X(l, ZF)},${VY - 640 / ZF} ${X(l, ZF)},${VY - 560 / ZF} ${X(l, 1)},${VY - 560}`} fill={l < 0 ? "#c9a24a" : "#4a8ac9"} opacity="0.55" />
+      ))}
       {/* fluorescentes */}
       {[1.3, 2.6, 3.9, 5.2, 6.5].map((z) => (
         <rect key={z} x={X(-0.18, z)} y={techo(z) + 6 / z} width={X(0.18, z) - X(-0.18, z)} height={24 / z} rx={6 / z} fill="#f6fbff" opacity={0.6 + 0.4 * parpadeo} />
@@ -261,6 +315,8 @@ export const Interior: React.FC<{ f: number; mujer?: number; parpadeo?: number }
                   <rect x={xa} y={top + 340 / z} width={w} height={140 / z} fill="#1a2350" />
                   {/* barra amarilla del pasillo */}
                   <rect x={X(l * 0.25, z) - 10 / z} y={techo(z)} width={20 / z} height={suelo(z) - techo(z)} rx={10 / z} fill="url(#barra)" />
+                  <rect x={X(l * 0.25, z) - 16 / z} y={VY - 120 / z} width={32 / z} height={46 / z} rx={8 / z} fill="#c0262c" />
+                  <circle cx={X(l * 0.25, z)} cy={VY - 97 / z} r={9 / z} fill="#ff8a7a" />
                 </g>
               );
             })}
