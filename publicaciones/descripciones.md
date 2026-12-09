@@ -420,7 +420,7 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #CasosReales #Misterio #PasoDyatlov
 
-## El último autobús — parte 1 (75 s) — `videos/Autobus.mp4`
+## El último autobús — parte 1 (62 s, voz de Aiden) — `videos/Autobus.mp4`
 
 ### Instagram Reels / TikTok
 > **«En la parada 14, no abras las puertas. Pase lo que pase.»** 🚌🌧️
