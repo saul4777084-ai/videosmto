@@ -118,7 +118,7 @@ export const TomaSangre: React.FC<PropsToma & {marcas: {volumen: number; corazon
     return {
       pared,
       rojo: new THREE.MeshPhysicalMaterial({color: '#b0101a', roughness: 0.35, clearcoat: 0.8, sheen: 0.6, sheenColor: new THREE.Color('#ff6a5a'), emissive: '#3a0004'}),
-      agua: brillo('#3ab0ff', 1.5),
+      agua: brillo('#3ab0ff', 1.0),
     };
   }, []);
   // el latido de la pared se hace más lento y suave con la calma
@@ -165,7 +165,7 @@ export const TomaSangre: React.FC<PropsToma & {marcas: {volumen: number; corazon
         n={260}
         f={(i, o) => {
           const u = (((rnd(i + 50) + (t * 2.2) / L) % 1) + 1) % 1;
-          situar(u, rnd(i + 51) * Math.PI * 2, 0.1 + rnd(i + 52) * 0.95, o);
+          situar(u, rnd(i + 51) * Math.PI * 2, 0.35 + rnd(i + 52) * 0.75, o);
           o.rotation.set(t * (0.8 + rnd(i)) + i, t * 0.6 + i, t * 0.3);
           o.scale.setScalar(rnd(i + 99) < dens ? 0.1 : 0);
         }}
@@ -371,8 +371,8 @@ export const TomaOrina: React.FC<PropsToma & {marcas: {clara: number}}> = ({t, d
 /** Cuerpo con calor: suda (gotas sobre la piel) y se enfría (de naranja a azul). */
 export const TomaSudor: React.FC<PropsToma & {marcas: {calor: number; sudas: number; refrescas: number}}> = ({t, d, marcas}) => {
   const c = ruta(t, [
-    {t: 0, pos: [0.7, 1.15, 2.9], mira: [0, 1.05, 0], fov: 34},
-    {t: d, pos: [0.4, 1.25, 1.55], mira: [0.0, 1.18, 0], fov: 34},
+    {t: 0, pos: [0.55, 1.2, 2.2], mira: [0, 1.1, 0], fov: 34},
+    {t: d, pos: [0.32, 1.3, 1.25], mira: [0.0, 1.22, 0], fov: 34},
   ]);
   const calor = entre(t, marcas.calor - 0.4, marcas.calor + 0.6) * (1 - entre(t, marcas.refrescas - 0.2, marcas.refrescas + 1.2));
   const suda = entre(t, marcas.sudas - 0.4, marcas.sudas + 0.8);
@@ -405,7 +405,7 @@ export const TomaSudor: React.FC<PropsToma & {marcas: {calor: number; sudas: num
             o.position.copy(q.p).addScaledVector(q.n, 0.006);
             o.position.y -= f * 0.06;
             const on = entre(t, marcas.sudas - 0.3 + rnd(i + 2) * 1.2, marcas.sudas + 0.3 + rnd(i + 2) * 1.2);
-            o.scale.set(0.007, 0.01, 0.007);
+            o.scale.set(0.012, 0.017, 0.012);
             o.scale.multiplyScalar(on * (rnd(i + 3) < 0.7 ? 1 : 0) * (1 - frio * 0.4));
           }}
         />
@@ -434,7 +434,8 @@ export const TomaSudor: React.FC<PropsToma & {marcas: {calor: number; sudas: num
 
 /** Intestinos: el agua los recorre y las ondas de movimiento se vuelven regulares. */
 export const TomaIntestino: React.FC<PropsToma & {marcas: {blandas: number; regularidad: number}}> = ({t, d, marcas}) => {
-  const pos = orbita([0, 0, 0], 1.75 - (t / d) * 0.35, -0.5 + (t / d) * 0.7, 0.15);
+  const ESC = 2.6;
+  const pos = orbita([0, 0, 0], 2.1 - (t / d) * 0.3, -0.5 + (t / d) * 0.7, 0.15);
   const agua = entre(t, marcas.blandas - 0.8, marcas.blandas + 0.6);
   const reg = entre(t, marcas.regularidad - 0.6, marcas.regularidad + 0.8);
   const mA = useMemo(() => brillo(C_AGUA, 2.2), []);
@@ -448,7 +449,7 @@ export const TomaIntestino: React.FC<PropsToma & {marcas: {blandas: number; regu
       <directionalLight position={[2, 2, 2]} intensity={1.3} color="#ffe0c8" />
       <directionalLight position={[-2, 1, -2]} intensity={1.6} color="#3a9aff" />
       <pointLight position={[0, 0, 0.8]} intensity={0.3 + agua * 0.9 + onda * 0.3} distance={2} color={C_AGUA} />
-      <group scale={[4.2 * k, 4.2 / k, 4.2 * k]}>
+      <group scale={[ESC * k, ESC / k, ESC * k]}>
         <Intestinos t={t} />
       </group>
       {/* moléculas de agua que recorren el marco del intestino grueso */}
@@ -460,10 +461,10 @@ export const TomaIntestino: React.FC<PropsToma & {marcas: {blandas: number; regu
           const f = (t * (0.07 + reg * 0.05) + rnd(i)) % 1;
           // recorrido en marco: sube por la derecha, cruza arriba y baja por la izquierda
           const a = -Math.PI / 2 - 0.6 + f * (Math.PI * 2 - 1.2);
-          const R = 0.44;
-          o.position.set(-Math.cos(a) * R * 1.05 + (rnd(i + 1) - 0.5) * 0.06, Math.sin(a) * R * 0.95 + 0.02 + (rnd(i + 2) - 0.5) * 0.06, 0.12 + (rnd(i + 3) - 0.5) * 0.08);
+          const R = 0.105 * ESC;
+          o.position.set(-Math.cos(a) * R * 1.05 + (rnd(i + 1) - 0.5) * 0.04, Math.sin(a) * R * 0.95 + 0.02 * ESC + (rnd(i + 2) - 0.5) * 0.04, 0.03 * ESC + 0.04 + (rnd(i + 3) - 0.5) * 0.05);
           o.rotation.set(t + i, t * 0.5, 0);
-          o.scale.setScalar(0.022 * agua);
+          o.scale.setScalar(0.016 * agua);
         }}
       />
       <Particulas t={t} n={600} centro={[0, 0, 0]} tam={[3, 3, 3]} size={0.012} op={0.5} color="#ffd0b0" />
@@ -474,10 +475,10 @@ export const TomaIntestino: React.FC<PropsToma & {marcas: {blandas: number; regu
 
 /** Rodilla: el cartílago entre los huesos se llena de agua y amortigua cada movimiento. */
 export const TomaRodilla: React.FC<PropsToma & {marcas: {cartilago: number; agua: number}}> = ({t, d, marcas}) => {
-  const pos = orbita([0, 0, 0], 2.6 - (t / d) * 0.6, 0.7 + (t / d) * 0.5, 0.15);
+  const pos = orbita([0, 0, 0], 3.9 - (t / d) * 0.8, 1.15 + (t / d) * 0.35, 0.2);
   const cart = entre(t, marcas.cartilago - 0.5, marcas.cartilago + 0.6);
   const agua = entre(t, marcas.agua - 0.6, marcas.agua + 0.8);
-  const flex = 0.5 + 0.5 * Math.sin(t * 1.6);
+  const flex = 0.35 + 0.35 * Math.sin(t * 1.6);
   const mA = useMemo(() => brillo(C_AGUA, 2.4), []);
   return (
     <LienzoCola foco={Math.hypot(...pos)} rango={0.6} niebla={0.15} post={{bloom: 1, bokeh: 3}}>
@@ -562,7 +563,7 @@ export const TomaPiedras: React.FC<PropsToma & {marcas: {diluida: number; piedra
 
 /** Estómago que se llena de agua antes de comer: se estira y avisa de que está lleno. */
 export const TomaEstomago: React.FC<PropsToma & {marcas: {vaso: number; lleno: number}}> = ({t, d, marcas}) => {
-  const pos = orbita([0, 0.05, 0], 2.2 - (t / d) * 0.5, -0.55 + (t / d) * 0.7, 0.25);
+  const pos = orbita([0, 0.05, 0], 3.3 - (t / d) * 0.5, -0.55 + (t / d) * 0.7, 0.25);
   const llena = entre(t, marcas.vaso - 0.3, marcas.lleno + 0.4);
   const lleno = entre(t, marcas.lleno - 0.3, marcas.lleno + 0.8);
   const nivel = -0.24 + llena * 0.34;
@@ -623,15 +624,15 @@ export const TomaEstomago: React.FC<PropsToma & {marcas: {vaso: number; lleno: n
 /** Botella de refresco frente a un vaso de agua: el azúcar desaparece cuando cambias uno por otro. */
 export const TomaRefresco: React.FC<PropsToma & {marcas: {refrescos: number; agua: number; calorias: number}}> = ({t, d, marcas}) => {
   const c = ruta(t, [
-    {t: 0, pos: [0.0, 0.2, 1.25], mira: [0, 0.13, 0], fov: 34},
-    {t: d, pos: [0.25, 0.24, 0.95], mira: [0.02, 0.12, 0], fov: 34},
+    {t: 0, pos: [0.0, 0.16, 1.08], mira: [0.0, 0.11, 0], fov: 34},
+    {t: d, pos: [0.08, 0.18, 0.95], mira: [0.0, 0.1, 0], fov: 34},
   ]);
   const cambio = entre(t, marcas.agua - 0.3, marcas.agua + 0.9);
   const sinAzucar = entre(t, marcas.calorias - 0.4, marcas.calorias + 1.2);
   const mats = useMemo(() => ({azucar: new THREE.MeshPhysicalMaterial({color: '#ffffff', emissive: '#ffe8d0', emissiveIntensity: 0.5, roughness: 0.6, transparent: true})}), []);
   mats.azucar.opacity = 1 - sinAzucar;
   const cubo = useMemo(() => new THREE.BoxGeometry(1, 1, 1), []);
-  const xB = -0.13 - cambio * 0.06;
+  const xB = -0.075 - cambio * 0.01;
   return (
     <LienzoCola foco={dist(c.pos, c.mira)} rango={0.45} niebla={0.15} post={{bokeh: 2.5, bloom: 0.9}}>
       <Cam pos={suma(c.pos, mano(t, 1.5))} mira={c.mira} fov={c.fov} />
@@ -640,8 +641,8 @@ export const TomaRefresco: React.FC<PropsToma & {marcas: {refrescos: number; agu
       <directionalLight position={[-2, 1, -2]} intensity={1.6} color="#3a9aff" />
       <pointLight position={[-0.15, 0.25, 0.3]} intensity={(1 - cambio) * 0.5} distance={0.8} color="#ff4a2a" />
       <pointLight position={[0.13, 0.2, 0.3]} intensity={0.3 + cambio * 0.9} distance={0.8} color={C_AGUA} />
-      <Botella t={t} p={[xB, 0, 0]} r={[0, 0.3 + t * 0.05, 0]} s={0.26 * (1 - cambio * 0.25)} op={1 - cambio * 0.75} />
-      <VasoAgua t={t} p={[0.12, 0, 0.02]} s={0.13 * (0.85 + cambio * 0.25)} brillo={0.6 + cambio * 1.2} />
+      <Botella t={t} p={[xB, 0, 0]} r={[0, 0.3 + t * 0.05, 0]} s={0.25 * (1 - cambio * 0.2)} op={1 - cambio * 0.6} />
+      <VasoAgua t={t} p={[0.075, 0, 0.03]} s={0.13 * (0.85 + cambio * 0.25)} brillo={0.6 + cambio * 1.2} />
       {/* terrones de azúcar del refresco: se apilan junto a la botella y se desvanecen */}
       <Enjambre
         geo={cubo}
@@ -651,10 +652,10 @@ export const TomaRefresco: React.FC<PropsToma & {marcas: {refrescos: number; agu
           const fila = Math.floor(i / 5);
           const col = i % 5;
           const cae = entre(t, marcas.refrescos - 0.2 + i * 0.07, marcas.refrescos + 0.3 + i * 0.07);
-          const x = xB - 0.1 + col * 0.034 + (fila % 2) * 0.017;
-          o.position.set(x, 0.015 + fila * 0.03 + (1 - cae) * 0.25, 0.14);
+          const x = -0.06 + col * 0.026 + (fila % 2) * 0.013;
+          o.position.set(x, 0.011 + fila * 0.022 + (1 - cae) * 0.25, 0.11);
           o.rotation.set(0, (rnd(i) - 0.5) * 0.4, 0);
-          o.scale.setScalar(0.028 * cae * (1 - sinAzucar * 0.6));
+          o.scale.setScalar(0.02 * cae * (1 - sinAzucar * 0.6));
         }}
       />
       <Suelo color={cambio > 0.5 ? C_AGUA : '#ff6a4a'} />
