@@ -5,7 +5,7 @@ import { AbsoluteFill, random } from "remotion";
 
 const W = 1080;
 const H = 1920;
-export type TipoFondo = "bambu" | "noche" | "fortaleza" | "tormenta" | "barco";
+export type TipoFondo = "bambu" | "noche" | "fortaleza" | "tormenta" | "barco" | "aldea" | "ciudad" | "vacio";
 
 const Estrellas: React.FC<{ f: number; n?: number; hasta?: number }> = ({ f, n = 90, hasta = 1000 }) => (
   <g>
@@ -360,6 +360,169 @@ const FondoBarco: React.FC<{ f: number }> = ({ f }) => (
   </svg>
 );
 
+// aldea ninja al atardecer: acantilado con cuatro caras talladas, tejados rojos y verdes, hojas que vuelan
+const FondoAldea: React.FC<{ f: number }> = ({ f }) => (
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
+    <Defs halo="#ffd9a0" />
+    <linearGradient id="cieloA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stopColor="#3a5aa8" />
+      <stop offset="0.45" stopColor="#f08a5a" />
+      <stop offset="0.75" stopColor="#ffc46a" />
+    </linearGradient>
+    <rect width={W} height={H} fill="url(#cieloA)" />
+    <Luna x={820} y={760} r={110} color="#fff1c8" />
+    {[0, 1, 2].map((i) => (
+      <Nube key={i} x={((i * 420 + f * (0.5 + i * 0.15)) % 1500) - 250} y={330 + i * 150} s={0.9 + i * 0.25} luz="#ffe2c4" sombra="#e08a7a" />
+    ))}
+    {/* acantilado con las caras talladas */}
+    <path d="M -20 1000 L 60 700 Q 160 610 300 640 L 760 620 Q 900 600 980 700 L 1100 1000 Z" fill="#b8865a" />
+    <path d="M 60 700 Q 160 610 300 640 L 760 620 Q 900 600 980 700 L 960 760 Q 600 690 90 770 Z" fill="#d8a874" />
+    {[180, 380, 590, 800].map((cx, i) => (
+      <g key={cx} opacity={0.75}>
+        <ellipse cx={cx} cy={800} rx={78} ry={96} fill="#c8956a" />
+        <path d={`M ${cx - 46} 790 q 18 -12 36 0 M ${cx + 10} 790 q 18 -12 36 0`} stroke="#7a5030" strokeWidth={8} fill="none" />
+        <path d={`M ${cx - 6} 812 l -6 26 l 14 0 M ${cx - 26} 860 q 26 ${i % 2 ? 10 : 4} 52 0`} stroke="#7a5030" strokeWidth={7} fill="none" />
+        <path d={`M ${cx - 80} 760 Q ${cx} ${690 - i * 6} ${cx + 80} 760`} stroke="#8a5a34" strokeWidth={14} fill="none" />
+      </g>
+    ))}
+    <Niebla f={f} y={1000} color="#ffd2b0" opacidad={0.35} vel={0.3} />
+    {/* tejados de la aldea en dos capas */}
+    {Array.from({ length: 9 }, (_, i) => {
+      const x = i * 130 - 30;
+      const y = 1080 + (i % 3) * 30;
+      const c = i % 3 === 0 ? "#3f8a58" : "#c4503a";
+      return (
+        <g key={i}>
+          <rect x={x + 10} y={y} width={110} height={420} fill="#e8d2a8" />
+          <rect x={x + 30} y={y + 50} width={22} height={30} fill="#5a3a20" opacity={0.6} />
+          <rect x={x + 74} y={y + 50} width={22} height={30} fill="#5a3a20" opacity={0.6} />
+          <path d={`M ${x - 10} ${y + 6} L ${x + 65} ${y - 50} L ${x + 140} ${y + 6} Z`} fill={c} />
+          <circle cx={x + 65} cy={y - 14} r={14} fill="#fff" opacity={0.85} />
+        </g>
+      );
+    })}
+    {Array.from({ length: 7 }, (_, i) => {
+      const x = i * 170 - 60;
+      const y = 1300 + (i % 2) * 40;
+      return (
+        <g key={i}>
+          <rect x={x + 10} y={y} width={150} height={400} fill="#d8b884" />
+          <path d={`M ${x - 14} ${y + 8} L ${x + 85} ${y - 60} L ${x + 184} ${y + 8} Z`} fill={i % 2 ? "#a83a2a" : "#2f7046"} />
+        </g>
+      );
+    })}
+    <rect y={1600} width={W} height={330} fill="#8a6a44" />
+    <rect y={1600} width={W} height={18} fill="#6a4e30" />
+    {/* hojas que vuelan */}
+    {Array.from({ length: 14 }, (_, i) => {
+      const r = (k: string) => random(`hoja${i}${k}`);
+      const x = ((r("x") * W + f * (2 + r("v") * 3)) % (W + 200)) - 100;
+      const y = r("y") * 1500 + Math.sin(f / 15 + i) * 60;
+      return <ellipse key={i} cx={x} cy={y} rx={12} ry={6} fill={i % 3 ? "#4aa860" : "#9ad06a"} transform={`rotate(${f * 4 + i * 40} ${x} ${y})`} />;
+    })}
+  </svg>
+);
+
+// ciudad de noche (tipo Shibuya): edificios con ventanas encendidas, carteles de neón y lluvia fina
+const FondoCiudad: React.FC<{ f: number }> = ({ f }) => (
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
+    <Defs halo="#b8c8ff" />
+    <linearGradient id="cieloC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stopColor="#0a0a24" />
+      <stop offset="0.6" stopColor="#2a1f5a" />
+      <stop offset="0.9" stopColor="#5a2f7a" />
+    </linearGradient>
+    <rect width={W} height={H} fill="url(#cieloC)" />
+    <Estrellas f={f} n={50} hasta={700} />
+    <Luna x={240} y={420} r={90} />
+    {[0, 1].map((capa) =>
+      Array.from({ length: capa ? 7 : 10 }, (_, i) => {
+        const r = (k: string) => random(`ed${capa}${i}${k}`);
+        const ancho = capa ? 170 : 120;
+        const x = i * (capa ? 160 : 112) - 30;
+        const alto = (capa ? 700 : 900) + r("a") * 400;
+        const y = 1700 - alto;
+        const color = capa ? "#141433" : "#22224a";
+        return (
+          <g key={`${capa}${i}`}>
+            <rect x={x} y={y} width={ancho} height={alto + 40} fill={color} />
+            {Array.from({ length: Math.floor(alto / 60) * 3 }, (_, k) => {
+              const on = random(`v${capa}${i}${k}`) > 0.45;
+              const parpadea = random(`p${capa}${i}${k}`) > 0.93 ? Math.abs(Math.sin(f / 9 + k)) : 1;
+              return on ? <rect key={k} x={x + 16 + (k % 3) * (ancho / 3.2)} y={y + 30 + Math.floor(k / 3) * 60} width={ancho / 5} height={26} fill={capa ? "#ffd27a" : "#9ab4ff"} opacity={(capa ? 0.75 : 0.45) * parpadea} /> : null;
+            })}
+          </g>
+        );
+      }),
+    )}
+    {/* carteles de neón */}
+    {[
+      [160, 1080, "#ff4ad8"],
+      [700, 980, "#4af0ff"],
+      [880, 1240, "#ffd24a"],
+    ].map(([x, y, c], i) => (
+      <g key={i} opacity={0.75 + 0.25 * Math.sin(f / 5 + i * 2)}>
+        <rect x={Number(x)} y={Number(y)} width={110} height={190} rx={10} fill="none" stroke={String(c)} strokeWidth={8} filter="url(#borroso)" />
+        <rect x={Number(x)} y={Number(y)} width={110} height={190} rx={10} fill="none" stroke={String(c)} strokeWidth={4} />
+      </g>
+    ))}
+    <Niebla f={f} y={1500} color="#7a5ab8" opacidad={0.3} vel={0.4} />
+    <rect y={1660} width={W} height={280} fill="#14142a" />
+    <rect y={1660} width={W} height={10} fill="#4a4a7a" />
+    {/* reflejos en el asfalto mojado */}
+    {Array.from({ length: 10 }, (_, i) => (
+      <rect key={i} x={i * 110 + 20} y={1700 + (i % 3) * 50} width={6} height={120} fill={i % 2 ? "#ffd27a" : "#9ab4ff"} opacity={0.25 + 0.15 * Math.sin(f / 7 + i)} />
+    ))}
+    {/* lluvia fina */}
+    {Array.from({ length: 60 }, (_, i) => {
+      const r = (k: string) => random(`ll${i}${k}`);
+      const y = ((r("y") * H + f * 38) % (H + 100)) - 100;
+      const x = r("x") * W - (y / H) * 60;
+      return <path key={i} d={`M ${x} ${y} l -6 40`} stroke="#c8d0ff" strokeWidth={2} opacity={0.35} />;
+    })}
+  </svg>
+);
+
+// el vacío infinito: espacio morado con galaxias, estrellas que pasan y anillos de información
+const FondoVacio: React.FC<{ f: number }> = ({ f }) => (
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
+    <Defs halo="#c8a8ff" />
+    <radialGradient id="vacio" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stopColor="#4a2a9a" />
+      <stop offset="0.4" stopColor="#1a0c4a" />
+      <stop offset="1" stopColor="#04020e" />
+    </radialGradient>
+    <rect width={W} height={H} fill="url(#vacio)" />
+    <Estrellas f={f} n={180} hasta={H} />
+    {/* galaxia en espiral que gira */}
+    <g transform={`translate(540 860) rotate(${f * 0.6})`} opacity={0.85}>
+      {Array.from({ length: 220 }, (_, i) => {
+        const brazo = i % 3;
+        const t = i / 220;
+        const a = t * Math.PI * 5 + (brazo * Math.PI * 2) / 3;
+        const rr = 30 + t * 520;
+        const ru = random(`gal${i}`);
+        return <circle key={i} cx={Math.cos(a) * rr + (ru - 0.5) * 50} cy={Math.sin(a) * rr * 0.55 + (random(`gy${i}`) - 0.5) * 40} r={1.5 + ru * 3.5} fill={brazo ? "#c8b8ff" : "#8ae0ff"} opacity={0.4 + 0.6 * (1 - t)} />;
+      })}
+      <ellipse rx={90} ry={50} fill="#fff" opacity={0.85} filter="url(#borroso)" />
+    </g>
+    {/* anillos de información que se expanden */}
+    {Array.from({ length: 4 }, (_, i) => {
+      const t = ((f + i * 22) % 88) / 88;
+      return <ellipse key={i} cx={540} cy={860} rx={100 + t * 900} ry={60 + t * 520} fill="none" stroke="#e0d0ff" strokeWidth={3} opacity={0.5 * (1 - t)} />;
+    })}
+    {/* rayas de estrellas que pasan */}
+    {Array.from({ length: 24 }, (_, i) => {
+      const r = (k: string) => random(`ra${i}${k}`);
+      const a = r("a") * Math.PI * 2;
+      const d = ((r("d") * 900 + f * 14) % 900) + 80;
+      const x = 540 + Math.cos(a) * d;
+      const y = 860 + Math.sin(a) * d;
+      return <path key={i} d={`M ${x} ${y} L ${x + Math.cos(a) * 60} ${y + Math.sin(a) * 60}`} stroke="#fff" strokeWidth={2.5} opacity={0.6} />;
+    })}
+  </svg>
+);
+
 export const FondoAnime: React.FC<{ tipo: TipoFondo; f: number }> = ({ tipo, f }) => (
   <AbsoluteFill>
     {tipo === "bambu" && <FondoBambu f={f} />}
@@ -367,5 +530,8 @@ export const FondoAnime: React.FC<{ tipo: TipoFondo; f: number }> = ({ tipo, f }
     {tipo === "fortaleza" && <FondoFortaleza f={f} />}
     {tipo === "tormenta" && <FondoTormenta f={f} />}
     {tipo === "barco" && <FondoBarco f={f} />}
+    {tipo === "aldea" && <FondoAldea f={f} />}
+    {tipo === "ciudad" && <FondoCiudad f={f} />}
+    {tipo === "vacio" && <FondoVacio f={f} />}
   </AbsoluteFill>
 );

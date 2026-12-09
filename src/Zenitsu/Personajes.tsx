@@ -5,7 +5,7 @@ import React from "react";
 export const pts = (p: number[][]) => p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
 
 // contorno de pelo en punta alrededor de (cx, cy); las puntas crecen hacia abajo y hacia fuera
-const puntas = (cx: number, cy: number, rx: number, ry: number, n: number, largo: number, f: number, desde = -200, hasta = 20) => {
+export const puntas = (cx: number, cy: number, rx: number, ry: number, n: number, largo: number, f: number, desde = -200, hasta = 20) => {
   const p: number[][] = [];
   for (let i = 0; i <= n * 2; i++) {
     const a = ((desde + ((hasta - desde) * i) / (n * 2)) * Math.PI) / 180;

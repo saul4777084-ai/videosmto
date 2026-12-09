@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796595677.88121,
-    "seen": 1796608525.4410563,
-    "ast_hash": "d5ebc3c2e97338c1fa730676c9a10158",
+    "mtime": 1796836817.2418609,
+    "seen": 1796837128.6042612,
+    "ast_hash": "92d5b5281a3e013ced208cfc82327aff",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796609648.3895397,
-    "seen": 1796831531.442117,
-    "ast_hash": "6ce238cb09e63feca311d308fb633025",
+    "mtime": 1796833723.8644483,
+    "seen": 1796837128.6045668,
+    "ast_hash": "7373418da1f248c9ce9a38eadcfe3747",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -5028,9 +5028,9 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Personajes.tsx": {
-    "mtime": 1796831635.242501,
-    "seen": 1796831850.5096564,
-    "ast_hash": "557e66552f82a5e97328f712c7440dd7",
+    "mtime": 1796836510.3819447,
+    "seen": 1796837128.6043165,
+    "ast_hash": "f663f35bc2adce479a2775abe459cc26",
     "semantic_hash": ""
   },
   "src/Zenitsu/Reel.tsx": {
@@ -5094,9 +5094,9 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Fondos.tsx": {
-    "mtime": 1796595677.886393,
-    "seen": 1796608525.4411097,
-    "ast_hash": "0640139acd53e889bcfc3b8892192f72",
+    "mtime": 1796836419.7225847,
+    "seen": 1796837128.6043088,
+    "ast_hash": "a0e4159ccf8a52df3d688870f7047dd4",
     "semantic_hash": ""
   },
   "public/voz/anibal.mp3": {
@@ -5226,9 +5226,111 @@
     "semantic_hash": ""
   },
   "videos/reel-tanjiro-zoro.mp4": {
-    "mtime": 1796609648.377617,
-    "seen": 1796831531.4424047,
-    "ast_hash": "d60704207eccd71420ba36c49294e75a",
+    "mtime": 1796833723.972279,
+    "seen": 1796837128.6049297,
+    "ast_hash": "6a5fa6066eb50cbee0fcc3b099be288c",
+    "semantic_hash": ""
+  },
+  "src/Armada/Ilustraciones.tsx": {
+    "mtime": 1796833722.2482789,
+    "seen": 1796837128.604016,
+    "ast_hash": "c87884ac401442eb165b6c4393b91075",
+    "semantic_hash": ""
+  },
+  "src/Armada/Personajes.tsx": {
+    "mtime": 1796833722.2523649,
+    "seen": 1796837128.6040182,
+    "ast_hash": "8f61947363d38f7a9794238575fc3be4",
+    "semantic_hash": ""
+  },
+  "src/Armada/Reel.tsx": {
+    "mtime": 1796833722.2523649,
+    "seen": 1796837128.6040192,
+    "ast_hash": "47a6bd7aa4af8d30f8f2cfdcb3714360",
+    "semantic_hash": ""
+  },
+  "src/Armada/efectos.ts": {
+    "mtime": 1796833722.2523649,
+    "seen": 1796837128.6040208,
+    "ast_hash": "a6af7bf46c1c6bd350a3d681621a4415",
+    "semantic_hash": ""
+  },
+  "src/Armada/escenas.ts": {
+    "mtime": 1796833722.2523649,
+    "seen": 1796837128.604022,
+    "ast_hash": "6c1ca0a526b1de4b273346ad34f26120",
+    "semantic_hash": ""
+  },
+  "src/Armada/guion.json": {
+    "mtime": 1796833722.2523649,
+    "seen": 1796837128.6040232,
+    "ast_hash": "70f36b6f1f051c1929682f346b77c9b6",
+    "semantic_hash": ""
+  },
+  "src/Armada/guion_voz.json": {
+    "mtime": 1796833722.2523649,
+    "seen": 1796837128.604025,
+    "ast_hash": "c86aeff1032dcbcd666ab6b9ab9f8c9a",
+    "semantic_hash": ""
+  },
+  "src/Armada/tiempos.json": {
+    "mtime": 1796833722.2523649,
+    "seen": 1796837128.6040258,
+    "ast_hash": "4e5fbb80e541a4025fc5878510d95c62",
+    "semantic_hash": ""
+  },
+  "src/NarutoGojo/Ilustraciones.tsx": {
+    "mtime": 1796836989.6701715,
+    "seen": 1796837128.604226,
+    "ast_hash": "47275b95ac35c29b2553f15a903ff1d9",
+    "semantic_hash": ""
+  },
+  "src/NarutoGojo/Personajes.tsx": {
+    "mtime": 1796837045.7061129,
+    "seen": 1796837128.6042278,
+    "ast_hash": "296a62b2b44a86e0d26cb836d576a771",
+    "semantic_hash": ""
+  },
+  "src/NarutoGojo/Reel.tsx": {
+    "mtime": 1796836698.7680898,
+    "seen": 1796837128.6042292,
+    "ast_hash": "60c9701102d8f3778526556ddd577890",
+    "semantic_hash": ""
+  },
+  "src/NarutoGojo/efectos.ts": {
+    "mtime": 1796836811.6956327,
+    "seen": 1796837128.6042304,
+    "ast_hash": "d0e31a4dacf1941a968616a482eda7c1",
+    "semantic_hash": ""
+  },
+  "src/NarutoGojo/escenas.ts": {
+    "mtime": 1796836698.7603686,
+    "seen": 1796837128.604231,
+    "ast_hash": "9c6eced6125bee231db400b51341024a",
+    "semantic_hash": ""
+  },
+  "src/NarutoGojo/guion.json": {
+    "mtime": 1796836297.6939194,
+    "seen": 1796837128.6042328,
+    "ast_hash": "6cab79ab09078a3e991912026d0dd799",
+    "semantic_hash": ""
+  },
+  "src/NarutoGojo/tiempos.json": {
+    "mtime": 1796836376.987651,
+    "seen": 1796837128.604234,
+    "ast_hash": "9a52c9a1b2372e319ef467563c9ffa6e",
+    "semantic_hash": ""
+  },
+  "src/Armada/voz_texto.txt": {
+    "mtime": 1796833722.2523649,
+    "seen": 1796837128.6045704,
+    "ast_hash": "bc6621fb9dce23f8eccab3b0dd6d6d43",
+    "semantic_hash": ""
+  },
+  "public/voz/naruto-gojo.mp3": {
+    "mtime": 1796836337.1040683,
+    "seen": 1796837128.6048567,
+    "ast_hash": "a4ab7c2c1387556db938613ea24d535f",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
