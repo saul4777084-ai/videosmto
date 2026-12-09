@@ -1,0 +1,366 @@
+{
+ "audio": "voz_elevenlabs.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si bebes suficiente agua cada día durante 30 días?",
+   "a": 0.06,
+   "b": 4.44,
+   "dur": 4.38,
+   "palabras": [
+    0,
+    0.1,
+    0.22,
+    0.48,
+    0.7,
+    0.84,
+    1.18,
+    1.46,
+    1.68,
+    2.16,
+    2.6,
+    2.88,
+    3.16,
+    3.46,
+    3.84
+   ]
+  },
+  {
+   "texto": "Vamos a seguir cada sorbo por dentro.",
+   "a": 5.21,
+   "b": 7.4,
+   "dur": 2.19,
+   "palabras": [
+    0.03,
+    0.31,
+    0.51,
+    0.75,
+    1.15,
+    1.57,
+    1.79
+   ]
+  },
+  {
+   "texto": "5 minutos después, el agua sale del estómago y empieza a pasar a tu sangre.",
+   "a": 9.45,
+   "b": 14.05,
+   "dur": 4.6,
+   "palabras": [
+    0.03,
+    0.41,
+    0.65,
+    1.59,
+    1.79,
+    1.97,
+    2.29,
+    2.47,
+    2.97,
+    3.13,
+    3.53,
+    3.67,
+    3.91,
+    4.05,
+    4.19
+   ]
+  },
+  {
+   "texto": "Tu sangre recupera volumen, y tu corazón no tiene que esforzarse tanto.",
+   "a": 14.69,
+   "b": 19.1,
+   "dur": 4.41,
+   "palabras": [
+    0.03,
+    0.19,
+    0.51,
+    1.09,
+    1.51,
+    2.13,
+    2.27,
+    2.61,
+    3.01,
+    3.31,
+    3.47,
+    4.03
+   ]
+  },
+  {
+   "texto": "1 hora. Tu cerebro, que es casi un 75 % agua, se rehidrata.",
+   "a": 20.75,
+   "b": 27.34,
+   "dur": 6.59,
+   "palabras": [
+    0.03,
+    0.59,
+    1.79,
+    2.29,
+    3.01,
+    3.17,
+    3.33,
+    3.61,
+    3.83,
+    4.35,
+    4.87,
+    5.87,
+    5.99
+   ]
+  },
+  {
+   "texto": "Si estabas deshidratado, mejoran la concentración y el ánimo, y el dolor de cabeza puede desaparecer.",
+   "a": 27.32,
+   "b": 34.35,
+   "dur": 7.03,
+   "palabras": [
+    0.02,
+    0.94,
+    1.3,
+    2.34,
+    2.8,
+    2.9,
+    3.62,
+    3.98,
+    4.1,
+    4.62,
+    4.86,
+    4.98,
+    5.2,
+    5.34,
+    5.74,
+    6.2
+   ]
+  },
+  {
+   "texto": "Y tus riñones filtran la sangre y eliminan los desechos.",
+   "a": 34.94,
+   "b": 38.47,
+   "dur": 3.53,
+   "palabras": [
+    0.04,
+    0.2,
+    0.32,
+    0.82,
+    1.34,
+    1.54,
+    1.88,
+    2.26,
+    2.7,
+    2.88
+   ]
+  },
+  {
+   "texto": "1 día. Tu orina se vuelve más clara: la señal de que estás bien hidratado.",
+   "a": 40.23,
+   "b": 45.49,
+   "dur": 5.26,
+   "palabras": [
+    0.03,
+    0.21,
+    1.19,
+    1.37,
+    1.67,
+    1.87,
+    2.15,
+    2.37,
+    3.23,
+    3.35,
+    3.71,
+    3.85,
+    3.93,
+    4.23,
+    4.55
+   ]
+  },
+  {
+   "texto": "Y tu cuerpo controla mejor su temperatura: cuando hace calor, sudas y te refrescas.",
+   "a": 46.11,
+   "b": 51.75,
+   "dur": 5.64,
+   "palabras": [
+    0.03,
+    0.19,
+    0.29,
+    0.57,
+    1.07,
+    1.37,
+    1.57,
+    2.67,
+    2.97,
+    3.25,
+    4.07,
+    4.49,
+    4.83,
+    4.95
+   ]
+  },
+  {
+   "texto": "1 semana. El agua mantiene blandas las heces, y tu intestino funciona con más regularidad.",
+   "a": 53.03,
+   "b": 59.2,
+   "dur": 6.17,
+   "palabras": [
+    0.03,
+    0.61,
+    1.53,
+    1.71,
+    1.91,
+    2.33,
+    2.83,
+    2.99,
+    3.73,
+    3.79,
+    3.91,
+    4.39,
+    4.93,
+    5.21,
+    5.47
+   ]
+  },
+  {
+   "texto": "Tus articulaciones también lo notan: el cartílago que las protege es, en gran parte, agua.",
+   "a": 59.83,
+   "b": 66.02,
+   "dur": 6.19,
+   "palabras": [
+    0.03,
+    0.15,
+    0.83,
+    1.35,
+    1.57,
+    2.39,
+    2.51,
+    2.97,
+    3.15,
+    3.29,
+    3.77,
+    4.57,
+    4.69,
+    4.85,
+    5.73
+   ]
+  },
+  {
+   "texto": "1 mes. Con una orina más diluida, baja el riesgo de piedras en el riñón.",
+   "a": 67.7,
+   "b": 72.8,
+   "dur": 5.1,
+   "palabras": [
+    0.04,
+    0.22,
+    1.48,
+    1.62,
+    1.82,
+    2.08,
+    2.32,
+    3.22,
+    3.36,
+    3.54,
+    3.92,
+    4.04,
+    4.4,
+    4.58,
+    4.68
+   ]
+  },
+  {
+   "texto": "Beber un vaso antes de comer te ayuda a sentirte lleno antes.",
+   "a": 73.45,
+   "b": 76.88,
+   "dur": 3.43,
+   "palabras": [
+    0.03,
+    0.27,
+    0.39,
+    0.71,
+    0.91,
+    1.07,
+    1.29,
+    1.61,
+    1.85,
+    1.99,
+    2.55,
+    2.85
+   ]
+  },
+  {
+   "texto": "Y si cambias los refrescos por agua, te ahorras cientos de calorías de azúcar cada semana.",
+   "a": 77.42,
+   "b": 82.64,
+   "dur": 5.22,
+   "palabras": [
+    0.04,
+    0.22,
+    0.32,
+    0.72,
+    0.86,
+    1.38,
+    1.64,
+    2.38,
+    2.4,
+    2.76,
+    3.26,
+    3.46,
+    3.88,
+    3.98,
+    4.28,
+    4.62
+   ]
+  },
+  {
+   "texto": "No hace falta beber litros a la fuerza: escucha tu sed y fíjate en el color de tu orina.",
+   "a": 84.11,
+   "b": 89.82,
+   "dur": 5.71,
+   "palabras": [
+    0.03,
+    0.35,
+    0.55,
+    0.83,
+    1.05,
+    1.57,
+    1.69,
+    1.77,
+    2.73,
+    3.15,
+    3.33,
+    3.61,
+    4.01,
+    4.45,
+    4.61,
+    4.71,
+    4.95,
+    5.13,
+    5.29
+   ]
+  },
+  {
+   "texto": "Un vaso de agua al despertar es un buen comienzo.",
+   "a": 90.31,
+   "b": 93.22,
+   "dur": 2.91,
+   "palabras": [
+    0.03,
+    0.17,
+    0.47,
+    0.55,
+    0.75,
+    0.89,
+    1.45,
+    1.91,
+    2.09,
+    2.25
+   ]
+  },
+  {
+   "texto": "¿Cuántos vasos bebes tú al día?",
+   "a": 94.01,
+   "b": 95.59,
+   "dur": 1.58,
+   "palabras": [
+    0.03,
+    0.33,
+    0.67,
+    0.95,
+    1.15,
+    1.27
+   ]
+  }
+ ]
+}

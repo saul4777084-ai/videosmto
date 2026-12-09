@@ -1,47 +1,47 @@
 {
- "duracion": 98.049,
+ "duracion": 96.34,
  "escenas": [
   {
    "id": "intro",
    "titulo": "INTRODUCCIÓN",
    "inicio": 0.0,
-   "fin": 9.086
+   "fin": 8.57
   },
   {
    "id": "min5",
    "titulo": "5 MINUTOS",
-   "inicio": 9.086,
-   "fin": 21.19
+   "inicio": 8.57,
+   "fin": 19.48
   },
   {
    "id": "hora1",
    "titulo": "1 HORA",
-   "inicio": 21.19,
-   "fin": 39.999
+   "inicio": 19.48,
+   "fin": 38.93
   },
   {
    "id": "dia1",
    "titulo": "1 DÍA",
-   "inicio": 39.999,
-   "fin": 52.344
+   "inicio": 38.93,
+   "fin": 51.73
   },
   {
    "id": "sem1",
    "titulo": "1 SEMANA",
-   "inicio": 52.344,
-   "fin": 66.417
+   "inicio": 51.73,
+   "fin": 65.99
   },
   {
    "id": "mes1",
    "titulo": "1 MES",
-   "inicio": 66.417,
-   "fin": 83.179
+   "inicio": 65.99,
+   "fin": 82.04
   },
   {
    "id": "final",
    "titulo": "FINAL",
-   "inicio": 83.179,
-   "fin": 98.049
+   "inicio": 82.04,
+   "fin": 96.34
   }
  ],
  "frases": [
@@ -50,394 +50,394 @@
    "texto": "¿Qué le pasa a tu cuerpo si bebes suficiente agua cada día durante 30 días?",
    "voz": "¿Qué le pasa a tu cuerpo si bebes suficiente agua cada día durante treinta días?",
    "inicio": 0.6,
-   "fin": 5.393,
+   "fin": 4.98,
    "pausa": 0.5,
    "palabras": [
     0.6,
-    0.92,
-    1.111,
-    1.431,
-    1.559,
-    1.75,
-    2.198,
-    2.389,
-    2.773,
-    3.476,
-    3.795,
-    4.115,
-    4.37,
-    4.882,
-    5.073
+    0.7,
+    0.82,
+    1.08,
+    1.3,
+    1.44,
+    1.78,
+    2.06,
+    2.28,
+    2.76,
+    3.2,
+    3.48,
+    3.76,
+    4.06,
+    4.44
    ]
   },
   {
    "escena": "intro",
    "texto": "Vamos a seguir cada sorbo por dentro.",
    "voz": "Vamos a seguir cada sorbo por dentro.",
-   "inicio": 5.893,
-   "fin": 8.186,
+   "inicio": 5.48,
+   "fin": 7.67,
    "pausa": 0.0,
    "palabras": [
-    5.893,
-    6.265,
-    6.389,
-    6.822,
-    7.132,
-    7.504,
-    7.752
+    5.51,
+    5.79,
+    5.99,
+    6.23,
+    6.63,
+    7.05,
+    7.27
    ]
   },
   {
    "escena": "min5",
    "texto": "5 minutos después, el agua sale del estómago y empieza a pasar a tu sangre.",
    "voz": "Cinco minutos después, el agua sale del estómago y empieza a pasar a tu sangre.",
-   "inicio": 9.686,
-   "fin": 15.056,
+   "inicio": 9.17,
+   "fin": 13.77,
    "pausa": 0.4,
    "palabras": [
-    9.686,
-    9.829,
-    10.402,
-    11.046,
-    11.261,
-    11.619,
-    11.977,
-    12.263,
-    12.908,
-    13.051,
-    13.624,
-    13.767,
-    14.197,
-    14.34,
-    14.555
+    9.2,
+    9.58,
+    9.82,
+    10.76,
+    10.96,
+    11.14,
+    11.46,
+    11.64,
+    12.14,
+    12.3,
+    12.7,
+    12.84,
+    13.08,
+    13.22,
+    13.36
    ]
   },
   {
    "escena": "min5",
    "texto": "Tu sangre recupera volumen, y tu corazón no tiene que esforzarse tanto.",
    "voz": "Tu sangre recupera volumen, y tu corazón no tiene que esforzarse tanto.",
-   "inicio": 15.456,
-   "fin": 20.29,
+   "inicio": 14.17,
+   "fin": 18.58,
    "pausa": 0.0,
    "palabras": [
-    15.456,
-    15.66,
-    16.137,
-    16.749,
-    17.362,
-    17.498,
-    17.703,
-    18.247,
-    18.452,
-    18.86,
-    19.132,
-    19.881
+    14.2,
+    14.36,
+    14.68,
+    15.26,
+    15.68,
+    16.3,
+    16.44,
+    16.78,
+    17.18,
+    17.48,
+    17.64,
+    18.2
    ]
   },
   {
    "escena": "hora1",
    "texto": "1 hora. Tu cerebro, que es casi un 75 % agua, se rehidrata.",
    "voz": "Una hora. Tu cerebro, que es casi un setenta y cinco por ciento agua, se rehidrata.",
-   "inicio": 21.79,
-   "fin": 27.559,
+   "inicio": 20.08,
+   "fin": 26.67,
    "pausa": 0.4,
    "palabras": [
-    21.79,
-    21.986,
-    22.572,
-    22.865,
-    23.745,
-    24.137,
+    20.11,
+    20.67,
+    21.87,
+    22.37,
+    23.09,
+    23.25,
+    23.41,
+    23.69,
+    23.91,
     24.43,
-    24.919,
-    25.212,
-    25.505,
-    25.701,
-    26.288,
-    26.581
+    24.95,
+    25.95,
+    26.07
    ]
   },
   {
    "escena": "hora1",
    "texto": "Si estabas deshidratado, mejoran la concentración y el ánimo, y el dolor de cabeza puede desaparecer.",
    "voz": "Si estabas deshidratado, mejoran la concentración y el ánimo, y el dolor de cabeza puede desaparecer.",
-   "inicio": 27.959,
-   "fin": 35.156,
+   "inicio": 27.07,
+   "fin": 34.1,
    "pausa": 0.4,
    "palabras": [
-    27.959,
-    28.172,
-    28.742,
-    29.74,
-    30.31,
-    30.524,
-    31.522,
-    31.664,
-    31.878,
-    32.377,
-    32.519,
-    32.733,
-    33.16,
-    33.374,
-    33.873,
-    34.301
+    27.09,
+    28.01,
+    28.37,
+    29.41,
+    29.87,
+    29.97,
+    30.69,
+    31.05,
+    31.17,
+    31.69,
+    31.93,
+    32.05,
+    32.27,
+    32.41,
+    32.81,
+    33.27
    ]
   },
   {
    "escena": "hora1",
    "texto": "Y tus riñones filtran la sangre y eliminan los desechos.",
    "voz": "Y tus riñones filtran la sangre y eliminan los desechos.",
-   "inicio": 35.556,
-   "fin": 39.099,
+   "inicio": 34.5,
+   "fin": 38.03,
    "pausa": 0.0,
    "palabras": [
-    35.556,
-    35.682,
-    35.935,
-    36.441,
-    36.948,
-    37.137,
-    37.58,
-    37.707,
-    38.276,
-    38.529
+    34.54,
+    34.7,
+    34.82,
+    35.32,
+    35.84,
+    36.04,
+    36.38,
+    36.76,
+    37.2,
+    37.38
    ]
   },
   {
    "escena": "dia1",
    "texto": "1 día. Tu orina se vuelve más clara: la señal de que estás bien hidratado.",
    "voz": "Un día. Tu orina se vuelve más clara: la señal de que estás bien hidratado.",
-   "inicio": 40.599,
-   "fin": 45.354,
+   "inicio": 39.53,
+   "fin": 44.79,
    "pausa": 0.4,
    "palabras": [
-    40.599,
-    40.727,
-    41.048,
-    41.241,
-    41.627,
-    41.82,
-    42.269,
-    42.527,
-    42.976,
-    43.169,
-    43.555,
-    43.748,
-    44.005,
-    44.39,
-    44.712
+    39.56,
+    39.74,
+    40.72,
+    40.9,
+    41.2,
+    41.4,
+    41.68,
+    41.9,
+    42.76,
+    42.88,
+    43.24,
+    43.38,
+    43.46,
+    43.76,
+    44.08
    ]
   },
   {
    "escena": "dia1",
    "texto": "Y tu cuerpo controla mejor su temperatura: cuando hace calor, sudas y te refrescas.",
    "voz": "Y tu cuerpo controla mejor su temperatura: cuando hace calor, sudas y te refrescas.",
-   "inicio": 45.754,
-   "fin": 51.444,
+   "inicio": 45.19,
+   "fin": 50.83,
    "pausa": 0.0,
    "palabras": [
-    45.754,
-    45.891,
-    46.097,
-    46.577,
-    47.194,
-    47.605,
-    47.811,
-    48.702,
-    49.182,
-    49.525,
-    50.005,
-    50.416,
-    50.553,
-    50.759
+    45.22,
+    45.38,
+    45.48,
+    45.76,
+    46.26,
+    46.56,
+    46.76,
+    47.86,
+    48.16,
+    48.44,
+    49.26,
+    49.68,
+    50.02,
+    50.14
    ]
   },
   {
    "escena": "sem1",
    "texto": "1 semana. El agua mantiene blandas las heces, y tu intestino funciona con más regularidad.",
    "voz": "Una semana. El agua mantiene blandas las heces, y tu intestino funciona con más regularidad.",
-   "inicio": 52.944,
-   "fin": 59.029,
+   "inicio": 52.33,
+   "fin": 58.5,
    "pausa": 0.4,
    "palabras": [
-    52.944,
-    53.079,
-    53.62,
-    53.823,
-    54.161,
-    54.77,
-    55.31,
-    55.581,
-    56.054,
-    56.189,
-    56.392,
-    57.068,
-    57.677,
-    57.947,
-    58.217
+    52.36,
+    52.94,
+    53.86,
+    54.04,
+    54.24,
+    54.66,
+    55.16,
+    55.32,
+    56.06,
+    56.12,
+    56.24,
+    56.72,
+    57.26,
+    57.54,
+    57.8
    ]
   },
   {
    "escena": "sem1",
    "texto": "Tus articulaciones también lo notan: el cartílago que las protege es, en gran parte, agua.",
    "voz": "Tus articulaciones también lo notan: el cartílago que las protege es, en gran parte, agua.",
-   "inicio": 59.429,
-   "fin": 65.517,
+   "inicio": 58.9,
+   "fin": 65.09,
    "pausa": 0.0,
    "palabras": [
-    59.429,
-    59.699,
-    60.714,
-    61.255,
-    61.458,
-    61.932,
-    62.135,
-    62.811,
-    63.082,
-    63.352,
-    63.894,
-    64.164,
-    64.367,
-    64.705,
-    65.179
+    58.93,
+    59.05,
+    59.73,
+    60.25,
+    60.47,
+    61.29,
+    61.41,
+    61.87,
+    62.05,
+    62.19,
+    62.67,
+    63.47,
+    63.59,
+    63.75,
+    64.63
    ]
   },
   {
    "escena": "mes1",
    "texto": "1 mes. Con una orina más diluida, baja el riesgo de piedras en el riñón.",
    "voz": "Un mes. Con una orina más diluida, baja el riesgo de piedras en el riñón.",
-   "inicio": 67.017,
-   "fin": 71.673,
+   "inicio": 66.59,
+   "fin": 71.69,
    "pausa": 0.4,
    "palabras": [
-    67.017,
-    67.146,
-    67.47,
-    67.728,
-    67.987,
-    68.375,
-    68.634,
-    69.216,
-    69.539,
-    69.733,
-    70.186,
-    70.38,
-    70.897,
-    71.091,
-    71.285
+    66.63,
+    66.81,
+    68.07,
+    68.21,
+    68.41,
+    68.67,
+    68.91,
+    69.81,
+    69.95,
+    70.13,
+    70.51,
+    70.63,
+    70.99,
+    71.17,
+    71.27
    ]
   },
   {
    "escena": "mes1",
    "texto": "Beber un vaso antes de comer te ayuda a sentirte lleno antes.",
    "voz": "Beber un vaso antes de comer te ayuda a sentirte lleno antes.",
-   "inicio": 72.073,
-   "fin": 76.151,
+   "inicio": 72.09,
+   "fin": 75.52,
    "pausa": 0.4,
    "palabras": [
-    72.073,
-    72.474,
-    72.675,
-    73.009,
-    73.41,
-    73.611,
-    74.012,
-    74.212,
-    74.614,
-    74.747,
-    75.349,
-    75.75
+    72.12,
+    72.36,
+    72.48,
+    72.8,
+    73.0,
+    73.16,
+    73.38,
+    73.7,
+    73.94,
+    74.08,
+    74.64,
+    74.94
    ]
   },
   {
    "escena": "mes1",
    "texto": "Y si cambias los refrescos por agua, te ahorras cientos de calorías de azúcar cada semana.",
    "voz": "Y si cambias los refrescos por agua, te ahorras cientos de calorías de azúcar cada semana.",
-   "inicio": 76.551,
-   "fin": 82.279,
+   "inicio": 75.92,
+   "fin": 81.14,
    "pausa": 0.0,
    "palabras": [
-    76.551,
-    76.679,
-    76.87,
-    77.379,
-    77.633,
-    78.27,
-    78.524,
-    78.906,
-    79.097,
-    79.606,
-    80.115,
-    80.306,
-    80.879,
-    81.07,
-    81.515,
-    81.833
+    75.96,
+    76.14,
+    76.24,
+    76.64,
+    76.78,
+    77.3,
+    77.56,
+    78.3,
+    78.32,
+    78.68,
+    79.18,
+    79.38,
+    79.8,
+    79.9,
+    80.2,
+    80.54
    ]
   },
   {
    "escena": "final",
    "texto": "No hace falta beber litros a la fuerza: escucha tu sed y fíjate en el color de tu orina.",
    "voz": "No hace falta beber litros a la fuerza: escucha tu sed y fíjate en el color de tu orina.",
-   "inicio": 83.779,
-   "fin": 89.784,
+   "inicio": 82.64,
+   "fin": 88.35,
    "pausa": 0.4,
    "palabras": [
-    83.779,
-    83.983,
-    84.325,
-    84.734,
-    85.144,
-    85.621,
-    85.758,
-    85.962,
-    86.508,
-    87.054,
-    87.259,
-    87.532,
-    87.669,
-    88.146,
-    88.351,
-    88.556,
-    88.965,
-    89.17,
-    89.375
+    82.67,
+    82.99,
+    83.19,
+    83.47,
+    83.69,
+    84.21,
+    84.33,
+    84.41,
+    85.37,
+    85.79,
+    85.97,
+    86.25,
+    86.65,
+    87.09,
+    87.25,
+    87.35,
+    87.59,
+    87.77,
+    87.93
    ]
   },
   {
    "escena": "final",
    "texto": "Un vaso de agua al despertar es un buen comienzo.",
    "voz": "Un vaso de agua al despertar es un buen comienzo.",
-   "inicio": 90.184,
-   "fin": 93.191,
+   "inicio": 88.75,
+   "fin": 91.66,
    "pausa": 0.5,
    "palabras": [
-    90.184,
-    90.368,
-    90.675,
-    90.859,
-    91.166,
-    91.35,
-    91.964,
-    92.148,
-    92.332,
-    92.639
+    88.78,
+    88.92,
+    89.22,
+    89.3,
+    89.5,
+    89.64,
+    90.2,
+    90.66,
+    90.84,
+    91.0
    ]
   },
   {
    "escena": "final",
    "texto": "¿Cuántos vasos bebes tú al día?",
    "voz": "¿Cuántos vasos bebes tú al día?",
-   "inicio": 93.691,
-   "fin": 95.449,
+   "inicio": 92.16,
+   "fin": 93.74,
    "pausa": 0.0,
    "palabras": [
-    93.691,
-    94.202,
-    94.542,
-    94.882,
-    95.052,
-    95.222
+    92.19,
+    92.49,
+    92.83,
+    93.11,
+    93.31,
+    93.43
    ]
   }
  ],
@@ -445,555 +445,555 @@
   {
    "texto": "¿Qué le pasa a tu cuerpo",
    "inicio": 0.6,
-   "fin": 2.198,
+   "fin": 1.78,
    "palabras": [
     0.6,
-    0.92,
-    1.111,
-    1.431,
-    1.559,
-    1.75
+    0.7,
+    0.82,
+    1.08,
+    1.3,
+    1.44
    ]
   },
   {
    "texto": "si bebes suficiente agua",
-   "inicio": 2.198,
-   "fin": 3.795,
+   "inicio": 1.78,
+   "fin": 3.2,
    "palabras": [
-    2.198,
-    2.389,
-    2.773,
-    3.476
+    1.78,
+    2.06,
+    2.28,
+    2.76
    ]
   },
   {
    "texto": "cada día durante 30 días?",
-   "inicio": 3.795,
-   "fin": 5.393,
+   "inicio": 3.2,
+   "fin": 4.98,
    "palabras": [
-    3.795,
-    4.115,
-    4.37,
-    4.882,
-    5.073
+    3.2,
+    3.48,
+    3.76,
+    4.06,
+    4.44
    ]
   },
   {
    "texto": "Vamos a seguir cada sorbo por dentro.",
-   "inicio": 5.893,
-   "fin": 8.186,
+   "inicio": 5.51,
+   "fin": 7.67,
    "palabras": [
-    5.893,
-    6.265,
-    6.389,
-    6.822,
-    7.132,
-    7.504,
-    7.752
+    5.51,
+    5.79,
+    5.99,
+    6.23,
+    6.63,
+    7.05,
+    7.27
    ]
   },
   {
    "texto": "5 minutos después,",
-   "inicio": 9.686,
-   "fin": 11.046,
+   "inicio": 9.2,
+   "fin": 10.76,
    "palabras": [
-    9.686,
-    9.829,
-    10.402
+    9.2,
+    9.58,
+    9.82
    ]
   },
   {
    "texto": "el agua sale del estómago",
-   "inicio": 11.046,
-   "fin": 12.908,
+   "inicio": 10.76,
+   "fin": 12.14,
    "palabras": [
-    11.046,
-    11.261,
-    11.619,
-    11.977,
-    12.263
+    10.76,
+    10.96,
+    11.14,
+    11.46,
+    11.64
    ]
   },
   {
    "texto": "y empieza a pasar a tu sangre.",
-   "inicio": 12.908,
-   "fin": 15.056,
+   "inicio": 12.14,
+   "fin": 13.77,
    "palabras": [
-    12.908,
-    13.051,
-    13.624,
-    13.767,
-    14.197,
-    14.34,
-    14.555
+    12.14,
+    12.3,
+    12.7,
+    12.84,
+    13.08,
+    13.22,
+    13.36
    ]
   },
   {
    "texto": "Tu sangre recupera volumen,",
-   "inicio": 15.456,
-   "fin": 17.362,
+   "inicio": 14.2,
+   "fin": 15.68,
    "palabras": [
-    15.456,
-    15.66,
-    16.137,
-    16.749
+    14.2,
+    14.36,
+    14.68,
+    15.26
    ]
   },
   {
    "texto": "y tu corazón",
-   "inicio": 17.362,
-   "fin": 18.247,
+   "inicio": 15.68,
+   "fin": 16.78,
    "palabras": [
-    17.362,
-    17.498,
-    17.703
+    15.68,
+    16.3,
+    16.44
    ]
   },
   {
    "texto": "no tiene que esforzarse tanto.",
-   "inicio": 18.247,
-   "fin": 20.29,
+   "inicio": 16.78,
+   "fin": 18.58,
    "palabras": [
-    18.247,
-    18.452,
-    18.86,
-    19.132,
-    19.881
+    16.78,
+    17.18,
+    17.48,
+    17.64,
+    18.2
    ]
   },
   {
    "texto": "1 hora.",
-   "inicio": 21.79,
-   "fin": 22.572,
+   "inicio": 20.11,
+   "fin": 21.87,
    "palabras": [
-    21.79,
-    21.986
+    20.11,
+    20.67
    ]
   },
   {
    "texto": "Tu cerebro,",
-   "inicio": 22.572,
-   "fin": 23.745,
+   "inicio": 21.87,
+   "fin": 23.09,
    "palabras": [
-    22.572,
-    22.865
+    21.87,
+    22.37
    ]
   },
   {
    "texto": "que es casi un 75 % agua,",
-   "inicio": 23.745,
-   "fin": 26.288,
+   "inicio": 23.09,
+   "fin": 25.95,
    "palabras": [
-    23.745,
-    24.137,
+    23.09,
+    23.25,
+    23.41,
+    23.69,
+    23.91,
     24.43,
-    24.919,
-    25.212,
-    25.505,
-    25.701
+    24.95
    ]
   },
   {
    "texto": "se rehidrata.",
-   "inicio": 26.288,
-   "fin": 27.559,
+   "inicio": 25.95,
+   "fin": 26.67,
    "palabras": [
-    26.288,
-    26.581
+    25.95,
+    26.07
    ]
   },
   {
    "texto": "Si estabas deshidratado,",
-   "inicio": 27.959,
-   "fin": 29.74,
+   "inicio": 27.09,
+   "fin": 29.41,
    "palabras": [
-    27.959,
-    28.172,
-    28.742
+    27.09,
+    28.01,
+    28.37
    ]
   },
   {
    "texto": "mejoran la concentración y el ánimo,",
-   "inicio": 29.74,
-   "fin": 32.377,
+   "inicio": 29.41,
+   "fin": 31.69,
    "palabras": [
-    29.74,
-    30.31,
-    30.524,
-    31.522,
-    31.664,
-    31.878
+    29.41,
+    29.87,
+    29.97,
+    30.69,
+    31.05,
+    31.17
    ]
   },
   {
    "texto": "y el dolor de cabeza puede desaparecer.",
-   "inicio": 32.377,
-   "fin": 35.156,
+   "inicio": 31.69,
+   "fin": 34.1,
    "palabras": [
-    32.377,
-    32.519,
-    32.733,
-    33.16,
-    33.374,
-    33.873,
-    34.301
+    31.69,
+    31.93,
+    32.05,
+    32.27,
+    32.41,
+    32.81,
+    33.27
    ]
   },
   {
    "texto": "Y tus riñones filtran",
-   "inicio": 35.556,
-   "fin": 36.948,
+   "inicio": 34.54,
+   "fin": 35.84,
    "palabras": [
-    35.556,
-    35.682,
-    35.935,
-    36.441
+    34.54,
+    34.7,
+    34.82,
+    35.32
    ]
   },
   {
    "texto": "la sangre y eliminan los desechos.",
-   "inicio": 36.948,
-   "fin": 39.099,
+   "inicio": 35.84,
+   "fin": 38.03,
    "palabras": [
-    36.948,
-    37.137,
-    37.58,
-    37.707,
-    38.276,
-    38.529
+    35.84,
+    36.04,
+    36.38,
+    36.76,
+    37.2,
+    37.38
    ]
   },
   {
    "texto": "1 día.",
-   "inicio": 40.599,
-   "fin": 41.048,
+   "inicio": 39.56,
+   "fin": 40.72,
    "palabras": [
-    40.599,
-    40.727
+    39.56,
+    39.74
    ]
   },
   {
    "texto": "Tu orina se vuelve más clara:",
-   "inicio": 41.048,
-   "fin": 42.976,
+   "inicio": 40.72,
+   "fin": 42.76,
    "palabras": [
-    41.048,
-    41.241,
-    41.627,
-    41.82,
-    42.269,
-    42.527
+    40.72,
+    40.9,
+    41.2,
+    41.4,
+    41.68,
+    41.9
    ]
   },
   {
    "texto": "la señal de que estás bien hidratado.",
-   "inicio": 42.976,
-   "fin": 45.354,
+   "inicio": 42.76,
+   "fin": 44.79,
    "palabras": [
-    42.976,
-    43.169,
-    43.555,
-    43.748,
-    44.005,
-    44.39,
-    44.712
+    42.76,
+    42.88,
+    43.24,
+    43.38,
+    43.46,
+    43.76,
+    44.08
    ]
   },
   {
    "texto": "Y tu cuerpo controla mejor su temperatura:",
-   "inicio": 45.754,
-   "fin": 48.702,
+   "inicio": 45.22,
+   "fin": 47.86,
    "palabras": [
-    45.754,
-    45.891,
-    46.097,
-    46.577,
-    47.194,
-    47.605,
-    47.811
+    45.22,
+    45.38,
+    45.48,
+    45.76,
+    46.26,
+    46.56,
+    46.76
    ]
   },
   {
    "texto": "cuando hace calor,",
-   "inicio": 48.702,
-   "fin": 50.005,
+   "inicio": 47.86,
+   "fin": 49.26,
    "palabras": [
-    48.702,
-    49.182,
-    49.525
+    47.86,
+    48.16,
+    48.44
    ]
   },
   {
    "texto": "sudas y te refrescas.",
-   "inicio": 50.005,
-   "fin": 51.444,
+   "inicio": 49.26,
+   "fin": 50.83,
    "palabras": [
-    50.005,
-    50.416,
-    50.553,
-    50.759
+    49.26,
+    49.68,
+    50.02,
+    50.14
    ]
   },
   {
    "texto": "1 semana.",
-   "inicio": 52.944,
-   "fin": 53.62,
+   "inicio": 52.36,
+   "fin": 53.86,
    "palabras": [
-    52.944,
-    53.079
+    52.36,
+    52.94
    ]
   },
   {
    "texto": "El agua mantiene blandas las heces,",
-   "inicio": 53.62,
-   "fin": 56.054,
+   "inicio": 53.86,
+   "fin": 56.06,
    "palabras": [
-    53.62,
-    53.823,
-    54.161,
-    54.77,
-    55.31,
-    55.581
+    53.86,
+    54.04,
+    54.24,
+    54.66,
+    55.16,
+    55.32
    ]
   },
   {
    "texto": "y tu intestino funciona con más regularidad.",
-   "inicio": 56.054,
-   "fin": 59.029,
+   "inicio": 56.06,
+   "fin": 58.5,
    "palabras": [
-    56.054,
-    56.189,
-    56.392,
-    57.068,
-    57.677,
-    57.947,
-    58.217
+    56.06,
+    56.12,
+    56.24,
+    56.72,
+    57.26,
+    57.54,
+    57.8
    ]
   },
   {
    "texto": "Tus articulaciones también lo notan:",
-   "inicio": 59.429,
-   "fin": 61.932,
+   "inicio": 58.93,
+   "fin": 61.29,
    "palabras": [
-    59.429,
-    59.699,
-    60.714,
-    61.255,
-    61.458
+    58.93,
+    59.05,
+    59.73,
+    60.25,
+    60.47
    ]
   },
   {
    "texto": "el cartílago que las protege es,",
-   "inicio": 61.932,
-   "fin": 64.164,
+   "inicio": 61.29,
+   "fin": 63.47,
    "palabras": [
-    61.932,
-    62.135,
-    62.811,
-    63.082,
-    63.352,
-    63.894
+    61.29,
+    61.41,
+    61.87,
+    62.05,
+    62.19,
+    62.67
    ]
   },
   {
    "texto": "en gran parte, agua.",
-   "inicio": 64.164,
-   "fin": 65.517,
+   "inicio": 63.47,
+   "fin": 65.09,
    "palabras": [
-    64.164,
-    64.367,
-    64.705,
-    65.179
+    63.47,
+    63.59,
+    63.75,
+    64.63
    ]
   },
   {
    "texto": "1 mes.",
-   "inicio": 67.017,
-   "fin": 67.47,
+   "inicio": 66.63,
+   "fin": 68.07,
    "palabras": [
-    67.017,
-    67.146
+    66.63,
+    66.81
    ]
   },
   {
    "texto": "Con una orina más diluida,",
-   "inicio": 67.47,
-   "fin": 69.216,
+   "inicio": 68.07,
+   "fin": 69.81,
    "palabras": [
-    67.47,
-    67.728,
-    67.987,
-    68.375,
-    68.634
+    68.07,
+    68.21,
+    68.41,
+    68.67,
+    68.91
    ]
   },
   {
    "texto": "baja el riesgo",
-   "inicio": 69.216,
-   "fin": 70.186,
+   "inicio": 69.81,
+   "fin": 70.51,
    "palabras": [
-    69.216,
-    69.539,
-    69.733
+    69.81,
+    69.95,
+    70.13
    ]
   },
   {
    "texto": "de piedras en el riñón.",
-   "inicio": 70.186,
-   "fin": 71.673,
+   "inicio": 70.51,
+   "fin": 71.69,
    "palabras": [
-    70.186,
-    70.38,
-    70.897,
-    71.091,
-    71.285
+    70.51,
+    70.63,
+    70.99,
+    71.17,
+    71.27
    ]
   },
   {
    "texto": "Beber un vaso antes de comer",
-   "inicio": 72.073,
-   "fin": 74.012,
+   "inicio": 72.12,
+   "fin": 73.38,
    "palabras": [
-    72.073,
-    72.474,
-    72.675,
-    73.009,
-    73.41,
-    73.611
+    72.12,
+    72.36,
+    72.48,
+    72.8,
+    73.0,
+    73.16
    ]
   },
   {
    "texto": "te ayuda a sentirte lleno antes.",
-   "inicio": 74.012,
-   "fin": 76.151,
+   "inicio": 73.38,
+   "fin": 75.52,
    "palabras": [
-    74.012,
-    74.212,
-    74.614,
-    74.747,
-    75.349,
-    75.75
+    73.38,
+    73.7,
+    73.94,
+    74.08,
+    74.64,
+    74.94
    ]
   },
   {
    "texto": "Y si cambias los refrescos por agua,",
-   "inicio": 76.551,
-   "fin": 78.906,
+   "inicio": 75.96,
+   "fin": 78.3,
    "palabras": [
-    76.551,
-    76.679,
-    76.87,
-    77.379,
-    77.633,
-    78.27,
-    78.524
+    75.96,
+    76.14,
+    76.24,
+    76.64,
+    76.78,
+    77.3,
+    77.56
    ]
   },
   {
    "texto": "te ahorras cientos de calorías",
-   "inicio": 78.906,
-   "fin": 80.879,
+   "inicio": 78.3,
+   "fin": 79.8,
    "palabras": [
-    78.906,
-    79.097,
-    79.606,
-    80.115,
-    80.306
+    78.3,
+    78.32,
+    78.68,
+    79.18,
+    79.38
    ]
   },
   {
    "texto": "de azúcar cada semana.",
-   "inicio": 80.879,
-   "fin": 82.279,
+   "inicio": 79.8,
+   "fin": 81.14,
    "palabras": [
-    80.879,
-    81.07,
-    81.515,
-    81.833
+    79.8,
+    79.9,
+    80.2,
+    80.54
    ]
   },
   {
    "texto": "No hace falta beber",
-   "inicio": 83.779,
-   "fin": 85.144,
+   "inicio": 82.67,
+   "fin": 83.69,
    "palabras": [
-    83.779,
-    83.983,
-    84.325,
-    84.734
+    82.67,
+    82.99,
+    83.19,
+    83.47
    ]
   },
   {
    "texto": "litros a la fuerza:",
-   "inicio": 85.144,
-   "fin": 86.508,
+   "inicio": 83.69,
+   "fin": 85.37,
    "palabras": [
-    85.144,
-    85.621,
-    85.758,
-    85.962
+    83.69,
+    84.21,
+    84.33,
+    84.41
    ]
   },
   {
    "texto": "escucha tu sed y fíjate",
-   "inicio": 86.508,
-   "fin": 88.146,
+   "inicio": 85.37,
+   "fin": 87.09,
    "palabras": [
-    86.508,
-    87.054,
-    87.259,
-    87.532,
-    87.669
+    85.37,
+    85.79,
+    85.97,
+    86.25,
+    86.65
    ]
   },
   {
    "texto": "en el color de tu orina.",
-   "inicio": 88.146,
-   "fin": 89.784,
+   "inicio": 87.09,
+   "fin": 88.35,
    "palabras": [
-    88.146,
-    88.351,
-    88.556,
-    88.965,
-    89.17,
-    89.375
+    87.09,
+    87.25,
+    87.35,
+    87.59,
+    87.77,
+    87.93
    ]
   },
   {
    "texto": "Un vaso de agua",
-   "inicio": 90.184,
-   "fin": 91.166,
+   "inicio": 88.78,
+   "fin": 89.5,
    "palabras": [
-    90.184,
-    90.368,
-    90.675,
-    90.859
+    88.78,
+    88.92,
+    89.22,
+    89.3
    ]
   },
   {
    "texto": "al despertar es un buen comienzo.",
-   "inicio": 91.166,
-   "fin": 93.191,
+   "inicio": 89.5,
+   "fin": 91.66,
    "palabras": [
-    91.166,
-    91.35,
-    91.964,
-    92.148,
-    92.332,
-    92.639
+    89.5,
+    89.64,
+    90.2,
+    90.66,
+    90.84,
+    91.0
    ]
   },
   {
    "texto": "¿Cuántos vasos bebes tú al día?",
-   "inicio": 93.691,
-   "fin": 95.449,
+   "inicio": 92.19,
+   "fin": 93.74,
    "palabras": [
-    93.691,
-    94.202,
-    94.542,
-    94.882,
-    95.052,
-    95.222
+    92.19,
+    92.49,
+    92.83,
+    93.11,
+    93.31,
+    93.43
    ]
   }
  ]

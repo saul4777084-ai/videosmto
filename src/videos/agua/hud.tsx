@@ -156,7 +156,7 @@ export const PanelCerebro: React.FC<{tAbs: number}> = ({tAbs}) => {
   const a = momento('1 hora', 'cerebro') - 0.3;
   const fin = momento('Si estabas', 'Si') - 0.25;
   const o = aparece(tAbs, a, fin, 0.4);
-  const k = interpolate(tAbs, [momento('1 hora', 'agua') - 0.5, momento('1 hora', 'agua') + 0.8], [0, 1], cl);
+  const k = interpolate(tAbs, [a + 0.5, momento('1 hora', 'agua') + 0.5], [0, 1], cl);
   const r = interpolate(tAbs, [momento('1 hora', 'rehidrata') - 0.3, momento('1 hora', 'rehidrata') + 0.4], [0, 1], cl);
   return (
     <Caja o={o} color={CIAN}>
@@ -279,7 +279,7 @@ export const PanelCartilago: React.FC<{tAbs: number}> = ({tAbs}) => {
   const a = momento('Tus articulaciones', 'cartílago') - 0.4;
   const o = aparece(tAbs, a, e.fin + 0.2, 0.4);
   const g = momento('Tus articulaciones', 'agua');
-  const k = interpolate(tAbs, [g - 1.0, g + 0.6], [0, 1], cl);
+  const k = interpolate(tAbs, [a + 0.6, g + 0.4], [0, 1], cl);
   return (
     <Caja o={o} color={CIAN}>
       <Cabecera>CARTÍLAGO</Cabecera>
