@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796832090.8167284,
-    "seen": 1796833252.8828237,
-    "ast_hash": "e06392602b39ee07ac3883bf57f1ac80",
+    "mtime": 1796836480.4107094,
+    "seen": 1796837344.4840233,
+    "ast_hash": "2e7b89100614539c4e8b5c86597f8ee3",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -4842,9 +4842,9 @@
     "semantic_hash": ""
   },
   "src/Autobus/tiempos.json": {
-    "mtime": 1796831677.150237,
-    "seen": 1796833252.8823009,
-    "ast_hash": "6e2085884dcc815e3827233576055916",
+    "mtime": 1796836455.7797804,
+    "seen": 1796837344.4832778,
+    "ast_hash": "ceb7af6eada468f19ae19c96131ed75d",
     "semantic_hash": ""
   },
   "src/comun/Terror/Luz.tsx": {
@@ -4890,15 +4890,15 @@
     "semantic_hash": ""
   },
   "public/voz/autobus.mp3": {
-    "mtime": 1796831643.259335,
-    "seen": 1796833252.8830867,
-    "ast_hash": "57959b5fbae4198c648ed7fc7f3e03af",
+    "mtime": 1796836446.2987075,
+    "seen": 1796837344.484319,
+    "ast_hash": "67c28183cc0ae70b7d455b2458e64eb7",
     "semantic_hash": ""
   },
   "videos/Autobus.mp4": {
-    "mtime": 1796833236.9434297,
-    "seen": 1796833252.8831084,
-    "ast_hash": "9e98c01c2cac2f7bca5a4d47ddb98851",
+    "mtime": 1796837326.5067596,
+    "seen": 1796837344.4843433,
+    "ast_hash": "46e24315e48c63c4146c26470dd31195",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

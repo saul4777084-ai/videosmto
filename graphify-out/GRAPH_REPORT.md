@@ -1,7 +1,7 @@
 # Graph Report - videosmto  (2026-12-09)
 
 ## Corpus Check
-- 515 files · ~446,303 words
+- 515 files · ~446,306 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 22 file(s) not represented in the graph (top: .woff2 15, .geojson 4, (none) 3)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `58cfe43c`
+- Built from commit: `976d2bf0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -305,10 +305,10 @@
   src/Sahara/Ilustraciones.tsx → src/Sahara/MapaSahara.tsx
 - `ContadorPill()` --calls--> `alfa()`  [EXTRACTED]
   .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/estilos.ts
+- `PortadaCheck()` --calls--> `Portada()`  [EXTRACTED]
+  .agents/skills/becario-reels/assets/plantilla/src/Root.tsx → .agents/skills/becario-reels/assets/plantilla/src/Portada.tsx
 - `LineaPuntos()` --calls--> `lerp()`  [EXTRACTED]
   .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/anim.ts
-- `fr()` --calls--> `dur()`  [EXTRACTED]
-  src/Planta13b/efectos.ts → src/Planta13b/escenas.ts
 
 ## Import Cycles
 - None detected.
@@ -493,7 +493,7 @@ Nodes (13): alargar_si_cortado(), cargar(), color_cabeza(), componentes(), fondo
 
 ### Community 44 - "Descripciones para publicar"
 Cohesion: 0.33
-Nodes (5): Consejos para publicar, Descripciones para publicar, El último autobús — parte 1 (75 s) — `videos/Autobus.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
+Nodes (5): Consejos para publicar, Descripciones para publicar, El último autobús — parte 1 (62 s, voz de Aiden) — `videos/Autobus.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
 
 ### Community 45 - "manifest.json"
 Cohesion: 0.17
@@ -1354,16 +1354,16 @@ Nodes (7): Matching dimensions of a video, Return value, Setting a default outNa
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Dibujo` connect `Autobus/Ilustraciones.tsx` to `Colon/Ilustraciones.tsx`, `Mov`, `TurnoNoche3/Ilustraciones.tsx`, `Frio/Ilustraciones.tsx`, `MillonHoyV2/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `Sahara/Ilustraciones.tsx`, `Belmez/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `Escenas3D.tsx`, `Lienzo`, `Dyatlov/Ilustraciones.tsx`, `ReelBase`, `Planta13c/Ilustraciones.tsx`, `Lienzo`, `VueltaMundo/Ilustraciones.tsx`, `Napoleon/Ilustraciones.tsx`, `Paises/Ilustraciones.tsx`, `comun/tipos.ts`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **Should `Colon/Ilustraciones.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.13387755102040816 - nodes in this community are weakly interconnected._
-- **Why does `@remotion/layout-utils` connect `motor/Subtitulos.tsx` to `basicas.tsx`, `plantilla/package.json`, `tarjetas.tsx`?**
-  _High betweenness centrality (0.005) - this node is a cross-community bridge._
+- **Why does `framesDe()` connect `Lienzo` to `Mov`, `Frio/escenas.ts`, `Planta13/escenas.ts`, `TurnoNoche3/Ilustraciones.tsx`, `Sahara/escenas.ts`, `TurnoNoche2/escenas.ts`, `Napoleon/escenas.ts`, `Belmez/Ilustraciones.tsx`, `Autobus/Ilustraciones.tsx`, `Millon/escenas.ts`, `Lienzo`, `src/Root.tsx`, `MillonHoy/Ilustraciones.tsx`, `Dyatlov/Ilustraciones.tsx`, `ReelBase`, `Planta13c/Ilustraciones.tsx`, `Paises/escenas.ts`, `VueltaMundo/escenas.ts`, `comun/tipos.ts`, `Planta13b/efectos.ts`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `numpy` be split into smaller, more focused modules?**
   _Cohesion score 0.05790595892716867 - nodes in this community are weakly interconnected._
+- **Why does `@remotion/layout-utils` connect `motor/Subtitulos.tsx` to `basicas.tsx`, `plantilla/package.json`, `tarjetas.tsx`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
   _Cohesion score 0.038461538461538464 - nodes in this community are weakly interconnected._
 - **Should `linea.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.0597567424643046 - nodes in this community are weakly interconnected._
-- **Should `remotion-markup/SKILL.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.04081632653061224 - nodes in this community are weakly interconnected._
