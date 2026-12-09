@@ -215,13 +215,13 @@ const gancho: Fabrica = ({ en, dur }) => ({ f }) => {
       <AbsoluteFill style={{ clipPath: "polygon(0 0, 620px 0, 470px 1920px, 0 1920px)" }}>
         <Fondo tipo="bambu" f={f} cam={cam} x={150} />
         <Plano cam={cam} prof={1}>
-          <Tanjiro id="g1t" f={f} x={290} y={SUELO} alto={1060} brillo={0.5} luzBorde="#9ad8ff" />
+          <Tanjiro id="g1t" f={f} x={290} y={SUELO} alto={1060} brillo={0.5} luzBorde="#9ad8ff" ojos="decidido" />
         </Plano>
       </AbsoluteFill>
       <AbsoluteFill style={{ clipPath: "polygon(620px 0, 1080px 0, 1080px 1920px, 470px 1920px)" }}>
         <Fondo tipo="barco" f={f} cam={cam} x={-120} />
         <Plano cam={cam} prof={1}>
-          <Zoro id="g1z" f={f} x={790 + (1 - entraZ) * 400} y={SUELO} alto={1120} brillo={0.4} />
+          <Zoro id="g1z" f={f} x={790 + (1 - entraZ) * 400} y={SUELO} alto={1120} brillo={0.4} cara="sonrisa" />
         </Plano>
       </AbsoluteFill>
       <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
@@ -267,7 +267,7 @@ const tanjiro: Fabrica = ({ en, dur }) => ({ f }) => {
     <AbsoluteFill>
       <Fondo tipo="bambu" f={f} cam={cam} />
       <Plano cam={cam} prof={1}>
-        <Tanjiro id="t2" f={f} x={500} y={SUELO} alto={1080} espada={f >= ta ? "fuera" : "envainada"} espejo={f >= ta} brillo={agua * 0.7} luzBorde={agua > 0.5 ? "#9ad8ff" : "#9fc8ff"} />
+        <Tanjiro id="t2" f={f} x={500} y={SUELO} alto={1080} espada={f >= ta ? "fuera" : "envainada"} espejo={f >= ta} brillo={agua * 0.7} luzBorde={agua > 0.5 ? "#9ad8ff" : "#9fc8ff"} ojos={f >= ta - 4 ? "decidido" : "serio"} />
       </Plano>
       <Olas f={f} x={500} y={1250} fuerza={agua * (1 - tramo(f, to + 10, to + 30) * 0.6)} />
       <Hilo f={f} inicio={to} x1={520} y1={980} x2={980} y2={1180} />
@@ -290,7 +290,7 @@ const zoro: Fabrica = ({ en, dur }) => ({ f }) => {
     <AbsoluteFill>
       <Fondo tipo="barco" f={f} cam={cam} />
       <Plano cam={cam} prof={1}>
-        <Zoro id="z3" f={f} x={520} y={SUELO} alto={1160} pose={santo ? "santoryu" : "brazos"} brillo={tramo(f, tm, tm + 12) * 0.8} sonrisa />
+        <Zoro id="z3" f={f} x={520} y={SUELO} alto={1160} pose={santo ? "santoryu" : "brazos"} brillo={tramo(f, tm, tm + 12) * 0.8} cara={santo && f < tm ? "enfadado" : "sonrisa"} />
       </Plano>
       <TresCortes f={f} inicio={tt + 2} x={520} y={1150} />
       <Fogonazo f={f} en={tt} fuerza={0.4} color={VERDE} />
@@ -317,7 +317,7 @@ const tres: Fabrica = ({ en, dur }) => ({ f }) => {
     <AbsoluteFill>
       <Fondo tipo="noche" f={f} cam={cam} filtro="brightness(0.55) blur(4px)" />
       <Plano cam={cam} prof={1}>
-        <Tanjiro id="t4" f={f} x={260} y={SUELO + 20} alto={820} ojos="susto" />
+        <Tanjiro id="t4" f={f} x={260} y={SUELO + 20} alto={820} ojos={f >= tp ? "susto" : "serio"} />
       </Plano>
       <Titulo f={f} inicio={0} texto="PARA GANAR…" y={470} tam={64} />
       {filas.map(([t, c], i) => {
@@ -372,7 +372,7 @@ const fuerza: Fabrica = ({ en, dur }) => ({ f }) => {
       {!zoro ? (
         <>
           <Plano cam={cam} prof={1}>
-            <Tanjiro id="t5" f={f} x={300} y={SUELO} alto={900} espada={f >= tr ? "fuera" : "envainada"} espejo={f >= tr} ojos={f < tr ? "susto" : "serio"} />
+            <Tanjiro id="t5" f={f} x={300} y={SUELO} alto={900} espada={f >= tr ? "fuera" : "envainada"} espejo={f >= tr} ojos={f < tr ? "decidido" : "contento"} />
           </Plano>
           <Partido f={f} corte={tr} x={700} y={1350} tipo="roca" />
           <div style={{ position: "absolute", left: 470, top: 700, fontFamily: MONTSERRAT, fontWeight: 900, fontSize: 120, color: "#fff", textShadow: `0 0 30px ${CIAN}` }}>
@@ -383,7 +383,7 @@ const fuerza: Fabrica = ({ en, dur }) => ({ f }) => {
       ) : (
         <>
           <Plano cam={cam} prof={1}>
-            <Zoro id="z5" f={f} x={300} y={SUELO} alto={1000} pose={f >= ta ? "santoryu" : "brazos"} />
+            <Zoro id="z5" f={f} x={300} y={SUELO} alto={1000} pose={f >= ta ? "santoryu" : "brazos"} cara={f >= tpa ? "sonrisa" : f >= ta ? "enfadado" : "serio"} />
           </Plano>
           <Partido f={f} corte={ta + 3} x={720} y={1250} tipo="acero" escala={0.85} />
           <Tajo f={f} inicio={ta} x={720} y={1250} ancho={700} color={VERDE} />
@@ -407,8 +407,8 @@ const espadas: Fabrica = ({ en, dur }) => ({ f }) => {
     <AbsoluteFill>
       <Fondo tipo="barco" f={f} cam={cam} filtro="brightness(0.6) saturate(1.1)" />
       <Plano cam={cam} prof={1}>
-        <Zoro id="z6" f={f} x={600} y={SUELO} alto={1160} pose={f >= ts ? "santoryu" : "brazos"} brillo={f >= ts ? 0.5 : 0} />
-        {f >= tu - 6 && <Tanjiro id="t6" f={f} x={210} y={SUELO + 30} alto={760} espada="fuera" espejo ojos="susto" opacidad={tramo(f, tu - 6, tu)} />}
+        <Zoro id="z6" f={f} x={600} y={SUELO} alto={1160} pose={f >= ts ? "santoryu" : "brazos"} brillo={f >= ts ? 0.5 : 0} cara={f >= tat ? "enfadado" : "sonrisa"} />
+        {f >= tu - 6 && <Tanjiro id="t6" f={f} x={210} y={SUELO + 30} alto={760} espada="fuera" espejo ojos={f < tu + 14 ? "sorpresa" : "susto"} opacidad={tramo(f, tu - 6, tu)} />}
       </Plano>
       <TresCortes f={f} inicio={tat} x={560} y={1150} />
       <Encabezado f={f} n={2} nombre="TRES ESPADAS" color={ORO} />
@@ -443,7 +443,7 @@ const herrero: Fabrica = ({ en, dur }) => ({ f }) => {
       <Fondo tipo="bambu" f={f} cam={{ ...cam, x: corre ? (f - th) * 3 : 0 }} />
       <Plano cam={cam} prof={1}>
         <div style={{ position: "absolute", inset: 0, transform: `translateY(${corre ? -Math.abs(Math.sin(f / 3)) * 30 : 0}px)` }}>
-          <Tanjiro id="t7" f={f} x={xT} y={SUELO} alto={950} ojos={corre ? "llorando" : "susto"} espada="envainada" />
+          <Tanjiro id="t7" f={f} x={xT} y={SUELO} alto={950} ojos={corre ? "llorando" : f >= tr ? "sorpresa" : "serio"} espada="envainada" />
         </div>
         {corre && <Herrero f={f} x={xH} y={SUELO} alto={1000} />}
       </Plano>
@@ -476,8 +476,8 @@ const haki: Fabrica = ({ en, dur }) => ({ f }) => {
     <AbsoluteFill style={{ transform: `translate(${sacude.x}px, ${sacude.y}px)` }}>
       <Fondo tipo="tormenta" f={f} cam={cam} />
       <Plano cam={cam} prof={1}>
-        <Zoro id="z8" f={f} x={640} y={SUELO} alto={1120} pose="santoryu" haki={nivel} brillo={nivel * 0.6} aura="#b03aff" luzBorde="#d8a8ff" />
-        <Tanjiro id="t8" f={f} x={230} y={SUELO + 30} alto={800} espada={rota ? "envainada" : "fuera"} espejo={!rota} ojos={rota ? "llorando" : "serio"} />
+        <Zoro id="z8" f={f} x={640} y={SUELO} alto={1120} pose="santoryu" haki={nivel} brillo={nivel * 0.6} aura="#b03aff" luzBorde="#d8a8ff" cara={nivel > 0.4 ? "enfadado" : "serio"} />
+        <Tanjiro id="t8" f={f} x={230} y={SUELO + 30} alto={800} espada={rota ? "envainada" : "fuera"} espejo={!rota} ojos={rota ? (f < tp + 18 ? "sorpresa" : "llorando") : "decidido"} />
       </Plano>
       {rota && (
         <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
@@ -513,10 +513,10 @@ const carta: Fabrica = ({ en, dur }) => ({ f }) => {
       <Plano cam={cam} prof={1}>
         {f >= tt - 4 && (
           <div style={{ position: "absolute", inset: 0, opacity: tramo(f, tt - 4, tt + 4), filter: rayosX > 0.5 ? "grayscale(0.6) brightness(0.8) sepia(0.3) hue-rotate(150deg)" : undefined }}>
-            <Zoro id="z9" f={f} x={760} y={SUELO} alto={1080} sonrisa opacidad={1 - 0.45 * rayosX} />
+            <Zoro id="z9" f={f} x={760} y={SUELO} alto={1080} cara={f >= tm ? "sorpresa" : "sonrisa"} opacidad={1 - 0.45 * rayosX} />
           </div>
         )}
-        <Tanjiro id="t9" f={f} x={f >= tt ? 300 : 500} y={SUELO} alto={1080} espada="fuera" espejo brillo={fuego} aura={FUEGO} luzBorde="#ffb03a" />
+        <Tanjiro id="t9" f={f} x={f >= tt ? 300 : 500} y={SUELO} alto={1080} espada="fuera" espejo brillo={fuego} aura={FUEGO} luzBorde="#ffb03a" ojos="decidido" />
       </Plano>
       <AnilloFuego f={f} x={f >= tt ? 300 : 500} y={1250} fuerza={fuego * (1 - 0.5 * rayosX)} />
       {/* rayos X: se ven los músculos del rival por dentro */}
@@ -558,7 +558,7 @@ const kaido: Fabrica = ({ en, dur }) => ({ f }) => {
         <Kaido f={f} opacidad={tramo(f, 0, 14)} cicatriz={cicatriz} />
       </Plano>
       <Plano cam={cam} prof={1}>
-        <Zoro id="z10" f={f} x={430} y={SUELO + 40} alto={1000} pose="santoryu" haki={0.8} brillo={0.7} aura={VERDE} />
+        <Zoro id="z10" f={f} x={430} y={SUELO + 40} alto={1000} pose="santoryu" haki={0.8} brillo={0.7} aura={VERDE} cara="enfadado" />
       </Plano>
       <TresCortes f={f} inicio={tc} x={560} y={1150} />
       <Estela f={f} inicio={tc - 4} x1={-100} x2={760} y={1200} dur={5} />
@@ -578,8 +578,8 @@ const veredicto: Fabrica = ({ en, dur }) => ({ f }) => {
     <AbsoluteFill>
       <Fondo tipo="barco" f={f} cam={cam} />
       <Plano cam={cam} prof={1}>
-        <Tanjiro id="t11" f={f} x={230} y={1600} alto={760} ojos="llorando" opacidad={0.9} luzBorde="#ffcf9a" />
-        <Zoro id="z11" f={f} x={600} y={SUELO} alto={1160} sonrisa brillo={0.6 * tramo(f, tz - 3, tz + 10)} />
+        <Tanjiro id="t11" f={f} x={230} y={1600} alto={760} ojos={f >= tz ? "llorando" : "serio"} opacidad={0.9} luzBorde="#ffcf9a" />
+        <Zoro id="z11" f={f} x={600} y={SUELO} alto={1160} cara="sonrisa" brillo={0.6 * tramo(f, tz - 3, tz + 10)} />
       </Plano>
       {f >= tz && <Motas f={f} n={40} color="#d8ffd0" semilla="ver" sube={1.2} />}
       <Nombre f={f} inicio={0} kanji="判決" texto="VEREDICTO" sub="" color={ORO} />
@@ -606,7 +606,7 @@ const final: Fabrica = ({ en, dur }) => ({ f }) => {
     <AbsoluteFill>
       <Fondo tipo="noche" f={f} cam={cam} />
       <Plano cam={cam} prof={1}>
-        <Zoro id="z12" f={f} x={perdido ? 660 + Math.sin(f / 10) * 40 : 660} y={SUELO} alto={1050} espejo={perdido && Math.floor(f / 20) % 2 === 0} />
+        <Zoro id="z12" f={f} x={perdido ? 660 + Math.sin(f / 10) * 40 : 660} y={SUELO} alto={1050} espejo={perdido && Math.floor(f / 20) % 2 === 0} cara={perdido ? "perdido" : "sonrisa"} />
       </Plano>
       {perdido &&
         ["?", "?", "?"].map((q, i) => {

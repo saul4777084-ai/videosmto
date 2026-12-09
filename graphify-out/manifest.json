@@ -5028,9 +5028,9 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Personajes.tsx": {
-    "mtime": 1796831433.9185343,
-    "seen": 1796831531.4418178,
-    "ast_hash": "b06079b3ed712a7bfe43a1ba27d45d4c",
+    "mtime": 1796831635.242501,
+    "seen": 1796831850.5096564,
+    "ast_hash": "557e66552f82a5e97328f712c7440dd7",
     "semantic_hash": ""
   },
   "src/Zenitsu/Reel.tsx": {
@@ -5112,9 +5112,9 @@
     "semantic_hash": ""
   },
   "src/TanjiroZoro/Ilustraciones.tsx": {
-    "mtime": 1796595677.88121,
-    "seen": 1796608525.441079,
-    "ast_hash": "464c3167631165d49f43788c1f934a40",
+    "mtime": 1796831714.3519893,
+    "seen": 1796831850.5096273,
+    "ast_hash": "8f1035695843baddcd5b19a141b1200e",
     "semantic_hash": ""
   },
   "src/TanjiroZoro/Reel.tsx": {
@@ -5124,9 +5124,9 @@
     "semantic_hash": ""
   },
   "src/TanjiroZoro/Zoro.tsx": {
-    "mtime": 1796831433.9263968,
-    "seen": 1796831531.441795,
-    "ast_hash": "252101b6514dcca0f7521f4c1da343a2",
+    "mtime": 1796831677.3567758,
+    "seen": 1796831850.509631,
+    "ast_hash": "ba74c931d69f5f1a7a7db205f2e16fde",
     "semantic_hash": ""
   },
   "src/TanjiroZoro/efectos.ts": {

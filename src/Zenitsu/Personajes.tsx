@@ -79,17 +79,19 @@ export const Puno: React.FC<{ x: number; y: number; r: number; fill: string; gir
   </g>
 );
 
-type Ojos = "serio" | "cerrados" | "llorando" | "susto";
+export type Ojos = "serio" | "cerrados" | "llorando" | "susto" | "decidido" | "contento" | "sorpresa";
 
 // cabeza detallada de Tanjiro: ojos granate en capas, cicatriz en llama, pelo oscuro con puntas rojas y pendientes hanafuda
 const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f, ojos }) => {
   const u = (s: string) => `url(#${id}${s})`;
-  const cerrados = ojos === "cerrados" || (ojos === "serio" && f % 97 < 3); // parpadeo
-  const asustado = ojos === "susto" || ojos === "llorando";
+  const cerrados = ojos === "cerrados" || ((ojos === "serio" || ojos === "decidido") && f % 97 < 3); // parpadeo
+  const asustado = ojos === "susto" || ojos === "llorando" || ojos === "sorpresa"; // iris pequeño
+  const feliz = ojos === "contento";
+  const a = ojos === "decidido" ? 1 : ojos === "sorpresa" || ojos === "susto" ? -0.6 : 0; // >0 párpado más bajo, <0 ojo más abierto
   // s = -1 ojo izquierdo de la imagen, +1 derecho; d = distancia al centro de la cara (290)
   const X = (s: number, d: number) => (290 + s * d).toFixed(1);
   const ojo = (s: number) =>
-    `M ${X(s, 60)} 216 C ${X(s, 54)} 200 ${X(s, 30)} 194 ${X(s, 12)} 204 C ${X(s, 7)} 212 ${X(s, 9)} 222 ${X(s, 18)} 228 C ${X(s, 32)} 234 ${X(s, 50)} 228 ${X(s, 60)} 216 Z`;
+    `M ${X(s, 60)} 216 C ${X(s, 54)} ${200 + 8 * a} ${X(s, 30)} ${194 + 12 * a} ${X(s, 12)} ${204 + 5 * a} C ${X(s, 7)} 212 ${X(s, 9)} 222 ${X(s, 18)} 228 C ${X(s, 32)} 234 ${X(s, 50)} 228 ${X(s, 60)} 216 Z`;
   const espiga = (x0: number, y0: number, tx: number, ty: number, w: number) =>
     `M ${x0 - w} ${y0} Q ${(x0 - w + tx) / 2 - 5} ${(y0 + ty) / 2} ${tx} ${ty} Q ${(x0 + w + tx) / 2 + 5} ${(y0 + ty) / 2} ${x0 + w} ${y0} Z`;
   const v = (i: number) => Math.sin(f / 15 + i) * 2; // vaivén de los mechones
@@ -161,7 +163,9 @@ const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f,
       <ellipse cx="336" cy="246" rx="16" ry="8" fill="#ff8a78" opacity="0.3" />
       {/* ojos */}
       {[-1, 1].map((s) =>
-        cerrados ? (
+        feliz ? (
+          <path key={s} d={`M ${X(s, 58)} 222 Q ${X(s, 34)} 200 ${X(s, 10)} 222`} stroke="#1e0c08" strokeWidth="6" fill="none" strokeLinecap="round" />
+        ) : cerrados ? (
           <path key={s} d={`M ${X(s, 58)} 214 Q ${X(s, 34)} 228 ${X(s, 10)} 214`} stroke="#1e0c08" strokeWidth="5.5" fill="none" strokeLinecap="round" />
         ) : (
           <g key={s}>
@@ -170,12 +174,12 @@ const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f,
               <ellipse cx={X(s, 31)} cy="216" rx={asustado ? 9 : 14.5} ry={asustado ? 11 : 17} fill={u("tiris")} />
               <ellipse cx={X(s, 31)} cy="216" rx={asustado ? 9 : 14.5} ry={asustado ? 11 : 17} fill="none" stroke="#2a0506" strokeWidth="2" />
               <ellipse cx={X(s, 31)} cy="217" rx={asustado ? 3.5 : 5.5} ry={asustado ? 4.5 : 7.5} fill="#160304" />
-              <path d={`M ${X(s, 62)} 196 L ${X(s, 6)} 196 L ${X(s, 6)} 207 Q ${X(s, 32)} 200 ${X(s, 62)} 210 Z`} fill="#6a2a20" opacity="0.35" />
+              <path d={`M ${X(s, 62)} 186 L ${X(s, 6)} 186 L ${X(s, 6)} ${207 + 6 * a} Q ${X(s, 32)} ${200 + 10 * a} ${X(s, 62)} ${210 + 6 * a} Z`} fill="#6a2a20" opacity="0.35" />
               <circle cx={X(s, 31 + 5 * s)} cy="209" r={asustado ? 3 : 4.5} fill="#fff" />
               <circle cx={X(s, 31 - 5 * s)} cy="224" r="2" fill="#fff" opacity="0.85" />
             </g>
             {/* línea de pestañas superior con el rabillo y pestañas inferiores */}
-            <path d={`M ${X(s, 63)} 218 C ${X(s, 56)} 198 ${X(s, 30)} 190 ${X(s, 9)} 203`} stroke="#1e0c08" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <path d={`M ${X(s, 63)} 218 C ${X(s, 56)} ${198 + 8 * a} ${X(s, 30)} ${190 + 12 * a} ${X(s, 9)} ${203 + 5 * a}`} stroke="#1e0c08" strokeWidth="6" fill="none" strokeLinecap="round" />
             <path d={`M ${X(s, 64)} 219 L ${X(s, 70)} 208 L ${X(s, 58)} 210 Z`} fill="#1e0c08" />
             <path d={`M ${X(s, 52)} 225 Q ${X(s, 36)} 235 ${X(s, 20)} 230`} stroke="#5a2a20" strokeWidth="2.2" fill="none" />
             <path d={`M ${X(s, 54)} 195 Q ${X(s, 32)} 184 ${X(s, 12)} 194`} stroke="#9a5a46" strokeWidth="2" fill="none" opacity="0.6" />
@@ -193,9 +197,15 @@ const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f,
         <path
           key={s}
           d={
-            asustado
-              ? `M ${X(s, 60)} 188 Q ${X(s, 36)} 172 ${X(s, 12)} 170 L ${X(s, 14)} 177 Q ${X(s, 36)} 180 ${X(s, 58)} 194 Z`
-              : `M ${X(s, 60)} 186 Q ${X(s, 36)} 175 ${X(s, 12)} 188 L ${X(s, 14)} 195 Q ${X(s, 36)} 184 ${X(s, 58)} 193 Z`
+            ojos === "sorpresa"
+              ? `M ${X(s, 60)} 180 Q ${X(s, 36)} 162 ${X(s, 12)} 172 L ${X(s, 14)} 179 Q ${X(s, 36)} 170 ${X(s, 58)} 187 Z`
+              : asustado
+                ? `M ${X(s, 60)} 188 Q ${X(s, 36)} 172 ${X(s, 12)} 170 L ${X(s, 14)} 177 Q ${X(s, 36)} 180 ${X(s, 58)} 194 Z`
+                : ojos === "decidido"
+                  ? `M ${X(s, 62)} 180 Q ${X(s, 38)} 182 ${X(s, 12)} 197 L ${X(s, 16)} 204 Q ${X(s, 38)} 191 ${X(s, 60)} 188 Z`
+                  : feliz
+                    ? `M ${X(s, 60)} 184 Q ${X(s, 36)} 171 ${X(s, 12)} 181 L ${X(s, 14)} 187 Q ${X(s, 36)} 179 ${X(s, 58)} 191 Z`
+                    : `M ${X(s, 60)} 186 Q ${X(s, 36)} 175 ${X(s, 12)} 188 L ${X(s, 14)} 195 Q ${X(s, 36)} 184 ${X(s, 58)} 193 Z`
           }
           fill="#3a0e0a"
         />
@@ -203,7 +213,20 @@ const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f,
       {/* nariz y boca */}
       <path d="M 296 230 Q 300 244 292 250" stroke="#b0705a" strokeWidth="3" fill="none" strokeLinecap="round" />
       <circle cx="287" cy="244" r="2" fill="#fff" opacity="0.6" />
-      {asustado ? (
+      {ojos === "sorpresa" ? (
+        <ellipse cx="290" cy="277" rx="7" ry="9" fill="#4a1414" />
+      ) : feliz ? (
+        <g>
+          <path d="M 270 265 Q 290 271 310 265 Q 306 292 290 294 Q 274 292 270 265 Z" fill="#5a1414" />
+          <path d="M 272 266 Q 290 271 308 266 L 306 272 Q 290 276 274 272 Z" fill="#fff" />
+          <ellipse cx="290" cy="287" rx="9" ry="4" fill="#d0605a" />
+        </g>
+      ) : ojos === "decidido" ? (
+        <g>
+          <path d="M 273 268 Q 290 264 307 268 L 305 281 Q 290 284 275 281 Z" fill="#fbf8f0" stroke="#3a1410" strokeWidth="2.5" />
+          <path d="M 275 274.5 L 305 274.5 M 283 266 v 16 M 290 265 v 18 M 297 266 v 16" stroke="#a89890" strokeWidth="1.5" />
+        </g>
+      ) : asustado ? (
         <g>
           <path d="M 272 268 Q 290 260 308 268 Q 302 290 290 292 Q 278 290 272 268 Z" fill="#4a1414" />
           <path d="M 275 268 Q 290 263 305 268 L 304 272 Q 290 268 276 272 Z" fill="#fff" />
@@ -213,6 +236,15 @@ const CabezaTanjiro: React.FC<{ id: string; f: number; ojos: Ojos }> = ({ id, f,
         <g>
           <path d="M 277 272 Q 290 269 303 272" stroke="#7a3a2e" strokeWidth="3.5" fill="none" strokeLinecap="round" />
           <path d="M 282 279 Q 290 282 298 279" stroke="#c88070" strokeWidth="2" fill="none" opacity="0.7" />
+        </g>
+      )}
+      {(ojos === "susto" || ojos === "sorpresa") && (
+        <path d="M 366 150 q -11 20 0 29 q 11 -9 0 -29 Z" fill="#bfe8ff" stroke="#3a6a9a" strokeWidth="2.5" opacity="0.95" />
+      )}
+      {feliz && (
+        <g opacity="0.5">
+          <ellipse cx="244" cy="246" rx="18" ry="9" fill="#ff7a6a" />
+          <ellipse cx="336" cy="246" rx="18" ry="9" fill="#ff7a6a" />
         </g>
       )}
       {/* cicatriz en forma de llama en la frente */}

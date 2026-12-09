@@ -5,6 +5,8 @@
 import React from "react";
 import { Puno, Tinta, Volumen } from "../Zenitsu/Personajes";
 
+export type CaraZoro = "serio" | "sonrisa" | "enfadado" | "sorpresa" | "perdido";
+
 export const Zoro: React.FC<{
   id: string;
   f: number;
@@ -19,7 +21,13 @@ export const Zoro: React.FC<{
   espejo?: boolean;
   luzBorde?: string;
   sonrisa?: boolean;
-}> = ({ id, f, x, y, alto, pose = "brazos", haki = 0, brillo = 0, aura = "#5dff8a", opacidad = 1, espejo, luzBorde = "#ffd9a0", sonrisa }) => {
+  cara?: CaraZoro;
+}> = ({ id, f, x, y, alto, pose = "brazos", haki = 0, brillo = 0, aura = "#5dff8a", opacidad = 1, espejo, luzBorde = "#ffd9a0", sonrisa, cara }) => {
+  const c: CaraZoro = cara ?? (sonrisa ? "sonrisa" : "serio");
+  const a = c === "enfadado" ? 1 : c === "sorpresa" ? -1.2 : 0; // >0 ojo más cerrado, <0 más abierto
+  const ojoZ = `M 240 213 Q 256 ${204 + 3 * a} 278 ${205 + 3 * a} Q 290 ${208 + 2 * a} 293 213 Q 276 ${220 - a} 256 ${219 - a} Q 246 217 240 213 Z`;
+  const irisX = c === "perdido" ? 262 : 273;
+  const irisR = c === "sorpresa" ? 5.5 : 8;
   const k = alto / 1400;
   const resp = Math.sin(f / 20) * 4;
   const ondea = Math.sin(f / 12) * 8;
@@ -247,17 +255,17 @@ export const Zoro: React.FC<{
           ) : (
             <g>
               <clipPath id={`${id}ojo`}>
-                <path d="M 240 213 Q 256 204 278 205 Q 290 208 293 213 Q 276 220 256 219 Q 246 217 240 213 Z" />
+                <path d={ojoZ} />
               </clipPath>
-              <path d="M 240 213 Q 256 204 278 205 Q 290 208 293 213 Q 276 220 256 219 Q 246 217 240 213 Z" fill="#f4efe6" />
+              <path d={ojoZ} fill="#f4efe6" />
               <g clipPath={`url(#${id}ojo)`}>
-                <circle cx="273" cy="209" r="8" fill="#3a3c36" />
-                <circle cx="273" cy="209" r="8" fill="none" stroke="#141412" strokeWidth="2" />
-                <circle cx="273" cy="210" r="3.8" fill="#0a0a0a" />
-                <circle cx="270" cy="211" r="2" fill="#fff" />
+                <circle cx={irisX} cy="209" r={irisR} fill="#3a3c36" />
+                <circle cx={irisX} cy="209" r={irisR} fill="none" stroke="#141412" strokeWidth="2" />
+                <circle cx={irisX} cy="210" r={irisR * 0.48} fill="#0a0a0a" />
+                <circle cx={irisX - 3} cy="211" r="2" fill="#fff" />
                 <path d="M 238 200 Q 266 196 294 204 L 294 208 Q 266 202 238 208 Z" fill="#5a3a2a" opacity="0.4" />
               </g>
-              <path d="M 237 214 Q 254 201 280 202 Q 292 205 296 211" stroke="#141410" strokeWidth="6.5" fill="none" strokeLinecap="round" />
+              <path d={`M 237 214 Q 254 ${201 + 3 * a} 280 ${202 + 3 * a} Q 292 ${205 + 2 * a} 296 211`} stroke="#141410" strokeWidth="6.5" fill="none" strokeLinecap="round" />
               <path d="M 252 219 Q 270 223 288 214" stroke="#6a4030" strokeWidth="2" fill="none" />
               <path d="M 246 196 Q 268 188 290 196" stroke="#9a5e40" strokeWidth="2" opacity="0.6" fill="none" />
             </g>
@@ -268,8 +276,20 @@ export const Zoro: React.FC<{
           <path d="M 335 166 Q 331 210 329 256" stroke="#a4584a" strokeWidth="6.5" fill="none" strokeLinecap="round" />
           <path d="M 334 168 Q 330 210 328 254" stroke="#e8a090" strokeWidth="2.5" fill="none" strokeLinecap="round" opacity="0.9" />
           {/* cejas gruesas y fruncidas */}
-          <path d="M 234 184 Q 262 184 294 198 L 290 208 Q 262 194 238 192 Z" fill="#1d4620" />
-          <path d="M 366 184 Q 338 184 306 198 L 310 208 Q 338 194 362 192 Z" fill="#1d4620" />
+          {(() => {
+            // cejas según la expresión: enfadado = más bajas y en pico; sorpresa = arqueadas arriba; perdido = una arriba y otra abajo
+            const fruncida = "M 234 184 Q 262 184 294 198 L 290 208 Q 262 194 238 192 Z";
+            const furiosa = "M 234 178 Q 262 186 296 205 L 290 213 Q 262 198 238 188 Z";
+            const alta = "M 234 176 Q 262 166 292 180 L 290 188 Q 262 176 238 184 Z";
+            const izq = c === "enfadado" ? furiosa : c === "sorpresa" || c === "perdido" ? alta : fruncida;
+            const der = c === "enfadado" ? furiosa : c === "sorpresa" ? alta : fruncida;
+            return (
+              <>
+                <path d={izq} fill="#1d4620" />
+                <path d={der} fill="#1d4620" transform="translate(600 0) scale(-1 1)" />
+              </>
+            );
+          })()}
           <path d="M 296 192 l 2 12 M 304 192 l -2 12" stroke="#9a5e40" strokeWidth="2.5" opacity="0.6" />
           {/* nariz con puente y brillo */}
           <path d="M 304 208 L 300 246 Q 306 254 314 248" stroke="#8a5434" strokeWidth="3.5" fill="none" strokeLinecap="round" />
@@ -284,7 +304,19 @@ export const Zoro: React.FC<{
               <path d="M 266 264 L 336 264 L 330 282 L 272 282 Z" fill="#fbf8f0" stroke="#5a2a1a" strokeWidth="2.5" />
               <path d="M 280 264 v 18 M 292 264 v 18 M 304 264 v 18 M 316 264 v 18 M 268 273 h 64" stroke="#b8a898" strokeWidth="1.5" />
             </g>
-          ) : sonrisa ? (
+          ) : c === "enfadado" ? (
+            <g>
+              {/* grito con los dientes */}
+              <path d="M 266 264 Q 300 256 334 264 Q 328 302 300 304 Q 272 302 266 264 Z" fill="#3a1010" />
+              <path d="M 269 265 Q 300 259 331 265 L 329 274 Q 300 269 271 274 Z" fill="#fbf8f0" />
+              <path d="M 280 297 Q 300 290 320 297 L 318 301 Q 300 305 282 301 Z" fill="#fbf8f0" />
+              <ellipse cx="300" cy="292" rx="13" ry="5" fill="#b04848" />
+            </g>
+          ) : c === "sorpresa" ? (
+            <ellipse cx="300" cy="280" rx="9" ry="12" fill="#3a1010" />
+          ) : c === "perdido" ? (
+            <path d="M 274 278 q 9 -7 17 0 t 17 0 t 17 0" stroke="#4a2414" strokeWidth="4.5" fill="none" strokeLinecap="round" />
+          ) : c === "sonrisa" ? (
             <g>
               <path d="M 270 276 Q 300 286 332 266" stroke="#4a2414" strokeWidth="5" fill="none" strokeLinecap="round" />
               <path d="M 330 262 q 6 4 4 10" stroke="#8a5434" strokeWidth="2.5" fill="none" />
@@ -296,6 +328,13 @@ export const Zoro: React.FC<{
               <path d="M 284 286 Q 300 290 316 286" stroke="#b07050" strokeWidth="2.5" fill="none" opacity="0.7" />
             </g>
           )}
+          {c === "enfadado" && (
+            // vena de enfado de anime en la frente
+            <g stroke="#d8202a" strokeWidth="4" fill="none" strokeLinecap="round">
+              <path d="M 248 170 q 6 6 12 0 M 248 182 q 6 -6 12 0 M 246 172 q 6 6 0 12 M 262 172 q -6 6 0 12" />
+            </g>
+          )}
+          {(c === "perdido" || c === "sorpresa") && <path d="M 380 150 q -11 20 0 29 q 11 -9 0 -29 Z" fill="#bfe8ff" stroke="#3a6a9a" strokeWidth="2.5" />}
           {/* sombra del pelo sobre la frente */}
           <path d="M 238 154 L 248 170 L 258 148 L 270 166 L 282 144 L 294 162 L 306 142 L 318 164 L 330 144 L 340 166 L 350 150 L 358 170 L 366 154 L 366 176 Q 300 186 238 176 Z" fill="#6a3a20" opacity="0.3" />
           {/* pelo verde corto, rapado a los lados, con mechones */}
