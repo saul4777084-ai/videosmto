@@ -420,6 +420,24 @@ Archivo: `videos/reel-millon.mp4`
 >
 > #CasosReales #Misterio #PasoDyatlov
 
+## El último autobús — parte 1 (75 s) — `videos/Autobus.mp4`
+
+### Instagram Reels / TikTok
+> **«En la parada 14, no abras las puertas. Pase lo que pase.»** 🚌🌧️
+>
+> Primera noche en la línea nocturna. A las 3:00 el autobús va vacío… pero suena el timbre de parada. Y en la parada 14 hay una mujer empapada esperando.
+>
+> ¿Habrías abierto? 👇 Parte 2 muy pronto.
+>
+> #terror #historiasdeterror #miedo #creepy #historiasanimadas #ultimoautobus #parada14 #paranormal #parati
+
+### Facebook / YouTube Shorts
+> **El último autobús (parte 1)** 🚌
+>
+> Un conductor nocturno, una regla y una parada en una carretera sin casas. Paso de largo… pero en el espejo interior, ella ya está sentada al fondo.
+>
+> #Terror #HistoriasDeTerror #Miedo #Creepy
+
 ---
 
 ## Consejos para publicar
