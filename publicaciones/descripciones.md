@@ -655,3 +655,24 @@ añade música en la app si lo publicas así.
 > De Panamá a Cajamarca y de Cuzco a Lima: la conquista de Francisco Pizarro entre 1524 y 1541, en un minuto.
 >
 > #Historia #Mapas #Incas #Pizarro
+
+---
+
+## La Armada Invencible (72 s, con voz de Gerardo) — `videos/reel-armada.mp4`
+
+### TikTok / Reels
+> **130 barcos para invadir Inglaterra… y volvieron destrozados** ⚓🔥
+>
+> La media luna en el canal de la Mancha, los 8 barcos en llamas de Calais, la derrota de Gravelinas
+> y las tormentas de Irlanda: así acabó la Armada de Felipe II en 1588.
+>
+> ¿Perdió por el viento o por los cañones ingleses? Comenta 👇
+>
+> #historia #mapas #armadainvencible #felipeii #isabeli #drake #1588 #curiosidades #sabiasque
+
+### Facebook / YouTube Shorts
+> **La Armada Invencible, paso a paso sobre el mapa** 🗺️
+>
+> De Lisboa al canal de la Mancha y la vuelta rodeando Escocia e Irlanda: la gran flota de Felipe II contra Isabel I, en un minuto.
+>
+> #Historia #Mapas #ArmadaInvencible #FelipeII

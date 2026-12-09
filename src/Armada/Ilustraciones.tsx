@@ -397,7 +397,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
         </Escenario2D>
         <Caja f={f} inicio={pe} texto="más pequeños" y={930} x={300} tam={50} />
         <Caja f={f} inicio={ra} texto="más rápidos" y={930} x={780} tam={50} fondo="#2563eb" />
-        <Sello f={f} inicio={le} texto="disparan desde lejos" x={600} y={1090} tam={52} giro={-6} />
+        <Sello f={f} inicio={le - 14} texto="disparan desde lejos" x={600} y={1090} tam={52} giro={-6} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -518,7 +518,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           <Ancla x={540} y={1720} escala={0.9} corte={interpolate(f, [an + 4, an + 40], [0, 1], clamp)} />
         </Escenario2D>
         <Caja f={f} inicio={an} texto="cortaron las anclas" y={1100} tam={46} />
-        <Sello f={f} inicio={de} texto="derrota en Gravelinas" x={540} y={1240} tam={58} giro={-7} />
+        <Sello f={f} inicio={de - 12} texto="derrota en Gravelinas" x={540} y={1240} tam={58} giro={-7} />
         <Creditos />
       </AbsoluteFill>
     );
@@ -551,7 +551,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
                 <FlechaG cam={cam} ruta={R_VUELTA} t={t} />
                 {f >= ca && <Mini x={b[0]} y={b[1] - 6} s={1.4} f={f} />}
                 <Rotulo cam={cam} ll={[-4.3, 57.2]} texto="Escocia" f={f} inicio={es} tam={58} />
-                <Rotulo cam={cam} ll={[-8.0, 53.2]} texto="Irlanda" f={f} inicio={ir} tam={58} />
+                <Rotulo cam={cam} ll={[-8.0, 53.2]} texto="Irlanda" f={f} inicio={ir - 8} tam={58} />
               </>
             );
           }}
@@ -645,8 +645,8 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           <MarFrente y={1810} f={f} />
         </Escenario2D>
         <Titular f={f} inicio={te} texto="1/3 DE LA FLOTA" y={1000} tam={92} />
-        <Linea f={f} inicio={mi - 4} texto="murieron más de" y={1160} tam={50} />
-        <Contador f={f} inicio={mi} hasta={15000} texto="HOMBRES" y={1220} tam={96} color="#ff6b5e" />
+        <Linea f={f} inicio={mi - 20} texto="murieron más de" y={1160} tam={50} />
+        <Contador f={f} inicio={mi - 16} hasta={15000} texto="HOMBRES" y={1220} tam={96} color="#ff6b5e" />
         <Creditos />
       </AbsoluteFill>
     );
