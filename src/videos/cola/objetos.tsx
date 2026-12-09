@@ -54,14 +54,14 @@ export const Pancreas: React.FC<{t: number; p?: V3; s?: number; r?: V3; brillo?:
 
 /* ------------------------------------------------------------------ esófago con el refresco */
 /** Esófago semitransparente; `trago` (0..1) = posición del refresco que baja de la boca al estómago. */
-export const Esofago: React.FC<{t: number; trago: number; op?: number}> = ({t, trago, op = 0.4}) => {
+export const Esofago: React.FC<{t: number; trago: number; op?: number; bolo?: string; burbuja?: string}> = ({t, trago, op = 0.4, bolo = '#b8501a', burbuja = '#ffd8a8'}) => {
   const {geo, curva} = esofago();
   const mats = useMemo(() => {
     const pared = matOrgano({color: '#c8706a', color2: '#f0a8a0', vasos: '#8a2a3a', vasosEsc: 8, motas: 10, borde: '#ffb0a0', bordeInt: 1.2, rug: 0.35, barniz: 1, opacidad: op});
     pared.side = THREE.DoubleSide;
     pared.depthWrite = false;
-    return {pared, cola: brillo('#b8501a', 1.6), burbuja: brillo('#ffd8a8', 2.2)};
-  }, [op]);
+    return {pared, cola: brillo(bolo, 1.6), burbuja: brillo(burbuja, 2.2)};
+  }, [op, bolo, burbuja]);
   animarMat(mats.pared, t);
   const v = new THREE.Vector3();
   return (
@@ -121,6 +121,8 @@ export type EstadoHombre = {
   /** esófago visible y refresco bajando (0..1) */
   esofago?: number;
   trago?: number;
+  /** color del líquido que baja por el esófago (por defecto, refresco) */
+  colorTrago?: [string, string];
   /** pulmones y corazón visibles (0 = se ocultan para ver el esófago) */
   torax?: number;
   giro?: number;
@@ -143,6 +145,7 @@ export const CuerpoHombre: React.FC<EstadoHombre & {p?: V3; s?: number}> = ({
   higadoGraso = 0,
   esofago: esof = 0,
   trago = 0,
+  colorTrago,
   torax = 1,
   giro = 0,
   p = [0, 0, 0],
@@ -229,7 +232,7 @@ export const CuerpoHombre: React.FC<EstadoHombre & {p?: V3; s?: number}> = ({
           <pointLight position={[0.08, 1.15, 0.18]} intensity={luzEstomago * 0.18} distance={0.3} color="#ffa040" />
         </group>
       )}
-      {esof > 0.01 && <Esofago t={t} trago={trago} op={0.62 * esof} />}
+      {esof > 0.01 && <Esofago t={t} trago={trago} op={0.62 * esof} bolo={colorTrago?.[0]} burbuja={colorTrago?.[1]} />}
       <mesh geometry={geoMusculosHombre()} material={m.musculo} />
       <mesh geometry={geoHombre()} material={m.grasa} scale={[1.02 + grasa * 0.03, 1.003, 1.03 + grasa * 0.05]} />
       <mesh geometry={geoHombre()} material={m.piel} />

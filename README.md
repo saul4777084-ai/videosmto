@@ -330,6 +330,53 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 10 · ¿Qué le pasa a tu cuerpo si bebes suficiente agua cada día durante 30 días?
+
+Composición `Agua30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/agua-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/agua-30-dias-efectos.mp4` · solo imagen:
+`out/agua-30-dias.mp4` · subtítulos aparte: `out/agua-30-dias.srt` (también van grabados) · texto para
+publicar: `out/agua-30-dias.txt` · guion con tiempos: `guiones/agua-30-dias.md` · texto para ElevenLabs:
+`guiones/agua-30-dias-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/agua/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_agua.py public/agua/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_agua.sh                                       # imagen por tramos (WebGL por CPU) → out/agua-30-dias.mp4
+DESDE=0 HASTA=5 tools/render_agua.sh                       # o por tandas de tramos (el vídeo se une al tener todos)
+python3 tools/sintetizar_agua.py                           # música + efectos + voz → out/agua-30-dias-final.mp4
+node tools/fotos_agua.mjs carpeta 15 toma:rinones@2        # fotogramas de prueba (un solo empaquetado)
+```
+
+`src/index-agua.ts` es un punto de entrada que solo registra este vídeo (empaqueta más rápido).
+
+Escenas (línea de tiempo 5 min · 1 hora · 1 día · 1 semana · 1 mes): introducción (cuerpo con un vaso de agua
+que se vuelve holograma) · 5 minutos (el agua baja azul por el esófago, llega al estómago y se reparte; interior
+de un vaso sanguíneo con glóbulos rojos y moléculas de agua, panel de volumen de sangre y pulso más tranquilo) ·
+1 hora (el cerebro se rehidrata; neuronas con señales de concentración y ánimo mientras se apagan los pinchazos
+del dolor de cabeza; riñones que filtran la sangre: el agua vuelve y los desechos bajan) · 1 día (tubo de ensayo
+con la orina que se aclara y escala de color; cuerpo con calor que suda y se refresca) · 1 semana (intestinos
+con agua y ondas regulares; rodilla con el cartílago lleno de agua) · 1 mes (cristales de piedras en el riñón que
+se disuelven; estómago que se llena con un vaso y envía la señal de saciedad; botella de refresco frente a un
+vaso de agua, con los terrones de azúcar que desaparecen) · final («¿CUÁNTOS VASOS BEBES AL DÍA?»).
+
+- Plazos orientativos; los efectos sobre el cerebro y el pulso se dan sobre todo si estabas deshidratado (se dice
+  así en la voz y en los paneles). Aviso final: con enfermedad del riñón o del corazón, preguntar al médico.
+- La música es más fresca (96 ppm, arpegio de «gotas»); cada gota, trago, latido y cristal suena a la vez que la
+  animación.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_agua.py` (luego vuelve a generar la voz y `tools/voz_agua.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/agua/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/agua/tomas.tsx` |
+| Tubo de ensayo, rodilla, cristales, sudor | `src/videos/agua/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/agua/hud.tsx` |
+| Música y efectos | `tools/sintetizar_agua.py` |
+| Sin subtítulos grabados | `--props='{"subtitulos":false}'` |
+
+---
+
 # Vídeo 9 · ¿Qué le pasa a tu cuerpo si caminas 30 minutos al día durante 30 días?
 
 Composición `Caminar30Dias` (1080×1920, 30 fps, 92,3 s) · **vídeo final con voz, música y efectos:

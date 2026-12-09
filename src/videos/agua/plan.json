@@ -1,0 +1,28 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "min5": [
+      {"toma": "trago"},
+      {"toma": "sangre", "frase": "Tu sangre", "palabra": "Tu", "adelanto": 0.35}
+    ],
+    "hora1": [
+      {"toma": "cerebro"},
+      {"toma": "neuronas", "frase": "Si estabas", "palabra": "Si", "adelanto": 0.35},
+      {"toma": "rinones", "frase": "Y tus riñones", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "dia1": [
+      {"toma": "orina"},
+      {"toma": "sudor", "frase": "Y tu cuerpo controla", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "intestino"},
+      {"toma": "rodilla", "frase": "Tus articulaciones", "palabra": "Tus", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "piedras"},
+      {"toma": "estomago", "frase": "Beber un vaso", "palabra": "Beber", "adelanto": 0.35},
+      {"toma": "refresco", "frase": "Y si cambias", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "final": [{"toma": "final"}]
+  }
+}
