@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796601023.692353,
-    "seen": 1796608149.2892263,
-    "ast_hash": "8baee048a99d482987cfaa6b91b252cb",
+    "mtime": 1796831792.1510563,
+    "seen": 1796833252.8825066,
+    "ast_hash": "2372cbc84e883d1c6361685e5d1a1268",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -1038,9 +1038,9 @@
     "semantic_hash": ""
   },
   "src/comun/tipos.ts": {
-    "mtime": 1796595130.9664266,
-    "seen": 1796596492.9697075,
-    "ast_hash": "37755b29795cd183d51880c7a299bb5a",
+    "mtime": 1796831701.6455035,
+    "seen": 1796833252.8825893,
+    "ast_hash": "5e16d686c37d06ad1b6fb78de2c69daa",
     "semantic_hash": ""
   },
   "src/index.ts": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796595597.9512916,
-    "seen": 1796596492.9701238,
-    "ast_hash": "ce426c9681c1956ec354ebf88cef2e3c",
+    "mtime": 1796832090.8167284,
+    "seen": 1796833252.8828237,
+    "ast_hash": "e06392602b39ee07ac3883bf57f1ac80",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -4803,6 +4803,102 @@
     "mtime": 1796608107.9451482,
     "seen": 1796608149.28999,
     "ast_hash": "27371909724b232d1b0af652fae7529c",
+    "semantic_hash": ""
+  },
+  "src/Autobus/Ilustraciones.tsx": {
+    "mtime": 1796832306.9962804,
+    "seen": 1796833252.8822923,
+    "ast_hash": "d62b679b14630be5a8c95ffb7d85c1cd",
+    "semantic_hash": ""
+  },
+  "src/Autobus/Reel.tsx": {
+    "mtime": 1796831701.6513386,
+    "seen": 1796833252.8822944,
+    "ast_hash": "a4fcdb3a17d612325c510e4422f93c52",
+    "semantic_hash": ""
+  },
+  "src/Autobus/Vistas.tsx": {
+    "mtime": 1796832226.7757225,
+    "seen": 1796833252.8822958,
+    "ast_hash": "6455aba10a8b6ce644c99ff541d7f433",
+    "semantic_hash": ""
+  },
+  "src/Autobus/efectos.ts": {
+    "mtime": 1796831701.6501856,
+    "seen": 1796833252.882297,
+    "ast_hash": "1a36bba31be3bdcf32c91e6f2468054b",
+    "semantic_hash": ""
+  },
+  "src/Autobus/escenas.ts": {
+    "mtime": 1796831463.0553243,
+    "seen": 1796833252.8822985,
+    "ast_hash": "9f170002298fd8fb7de308f294eb397e",
+    "semantic_hash": ""
+  },
+  "src/Autobus/guion.json": {
+    "mtime": 1796831463.0753243,
+    "seen": 1796833252.8822997,
+    "ast_hash": "170b5d238f6b4f6798a12332e002f408",
+    "semantic_hash": ""
+  },
+  "src/Autobus/tiempos.json": {
+    "mtime": 1796831677.150237,
+    "seen": 1796833252.8823009,
+    "ast_hash": "6e2085884dcc815e3827233576055916",
+    "semantic_hash": ""
+  },
+  "src/comun/Terror/Luz.tsx": {
+    "mtime": 1796832186.4273672,
+    "seen": 1796833252.8825803,
+    "ast_hash": "5ed56a33aa441321246664da57ab762c",
+    "semantic_hash": ""
+  },
+  "public/sfx/r_acelerar.wav": {
+    "mtime": 1796831617.4913335,
+    "seen": 1796833252.8829997,
+    "ast_hash": "49d0fa0d9fa0f10155cb0a9a0f30dbbb",
+    "semantic_hash": ""
+  },
+  "public/sfx/r_bus_lluvia.wav": {
+    "mtime": 1796831616.0153334,
+    "seen": 1796833252.883003,
+    "ast_hash": "976d70ded07ba0af04fd132853f598ce",
+    "semantic_hash": ""
+  },
+  "public/sfx/r_cocheras.wav": {
+    "mtime": 1796831618.5473335,
+    "seen": 1796833252.8830056,
+    "ast_hash": "a3439a0650181fecce75afc30d646aa1",
+    "semantic_hash": ""
+  },
+  "public/sfx/r_goteo.wav": {
+    "mtime": 1796831618.0353334,
+    "seen": 1796833252.8830137,
+    "ast_hash": "439ee994e103595ab98d2f92233c1e69",
+    "semantic_hash": ""
+  },
+  "public/sfx/r_limpiaparabrisas.wav": {
+    "mtime": 1796831616.6153333,
+    "seen": 1796833252.8830185,
+    "ast_hash": "f1dc60b55f3b3e3b7cda4996ebe8b799",
+    "semantic_hash": ""
+  },
+  "public/sfx/r_timbre_bus.wav": {
+    "mtime": 1796831616.9673333,
+    "seen": 1796833252.8830347,
+    "ast_hash": "3e2445a65b0ea81b05f7240d527b69f8",
+    "semantic_hash": ""
+  },
+  "public/voz/autobus.mp3": {
+    "mtime": 1796831643.259335,
+    "seen": 1796833252.8830867,
+    "ast_hash": "57959b5fbae4198c648ed7fc7f3e03af",
+    "semantic_hash": ""
+  },
+  "videos/Autobus.mp4": {
+    "mtime": 1796833236.9434297,
+    "seen": 1796833252.8831084,
+    "ast_hash": "9e98c01c2cac2f7bca5a4d47ddb98851",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
