@@ -595,6 +595,27 @@ añade música en la app si lo publicas así.
 
 ---
 
+## Naruto vs Gojo (85 s, con voz de Gerardo) — `videos/reel-naruto-gojo.mp4`
+
+### TikTok / Reels
+> **Naruto vs Gojo: ¿se puede ganar a quien no puedes tocar?** 🍥♾️
+>
+> El ninja de la Hoja contra el hechicero más fuerte de Jujutsu Kaisen. Para ganar, Naruto tiene que resolver
+> tres problemas: el Infinito, el Vacío Infinito y el Púrpura… y su mejor carta es el Modo Barión.
+>
+> ¿A: gana Gojo o B: Naruto lo convence hablando? Comenta 👇
+>
+> #anime #naruto #gojo #jujutsukaisen #narutoshippuden #boruto #versus #quiengana #animeedit
+
+### Facebook / YouTube Shorts
+> **¿Quién gana: Naruto o Gojo?** ⚔️
+>
+> Kurama, clones de sombra y Modo Barión contra los Seis Ojos, el Infinito y la expansión de dominio.
+>
+> #Anime #Naruto #Gojo #JujutsuKaisen
+
+---
+
 ## Tanjiro vs Zoro (82 s, 27 MB, con voz de Gerardo) — `videos/reel-tanjiro-zoro.mp4`
 
 ### TikTok / Reels
