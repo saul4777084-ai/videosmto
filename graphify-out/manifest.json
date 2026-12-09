@@ -4901,6 +4901,12 @@
     "ast_hash": "46e24315e48c63c4146c26470dd31195",
     "semantic_hash": ""
   },
+  "clipper/GUIA_ANDROID.md": {
+    "mtime": 1796857867.1341977,
+    "seen": 1796857908.4475334,
+    "ast_hash": "31db7c38f82c654f01ff36f4d3757713",
+    "semantic_hash": ""
+  },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
     "mtime": 1795124762.2014544,
     "seen": 1795126110.689186,
