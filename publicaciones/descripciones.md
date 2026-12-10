@@ -784,7 +784,7 @@ añade música en la app si lo publicas así.
 
 ---
 
-## Zeus vs Thor (78 s, con voz de Gerardo) — `videos/reel-zeus-thor.mp4`
+## Zeus vs Thor en 3D (78 s, con voz de Gerardo) — `videos/reel-zeus-thor.mp4`
 
 ### TikTok / Reels
 > **Zeus contra Thor: ¿quién gana?** ⚡🔨
@@ -802,3 +802,8 @@ añade música en la app si lo publicas así.
 > Tres problemas, su mejor carta y un veredicto: el combate entre el dios griego y el dios nórdico del trueno, en un minuto.
 >
 > #Mitologia #Zeus #Thor #Versus
+
+### Créditos de los modelos 3D (CC BY / CC BY-SA: pégalos al final de la descripción o en un comentario fijado)
+> Modelos 3D de Sketchfab: «Zeus Statue» de Mariano Oliva · «Thor by Evan Jiang» de EstebanSalazar ·
+> «Mjolnir» de TheDevilsEye · «Thor and the Midgard Serpent» de Mr. The Rich · «Black Snake Dragon» de
+> Jerspectaculair · «Charging Bull» de Zafio (CC BY-SA 4.0) · «Nordic Longhouse» de yonimantz (CC BY 4.0).

@@ -1,257 +1,403 @@
-// «Zeus vs Thor» — mismas piezas que los versus de anime (Nombre, Chip, Encabezado, Titulo, Fogonazo, Rayo…) con dos
-// fondos nuevos (Olimpo y Asgard) y los personajes de Personajes.tsx. Cada elemento entra en su palabra.
+// «Zeus vs Thor» en 3D: modelos descargados de Sketchfab (public/modelos3d/, créditos en CREDITOS.md) dentro del motor
+// realista de src/comun/Mundo3D.tsx, con decorados hechos a mano (templo, volcán, cisne, manzanas, anciana) y los rótulos
+// de los versus de anime por encima (Nombre, Chip, Encabezado…). Los modelos no tienen esqueleto: el movimiento sale de la
+// cámara, de los objetos (martillo, rayos, humo, lava) y de giros y caídas del modelo entero.
 // Zonas: subtítulos arriba (y≈190–430), rótulos debajo (y≈450–640), avatar abajo a la DERECHA (x > 720, y > 1420).
-import React from "react";
-import { AbsoluteFill, interpolate, random } from "remotion";
-import { Cam, Cine, mover, Opcion, Plano } from "../Desierto/Ilustraciones";
+import React, { useMemo } from "react";
+import { AbsoluteFill, interpolate, interpolateColors } from "remotion";
+import * as THREE from "three";
+import { Opcion } from "../Desierto/Ilustraciones";
 import { MONTSERRAT } from "../comun/fuentes";
+import { Modelo3D, Rayo3D } from "../comun/Modelo3D";
+import { azar, Escenario3D, lerp, lerp3, Montanas, Nube, Suelo, tramo, V3 } from "../comun/Mundo3D";
 import { Dibujo } from "../comun/tipos";
-import { clamp, H, muelle, ROJO, Sello, tramo, VERDE, W } from "../Frio/Piezas";
-import { Chip, Encabezado, Fogonazo, Fondo, Motas, Nombre, ORO, Rayo, SUELO, temblor, Titulo } from "../Zenitsu/Ilustraciones";
+import { muelle, ROJO, Sello } from "../Frio/Piezas";
+import { Chip, Encabezado, Fogonazo, Nombre, ORO, Titulo } from "../Zenitsu/Ilustraciones";
 import type { Escenario, Ilustracion } from "./escenas";
-import { Mjolnir, Thor, Zeus } from "./Personajes";
 
 type Fabrica = (e: Escenario) => Dibujo;
 const CELESTE = "#7ad8ff";
 const ROJOT = "#ff5a3a";
 const VENENO = "#7cff4a";
+const PELO_THOR = "#c8481a";
 
-// ---------- fondos nuevos ----------
-const Nubes: React.FC<{ f: number; y: number; color: string; op?: number; vel?: number; semilla?: string }> = ({ f, y, color, op = 0.9, vel = 0.5, semilla = "n" }) => (
-  <g opacity={op}>
-    {Array.from({ length: 6 }, (_, i) => {
-      const x = ((i * 300 + f * vel * (1 + (i % 3) * 0.4) + random(`${semilla}${i}`) * 200) % 1700) - 300;
-      const r = 70 + random(`${semilla}r${i}`) * 50;
-      return (
-        <g key={i}>
-          <ellipse cx={x} cy={y + (i % 2) * 60} rx={r * 1.9} ry={r * 0.7} fill={color} />
-          <circle cx={x - r * 0.6} cy={y - r * 0.3 + (i % 2) * 60} r={r * 0.6} fill={color} />
-          <circle cx={x + r * 0.4} cy={y - r * 0.45 + (i % 2) * 60} r={r * 0.75} fill={color} />
-        </g>
-      );
+// ---------- modelos ----------
+const Zeus: React.FC<{ pos?: V3; giro?: number; alto?: number; brillo?: number; tinte?: { color: string; mezcla: number } }> = ({ pos = [0, 0, 0], giro = 0, alto = 3.4, brillo = 0, tinte }) => (
+  <Modelo3D archivo="modelos3d/zeus.glb" alto={alto} pos={[pos[0], pos[1] - alto * 0.06, pos[2]]} rot={[0, Math.PI + giro, 0]} emisivo={{ color: "#9ad8ff", fuerza: brillo }} tinte={tinte} />
+);
+const Thor: React.FC<{ pos?: V3; giro?: number; alto?: number; canas?: number; caer?: number; opacidad?: number; brillo?: number }> = ({ pos = [0, 0, 0], giro = 0, alto = 2.4, canas = 0, caer = 0, opacidad = 1, brillo = 0 }) => (
+  <group position={pos} rotation={[caer, giro, 0]}>
+    <Modelo3D archivo="modelos3d/thor.glb" alto={alto} colores={{ Hair: interpolateColors(canas, [0, 1], [PELO_THOR, "#e8e8ec"]) }} opacidad={opacidad} emisivo={{ color: "#9ad8ff", fuerza: brillo }} />
+  </group>
+);
+const Martillo: React.FC<{ pos: V3; rot?: V3; brillo?: number }> = ({ pos, rot = [0, 0, 0], brillo = 0 }) => (
+  <group position={pos} rotation={rot}>
+    <group position={[0, -0.35, 0]}>
+      <Modelo3D archivo="modelos3d/mjolnir.glb" alto={0.7} emisivo={{ color: "#9ad8ff", fuerza: brillo }} />
+    </group>
+  </group>
+);
+
+// ---------- decorados ----------
+const Columna: React.FC<{ pos: V3; alto?: number }> = ({ pos, alto = 5 }) => (
+  <group position={pos}>
+    <mesh position={[0, alto / 2, 0]} castShadow receiveShadow>
+      <cylinderGeometry args={[0.32, 0.38, alto, 20]} />
+      <meshStandardMaterial color="#f2ece0" roughness={0.5} />
+    </mesh>
+    <mesh position={[0, alto + 0.12, 0]} castShadow>
+      <boxGeometry args={[0.95, 0.24, 0.95]} />
+      <meshStandardMaterial color="#e8e0d0" roughness={0.5} />
+    </mesh>
+    <mesh position={[0, 0.1, 0]} receiveShadow>
+      <boxGeometry args={[0.95, 0.2, 0.95]} />
+      <meshStandardMaterial color="#e8e0d0" roughness={0.5} />
+    </mesh>
+  </group>
+);
+
+const Olimpo: React.FC<{ f: number; camara: V3; mira: V3; tormenta?: number; fov?: number; children: React.ReactNode }> = ({ f, camara, mira, tormenta = 0, fov, children }) => (
+  <Escenario3D
+    camara={camara}
+    mira={mira}
+    fov={fov}
+    cielo={[interpolateColors(tormenta, [0, 1], ["#3f7ad8", "#14142e"]), interpolateColors(tormenta, [0, 1], ["#ffe2a8", "#4a4a6e"])]}
+    sol={{ elevacion: 35, azimut: 200 }}
+    luz={1 - 0.45 * tormenta}
+  >
+    <Suelo tipo="liso" color="#ece6da" tam={140} />
+    {Array.from({ length: 11 }, (_, i) => {
+      const a = Math.PI * (0.05 + (i / 10) * 0.9);
+      return <Columna key={i} pos={[Math.cos(a) * 8.5, 0, -Math.sin(a) * 8.5 - 1]} />;
     })}
-  </g>
+    {/* frontón sobre las columnas del fondo */}
+    <mesh position={[0, 5.6, -9.6]} castShadow>
+      <boxGeometry args={[10, 0.5, 1.4]} />
+      <meshStandardMaterial color="#e8e0d0" roughness={0.5} />
+    </mesh>
+    {[
+      [-9, 2.5, -14, 2.4],
+      [8, 3.4, -16, 3],
+      [-4, 1.2, -20, 2.6],
+      [12, 1.6, -9, 2],
+      [-13, 1.4, -8, 2.2],
+    ].map(([x, y, z, e], i) => (
+      <Nube key={i} pos={[x + Math.sin(f / 60 + i) * 0.6, y, z]} escala={e} />
+    ))}
+    {children}
+  </Escenario3D>
 );
 
-const Olimpo: React.FC<{ f: number; tormenta?: number }> = ({ f, tormenta = 0 }) => (
-  <AbsoluteFill>
-    <AbsoluteFill style={{ background: `linear-gradient(${interpolateHex(tormenta, "#ffd98a", "#2a2a4a")} 0%, ${interpolateHex(tormenta, "#ffeccc", "#4a4a6a")} 45%, ${interpolateHex(tormenta, "#bcd6ff", "#3a3a5a")} 100%)` }} />
-    <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-      <circle cx={760} cy={520} r={150} fill="#fff8d8" opacity={0.8 * (1 - tormenta)} />
-      <circle cx={760} cy={520} r={320} fill="#fff8d8" opacity={0.25 * (1 - tormenta)} />
-      <Nubes f={f} y={760} color={tormenta > 0.5 ? "#5a5a7a" : "#fff6ec"} op={0.7} semilla="o1" />
-      {/* templo griego en la cima */}
-      <g transform="translate(540 1260)">
-        <path d="M -460 0 L 460 0 L 400 -60 L -400 -60 Z" fill="#e8e0d0" stroke="#8a7a60" strokeWidth={6} />
-        {Array.from({ length: 8 }, (_, i) => {
-          const cx = -350 + i * 100;
-          return (
-            <g key={i}>
-              <rect x={cx - 28} y={-430} width={56} height={370} fill="#f4eee2" stroke="#8a7a60" strokeWidth={5} />
-              {[-14, 0, 14].map((d) => (
-                <line key={d} x1={cx + d} y1={-420} x2={cx + d} y2={-70} stroke="#c8bca4" strokeWidth={3} />
-              ))}
-              <rect x={cx - 36} y={-450} width={72} height={22} fill="#e8e0d0" stroke="#8a7a60" strokeWidth={4} />
-            </g>
-          );
-        })}
-        <path d="M -420 -450 L 420 -450 L 0 -620 Z" fill="#efe8da" stroke="#8a7a60" strokeWidth={6} />
-        <rect x={-430} y={-470} width={860} height={26} fill="#d8ccb4" />
-      </g>
-      <Nubes f={f} y={1360} color={tormenta > 0.5 ? "#4a4a68" : "#ffffff"} op={0.95} vel={0.8} semilla="o2" />
-      <rect x={0} y={1420} width={W} height={500} fill={tormenta > 0.5 ? "#3a3a58" : "#f8f6f2"} />
-      <Nubes f={f} y={1500} color={tormenta > 0.5 ? "#4a4a68" : "#ffffff"} op={1} vel={1.1} semilla="o3" />
-    </svg>
-  </AbsoluteFill>
-);
-
-const Asgard: React.FC<{ f: number }> = ({ f }) => (
-  <AbsoluteFill>
-    <AbsoluteFill style={{ background: "linear-gradient(#0a1030 0%, #1a2a5a 50%, #3a5a8a 100%)" }} />
-    <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-      {/* aurora boreal */}
-      {[0, 1, 2].map((i) => (
-        <path
-          key={i}
-          d={`M -100 ${520 + i * 70} Q 300 ${380 + i * 60 + Math.sin(f / 30 + i) * 60} 600 ${520 + i * 40} T 1200 ${460 + i * 70}`}
-          stroke={["#3affa0", "#5ad8ff", "#a06aff"][i]}
-          strokeWidth={70 - i * 15}
-          fill="none"
-          opacity={0.22 + 0.1 * Math.sin(f / 20 + i)}
-          style={{ filter: "blur(18px)" }}
-        />
-      ))}
-      {Array.from({ length: 50 }, (_, i) => (
-        <circle key={i} cx={random(`as${i}`) * W} cy={random(`ay${i}`) * 900} r={1 + random(`ar${i}`) * 2.5} fill="#fff" opacity={0.4 + 0.5 * Math.abs(Math.sin(f / 15 + i))} />
-      ))}
-      {/* montañas nevadas */}
-      <path d="M -50 1250 L 200 820 L 340 1000 L 520 760 L 720 1050 L 880 860 L 1130 1250 Z" fill="#2a3a5a" />
-      <path d="M 200 820 L 250 900 L 220 890 L 180 860 Z M 520 760 L 580 860 L 540 850 L 490 820 Z M 880 860 L 930 940 L 890 930 L 850 900 Z" fill="#e8f0ff" />
-      {/* salón vikingo de madera */}
-      <g transform="translate(540 1290)">
-        <path d="M -330 0 L 330 0 L 330 -200 L -330 -200 Z" fill="#5a3a22" stroke="#2a1a0e" strokeWidth={6} />
-        <path d="M -380 -190 L 0 -400 L 380 -190 Z" fill="#3a2414" stroke="#2a1a0e" strokeWidth={6} />
-        <path d="M -40 -400 L -90 -460 M 40 -400 L 90 -460" stroke="#8a5a2a" strokeWidth={14} strokeLinecap="round" />
-        <rect x={-50} y={-130} width={100} height={130} fill="#ffb84a" opacity={0.8 + 0.15 * Math.sin(f / 4)} />
-        {Array.from({ length: 6 }, (_, i) => (
-          <line key={i} x1={-330} y1={-30 - i * 30} x2={330} y2={-30 - i * 30} stroke="#3a2414" strokeWidth={3} />
-        ))}
-      </g>
-      <rect x={0} y={1290} width={W} height={700} fill="#d8e4f4" />
-      <path d="M 0 1290 Q 540 1250 1080 1290 L 1080 1340 L 0 1340 Z" fill="#b8c8e0" />
-      {/* nieve */}
-      {Array.from({ length: 40 }, (_, i) => {
-        const t = ((f * (0.6 + random(`ns${i}`) * 0.6) + random(`no${i}`) * 1900) % 1900);
-        return <circle key={i} cx={(random(`nx${i}`) * W + Math.sin(f / 20 + i) * 30) % W} cy={t} r={2 + random(`nr${i}`) * 3} fill="#fff" opacity={0.8} />;
+const Copos: React.FC<{ f: number; n?: number; centro?: V3 }> = ({ f, n = 120, centro = [0, 0, 0] }) => {
+  const geo = useMemo(() => new THREE.SphereGeometry(0.03, 6, 6), []);
+  return (
+    <group position={centro}>
+      {Array.from({ length: n }, (_, i) => {
+        const y = 8 - ((f * (0.03 + azar(i) * 0.03) + azar(i + 7) * 8) % 8);
+        return (
+          <mesh key={i} geometry={geo} position={[(azar(i + 3) - 0.5) * 16 + Math.sin(f / 20 + i) * 0.3, y, (azar(i + 5) - 0.5) * 12]}>
+            <meshBasicMaterial color="#ffffff" />
+          </mesh>
+        );
       })}
-    </svg>
-  </AbsoluteFill>
-);
-
-const interpolateHex = (t: number, a: string, b: string) => {
-  const h = (s: string, i: number) => parseInt(s.slice(1 + i * 2, 3 + i * 2), 16);
-  return `rgb(${[0, 1, 2].map((i) => Math.round(h(a, i) + (h(b, i) - h(a, i)) * t)).join(",")})`;
+    </group>
+  );
 };
 
-// fondo con paralaje para los dos fondos nuevos
-const FondoD: React.FC<{ tipo: "olimpo" | "asgard"; f: number; cam: Cam; tormenta?: number }> = ({ tipo, f, cam, tormenta }) => (
-  <Plano cam={cam} prof={0.55}>
-    <AbsoluteFill style={{ transform: `scale(${1.1 + Math.abs(cam.x) / 900 + Math.abs(cam.y) / 1500})` }}>{tipo === "olimpo" ? <Olimpo f={f} tormenta={tormenta} /> : <Asgard f={f} />}</AbsoluteFill>
-  </Plano>
+const Asgard: React.FC<{ f: number; camara: V3; mira: V3; fov?: number; children: React.ReactNode }> = ({ f, camara, mira, fov, children }) => (
+  <Escenario3D camara={camara} mira={mira} fov={fov} cielo={["#0b1636", "#5a7aaa"]} niebla="#3a5078" sol={{ elevacion: 28, azimut: 210 }} luz={0.75} colorLuz="#d8e6ff">
+    <Suelo tipo="nieve" tam={140} />
+    <Modelo3D archivo="modelos3d/casa-vikinga.glb" alto={5.5} pos={[0, 0, -11]} rot={[0, 0, 0]} />
+    <Montanas z={-55} color="#33405e" alto={26} semilla={3} />
+    <Copos f={f} />
+    {children}
+  </Escenario3D>
 );
 
-// retrato redondo con la cabeza del dios
-const Retrato: React.FC<{ quien: "z" | "t"; f: number; x: number; y: number; color: string; canas?: number; cara?: "serio" | "sonrisa" | "dolor" }> = ({ quien, f, x, y, color, canas, cara = "serio" }) => (
-  <div style={{ position: "absolute", left: x - 90, top: y - 90, width: 180, height: 180, borderRadius: 90, overflow: "hidden", border: `6px solid ${color}`, background: "#141428", boxShadow: `0 0 26px ${color}` }}>
-    {quien === "z" ? <Zeus id={`rz${x}${y}`} f={f} x={90} y={1050} alto={1100} cara={cara} /> : <Thor id={`rt${x}${y}`} f={f} x={90} y={1040} alto={1100} canas={canas} cara={cara} pose="sinMartillo" />}
-  </div>
+const Tormenta: React.FC<{ f: number; camara: V3; mira: V3; fov?: number; luz?: number; children: React.ReactNode }> = ({ f, camara, mira, fov, luz = 0.55, children }) => (
+  <Escenario3D camara={camara} mira={mira} fov={fov} cielo={["#07071a", "#2c2c4c"]} niebla="#22223a" sol={{ elevacion: 40, azimut: 160 }} luz={luz + (f % 47 < 3 ? 0.5 : 0)} colorLuz="#c8d0ff">
+    <Suelo tipo="tierra" color="#3e322c" tam={140} />
+    <Montanas z={-50} color="#1c1c2c" alto={20} semilla={7} />
+    {children}
+  </Escenario3D>
 );
 
-// ---------- 1 · gancho: pantalla partida ----------
+const Vacio: React.FC<{ camara: V3; mira: V3; children: React.ReactNode }> = ({ camara, mira, children }) => (
+  <Escenario3D camara={camara} mira={mira} cielo={["#05010f", "#32145a"]} niebla="#1a0a30" sol={{ elevacion: 50, azimut: 180 }} luz={0.7} colorLuz="#e0d0ff">
+    <Suelo tipo="liso" color="#1e1430" tam={140} />
+    {children}
+  </Escenario3D>
+);
+
+// humo de transformación: esferas blancas que se abren y se desvanecen
+const Humo: React.FC<{ f: number; en: number; pos: V3 }> = ({ f, en, pos }) => {
+  const t = (f - en + 2) / 16;
+  if (t < 0 || t > 1) return null;
+  return (
+    <group position={pos}>
+      {Array.from({ length: 10 }, (_, i) => {
+        const a = (i / 10) * Math.PI * 2;
+        const r = 0.4 + t * 1.2;
+        return (
+          <mesh key={i} position={[Math.cos(a) * r, 1.2 + Math.sin(a * 2) * 0.6, Math.sin(a) * r * 0.6]}>
+            <sphereGeometry args={[0.45 + t * 0.3, 14, 14]} />
+            <meshStandardMaterial color="#ffffff" transparent opacity={0.85 * (1 - t)} roughness={1} emissive="#ffffff" emissiveIntensity={0.3} />
+          </mesh>
+        );
+      })}
+    </group>
+  );
+};
+
+const Cisne: React.FC<{ pos: V3; escala?: number; f: number }> = ({ pos, escala = 1, f }) => {
+  const cuello = useMemo(
+    () => new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(0.5, 0.5, 0), new THREE.Vector3(0.9, 1.1, 0), new THREE.Vector3(0.7, 1.7, 0), new THREE.Vector3(0.95, 2.0, 0)]), 30, 0.11, 10),
+    [],
+  );
+  return (
+    <group position={pos} scale={escala} rotation={[0, -0.6 + Math.sin(f / 30) * 0.1, 0]}>
+      <mesh scale={[1.1, 0.55, 0.6]} position={[0, 0.5, 0]} castShadow>
+        <sphereGeometry args={[0.8, 24, 18]} />
+        <meshStandardMaterial color="#ffffff" roughness={0.6} />
+      </mesh>
+      <mesh geometry={cuello} castShadow>
+        <meshStandardMaterial color="#ffffff" roughness={0.6} />
+      </mesh>
+      <mesh position={[0.95, 2.02, 0]} castShadow>
+        <sphereGeometry args={[0.17, 16, 12]} />
+        <meshStandardMaterial color="#ffffff" roughness={0.6} />
+      </mesh>
+      <mesh position={[1.17, 1.98, 0]} rotation={[0, 0, -Math.PI / 2]}>
+        <coneGeometry args={[0.07, 0.26, 10]} />
+        <meshStandardMaterial color="#ff8a1a" />
+      </mesh>
+      <mesh position={[0.99, 2.07, 0.12]}>
+        <sphereGeometry args={[0.03, 8, 8]} />
+        <meshStandardMaterial color="#111" />
+      </mesh>
+    </group>
+  );
+};
+
+const LluviaOro: React.FC<{ f: number; desde: number }> = ({ f, desde }) => {
+  const geo = useMemo(() => new THREE.CylinderGeometry(0.025, 0.025, 0.4, 6), []);
+  if (f < desde) return null;
+  return (
+    <group>
+      {Array.from({ length: 90 }, (_, i) => {
+        const y = 7 - (((f - desde) * (0.18 + azar(i) * 0.1) + azar(i + 9) * 7) % 7);
+        return (
+          <mesh key={i} geometry={geo} position={[(azar(i + 1) - 0.5) * 5, y, (azar(i + 2) - 0.5) * 3]}>
+            <meshBasicMaterial color={new THREE.Color("#ffd23a").multiplyScalar(3)} toneMapped={false} />
+          </mesh>
+        );
+      })}
+    </group>
+  );
+};
+
+const Manzana: React.FC<{ pos: V3; escala: number }> = ({ pos, escala }) =>
+  escala <= 0.01 ? null : (
+    <group position={pos} scale={escala}>
+      <mesh castShadow>
+        <sphereGeometry args={[0.22, 24, 18]} />
+        <meshStandardMaterial color="#ffc83d" metalness={0.9} roughness={0.2} emissive="#ffb000" emissiveIntensity={0.4} />
+      </mesh>
+      <mesh position={[0, 0.25, 0]}>
+        <cylinderGeometry args={[0.015, 0.015, 0.12, 6]} />
+        <meshStandardMaterial color="#5a3a10" />
+      </mesh>
+      <mesh position={[0.08, 0.28, 0]} rotation={[0, 0, -0.8]} scale={[1, 0.4, 0.6]}>
+        <sphereGeometry args={[0.09, 10, 8]} />
+        <meshStandardMaterial color="#3ac04a" />
+      </mesh>
+    </group>
+  );
+
+// la anciana (Elli, la Vejez): vestido, manto, moño gris y bastón
+const Anciana: React.FC<{ pos: V3; brillo: number; f: number }> = ({ pos, brillo, f }) => (
+  <group position={pos} rotation={[0, -0.5, 0]}>
+    <mesh position={[0, 0.75, 0]} castShadow>
+      <coneGeometry args={[0.5, 1.5, 24]} />
+      <meshStandardMaterial color="#5a4a6a" roughness={0.9} emissive="#c8a0ff" emissiveIntensity={brillo * 0.6} />
+    </mesh>
+    <mesh position={[0, 1.42, 0]} castShadow>
+      <sphereGeometry args={[0.3, 20, 14]} />
+      <meshStandardMaterial color="#7a6a8a" roughness={0.9} />
+    </mesh>
+    <mesh position={[0, 1.72, 0.03]} castShadow>
+      <sphereGeometry args={[0.21, 24, 18]} />
+      <meshStandardMaterial color="#e8c4a4" roughness={0.7} />
+    </mesh>
+    <mesh position={[0, 1.86, -0.05]} castShadow>
+      <sphereGeometry args={[0.2, 20, 14]} />
+      <meshStandardMaterial color="#c8ccd6" roughness={0.9} />
+    </mesh>
+    <mesh position={[0, 2.02, -0.12]}>
+      <sphereGeometry args={[0.1, 14, 10]} />
+      <meshStandardMaterial color="#c8ccd6" roughness={0.9} />
+    </mesh>
+    {[-0.07, 0.07].map((x) => (
+      <mesh key={x} position={[x, 1.74, 0.2]}>
+        <sphereGeometry args={[0.02, 8, 8]} />
+        <meshStandardMaterial color="#111" />
+      </mesh>
+    ))}
+    {/* brazo que agarra y bastón */}
+    <mesh position={[-0.35, 1.25, 0.25]} rotation={[0.9 + Math.sin(f / 5) * 0.05, 0, 0.6]} castShadow>
+      <cylinderGeometry args={[0.07, 0.07, 0.7, 10]} />
+      <meshStandardMaterial color="#5a4a6a" />
+    </mesh>
+    <mesh position={[0.45, 0.6, 0.1]} rotation={[0, 0, -0.08]} castShadow>
+      <cylinderGeometry args={[0.03, 0.03, 1.3, 8]} />
+      <meshStandardMaterial color="#6a4020" />
+    </mesh>
+  </group>
+);
+
+const Volcan: React.FC<{ f: number; sube: number; erupcion: number }> = ({ f, sube, erupcion }) => {
+  const geo = useMemo(() => new THREE.SphereGeometry(0.18, 10, 8), []);
+  return (
+    <group position={[0, -6 + sube * 6, -2]}>
+      <mesh castShadow receiveShadow>
+        <cylinderGeometry args={[1.4, 6.5, 6, 40, 4, true]} />
+        <meshStandardMaterial color="#4a3428" roughness={1} flatShading side={THREE.DoubleSide} />
+      </mesh>
+      <mesh position={[0, 2.85, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <circleGeometry args={[1.4, 32]} />
+        <meshBasicMaterial color={new THREE.Color("#ff6a1a").multiplyScalar(2.5)} toneMapped={false} />
+      </mesh>
+      <pointLight position={[0, 3.5, 0]} color="#ff6a1a" intensity={60 * (0.4 + erupcion)} distance={20} />
+      {erupcion > 0 &&
+        Array.from({ length: 30 }, (_, i) => {
+          const t = ((f * 1.6 + i * 9) % 60) / 60;
+          return (
+            <mesh key={i} geometry={geo} position={[(azar(i) - 0.5) * 6 * t, 3 + t * 7 - t * t * 6, (azar(i + 4) - 0.5) * 4 * t]}>
+              <meshBasicMaterial color={new THREE.Color(i % 2 ? "#ff8a1a" : "#ffd23a").multiplyScalar(2.5 * (1 - t))} toneMapped={false} />
+            </mesh>
+          );
+        })}
+    </group>
+  );
+};
+
+const Burbujas: React.FC<{ f: number; centro: V3; n?: number; color: string; fuerza?: number }> = ({ f, centro, n = 40, color, fuerza = 1 }) => {
+  const geo = useMemo(() => new THREE.SphereGeometry(0.06, 8, 6), []);
+  return (
+    <group position={centro}>
+      {Array.from({ length: n }, (_, i) => {
+        const t = ((f * (0.6 + azar(i) * 0.6) + azar(i + 3) * 60) % 60) / 60;
+        return (
+          <mesh key={i} geometry={geo} position={[(azar(i + 1) - 0.5) * 1.4, t * 2.8, (azar(i + 2) - 0.5) * 1]} scale={1 - t}>
+            <meshBasicMaterial color={new THREE.Color(color).multiplyScalar(2 * fuerza)} toneMapped={false} />
+          </mesh>
+        );
+      })}
+    </group>
+  );
+};
+
+// ---------- rótulos HTML ----------
+const Grande: React.FC<{ f: number; inicio: number; texto: string; y: number; color?: string }> = ({ f, inicio, texto, y, color = "#fff" }) =>
+  f < inicio ? null : (
+    <div style={{ position: "absolute", left: 0, right: 0, top: y, textAlign: "center" }}>
+      <span
+        style={{
+          display: "inline-block",
+          padding: "14px 40px",
+          borderRadius: 24,
+          background: "rgba(5,6,18,0.85)",
+          border: `5px solid ${ORO}`,
+          fontFamily: MONTSERRAT,
+          fontWeight: 900,
+          fontSize: 96,
+          color,
+          transform: `scale(${interpolate(muelle(f, inicio, 8), [0, 1], [1.8, 1])}) rotate(-3deg)`,
+          boxShadow: `0 0 40px ${ORO}`,
+        }}
+      >
+        {texto}
+      </span>
+    </div>
+  );
+
+// ---------- 1 · gancho ----------
 const gancho: Fabrica = ({ en, dur }) => ({ f }) => {
   const tt = en("Thor:");
   const tq = en("¿Quién");
-  const cam = mover(f, 0, dur, { z: 1.1, x: 0, y: 0 }, { z: 1.0, x: 0, y: -20 });
-  const entraT = muelle(f, tt - 4, 14);
+  const cam = lerp3([0, 2.4, 12.5], [0, 2.1, 10.5], tramo(f, 0, dur));
+  const entra = tramo(f, tt - 6, tt + 10);
   return (
-    <AbsoluteFill style={{ background: "#05060f" }}>
-      <AbsoluteFill style={{ clipPath: "polygon(0 0, 620px 0, 470px 1920px, 0 1920px)" }}>
-        <FondoD tipo="olimpo" f={f} cam={cam} />
-        <Plano cam={cam} prof={1}>
-          <Zeus id="g1z" f={f} x={290} y={SUELO} alto={1180} pose="rayo" cara="enfadado" brillo={0.4} />
-        </Plano>
-      </AbsoluteFill>
-      <AbsoluteFill style={{ clipPath: "polygon(620px 0, 1080px 0, 1080px 1920px, 470px 1920px)" }}>
-        <FondoD tipo="asgard" f={f} cam={cam} />
-        <Plano cam={cam} prof={1}>
-          <Thor id="g1t" f={f} x={800 + (1 - entraT) * 400} y={SUELO} alto={1180} pose="alzar" cara="sonrisa" rayos={0.8} brillo={0.3} />
-        </Plano>
-      </AbsoluteFill>
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-        <path d="M 640 -40 L 450 1960" stroke="#fff" strokeWidth={10} />
-        <path d="M 640 -40 L 450 1960" stroke={CELESTE} strokeWidth={30} opacity={0.35} />
-      </svg>
-      <Rayo f={f} x1={360} y1={0} x2={330} y2={520} semilla="g1a" color={ORO} grosor={5} opacidad={f % 20 < 6 ? 1 : 0} />
-      <Rayo f={f} x1={900} y1={0} x2={850} y2={560} semilla="g1b" color={CELESTE} grosor={5} opacidad={f >= tt && (f + 9) % 22 < 6 ? 1 : 0} />
+    <AbsoluteFill>
+      <Tormenta f={f} camara={cam} mira={[0, 1.6, 0]}>
+        <Zeus pos={[-1.0, 0, -1.3]} giro={0.3} brillo={0.15} />
+        <Thor pos={[lerp(4.5, 0.95, entra), 0, 0.7]} giro={-0.4} brillo={0.05} />
+        <Rayo3D f={f} de={[-0.6, 12, -4]} a={[-0.7, 3.2, -1.3]} fuerza={f % 20 < 7 ? 1 : 0} color="#fff0a0" semilla={1} />
+        <Rayo3D f={f} de={[2.5, 12, -3]} a={[1.1, 2.6, 0.7]} fuerza={f >= tt && (f + 9) % 22 < 7 ? 1 : 0} semilla={2} />
+      </Tormenta>
       <Nombre f={f} inicio={0} kanji="ΖΕΥΣ × ᚦᛟᚱ" texto="ZEUS VS THOR" sub="OLIMPO · ASGARD" color={ORO} tam={96} />
-      {f >= tq && (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 1150, textAlign: "center" }}>
-          <span
-            style={{
-              display: "inline-block",
-              padding: "14px 40px",
-              borderRadius: 24,
-              background: "rgba(5,6,18,0.85)",
-              border: `5px solid ${ORO}`,
-              fontFamily: MONTSERRAT,
-              fontWeight: 900,
-              fontSize: 96,
-              color: "#fff",
-              transform: `scale(${interpolate(muelle(f, tq, 8), [0, 1], [1.8, 1])}) rotate(-3deg)`,
-              boxShadow: `0 0 40px ${ORO}`,
-            }}
-          >
-            ¿QUIÉN GANA?
-          </span>
-        </div>
-      )}
+      <Grande f={f} inicio={tq} texto="¿QUIÉN GANA?" y={1150} />
       <Fogonazo f={f} en={0} fuerza={0.6} />
       <Fogonazo f={f} en={tq} fuerza={0.5} color={ORO} />
-      <Cine f={f} vineta={0.6} />
     </AbsoluteFill>
   );
 };
 
-// ---------- 2 · Zeus: rayos de los cíclopes y la Titanomaquia ----------
+// ---------- 2 · Zeus ----------
 const zeus: Fabrica = ({ en, dur }) => ({ f }) => {
   const tr = en("rayos");
   const tc = en("cíclopes");
   const tt = en("titanes.");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.08, x: 0, y: 40 });
-  const sacude = temblor(f, tt, 26);
+  const a = lerp(-0.5, 0.5, tramo(f, 0, dur));
+  const cam: V3 = [Math.sin(a) * 7.5, lerp(1.4, 2.4, tramo(f, 0, dur)), Math.cos(a) * 7.5];
+  const tormenta = tramo(f, tr - 8, tr + 8) * 0.8;
   return (
     <AbsoluteFill>
-      <FondoD tipo="olimpo" f={f} cam={cam} tormenta={tramo(f, tr - 10, tr + 10) * 0.85} />
-      {f >= tt &&
-        [0, 1, 2].map((i) => {
-          // titanes de piedra que caen derrotados
-          const t = tramo(f, tt + i * 4, tt + i * 4 + 26);
-          return (
-            <svg key={i} width={W} height={H} style={{ position: "absolute", inset: 0, opacity: 1 - t * 0.6 }}>
-              <g transform={`translate(${170 + i * 360} ${1000 + t * 700}) rotate(${t * (i - 1) * 50})`}>
-                <ellipse cx={0} cy={0} rx={90} ry={130} fill="#5a4a3e" stroke="#2a1e16" strokeWidth={6} />
-                <circle cx={0} cy={-150} r={55} fill="#6a5a4a" stroke="#2a1e16" strokeWidth={6} />
-                <path d="M -20 -160 l 14 8 M 20 -160 l -14 8" stroke="#ff5a1a" strokeWidth={8} />
-              </g>
-            </svg>
-          );
-        })}
-      <Plano cam={{ ...cam, x: cam.x + sacude.x, y: cam.y + sacude.y }} prof={1}>
-        <Zeus id="z2" f={f} x={420} y={SUELO} alto={1120} pose={f >= tr ? "rayo" : "reposo"} cara={f >= tr ? "enfadado" : "serio"} brillo={f >= tr ? 0.5 : 0} furia={f >= tr ? 0.6 : 0} />
-      </Plano>
-      {f >= tr && <Rayo f={f} x1={560} y1={560} x2={900} y2={1300} semilla="z2a" color={ORO} grosor={7} opacidad={(f - tr) % 16 < 8 ? 1 : 0.3} />}
-      {f >= tt && <Rayo f={f + 3} x1={560} y1={560} x2={180} y2={1350} semilla="z2b" color={ORO} grosor={6} />}
+      <Olimpo f={f} camara={cam} mira={[0, 1.9, 0]} tormenta={tormenta}>
+        <Zeus pos={[0, 0, 0]} alto={3.6} brillo={f >= tr ? 0.25 + 0.1 * Math.sin(f / 3) : 0} />
+        <Rayo3D f={f} de={[0.5, 14, -2]} a={[0.55, 3.7, 0.2]} fuerza={f >= tr && (f - tr) % 18 < 9 ? 1 : 0} color="#fff3a0" semilla={3} />
+        <Rayo3D f={f} de={[0.6, 3.7, 0.2]} a={[4, 0, 2]} fuerza={f >= tt ? 1 : 0} color="#fff3a0" semilla={4} />
+        <Rayo3D f={f} de={[0.6, 3.7, 0.2]} a={[-4, 0, 1.5]} fuerza={f >= tt + 3 ? 1 : 0} color="#fff3a0" semilla={5} />
+      </Olimpo>
       <Fogonazo f={f} en={tr} fuerza={0.5} color="#fff3a0" />
-      <Fogonazo f={f} en={tt} fuerza={0.4} color="#fff3a0" />
+      <Fogonazo f={f} en={tt} fuerza={0.45} color="#fff3a0" />
       <Nombre f={f} inicio={0} kanji="ΖΕΥΣ" texto="ZEUS" sub="REY DEL OLIMPO" color={ORO} />
       <Chip f={f} inicio={tc} texto="RAYOS FORJADOS POR LOS CÍCLOPES" y={1400} x={430} color={ORO} tam={34} />
       <Chip f={f} inicio={tt} texto="VENCIÓ A LOS TITANES" y={1510} x={400} color={CELESTE} />
-      <Cine f={f} vineta={0.6} />
     </AbsoluteFill>
   );
 };
 
-// ---------- 3 · Thor: Mjölnir vuelve a su mano y el cinturón le duplica la fuerza ----------
+// ---------- 3 · Thor ----------
 const thor: Fabrica = ({ en, dur }) => ({ f }) => {
   const tm = en("Mjölnir");
   const tv = en("vuelve");
   const tci = en("cinturón");
   const tfu = en("fuerza.");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.08, x: 0, y: 40 });
-  // el martillo sale volando y vuelve en arco
-  const vuelo = f >= tm && f < tv + 24;
-  const p = tramo(f, tm, tv + 24);
-  const mx = 640 + Math.sin(p * Math.PI) * 300;
-  const my = 1100 - Math.sin(p * Math.PI) * 600;
+  const cam = lerp3([0.6, 1.6, 6.5], [-0.4, 1.9, 5], tramo(f, 0, dur));
+  // el martillo sale de la mano, da una vuelta en el aire y vuelve
+  const p = tramo(f, tm, tv + 22);
+  const mano: V3 = [0.62, 0.95, 0.25];
+  const vuelo = f >= tm && f < tv + 22;
+  const posM: V3 = vuelo ? [mano[0] + Math.sin(p * Math.PI) * 3, mano[1] + Math.sin(p * Math.PI) * 3.2, mano[2] - Math.sin(p * Math.PI) * 2] : mano;
   const fuerza = f >= tci ? tramo(f, tci, tci + 12) : 0;
   return (
     <AbsoluteFill>
-      <FondoD tipo="asgard" f={f} cam={cam} />
-      <Plano cam={cam} prof={1}>
-        <Thor id="t3" f={f} x={430} y={SUELO} alto={1120} pose={vuelo ? "sinMartillo" : f >= tci ? "alzar" : "reposo"} cara={f >= tfu ? "sonrisa" : "serio"} cinturon={fuerza} rayos={f >= tfu ? 1 : 0} brillo={fuerza * 0.6} />
-      </Plano>
-      {vuelo && (
-        <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-          <path d={`M 640 1100 Q 940 500 ${mx} ${my}`} stroke={CELESTE} strokeWidth={10} fill="none" opacity={0.25} strokeDasharray="20 20" />
-          <Mjolnir x={mx} y={my} giro={f * 24} tam={0.8} brillo={1} />
-        </svg>
-      )}
-      {f >= tfu && <Rayo f={f} x1={600} y1={0} x2={600} y2={640} semilla="t3a" color={CELESTE} grosor={6} />}
+      <Asgard f={f} camara={cam} mira={[0, 1.3, 0]}>
+        <Thor pos={[0, 0, 0]} giro={-0.15} brillo={fuerza * 0.12} />
+        <Martillo pos={posM} rot={vuelo ? [f * 0.5, 0, f * 0.3] : [0, 0, 0.15]} brillo={vuelo ? 0.6 : 0} />
+        {fuerza > 0 && (
+          <mesh position={[0, 1.18, 0.02]} rotation={[Math.PI / 2, 0, 0]}>
+            <torusGeometry args={[0.36, 0.05, 12, 40]} />
+            <meshBasicMaterial color={new THREE.Color("#ffd23a").multiplyScalar(2.5 * fuerza * (0.8 + 0.2 * Math.sin(f / 2)))} toneMapped={false} />
+          </mesh>
+        )}
+        <Rayo3D f={f} de={[0.3, 12, -2]} a={[0.1, 2.5, 0]} fuerza={f >= tfu ? 1 : 0} semilla={6} />
+      </Asgard>
       <Fogonazo f={f} en={tfu} fuerza={0.4} color={CELESTE} />
       <Nombre f={f} inicio={0} kanji="ᚦᛟᚱ" texto="THOR" sub="DIOS NÓRDICO DEL TRUENO" color={ROJOT} />
       <Chip f={f} inicio={tv} texto="MJÖLNIR: SIEMPRE VUELVE" y={1400} x={430} color={CELESTE} />
       <Chip f={f} inicio={tci} texto="CINTURÓN: FUERZA ×2" y={1510} x={400} color={ORO} />
-      <Cine f={f} vineta={0.6} />
     </AbsoluteFill>
   );
 };
@@ -261,19 +407,18 @@ const tres: Fabrica = ({ en, dur }) => ({ f }) => {
   const tg = en("ganar,");
   const t3 = en("tres");
   const tp = en("problemas.");
-  const cam = mover(f, 0, dur, { z: 1.05, x: 0, y: 0 }, { z: 1.15, x: 0, y: 60 });
+  const cam = lerp3([0, 1.8, 6], [0, 2.0, 3.6], tramo(f, 0, dur));
   return (
     <AbsoluteFill>
-      <Fondo tipo="tormenta" f={f} cam={cam} />
-      <Plano cam={cam} prof={1}>
-        <Thor id="t4" f={f} x={430} y={SUELO + 80} alto={1150} cara="serio" />
-      </Plano>
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+      <Tormenta f={f} camara={cam} mira={[0, 1.8, 0]}>
+        <Thor pos={[0, 0, 0]} />
+      </Tormenta>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         {[0, 1, 2].map((i) => {
           if (f < t3 + i * 3) return null;
           const s = muelle(f, t3 + i * 3, 9);
           return (
-            <g key={i} transform={`translate(${260 + i * 280} 760) scale(${s})`}>
+            <g key={i} transform={`translate(${260 + i * 280} 1180) scale(${s})`}>
               <circle r={100} fill="rgba(8,8,20,0.85)" stroke={ROJO} strokeWidth={8} />
               <text y={42} textAnchor="middle" fontFamily={MONTSERRAT} fontWeight={900} fontSize={120} fill="#fff">
                 {i + 1}
@@ -283,378 +428,230 @@ const tres: Fabrica = ({ en, dur }) => ({ f }) => {
         })}
       </svg>
       <Titulo f={f} inicio={tg} texto="PARA GANAR, THOR…" y={470} tam={64} />
-      <Titulo f={f} inicio={tp} texto={"3 PROBLEMAS"} y={900} tam={92} brillo={ROJO} />
-      <Cine f={f} vineta={0.65} />
+      <Titulo f={f} inicio={tp} texto="3 PROBLEMAS" y={1320} tam={92} brillo={ROJO} />
     </AbsoluteFill>
   );
 };
 
-// ---------- 5 · problema 1: Zeus se transforma (toro, cisne, lluvia de oro) ----------
-const Toro: React.FC = () => (
-  <g>
-    <ellipse cx={0} cy={0} rx={230} ry={120} fill="#f4f0e8" stroke="#1a0e0b" strokeWidth={7} />
-    <ellipse cx={-230} cy={-60} rx={90} ry={70} fill="#f4f0e8" stroke="#1a0e0b" strokeWidth={7} />
-    <path d="M -270 -120 Q -320 -200 -260 -220 M -190 -120 Q -150 -200 -210 -220" stroke="#e8c870" strokeWidth={18} fill="none" strokeLinecap="round" />
-    {[-150, -60, 80, 170].map((x) => (
-      <rect key={x} x={x - 22} y={90} width={44} height={150} rx={14} fill="#f4f0e8" stroke="#1a0e0b" strokeWidth={6} />
-    ))}
-    <circle cx={-250} cy={-70} r={10} fill="#1a0e0b" />
-    <path d="M 220 -20 Q 290 40 260 120" stroke="#1a0e0b" strokeWidth={10} fill="none" />
-  </g>
-);
-const Cisne: React.FC = () => (
-  <g>
-    <path d="M -200 40 Q -160 -80 60 -60 Q 220 -40 240 60 Q 120 140 -80 120 Q -200 110 -200 40 Z" fill="#fff" stroke="#1a0e0b" strokeWidth={7} />
-    <path d="M -150 30 Q -260 -60 -200 -220 Q -170 -300 -110 -270" stroke="#fff" strokeWidth={46} fill="none" strokeLinecap="round" />
-    <path d="M -150 30 Q -260 -60 -200 -220 Q -170 -300 -110 -270" stroke="#1a0e0b" strokeWidth={56} fill="none" strokeLinecap="round" opacity={0.0} />
-    <path d="M -110 -270 L -60 -255 L -105 -240 Z" fill="#ff8a1a" stroke="#1a0e0b" strokeWidth={5} />
-    <circle cx={-125} cy={-268} r={7} fill="#1a0e0b" />
-    <path d="M -40 -20 Q 60 -100 180 -10" stroke="#c8d0dc" strokeWidth={8} fill="none" />
-  </g>
-);
+// ---------- 5 · problema 1: se transforma ----------
 const transforma: Fabrica = ({ en, dur }) => ({ f }) => {
   const ttr = en("transforma");
   const tto = en("toro,");
   const tci = en("cisne");
   const tor = en("oro.");
-  const tco = en("¿Cómo");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.1, x: 0, y: 30 });
+  const cam = lerp3([0.5, 2.2, 9], [-0.3, 2.0, 7.5], tramo(f, 0, dur));
   const fase = f >= tor ? 3 : f >= tci ? 2 : f >= tto ? 1 : 0;
-  const cambio = [tto, tci, tor].map((t) => t);
   return (
     <AbsoluteFill>
-      <FondoD tipo="olimpo" f={f} cam={cam} tormenta={0.45} />
-      <Plano cam={cam} prof={1}>
-        {fase === 0 && <Zeus id="z5" f={f} x={430} y={SUELO} alto={1100} cara="sonrisa" brillo={f >= ttr ? 0.6 : 0} />}
-        <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-          {fase === 1 && (
-            <g transform={`translate(520 1450) scale(${1.1 * muelle(f, tto, 10)})`}>
-              <Toro />
-            </g>
-          )}
-          {fase === 2 && (
-            <g transform={`translate(560 1300) scale(${1.3 * muelle(f, tci, 10)}) translate(0 ${Math.sin(f / 10) * 10})`}>
-              <Cisne />
-            </g>
-          )}
-          {fase === 3 &&
-            Array.from({ length: 70 }, (_, i) => {
-              const t = ((f - tor) * (14 + random(`lo${i}`) * 10) + random(`ly${i}`) * 1400) % 1400;
-              return <rect key={i} x={160 + random(`lx${i}`) * 640} y={500 + t} width={8} height={40} rx={4} fill={ORO} opacity={0.9} style={{ filter: "drop-shadow(0 0 6px #ffd84a)" }} />;
-            })}
-        </svg>
-      </Plano>
-      {/* humo en cada transformación */}
-      {cambio.map((t, i) =>
-        f >= t - 2 && f < t + 14 ? (
-          <svg key={i} width={W} height={H} style={{ position: "absolute", inset: 0, opacity: 1 - tramo(f, t, t + 14) }}>
-            {Array.from({ length: 8 }, (_, k) => {
-              const a = (k / 8) * Math.PI * 2;
-              const r = 80 + tramo(f, t - 2, t + 14) * 200;
-              return <circle key={k} cx={520 + Math.cos(a) * r} cy={1250 + Math.sin(a) * r * 0.6} r={90} fill="#fff" stroke="#c8d0dc" strokeWidth={4} />;
-            })}
-          </svg>
-        ) : null,
-      )}
-      {f >= tco && <Retrato quien="t" f={f} x={190} y={1640} color={ROJOT} cara="serio" />}
-      {f >= tco && (
-        <div style={{ position: "absolute", left: 260, top: 1460, fontFamily: MONTSERRAT, fontWeight: 900, fontSize: 120, color: "#fff", textShadow: `0 0 20px ${ROJOT}`, transform: `scale(${muelle(f, tco, 8)}) rotate(${Math.sin(f / 5) * 8}deg)` }}>?</div>
-      )}
+      <Olimpo f={f} camara={cam} mira={[0, 1.5, 0]} tormenta={0.3}>
+        {fase === 0 && <Zeus pos={[-0.6, 0, 0]} alto={3.4} brillo={f >= ttr ? 0.3 + 0.2 * Math.sin(f / 2) : 0} />}
+        {fase === 1 && (
+          <group rotation={[0, 0.5, 0]} position={[-0.6, 0, 0]}>
+            <Modelo3D archivo="modelos3d/toro.glb" alto={1.7} />
+          </group>
+        )}
+        {fase === 2 && <Cisne pos={[-0.9, 0, 0]} escala={1.15} f={f} />}
+        {fase === 3 && <LluviaOro f={f} desde={tor} />}
+        {fase === 3 && <pointLight position={[-0.6, 3, 1]} color="#ffd23a" intensity={30} distance={10} />}
+        <Humo f={f} en={tto} pos={[-0.6, 0, 0]} />
+        <Humo f={f} en={tci} pos={[-0.6, 0, 0]} />
+        <Humo f={f} en={tor} pos={[-0.6, 0, 0]} />
+        <Thor pos={[2.6, 0, 1]} giro={-0.9} />
+      </Olimpo>
       <Encabezado f={f} n={1} nombre="SE TRANSFORMA" color={ORO} />
-      <Chip f={f} inicio={tto} texto="TORO" y={700} x={260} color={ORO} tam={42} />
-      <Chip f={f} inicio={tci} texto="CISNE" y={700} x={540} color={CELESTE} tam={42} />
-      <Chip f={f} inicio={tor} texto="LLUVIA DE ORO" y={700} x={820} color={ORO} tam={36} />
-      <Cine f={f} vineta={0.6} />
+      <Chip f={f} inicio={tto} texto="TORO" y={640} x={260} color={ORO} tam={42} />
+      <Chip f={f} inicio={tci} texto="CISNE" y={640} x={540} color={CELESTE} tam={42} />
+      <Chip f={f} inicio={tor} texto="LLUVIA DE ORO" y={640} x={820} color={ORO} tam={36} />
     </AbsoluteFill>
   );
 };
 
-// ---------- 6 · problema 2: Zeus es inmortal y Thor no ----------
+// ---------- 6 · problema 2: inmortal ----------
 const inmortal: Fabrica = ({ en, dur }) => ({ f }) => {
   const tin = en("inmortal.");
   const tma = en("manzanas");
   const tra = en("Ragnarok,");
   const tmu = en("muere.");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.06, x: 0, y: 20 });
-  const canas = tramo(f, en("envejecen"), tma + 20);
-  const muere = tramo(f, tmu, tmu + 20);
+  const cam = lerp3([0, 2.0, 12], [0, 1.9, 10.5], tramo(f, 0, dur));
+  const canas = tramo(f, en("envejecen"), tma + 24);
+  const muere = tramo(f, tmu, tmu + 18);
+  const cae = tramo(f, tma + 14, tma + 40);
   return (
     <AbsoluteFill>
-      <Fondo tipo="vacio" f={f} cam={cam} />
-      <Plano cam={cam} prof={1}>
-        <Zeus id="z6" f={f} x={260} y={SUELO} alto={980} cara="sonrisa" brillo={f >= tin ? 0.7 : 0} />
-        <Thor id="t6" f={f} x={760} y={SUELO + muere * 40} alto={980} cara={f >= tmu ? "dolor" : "serio"} canas={canas} opacidad={1 - muere * 0.65} pose="sinMartillo" />
-      </Plano>
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-        {f >= tin && (
-          <g transform={`translate(260 760) scale(${muelle(f, tin, 9)})`}>
-            <text textAnchor="middle" y={50} fontFamily={MONTSERRAT} fontWeight={900} fontSize={170} fill={ORO} style={{ filter: "drop-shadow(0 0 20px #ffd84a)" }}>
-              ∞
-            </text>
-          </g>
-        )}
-        {f >= tma &&
-          [0, 1, 2].map((i) => {
-            const s = muelle(f, tma + i * 4, 9);
-            const cae = tramo(f, tma + 14, tma + 40);
-            return (
-              <g key={i} transform={`translate(${680 + i * 80} ${720 + cae * 120}) scale(${s})`} opacity={1 - cae}>
-                <circle r={34} fill={ORO} stroke="#7a5000" strokeWidth={5} />
-                <path d="M 0 -34 q 4 -18 16 -22" stroke="#5a3a10" strokeWidth={6} fill="none" />
-                <ellipse cx={16} cy={-44} rx={14} ry={7} fill={VERDE} />
-              </g>
-            );
-          })}
-      </svg>
+      <Vacio camara={cam} mira={[0, 1.6, 0]}>
+        <Zeus pos={[-1.0, 0, -1.3]} giro={0.3} brillo={f >= tin ? 0.35 + 0.1 * Math.sin(f / 3) : 0} tinte={{ color: "#ffd23a", mezcla: f >= tin ? 0.35 : 0 }} />
+        {f >= tin && <pointLight position={[-1.0, 3, 0.5]} color="#ffd23a" intensity={35} distance={8} />}
+        <Thor pos={[1.0, 0, 0.6]} giro={-0.3} canas={canas} caer={-muere * 1.45} opacidad={1 - muere * 0.4} />
+        {[0, 1, 2].map((i) => (
+          <Manzana key={i} pos={[0.5 + i * 0.5, 3.0 - cae * 3, 1.3]} escala={tramo(f, tma + i * 4, tma + i * 4 + 8) * (1 - cae * 0.5)} />
+        ))}
+        {f >= tra && <pointLight position={[1, 2, 2.5]} color="#ff2a1a" intensity={20 * tramo(f, tra, tra + 10)} distance={8} />}
+      </Vacio>
       <Encabezado f={f} n={2} nombre="ZEUS ES INMORTAL" color={ORO} />
-      <Chip f={f} inicio={tma} texto="SIN LAS MANZANAS DE IDUN: ENVEJECEN" y={640} x={540} color={VERDE} tam={32} />
-      {f >= tra && <Chip f={f} inicio={tra} texto="RAGNARÖK" y={1400} x={600} color={ROJO} tam={40} />}
+      <Chip f={f} inicio={tma} texto="SIN LAS MANZANAS DE IDUN: ENVEJECEN" y={640} x={540} color="#3ac04a" tam={32} />
+      <Chip f={f} inicio={tra} texto="RAGNARÖK" y={1400} x={600} color={ROJO} tam={40} />
       <Sello f={f} inicio={tmu} x={560} y={1150} texto="THOR MUERE" color={ROJO} tam={86} giro={-8} />
-      <Cine f={f} vineta={0.65} tinte={f >= tmu ? "rgba(120,0,0,0.25)" : undefined} />
+      {f >= tin && (
+        <div style={{ position: "absolute", left: 120, top: 700, fontFamily: MONTSERRAT, fontWeight: 900, fontSize: 170, color: ORO, textShadow: "0 0 30px #ffd84a", transform: `scale(${muelle(f, tin, 9)})` }}>∞</div>
+      )}
     </AbsoluteFill>
   );
 };
 
-// ---------- 7 · Thor pierde contra una anciana: la Vejez ----------
-const Anciana: React.FC<{ f: number; x: number; y: number; esc?: number; brillo?: number }> = ({ f, x, y, esc = 1, brillo = 0 }) => (
-  <svg width={W} height={H} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
-    <g transform={`translate(${x} ${y}) scale(${esc})`}>
-      {brillo > 0 && <ellipse cx={0} cy={-300} rx={260} ry={380} fill="#c8a0ff" opacity={brillo * 0.35} style={{ filter: "blur(30px)" }} />}
-      {/* vestido y manto */}
-      <path d="M -150 0 L -110 -420 Q 0 -470 110 -420 L 150 0 Z" fill="#5a4a6a" stroke="#1a0e0b" strokeWidth={7} />
-      <path d="M -120 -400 Q 0 -480 120 -400 L 90 -300 Q 0 -340 -90 -300 Z" fill="#7a6a8a" stroke="#1a0e0b" strokeWidth={6} />
-      {/* cara arrugada */}
-      <circle cx={0} cy={-520} r={78} fill="#e8c4a4" stroke="#1a0e0b" strokeWidth={6} />
-      <circle cx={0} cy={-612} r={40} fill="#b8bcc8" stroke="#1a0e0b" strokeWidth={5} />
-      <path d="M -84 -510 Q -96 -600 0 -604 Q 96 -600 84 -510 Q 70 -570 0 -574 Q -70 -570 -84 -510 Z" fill="#b8bcc8" stroke="#1a0e0b" strokeWidth={5} />
-      <path d="M -40 -520 q 14 -8 28 0 M 12 -520 q 14 -8 28 0" stroke="#1a0e0b" strokeWidth={6} fill="none" strokeLinecap="round" />
-      <path d="M -30 -470 Q 0 -456 30 -470" stroke="#1a0e0b" strokeWidth={5} fill="none" />
-      <path d="M -54 -496 l 14 6 M 54 -496 l -14 6 M -20 -580 q 20 -6 40 0" stroke="#b08060" strokeWidth={3} fill="none" />
-      {/* bastón */}
-      <path d={`M 150 -360 L 190 0`} stroke="#6a4020" strokeWidth={16} strokeLinecap="round" />
-      <path d="M 150 -360 q 10 -40 50 -30" stroke="#6a4020" strokeWidth={16} fill="none" strokeLinecap="round" />
-      {/* brazos que agarran */}
-      <path d={`M -100 -380 Q -200 ${-330 + Math.sin(f / 4) * 6} -260 -300`} stroke="#5a4a6a" strokeWidth={46} strokeLinecap="round" fill="none" />
-      <circle cx={-262} cy={-298} r={24} fill="#e8c4a4" stroke="#1a0e0b" strokeWidth={5} />
-    </g>
-  </svg>
-);
+// ---------- 7 · la anciana ----------
 const anciana: Fabrica = ({ en, dur }) => ({ f }) => {
   const tlu = en("lucha");
   const tan = en("anciana.");
   const tve = en("Vejez");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.1, x: -20, y: 30 });
-  const cae = tramo(f, tan + 4, tan + 20);
+  const cam = lerp3([0.3, 1.8, 8.5], [0.1, 1.6, 7], tramo(f, 0, dur));
+  const cae = tramo(f, tan + 2, tan + 18);
   return (
     <AbsoluteFill>
-      <Fondo tipo="fortaleza" f={f} cam={cam} />
-      <Plano cam={cam} prof={1}>
-        <div style={{ position: "absolute", inset: 0, transform: `rotate(${-cae * 18}deg)`, transformOrigin: "300px 1800px" }}>
-          <Thor id="t7" f={f} x={330} y={SUELO + cae * 60} alto={1000} pose={f >= tlu ? "lucha" : "reposo"} cara={f >= tan ? "sorpresa" : "enfadado"} />
-        </div>
-        <Anciana f={f} x={760} y={SUELO} esc={1.1} brillo={f >= tve ? tramo(f, tve, tve + 12) : 0} />
-      </Plano>
-      {f >= tan && cae < 1 && <Fogonazo f={f} en={tan + 4} fuerza={0.3} />}
+      <Asgard f={f} camara={cam} mira={[0, 1.2, 0]}>
+        <group position={[-0.55, 0, 0]} rotation={[0, 0, cae * 0.5]}>
+          <Thor pos={[0, -cae * 0.6, 0]} giro={0.6} caer={cae * 0.35} />
+        </group>
+        <Anciana pos={[0.75, 0, 0.3]} f={f} brillo={f >= tve ? tramo(f, tve, tve + 12) : 0} />
+        {f >= tve && <pointLight position={[0.75, 2, 1.2]} color="#c8a0ff" intensity={25 * tramo(f, tve, tve + 12)} distance={6} />}
+      </Asgard>
+      {f >= tan && <Fogonazo f={f} en={tan + 4} fuerza={0.3} />}
       <Titulo f={f} inicio={tlu} texto={"THOR PERDIÓ\nCONTRA UNA ANCIANA"} y={470} tam={66} />
-      <Chip f={f} inicio={tve} texto="ERA ELLI: LA VEJEZ" y={1050} x={700} color="#c8a0ff" />
-      <Cine f={f} vineta={0.65} />
+      <Chip f={f} inicio={tve} texto="ERA ELLI: LA VEJEZ" y={1300} x={600} color="#c8a0ff" />
     </AbsoluteFill>
   );
 };
 
-// ---------- 8 · problema 3: Tifón, enterrado bajo un volcán ----------
-const Tifon: React.FC<{ f: number; x: number; y: number; esc: number; hundido: number }> = ({ f, x, y, esc, hundido }) => (
-  <svg width={W} height={H} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
-    <g transform={`translate(${x} ${y + hundido * 900}) scale(${esc})`}>
-      {/* cuellos de serpiente (cien, se ven una docena) */}
-      {Array.from({ length: 12 }, (_, i) => {
-        const a = -Math.PI + (i / 11) * Math.PI;
-        const l = 420 + (i % 3) * 60;
-        const ox = Math.cos(a) * l + Math.sin(f / 9 + i) * 30;
-        const oy = -280 + Math.sin(a) * l * 0.9 + Math.cos(f / 8 + i) * 20;
-        return (
-          <g key={i}>
-            <path d={`M 0 -200 Q ${ox * 0.4} ${oy * 0.4 - 140} ${ox} ${oy}`} stroke="#2a5a3a" strokeWidth={44} fill="none" strokeLinecap="round" />
-            <path d={`M 0 -200 Q ${ox * 0.4} ${oy * 0.4 - 140} ${ox} ${oy}`} stroke="#4a8a5a" strokeWidth={22} fill="none" strokeLinecap="round" opacity={0.6} />
-            <ellipse cx={ox} cy={oy} rx={48} ry={32} fill="#2a5a3a" stroke="#0a1a10" strokeWidth={6} transform={`rotate(${(a * 180) / Math.PI + 90} ${ox} ${oy})`} />
-            <circle cx={ox + 12} cy={oy - 8} r={8} fill="#ffdd2a" />
-            <path d={`M ${ox} ${oy + 30} l -6 30 l 6 -10 l 6 10 Z`} fill={ROJO} />
-          </g>
-        );
-      })}
-      {/* cuerpo */}
-      <ellipse cx={0} cy={0} rx={300} ry={260} fill="#1e3a28" stroke="#0a1a10" strokeWidth={8} />
-      <ellipse cx={0} cy={80} rx={170} ry={150} fill="#6a8a4a" opacity={0.8} />
-      {Array.from({ length: 5 }, (_, i) => (
-        <path key={i} d={`M -150 ${10 + i * 40} Q 0 ${30 + i * 40} 150 ${10 + i * 40}`} stroke="#3a5a2a" strokeWidth={6} fill="none" />
-      ))}
-      {Array.from({ length: 14 }, (_, i) => (
-        <path key={`e${i}`} d={`M ${-260 + i * 40} ${-150 - Math.sin((i / 13) * Math.PI) * 90} l 20 -50 l 20 50`} fill="#2a5a3a" stroke="#0a1a10" strokeWidth={4} />
-      ))}
-      <path d="M -140 -40 l 40 20 M 140 -40 l -40 20" stroke="#ff5a1a" strokeWidth={14} />
-    </g>
-  </svg>
-);
+// ---------- 8 · problema 3: Tifón ----------
 const tifon: Fabrica = ({ en, dur }) => ({ f }) => {
   const tti = en("Tifón.");
   const tci = en("cien");
   const tve = en("venció");
+  const ten = en("enterró");
   const tvo = en("volcán.");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.08, x: 0, y: 20 });
-  const sacude = temblor(f, tvo, 40);
-  const hundido = tramo(f, en("enterró"), tvo + 6);
-  const volcan = muelle(f, en("enterró"), 12);
+  const cam = lerp3([0, 3.5, 16], [0, 3.2, 13], tramo(f, 0, dur));
+  const hundido = tramo(f, ten, tvo + 6);
+  const sube = tramo(f, ten, tvo);
+  const crece = tramo(f, tti, tti + 14);
   return (
     <AbsoluteFill>
-      <Fondo tipo="tormenta" f={f} cam={cam} />
-      <Plano cam={{ ...cam, x: cam.x + sacude.x, y: cam.y + sacude.y }} prof={1}>
-        {f >= tti && <Tifon f={f} x={560} y={1350} esc={0.95 * muelle(f, tti, 12)} hundido={hundido} />}
-        {f >= en("enterró") && (
-          <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-            <g transform={`translate(560 ${1920 - volcan * 640})`}>
-              <path d="M -560 700 L -150 0 L 150 0 L 560 700 Z" fill="#4a3428" stroke="#1a0e0b" strokeWidth={8} />
-              <path d="M -150 0 L -90 60 L -40 20 L 20 80 L 80 20 L 150 0 Z" fill="#ff6a1a" />
-              {f >= tvo &&
-                Array.from({ length: 16 }, (_, i) => {
-                  const t = ((f - tvo) * 2 + i * 9) % 60 / 60;
-                  return <circle key={i} cx={(random(`lv${i}`) - 0.5) * 300 * t * 2} cy={-t * 500 + t * t * 300} r={14 + random(`lr${i}`) * 14} fill={i % 2 ? "#ff8a1a" : "#ffd23a"} opacity={1 - t} />;
-                })}
-              {f >= tvo && <ellipse cx={0} cy={-200} rx={240} ry={140} fill="#5a5a5a" opacity={0.6} />}
-            </g>
-          </svg>
-        )}
-      </Plano>
-      {f >= tve && f < tvo && <Rayo f={f} x1={300} y1={0} x2={520} y2={1100} semilla="t8" color={ORO} grosor={8} />}
-      {f >= tve && <Retrato quien="z" f={f} x={190} y={1640} color={ORO} cara="serio" />}
+      <Tormenta f={f} camara={cam} mira={[0, 3, 0]} luz={0.5}>
+        {/* Tifón: un montón de cuellos de serpiente que salen de la tierra */}
+        <group position={[0, -hundido * 6, -2]} scale={crece}>
+          <mesh position={[0, 0.3, 0]}>
+            <sphereGeometry args={[2.4, 24, 16]} />
+            <meshStandardMaterial color="#1a2a1e" roughness={0.8} />
+          </mesh>
+          {Array.from({ length: f >= tci ? 7 : 3 }, (_, i) => {
+            const a = (i / 7) * Math.PI * 2;
+            return (
+              <group key={i} position={[Math.cos(a) * 1.6, 1.5, Math.sin(a) * 1.2]} rotation={[0, -a + Math.sin(f / 15 + i) * 0.2, 0.3 * Math.sin(f / 12 + i)]}>
+                <Modelo3D archivo="modelos3d/serpiente.glb" alto={3.6 + (i % 3) * 0.6} />
+              </group>
+            );
+          })}
+        </group>
+        <Volcan f={f} sube={sube} erupcion={f >= tvo ? 1 : 0} />
+        <Rayo3D f={f} de={[-2, 16, -2]} a={[0, 4, -2]} fuerza={f >= tve && f < tvo ? 1 : 0} color="#fff3a0" grosor={0.1} amp={1.4} semilla={8} />
+      </Tormenta>
       <Fogonazo f={f} en={tve} fuerza={0.6} color="#fff3a0" />
       <Fogonazo f={f} en={tvo} fuerza={0.4} color="#ff8a1a" />
       <Encabezado f={f} n={3} nombre="TIFÓN" color={ORO} />
-      <Chip f={f} inicio={tci} texto="100 CABEZAS DE SERPIENTE" y={630} x={540} color={VERDE} />
-      <Chip f={f} inicio={tvo} texto="ENTERRADO BAJO EL ETNA" y={1400} x={600} color={ROJOT} />
-      <Cine f={f} vineta={0.65} />
+      <Chip f={f} inicio={tci} texto="100 CABEZAS DE SERPIENTE" y={630} x={540} color={VENENO} />
+      <Chip f={f} inicio={tve} texto="ZEUS LO VENCIÓ" y={1400} x={420} color={ORO} />
+      <Chip f={f} inicio={tvo} texto="ENTERRADO BAJO EL ETNA" y={1510} x={440} color={ROJOT} />
     </AbsoluteFill>
   );
 };
 
-// ---------- 9 · su mejor carta: mata a la serpiente del mundo ----------
+// ---------- 9 · su mejor carta: la serpiente del mundo ----------
 const carta: Fabrica = ({ en, dur }) => ({ f }) => {
   const tca = en("carta:");
   const tse = en("serpiente");
   const tma = en("martillazo.");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.12, x: 0, y: 20 });
-  const golpe = f >= tma;
+  const a = lerp(0.6, -0.4, tramo(f, 0, dur));
+  const d = lerp(17, 12, tramo(f, 0, dur));
+  const cam: V3 = [Math.sin(a) * d, lerp(7, 5, tramo(f, 0, dur)), Math.cos(a) * d];
   return (
-    <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 60%, #1a2a5a, #02040a)" }}>
-      <Motas f={f} n={40} color="#fff" semilla="c9" sube={0.3} />
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-        {/* el mundo (Midgard) y la serpiente Jörmungandr rodeándolo */}
-        <g transform={`translate(540 1150) scale(${1 + (golpe ? Math.sin((f - tma) / 2) * 0.02 * Math.max(0, 1 - (f - tma) / 20) : 0)})`}>
-          <circle r={260} fill="#2a6aa8" />
-          <path d="M -150 -120 q 60 -40 110 10 q 40 50 -20 90 q -70 10 -90 -100 Z M 60 40 q 80 -20 110 40 q -30 80 -110 40 Z" fill="#4a9a5a" />
-          {f >= tse && (
-            <g opacity={golpe ? 1 - tramo(f, tma + 10, tma + 30) : 1}>
-              <ellipse rx={360} ry={150} fill="none" stroke="#1e4a2a" strokeWidth={70} strokeDasharray={`${tramo(f, tse, tse + 20) * 1700} 3000`} transform={`rotate(${-15 + f / 4})`} />
-              <ellipse rx={360} ry={150} fill="none" stroke="#5aa86a" strokeWidth={24} strokeDasharray="30 30" opacity={0.5} transform={`rotate(${-15 + f / 4})`} />
-              <g transform={`rotate(${-15 + f / 4}) translate(360 0)`}>
-                <ellipse rx={80} ry={50} fill="#1e4a2a" stroke="#0a1a10" strokeWidth={6} />
-                <circle cx={30} cy={-16} r={10} fill="#ffdd2a" />
-              </g>
-            </g>
-          )}
-        </g>
-      </svg>
-      <Plano cam={cam} prof={1}>
-        <Thor id="t9" f={f} x={330} y={SUELO} alto={1000} pose={golpe ? "golpe" : "alzar"} cara="enfadado" rayos={1} brillo={0.5} />
-      </Plano>
-      {golpe && <Rayo f={f} x1={560} y1={1300} x2={880} y2={1060} semilla="c9a" color={CELESTE} grosor={8} />}
+    <AbsoluteFill>
+      <Tormenta f={f} camara={cam} mira={[0, 2.5, 0]} luz={0.75}>
+        <Modelo3D archivo="modelos3d/thor-serpiente.glb" alto={7} />
+        <Rayo3D f={f} de={[0, 16, 0]} a={[0.5, 5, 0]} fuerza={f >= tma ? 1 : f >= tse && (f - tse) % 26 < 5 ? 0.7 : 0} grosor={0.12} amp={1.6} semilla={9} />
+      </Tormenta>
       <Fogonazo f={f} en={tma} fuerza={0.7} color={CELESTE} />
       <Titulo f={f} inicio={tca} texto="SU MEJOR CARTA" y={470} tam={74} brillo={CELESTE} />
-      <Chip f={f} inicio={tse} texto="JÖRMUNGANDR: RODEA EL MUNDO" y={620} x={540} color={VERDE} tam={36} />
-      <Cine f={f} vineta={0.6} />
+      <Chip f={f} inicio={tse} texto="JÖRMUNGANDR: RODEA EL MUNDO" y={620} x={540} color={VENENO} tam={36} />
     </AbsoluteFill>
   );
 };
 
-// ---------- 10 · nueve pasos y muere por el veneno; Zeus sobrevivió ----------
+// ---------- 10 · nueve pasos y el veneno ----------
 const veneno: Fabrica = ({ en, dur }) => ({ f }) => {
   const tnu = en("nueve");
   const tve = en("veneno.");
   const tze = en("Zeus,");
   const tso = en("sobrevivió.");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.08, x: 0, y: 20 });
-  const pasos = Math.min(9, Math.max(0, Math.floor(interpolate(f, [tnu, tve], [1, 9.99], clamp))));
+  const pasos = Math.min(9, Math.max(0, Math.floor(interpolate(f, [tnu, tve], [1, 9.99], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }))));
+  const avance = (pasos / 9) * 2.2;
   const cae = tramo(f, tve, tve + 16);
-  const avance = (pasos / 9) * 260;
+  const aZeus = tramo(f, tze - 6, tze + 12);
+  const cam = lerp3(lerp3([1, 1.8, 6.5], [1.8, 1.8, 6], tramo(f, 0, tze)), [-6.5, 2.4, 7], aZeus);
+  const mira = lerp3([avance - 1, 1.2, 0], [-8, 1.8, 0], aZeus);
   return (
     <AbsoluteFill>
-      <Fondo tipo="noche" f={f} cam={cam} />
-      <Plano cam={cam} prof={1}>
-        <div style={{ position: "absolute", inset: 0, transform: `rotate(${cae * 80}deg)`, transformOrigin: `${360 + avance}px 1800px`, opacity: f >= tze ? 0.45 : 1 }}>
-          <Thor id="t10" f={f} x={300 + avance} y={SUELO} alto={950} cara={f >= tve ? "dolor" : "serio"} pose="sinMartillo" />
-        </div>
-      </Plano>
-      {/* veneno verde que sube por el cuerpo */}
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0, mixBlendMode: "screen" }}>
-        {f >= tnu &&
-          Array.from({ length: 16 }, (_, i) => {
-            const t = ((f + i * 7) % 40) / 40;
-            return <circle key={i} cx={260 + avance + random(`v${i}`) * 200} cy={1750 - t * 800} r={10 + random(`vr${i}`) * 12} fill={VENENO} opacity={(1 - t) * 0.6 * (f >= tze ? 0.4 : 1)} />;
-          })}
-      </svg>
-      {f >= tnu && f < tze && (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 720, textAlign: "center", fontFamily: MONTSERRAT, fontWeight: 900, fontSize: 220, color: VENENO, textShadow: "0 0 30px #2a8a1a, 0 10px 0 rgba(0,0,0,0.5)" }}>
-          {pasos}
-        </div>
+      <Tormenta f={f} camara={cam} mira={mira} luz={0.5}>
+        <Thor pos={[-1 + avance, Math.abs(Math.sin((f - tnu) / 4)) * 0.05 * (f >= tnu && f < tve ? 1 : 0), 0]} giro={1.2} caer={cae * 1.5} />
+        <Burbujas f={f} centro={[-1 + avance, 0, 0]} color={VENENO} fuerza={f >= tnu ? 1 : 0} />
+        <pointLight position={[-1 + avance, 1.5, 1]} color={VENENO} intensity={f >= tnu ? 15 : 0} distance={5} />
+        <Zeus pos={[-8, 0, 0]} giro={0.4} brillo={0.3 * aZeus} />
+        {aZeus > 0 && <pointLight position={[-8, 3, 2]} color="#ffd23a" intensity={30 * aZeus} distance={9} />}
+      </Tormenta>
+      {f >= tnu && f < tze - 4 && (
+        <div style={{ position: "absolute", left: 70, top: 600, fontFamily: MONTSERRAT, fontWeight: 900, fontSize: 200, color: VENENO, textShadow: "0 0 30px #2a8a1a, 0 10px 0 rgba(0,0,0,0.5)" }}>{pasos}</div>
       )}
       <Titulo f={f} inicio={tnu} texto="9 PASOS" y={470} tam={80} brillo={VENENO} />
-      {f >= tve && f < tze && <Sello f={f} inicio={tve} x={540} y={1100} texto="VENENO" color="#2a9a1a" tam={90} giro={-8} />}
-      {f >= tze && <Retrato quien="z" f={f} x={540} y={1060} color={ORO} cara="sonrisa" />}
-      <Chip f={f} inicio={tso} texto="ZEUS CONTRA TIFÓN: SOBREVIVIÓ ✓" y={1210} x={540} color={ORO} tam={34} />
-      <Cine f={f} vineta={0.65} />
+      {f >= tve && f < tze - 4 && <Sello f={f} inicio={tve} x={540} y={1050} texto="VENENO" color="#2a9a1a" tam={90} giro={-8} />}
+      <Chip f={f} inicio={tso} texto="ZEUS CONTRA TIFÓN: SOBREVIVIÓ ✓" y={1400} x={480} color={ORO} tam={34} />
     </AbsoluteFill>
   );
 };
 
-// ---------- 11 · veredicto: gana Zeus ----------
+// ---------- 11 · veredicto ----------
 const veredicto: Fabrica = ({ en, dur }) => ({ f }) => {
   const tv = en("Veredicto:");
   const tz = en("Zeus.");
   const tf = en("fuerte,");
   const tm = en("morir.");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.1, x: 0, y: 40 });
+  const cam = lerp3([0, 0.8, 7.5], [0, 1.2, 6], tramo(f, 0, dur));
   return (
     <AbsoluteFill>
-      <FondoD tipo="olimpo" f={f} cam={cam} tormenta={0.7} />
-      <Plano cam={cam} prof={1}>
-        <Zeus id="z11" f={f} x={430} y={SUELO + 40} alto={1000} pose={f >= tz ? "rayo" : "reposo"} cara={f >= tz ? "sonrisa" : "serio"} brillo={f >= tz ? 0.7 : 0.2} furia={f >= tm ? 0.5 : 0} />
-      </Plano>
-      {f >= tz && <Rayo f={f} x1={580} y1={0} x2={590} y2={560} semilla="v11" color={ORO} grosor={8} />}
+      <Olimpo f={f} camara={cam} mira={[0, 2.4, 0]} tormenta={0.7} fov={46}>
+        <Zeus pos={[0, 0, 0]} alto={3.8} brillo={f >= tz ? 0.35 + 0.1 * Math.sin(f / 3) : 0.05} />
+        <Rayo3D f={f} de={[0.6, 14, -1]} a={[0.6, 3.9, 0.2]} fuerza={f >= tz ? 1 : 0} color="#fff3a0" semilla={11} />
+        <Rayo3D f={f} de={[-4, 14, -4]} a={[-3, 0, -3]} fuerza={f >= tm && f % 16 < 6 ? 1 : 0} color="#fff3a0" semilla={12} />
+      </Olimpo>
       <Fogonazo f={f} en={tz} fuerza={0.6} color="#fff3a0" />
       <Titulo f={f} inicio={tv} texto="VEREDICTO" y={470} tam={70} />
       <Sello f={f} inicio={tz} x={540} y={680} texto="GANA ZEUS" color={ORO} tam={110} giro={-6} />
       <Chip f={f} inicio={tf} texto="THOR PEGA MÁS FUERTE…" y={1400} x={420} color={ROJOT} tam={36} />
       <Chip f={f} inicio={tm} texto="…PERO ZEUS NO PUEDE MORIR" y={1510} x={420} color={ORO} tam={36} />
-      <Cine f={f} vineta={0.6} />
     </AbsoluteFill>
   );
 };
 
-// ---------- 12 · final: A o B ----------
+// ---------- 12 · final ----------
 const final: Fabrica = ({ en, dur }) => ({ f }) => {
   const ta = en("A:");
   const tb = en("B:");
   const tco = en("Comenta");
   const ts = en("sígueme.");
-  const cam = mover(f, 0, dur, { z: 1.0, x: 0, y: 0 }, { z: 1.08, x: 0, y: -20 });
+  const cam = lerp3([0, 2.0, 12.5], [0, 2.2, 11], tramo(f, 0, dur));
   return (
-    <AbsoluteFill style={{ background: "#05060f" }}>
-      <AbsoluteFill style={{ clipPath: "polygon(0 0, 620px 0, 470px 1920px, 0 1920px)" }}>
-        <FondoD tipo="olimpo" f={f} cam={cam} tormenta={0.5} />
-      </AbsoluteFill>
-      <AbsoluteFill style={{ clipPath: "polygon(620px 0, 1080px 0, 1080px 1920px, 470px 1920px)" }}>
-        <FondoD tipo="asgard" f={f} cam={cam} />
-      </AbsoluteFill>
-      <AbsoluteFill style={{ background: "rgba(5,6,18,0.55)" }} />
+    <AbsoluteFill>
+      <Tormenta f={f} camara={cam} mira={[0, 1.6, 0]}>
+        <Zeus pos={[-1.0, 0, -1.3]} giro={0.3} brillo={f > ta && Math.floor(f / 12) % 2 === 0 && f > tco ? 0.4 : 0.1} />
+        <Thor pos={[0.95, 0, 0.7]} giro={-0.4} brillo={f > tb && Math.floor(f / 12) % 2 === 1 && f > tco ? 0.3 : 0} />
+      </Tormenta>
+      <AbsoluteFill style={{ background: "rgba(5,6,18,0.35)" }} />
       <Titulo f={f} inicio={0} texto="¿TÚ QUÉ CREES?" y={480} tam={90} />
       <Opcion f={f} inicio={ta} letra="A" texto="Gana Zeus" color="#d8a010" y={820} marcada={f > tco && Math.floor(f / 12) % 2 === 0} />
       <Opcion f={f} inicio={tb} letra="B" texto="Gana Thor de un martillazo" color={ROJO} y={990} marcada={f > tco && Math.floor(f / 12) % 2 === 1} />
@@ -664,7 +661,6 @@ const final: Fabrica = ({ en, dur }) => ({ f }) => {
           {f > ts + 8 ? "SIGUIENDO ✓" : "SEGUIR"}
         </div>
       )}
-      <Cine f={f} vineta={0.6} />
     </AbsoluteFill>
   );
 };

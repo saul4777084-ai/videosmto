@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796926931.517439,
-    "seen": 1796927136.707544,
-    "ast_hash": "7b903b123abd8d22caa951f2355e4bd2",
+    "mtime": 1796928317.8516583,
+    "seen": 1796928470.3832233,
+    "ast_hash": "494a5ba49df6b7fd01efdd6e2e04856f",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796927101.7817914,
-    "seen": 1796927136.7081025,
-    "ast_hash": "72172636e943868a77255fba44022b04",
+    "mtime": 1796928446.8447092,
+    "seen": 1796928470.3836098,
+    "ast_hash": "c271a1ca035ac54237fc48b30366870c",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -3366,9 +3366,9 @@
     "semantic_hash": ""
   },
   "clipper/servidor.py": {
-    "mtime": 1795715311.0328944,
-    "seen": 1795715346.9920037,
-    "ast_hash": "63d94d48b1f04cb89a7b79316066f5c0",
+    "mtime": 1796927161.165795,
+    "seen": 1796928470.3828797,
+    "ast_hash": "def9d97e55d64b27cce7ace26e0c65df",
     "semantic_hash": ""
   },
   "scripts/voz_clonada.py": {
@@ -3390,15 +3390,15 @@
     "semantic_hash": ""
   },
   "clipper/README.md": {
-    "mtime": 1795715311.0293775,
-    "seen": 1795715346.992448,
-    "ast_hash": "ed4316d0e519c54749afea5818a3a48c",
+    "mtime": 1796927161.1622608,
+    "seen": 1796928470.3836045,
+    "ast_hash": "2bf63e3edf39f1faf5d714c2ce19bbf9",
     "semantic_hash": ""
   },
   "clipper/index.html": {
-    "mtime": 1795715311.0293775,
-    "seen": 1795715346.992449,
-    "ast_hash": "3f4441ad07d2adc3a58a458b7efefdb2",
+    "mtime": 1796927161.1622608,
+    "seen": 1796928470.3836057,
+    "ast_hash": "aa10acbad4593a978669123bca7dc852",
     "semantic_hash": ""
   },
   "voces/README.md": {
@@ -4176,9 +4176,9 @@
     "semantic_hash": ""
   },
   "scripts/fotos.mjs": {
-    "mtime": 1795367252.4486034,
-    "seen": 1795715346.9920123,
-    "ast_hash": "70eb780e66eba2c872002d53f11748e6",
+    "mtime": 1796927991.4938443,
+    "seen": 1796928470.3828928,
+    "ast_hash": "3e6b891c5ba25aab1e79afe1d0dafb55",
     "semantic_hash": ""
   },
   "scripts/musica_fondo.py": {
@@ -5286,9 +5286,9 @@
     "semantic_hash": ""
   },
   "src/NarutoGojo/Personajes.tsx": {
-    "mtime": 1796926626.139797,
-    "seen": 1796927136.7074916,
-    "ast_hash": "49d0b630cad72a836531170504abaeb6",
+    "mtime": 1796927728.6744094,
+    "seen": 1796928470.3831797,
+    "ast_hash": "296a62b2b44a86e0d26cb836d576a771",
     "semantic_hash": ""
   },
   "src/NarutoGojo/Reel.tsx": {
@@ -5334,92 +5334,86 @@
     "semantic_hash": ""
   },
   "src/Inventos/Ilustraciones.tsx": {
-    "mtime": 1796926496.4744616,
-    "seen": 1796927136.7073736,
+    "mtime": 1796927161.5293682,
+    "seen": 1796928470.3830976,
     "ast_hash": "b5bc710a4dc16ac482f27fb303fc1e9b",
     "semantic_hash": ""
   },
   "src/Inventos/Reel.tsx": {
-    "mtime": 1796926496.4833884,
-    "seen": 1796927136.7073762,
+    "mtime": 1796927161.5298772,
+    "seen": 1796928470.383099,
     "ast_hash": "5be34b4ef34a2456981922956d33e6cb",
     "semantic_hash": ""
   },
   "src/Inventos/efectos.ts": {
-    "mtime": 1796926496.4777555,
-    "seen": 1796927136.7073777,
+    "mtime": 1796927161.5298772,
+    "seen": 1796928470.383106,
     "ast_hash": "ea3c02f112bd8193cfb1ab04a281ab77",
     "semantic_hash": ""
   },
   "src/Inventos/escenas.ts": {
-    "mtime": 1796926228.1624033,
-    "seen": 1796927136.70738,
+    "mtime": 1796927161.5298772,
+    "seen": 1796928470.383108,
     "ast_hash": "6129dbabab8d1f1d4fa6b7d68a69bfb2",
     "semantic_hash": ""
   },
   "src/Inventos/guion.json": {
-    "mtime": 1796926164.1903818,
-    "seen": 1796927136.7073817,
+    "mtime": 1796927161.5298772,
+    "seen": 1796928470.38311,
     "ast_hash": "d746cacc2c8ecdbf1ffd9f034ebd59f8",
     "semantic_hash": ""
   },
   "src/Inventos/tiempos.json": {
-    "mtime": 1796926286.9226987,
-    "seen": 1796927136.7073836,
+    "mtime": 1796927161.5298772,
+    "seen": 1796928470.3831115,
     "ast_hash": "8c4e485e9e10d82bbd2b8612bfe0c74f",
     "semantic_hash": ""
   },
   "src/ZeusThor/Ilustraciones.tsx": {
-    "mtime": 1796927084.050918,
-    "seen": 1796927136.707623,
-    "ast_hash": "2838b2a3a655fbcca53bc60350c556c6",
-    "semantic_hash": ""
-  },
-  "src/ZeusThor/Personajes.tsx": {
-    "mtime": 1796926723.429769,
-    "seen": 1796927136.7076247,
-    "ast_hash": "3055042f9195ae1cf02a6ce91a73f6bb",
+    "mtime": 1796928292.8807776,
+    "seen": 1796928470.3832903,
+    "ast_hash": "79a7e1909447372299994b6ecd5156a0",
     "semantic_hash": ""
   },
   "src/ZeusThor/Reel.tsx": {
-    "mtime": 1796926931.5305552,
-    "seen": 1796927136.7076259,
+    "mtime": 1796927161.5308366,
+    "seen": 1796928470.3832924,
     "ast_hash": "563d88422e95190031f5430942d0a9fb",
     "semantic_hash": ""
   },
   "src/ZeusThor/efectos.ts": {
-    "mtime": 1796926931.5257814,
-    "seen": 1796927136.7076273,
+    "mtime": 1796927161.5308366,
+    "seen": 1796928470.3832939,
     "ast_hash": "98e41d296d22666b334aac6b5d0f0950",
     "semantic_hash": ""
   },
   "src/ZeusThor/escenas.ts": {
-    "mtime": 1796926228.1624625,
-    "seen": 1796927136.7076287,
+    "mtime": 1796927161.5308366,
+    "seen": 1796928470.383296,
     "ast_hash": "8edba7bf440b098f42966faf74b7ecff",
     "semantic_hash": ""
   },
   "src/ZeusThor/guion.json": {
-    "mtime": 1796926164.1932888,
-    "seen": 1796927136.7076302,
+    "mtime": 1796927161.5308366,
+    "seen": 1796928470.3832974,
     "ast_hash": "97b78ae4e00b1d6a7fcbaf5ec62f636f",
     "semantic_hash": ""
   },
   "src/ZeusThor/tiempos.json": {
-    "mtime": 1796926298.4826863,
-    "seen": 1796927136.7076318,
+    "mtime": 1796927161.5308366,
+    "seen": 1796928470.3832998,
     "ast_hash": "2465534b535adac0aa9e87ca501101ff",
     "semantic_hash": ""
   },
   "src/Inventos/voz_texto.txt": {
-    "mtime": 1796926169.1679943,
-    "seen": 1796927136.7081306,
+    "mtime": 1796927161.5298772,
+    "seen": 1796928470.3836286,
     "ast_hash": "75e15d2e242bc37420ac221e81753e27",
     "semantic_hash": ""
   },
   "src/ZeusThor/voz_texto.txt": {
-    "mtime": 1796926169.1683738,
-    "seen": 1796927136.7081404,
+    "mtime": 1796927161.531304,
+    "seen": 1796928470.383639,
     "ast_hash": "30bdcbf1f283452b58132efd357c812f",
     "semantic_hash": ""
   },
@@ -5430,14 +5424,14 @@
     "semantic_hash": ""
   },
   "public/voz/inventos.mp3": {
-    "mtime": 1796926246.6537406,
-    "seen": 1796927136.7084157,
+    "mtime": 1796927161.513795,
+    "seen": 1796928470.3838615,
     "ast_hash": "ef9ddf11c4c6ea71baf99960f2059f2d",
     "semantic_hash": ""
   },
   "public/voz/zeus-thor.mp3": {
-    "mtime": 1796926250.3857408,
-    "seen": 1796927136.7084339,
+    "mtime": 1796927161.525795,
+    "seen": 1796928470.38388,
     "ast_hash": "1e13e3e3c0e362b18aa4ee87b5870842",
     "semantic_hash": ""
   },
@@ -5451,6 +5445,180 @@
     "mtime": 1796839411.472251,
     "seen": 1796927136.7084775,
     "ast_hash": "c1e161b5e192cea7b71b653903c53711",
+    "semantic_hash": ""
+  },
+  "src/Papel/Ilustraciones.tsx": {
+    "mtime": 1796927161.233795,
+    "seen": 1796928470.3831985,
+    "ast_hash": "9b4ea9926de19ea65ab1d947a4d0a53c",
+    "semantic_hash": ""
+  },
+  "src/Papel/Reel.tsx": {
+    "mtime": 1796927161.2378132,
+    "seen": 1796928470.3832004,
+    "ast_hash": "7adeabf8b06700c89f3d0f13b2ff34d1",
+    "semantic_hash": ""
+  },
+  "src/Papel/efectos.ts": {
+    "mtime": 1796927161.2378132,
+    "seen": 1796928470.3832016,
+    "ast_hash": "a59e22f3c7a87f3a0f5c6a444a01bb8c",
+    "semantic_hash": ""
+  },
+  "src/Papel/escenas.ts": {
+    "mtime": 1796927161.2378132,
+    "seen": 1796928470.3832028,
+    "ast_hash": "244c1d00525ebdfb28aeafdcaa57b581",
+    "semantic_hash": ""
+  },
+  "src/Papel/guion.json": {
+    "mtime": 1796927161.2378132,
+    "seen": 1796928470.3832037,
+    "ast_hash": "b3693c256e7f38500b7b2fa95e87208d",
+    "semantic_hash": ""
+  },
+  "src/Papel/tiempos.json": {
+    "mtime": 1796927161.2378132,
+    "seen": 1796928470.383205,
+    "ast_hash": "802235cf857d0fd91d9bc6c726c15196",
+    "semantic_hash": ""
+  },
+  "src/Roma/Ilustraciones.tsx": {
+    "mtime": 1796927161.2378132,
+    "seen": 1796928470.3832176,
+    "ast_hash": "a3af0bba55dfb0aa82ab5b57d062fd28",
+    "semantic_hash": ""
+  },
+  "src/Roma/Reel.tsx": {
+    "mtime": 1796927161.2383575,
+    "seen": 1796928470.3832188,
+    "ast_hash": "e7aec90441a0689453396ae9dac9544c",
+    "semantic_hash": ""
+  },
+  "src/Roma/efectos.ts": {
+    "mtime": 1796927161.2383575,
+    "seen": 1796928470.3832195,
+    "ast_hash": "89f303899233daf12b5d3b160f407e0d",
+    "semantic_hash": ""
+  },
+  "src/Roma/escenas.ts": {
+    "mtime": 1796927161.2383575,
+    "seen": 1796928470.3832204,
+    "ast_hash": "952a57d917f5e4cc77b2cb264a36cf51",
+    "semantic_hash": ""
+  },
+  "src/Roma/guion.json": {
+    "mtime": 1796927161.2383575,
+    "seen": 1796928470.3832214,
+    "ast_hash": "4573cc4188ff638b6770c03ac522da94",
+    "semantic_hash": ""
+  },
+  "src/Roma/tiempos.json": {
+    "mtime": 1796927161.2383575,
+    "seen": 1796928470.3832223,
+    "ast_hash": "e135b7210a4ab7bdf162355d60f1377b",
+    "semantic_hash": ""
+  },
+  "src/Vikingos/Ilustraciones.tsx": {
+    "mtime": 1796927161.2383575,
+    "seen": 1796928470.383262,
+    "ast_hash": "817bae199823041fa124e9295f946af6",
+    "semantic_hash": ""
+  },
+  "src/Vikingos/Reel.tsx": {
+    "mtime": 1796927161.2395225,
+    "seen": 1796928470.3832629,
+    "ast_hash": "50066ad67116e6c7955d8f601b0a9c92",
+    "semantic_hash": ""
+  },
+  "src/Vikingos/efectos.ts": {
+    "mtime": 1796927161.2395225,
+    "seen": 1796928470.383264,
+    "ast_hash": "7e8c22021225950bbedaec0bf9b5322e",
+    "semantic_hash": ""
+  },
+  "src/Vikingos/escenas.ts": {
+    "mtime": 1796927161.2395225,
+    "seen": 1796928470.383265,
+    "ast_hash": "d6a5d93258f784b7c436066f6c0a9264",
+    "semantic_hash": ""
+  },
+  "src/Vikingos/guion.json": {
+    "mtime": 1796927161.2395225,
+    "seen": 1796928470.383266,
+    "ast_hash": "2a0ac00f5063a6c0c56abbcbef6f464b",
+    "semantic_hash": ""
+  },
+  "src/Vikingos/tiempos.json": {
+    "mtime": 1796927161.2395225,
+    "seen": 1796928470.3832672,
+    "ast_hash": "441be5555e9356b4424164449643698d",
+    "semantic_hash": ""
+  },
+  "src/comun/Modelo3D.tsx": {
+    "mtime": 1796927735.2316966,
+    "seen": 1796928470.3833063,
+    "ast_hash": "8a2829ab67f1aad7dd87fa347ef74c82",
+    "semantic_hash": ""
+  },
+  "public/modelos3d/CREDITOS.md": {
+    "mtime": 1796927728.6938288,
+    "seen": 1796928470.3836086,
+    "ast_hash": "617cfc4fcdb478af06d1a9827cc72a74",
+    "semantic_hash": ""
+  },
+  "src/Papel/voz_texto.txt": {
+    "mtime": 1796927161.2378132,
+    "seen": 1796928470.3836324,
+    "ast_hash": "a0462defd1624f14771c06cdbacca3a4",
+    "semantic_hash": ""
+  },
+  "src/Roma/voz_texto.txt": {
+    "mtime": 1796927161.2383575,
+    "seen": 1796928470.3836355,
+    "ast_hash": "c5c1b3e94ffafad5989242937a777529",
+    "semantic_hash": ""
+  },
+  "src/Vikingos/voz_texto.txt": {
+    "mtime": 1796927161.2395225,
+    "seen": 1796928470.383638,
+    "ast_hash": "ed65b534d88e2e6da42f99182ee0aa83",
+    "semantic_hash": ""
+  },
+  "public/voz/papel.mp3": {
+    "mtime": 1796927161.2151885,
+    "seen": 1796928470.383869,
+    "ast_hash": "dfc5e107763566b129cc8e8a4720e4f7",
+    "semantic_hash": ""
+  },
+  "public/voz/roma.mp3": {
+    "mtime": 1796927161.221795,
+    "seen": 1796928470.3838716,
+    "ast_hash": "9de9612af4891320cf2430c31458a5a8",
+    "semantic_hash": ""
+  },
+  "public/voz/vikingos.mp3": {
+    "mtime": 1796927161.229795,
+    "seen": 1796928470.383876,
+    "ast_hash": "b2b70ffeb56f13a960bdf8b8cce8a711",
+    "semantic_hash": ""
+  },
+  "videos/reel-inventos.mp4": {
+    "mtime": 1796928408.7458692,
+    "seen": 1796928470.3839073,
+    "ast_hash": "09e022c2c3eb9ae533dbfda6fc99f270",
+    "semantic_hash": ""
+  },
+  "videos/reel-roma.mp4": {
+    "mtime": 1796927161.337795,
+    "seen": 1796928470.3839278,
+    "ast_hash": "64a990d6c5eeac2a0b67289183fa9e38",
+    "semantic_hash": ""
+  },
+  "videos/reel-vikingos.mp4": {
+    "mtime": 1796927161.425795,
+    "seen": 1796928470.3839352,
+    "ast_hash": "2009b81abba722bd45d27817023cd782",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
