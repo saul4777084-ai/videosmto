@@ -739,3 +739,24 @@ añade música en la app si lo publicas así.
 > De una aldea a 5 millones de km²: así creció (y cayó) Roma, del 753 a. C. al 1453.
 >
 > #Historia #Mapas #ImperioRomano #Roma
+
+---
+
+## Los vikingos (67 s, con voz de Gerardo) — `videos/reel-vikingos.mp4`
+
+### TikTok / Reels
+> **Los vikingos llegaron a América 500 años antes que Colón** ⚔️🛶
+>
+> De Escandinavia a Lindisfarne (793), Normandía (911), Sevilla (844), Kiev y Constantinopla… y por el oeste
+> a Islandia, Groenlandia y Terranova hacia el año 1000. Sus restos se encontraron en Canadá en 1960.
+>
+> ¿Qué otro pueblo quieres ver en el mapa? Comenta 👇
+>
+> #historia #mapas #vikingos #leiferikson #colon #america #curiosidades #sabiasque
+
+### Facebook / YouTube Shorts
+> **Las rutas de los vikingos sobre el mapa** 🗺️
+>
+> De Noruega a Terranova y de Suecia a Constantinopla: el mundo vikingo en un minuto.
+>
+> #Historia #Mapas #Vikingos
