@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796836817.2418609,
-    "seen": 1796837128.6042612,
-    "ast_hash": "92d5b5281a3e013ced208cfc82327aff",
+    "mtime": 1796926931.517439,
+    "seen": 1796927136.707544,
+    "ast_hash": "7b903b123abd8d22caa951f2355e4bd2",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796833723.8644483,
-    "seen": 1796837128.6045668,
-    "ast_hash": "7373418da1f248c9ce9a38eadcfe3747",
+    "mtime": 1796927101.7817914,
+    "seen": 1796927136.7081025,
+    "ast_hash": "72172636e943868a77255fba44022b04",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -5028,8 +5028,8 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Personajes.tsx": {
-    "mtime": 1796836510.3819447,
-    "seen": 1796837128.6043165,
+    "mtime": 1796837130.6577017,
+    "seen": 1796927136.7076128,
     "ast_hash": "f663f35bc2adce479a2775abe459cc26",
     "semantic_hash": ""
   },
@@ -5094,8 +5094,8 @@
     "semantic_hash": ""
   },
   "src/Zenitsu/Fondos.tsx": {
-    "mtime": 1796836419.7225847,
-    "seen": 1796837128.6043088,
+    "mtime": 1796837130.6575012,
+    "seen": 1796927136.707609,
     "ast_hash": "a0e4159ccf8a52df3d688870f7047dd4",
     "semantic_hash": ""
   },
@@ -5232,9 +5232,9 @@
     "semantic_hash": ""
   },
   "src/Armada/Ilustraciones.tsx": {
-    "mtime": 1796833722.2482789,
-    "seen": 1796837128.604016,
-    "ast_hash": "c87884ac401442eb165b6c4393b91075",
+    "mtime": 1796837130.5521154,
+    "seen": 1796927136.707123,
+    "ast_hash": "4c7ad4e46acaab9fd16a5ef007f62cc0",
     "semantic_hash": ""
   },
   "src/Armada/Personajes.tsx": {
@@ -5274,50 +5274,50 @@
     "semantic_hash": ""
   },
   "src/Armada/tiempos.json": {
-    "mtime": 1796833722.2523649,
-    "seen": 1796837128.6040258,
-    "ast_hash": "4e5fbb80e541a4025fc5878510d95c62",
+    "mtime": 1796837130.5521154,
+    "seen": 1796927136.7071447,
+    "ast_hash": "5533f6ebe40db8facec22bf9e80c26ca",
     "semantic_hash": ""
   },
   "src/NarutoGojo/Ilustraciones.tsx": {
-    "mtime": 1796836989.6701715,
-    "seen": 1796837128.604226,
+    "mtime": 1796837130.6521153,
+    "seen": 1796927136.7074883,
     "ast_hash": "47275b95ac35c29b2553f15a903ff1d9",
     "semantic_hash": ""
   },
   "src/NarutoGojo/Personajes.tsx": {
-    "mtime": 1796837045.7061129,
-    "seen": 1796837128.6042278,
-    "ast_hash": "296a62b2b44a86e0d26cb836d576a771",
+    "mtime": 1796926626.139797,
+    "seen": 1796927136.7074916,
+    "ast_hash": "49d0b630cad72a836531170504abaeb6",
     "semantic_hash": ""
   },
   "src/NarutoGojo/Reel.tsx": {
-    "mtime": 1796836698.7680898,
-    "seen": 1796837128.6042292,
+    "mtime": 1796837130.65661,
+    "seen": 1796927136.7074943,
     "ast_hash": "60c9701102d8f3778526556ddd577890",
     "semantic_hash": ""
   },
   "src/NarutoGojo/efectos.ts": {
-    "mtime": 1796836811.6956327,
-    "seen": 1796837128.6042304,
+    "mtime": 1796837130.65661,
+    "seen": 1796927136.7074966,
     "ast_hash": "d0e31a4dacf1941a968616a482eda7c1",
     "semantic_hash": ""
   },
   "src/NarutoGojo/escenas.ts": {
-    "mtime": 1796836698.7603686,
-    "seen": 1796837128.604231,
+    "mtime": 1796837130.65661,
+    "seen": 1796927136.7074986,
     "ast_hash": "9c6eced6125bee231db400b51341024a",
     "semantic_hash": ""
   },
   "src/NarutoGojo/guion.json": {
-    "mtime": 1796836297.6939194,
-    "seen": 1796837128.6042328,
+    "mtime": 1796837130.65661,
+    "seen": 1796927136.7075005,
     "ast_hash": "6cab79ab09078a3e991912026d0dd799",
     "semantic_hash": ""
   },
   "src/NarutoGojo/tiempos.json": {
-    "mtime": 1796836376.987651,
-    "seen": 1796837128.604234,
+    "mtime": 1796837130.65661,
+    "seen": 1796927136.7075028,
     "ast_hash": "9a52c9a1b2372e319ef467563c9ffa6e",
     "semantic_hash": ""
   },
@@ -5328,9 +5328,129 @@
     "semantic_hash": ""
   },
   "public/voz/naruto-gojo.mp3": {
-    "mtime": 1796836337.1040683,
-    "seen": 1796837128.6048567,
+    "mtime": 1796837130.6521153,
+    "seen": 1796927136.708422,
     "ast_hash": "a4ab7c2c1387556db938613ea24d535f",
+    "semantic_hash": ""
+  },
+  "src/Inventos/Ilustraciones.tsx": {
+    "mtime": 1796926496.4744616,
+    "seen": 1796927136.7073736,
+    "ast_hash": "b5bc710a4dc16ac482f27fb303fc1e9b",
+    "semantic_hash": ""
+  },
+  "src/Inventos/Reel.tsx": {
+    "mtime": 1796926496.4833884,
+    "seen": 1796927136.7073762,
+    "ast_hash": "5be34b4ef34a2456981922956d33e6cb",
+    "semantic_hash": ""
+  },
+  "src/Inventos/efectos.ts": {
+    "mtime": 1796926496.4777555,
+    "seen": 1796927136.7073777,
+    "ast_hash": "ea3c02f112bd8193cfb1ab04a281ab77",
+    "semantic_hash": ""
+  },
+  "src/Inventos/escenas.ts": {
+    "mtime": 1796926228.1624033,
+    "seen": 1796927136.70738,
+    "ast_hash": "6129dbabab8d1f1d4fa6b7d68a69bfb2",
+    "semantic_hash": ""
+  },
+  "src/Inventos/guion.json": {
+    "mtime": 1796926164.1903818,
+    "seen": 1796927136.7073817,
+    "ast_hash": "d746cacc2c8ecdbf1ffd9f034ebd59f8",
+    "semantic_hash": ""
+  },
+  "src/Inventos/tiempos.json": {
+    "mtime": 1796926286.9226987,
+    "seen": 1796927136.7073836,
+    "ast_hash": "8c4e485e9e10d82bbd2b8612bfe0c74f",
+    "semantic_hash": ""
+  },
+  "src/ZeusThor/Ilustraciones.tsx": {
+    "mtime": 1796927084.050918,
+    "seen": 1796927136.707623,
+    "ast_hash": "2838b2a3a655fbcca53bc60350c556c6",
+    "semantic_hash": ""
+  },
+  "src/ZeusThor/Personajes.tsx": {
+    "mtime": 1796926723.429769,
+    "seen": 1796927136.7076247,
+    "ast_hash": "3055042f9195ae1cf02a6ce91a73f6bb",
+    "semantic_hash": ""
+  },
+  "src/ZeusThor/Reel.tsx": {
+    "mtime": 1796926931.5305552,
+    "seen": 1796927136.7076259,
+    "ast_hash": "563d88422e95190031f5430942d0a9fb",
+    "semantic_hash": ""
+  },
+  "src/ZeusThor/efectos.ts": {
+    "mtime": 1796926931.5257814,
+    "seen": 1796927136.7076273,
+    "ast_hash": "98e41d296d22666b334aac6b5d0f0950",
+    "semantic_hash": ""
+  },
+  "src/ZeusThor/escenas.ts": {
+    "mtime": 1796926228.1624625,
+    "seen": 1796927136.7076287,
+    "ast_hash": "8edba7bf440b098f42966faf74b7ecff",
+    "semantic_hash": ""
+  },
+  "src/ZeusThor/guion.json": {
+    "mtime": 1796926164.1932888,
+    "seen": 1796927136.7076302,
+    "ast_hash": "97b78ae4e00b1d6a7fcbaf5ec62f636f",
+    "semantic_hash": ""
+  },
+  "src/ZeusThor/tiempos.json": {
+    "mtime": 1796926298.4826863,
+    "seen": 1796927136.7076318,
+    "ast_hash": "2465534b535adac0aa9e87ca501101ff",
+    "semantic_hash": ""
+  },
+  "src/Inventos/voz_texto.txt": {
+    "mtime": 1796926169.1679943,
+    "seen": 1796927136.7081306,
+    "ast_hash": "75e15d2e242bc37420ac221e81753e27",
+    "semantic_hash": ""
+  },
+  "src/ZeusThor/voz_texto.txt": {
+    "mtime": 1796926169.1683738,
+    "seen": 1796927136.7081404,
+    "ast_hash": "30bdcbf1f283452b58132efd357c812f",
+    "semantic_hash": ""
+  },
+  "public/voz/armada.mp3": {
+    "mtime": 1796837130.5521154,
+    "seen": 1796927136.7083955,
+    "ast_hash": "c7940d7f39c3cfe38613feacb7dff6e8",
+    "semantic_hash": ""
+  },
+  "public/voz/inventos.mp3": {
+    "mtime": 1796926246.6537406,
+    "seen": 1796927136.7084157,
+    "ast_hash": "ef9ddf11c4c6ea71baf99960f2059f2d",
+    "semantic_hash": ""
+  },
+  "public/voz/zeus-thor.mp3": {
+    "mtime": 1796926250.3857408,
+    "seen": 1796927136.7084339,
+    "ast_hash": "1e13e3e3c0e362b18aa4ee87b5870842",
+    "semantic_hash": ""
+  },
+  "videos/reel-armada.mp4": {
+    "mtime": 1796839411.332251,
+    "seen": 1796927136.7084396,
+    "ast_hash": "dfe97506430a0d01ae5512d9542a7a98",
+    "semantic_hash": ""
+  },
+  "videos/reel-naruto-gojo.mp4": {
+    "mtime": 1796839411.472251,
+    "seen": 1796927136.7084775,
+    "ast_hash": "c1e161b5e192cea7b71b653903c53711",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

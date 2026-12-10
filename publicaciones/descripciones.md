@@ -760,3 +760,45 @@ añade música en la app si lo publicas así.
 > De Noruega a Terranova y de Suecia a Constantinopla: el mundo vikingo en un minuto.
 >
 > #Historia #Mapas #Vikingos
+
+---
+
+## 5 inventos que nacieron de un error (74 s, con voz de Gerardo) — `videos/reel-inventos.mp4`
+
+### TikTok / Reels
+> **5 inventos que existen porque alguien se equivocó** 🍿🧫
+>
+> Una chocolatina derretida, un químico que no se lavó las manos, un pegamento que no pegaba
+> y unas placas sin limpiar… El último ha salvado millones de vidas.
+>
+> ¿Cuál te ha sorprendido más: A (el microondas) o B (los pósits)? Comenta 👇
+>
+> #inventos #curiosidades #sabiasque #historia #ciencia #microondas #penicilina #postit #aprendeentiktok
+
+### Facebook / YouTube Shorts
+> **Los errores que cambiaron el mundo** 💡
+>
+> El microondas, la sacarina, la plastilina Play-Doh, los pósits y la penicilina: cinco inventos que nacieron por accidente, en un minuto.
+>
+> #Inventos #Curiosidades #Ciencia #Historia
+
+---
+
+## Zeus vs Thor (78 s, con voz de Gerardo) — `videos/reel-zeus-thor.mp4`
+
+### TikTok / Reels
+> **Zeus contra Thor: ¿quién gana?** ⚡🔨
+>
+> El rey del Olimpo contra el dios nórdico del trueno: transformaciones, inmortalidad, Tifón,
+> la serpiente del mundo y los nueve pasos de Thor en el Ragnarök. Según los mitos, no según Marvel.
+>
+> ¿A: gana Zeus o B: gana Thor de un martillazo? Comenta 👇
+>
+> #mitologia #zeus #thor #versus #mitologiagriega #mitologianordica #ragnarok #olimpo #curiosidades
+
+### Facebook / YouTube Shorts
+> **Zeus vs Thor según la mitología** ⚡
+>
+> Tres problemas, su mejor carta y un veredicto: el combate entre el dios griego y el dios nórdico del trueno, en un minuto.
+>
+> #Mitologia #Zeus #Thor #Versus

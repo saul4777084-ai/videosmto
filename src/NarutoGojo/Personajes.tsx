@@ -6,7 +6,7 @@ import { pts, Puno, puntas, Tinta, Volumen } from "../Zenitsu/Personajes";
 const rnd = (n: number) => ((Math.sin(n * 12.9898) * 43758.5453) % 1 + 1) % 1;
 
 // filtros comunes: brillo, sombra suave, luz de contorno y aura
-const Filtros: React.FC<{ id: string; luzBorde: string; aura: string }> = ({ id, luzBorde, aura }) => (
+export const Filtros: React.FC<{ id: string; luzBorde: string; aura: string }> = ({ id, luzBorde, aura }) => (
   <>
     <filter id={`${id}glow`} x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="14" />
@@ -37,7 +37,7 @@ const Filtros: React.FC<{ id: string; luzBorde: string; aura: string }> = ({ id,
 );
 
 // ojo de anime en capas (iris con degradado, pupila, sombra del párpado, brillos y pestañas)
-const OjoAnime: React.FC<{
+export const OjoAnime: React.FC<{
   id: string;
   s: number; // -1 izquierdo de la imagen, +1 derecho
   cx: number; // centro de la cara

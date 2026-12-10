@@ -33,6 +33,10 @@ import { DURACION_TOTAL as DURACION_SELVA } from "./Selva/escenas";
 import { ReelEverest } from "./Everest/Reel";
 import { DURACION_TOTAL as DURACION_EVEREST } from "./Everest/escenas";
 import { ReelInsomnio } from "./Insomnio/Reel";
+import { ReelInventos } from "./Inventos/Reel";
+import { ReelZeusThor } from "./ZeusThor/Reel";
+import { DURACION_TOTAL as DURACION_ZEUS_THOR } from "./ZeusThor/escenas";
+import { DURACION_TOTAL as DURACION_INVENTOS } from "./Inventos/escenas";
 import { ReelZenitsu } from "./Zenitsu/Reel";
 import { ReelTanjiroZoro } from "./TanjiroZoro/Reel";
 import { DURACION_TOTAL as DURACION_TZ } from "./TanjiroZoro/escenas";
@@ -180,6 +184,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelDeriva" component={ReelDeriva} durationInFrames={DURACION_DERIVA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelSelva" component={ReelSelva} durationInFrames={DURACION_SELVA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelEverest" component={ReelEverest} durationInFrames={DURACION_EVEREST} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelZeusThor" component={ReelZeusThor} durationInFrames={DURACION_ZEUS_THOR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelInventos" component={ReelInventos} durationInFrames={DURACION_INVENTOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInsomnio" component={ReelInsomnio} durationInFrames={DURACION_INSOMNIO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelZenitsu" component={ReelZenitsu} durationInFrames={DURACION_ZENITSU} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelTanjiroZoro" component={ReelTanjiroZoro} durationInFrames={DURACION_TZ} fps={FPS} width={1080} height={1920} />
