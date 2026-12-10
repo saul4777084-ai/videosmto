@@ -1,0 +1,27 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "min1": [
+      {"toma": "respira"},
+      {"toma": "vago", "frase": "El nervio vago", "palabra": "El", "adelanto": 0.35}
+    ],
+    "min10": [
+      {"toma": "descanso"},
+      {"toma": "alarma", "frase": "Tu sistema de alarma", "palabra": "Tu", "adelanto": 0.35}
+    ],
+    "dia1": [
+      {"toma": "claridad"},
+      {"toma": "pensamientos", "frase": "Tus pensamientos", "palabra": "Tus", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "noche"},
+      {"toma": "estres", "frase": "Y aprendes", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "habito"},
+      {"toma": "estudio", "frase": "Y si sigues", "palabra": "Y", "adelanto": 0.35},
+      {"toma": "musculo", "frase": "Tu cerebro, como", "palabra": "Tu", "adelanto": 0.35}
+    ],
+    "final": [{"toma": "final"}]
+  }
+}
