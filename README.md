@@ -330,6 +330,101 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 13 · ¿Qué le pasa a tu cuerpo si meditas 10 minutos al día durante 30 días?
+
+Composición `Meditar30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/meditar-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/meditar-30-dias-efectos.mp4` · solo imagen:
+`out/meditar-30-dias.mp4` · subtítulos aparte: `out/meditar-30-dias.srt` (también van grabados) · texto para
+publicar: `out/meditar-30-dias.txt` · guion con tiempos: `guiones/meditar-30-dias.md` · texto para ElevenLabs:
+`guiones/meditar-30-dias-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/meditar/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_meditar.py public/meditar/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_meditar.sh                                          # imagen por tramos (WebGL por CPU) → out/meditar-30-dias.mp4
+DESDE=0 HASTA=5 tools/render_meditar.sh                          # o por tandas de tramos (el vídeo se une al tener todos)
+python3 tools/sintetizar_meditar.py                              # música + efectos + voz → out/meditar-30-dias-final.mp4
+node tools/fotos_meditar.mjs carpeta 15 toma:estudio@3           # fotogramas de prueba (un solo empaquetado)
+```
+
+`src/index-meditar.ts` es un punto de entrada que solo registra este vídeo (empaqueta más rápido).
+
+Escenas (línea de tiempo 1 min · 10 min · 1 día · 1 semana · 1 mes): introducción (persona sentada con las
+piernas cruzadas sobre un cojín que se vuelve holograma) · 1 minuto (pulmones que respiran cada vez más lento,
+de 15 a 6 respiraciones por minuto; el nervio vago lleva la señal de calma al corazón y el pulso baja de 76 a
+64 lpm) · 10 minutos (el cuerpo pasa del modo alerta, en rojo, al modo descanso, en verde; el cerebro apaga su
+sistema de alarma y los músculos se relajan) · 1 día (la niebla de la cabeza se despeja; los pensamientos
+pasan de largo) · 1 semana (cerebro de noche que da menos vueltas; olas de estrés que se deshacen contra un
+escudo de calma) · 1 mes (30 luces, una por día; panel del estudio con atención y memoria ↑ y ansiedad ↓;
+el cerebro se entrena como un músculo) · final (consejos y «¿CUÁNTOS MINUTOS LE DAS HOY?»).
+
+- Plazos orientativos. El dato del estudio es de Basso et al., Behav Brain Res 2019 (42 personas sin
+  experiencia; 13 minutos al día; las mejoras aparecieron a las 8 semanas y no a las 4). Aviso final: meditar no
+  sustituye un tratamiento; con ansiedad o depresión, hablar con un profesional.
+- La persona sentada se construye con primitivas SDF convertidas en malla (`src/videos/meditar/persona.ts`).
+- La música es tranquila (66 ppm, piano suave, dron en Fa); la respiración, los latidos que se frenan, los
+  cuencos, los grillos y las olas de estrés suenan a la vez que la animación.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_meditar.py` (luego vuelve a generar la voz y `tools/voz_meditar.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/meditar/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/meditar/tomas.tsx` |
+| Persona sentada, nervio vago | `src/videos/meditar/persona.ts` |
+| Meditador, cojín, pensamientos | `src/videos/meditar/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/meditar/hud.tsx` |
+| Música y efectos | `tools/sintetizar_meditar.py` |
+| Sin subtítulos grabados | `--props='{"subtitulos":false}'` |
+
+---
+
+# Vídeo 12 · ¿Qué le pasa a tu cuerpo si dejas el azúcar durante 30 días?
+
+Composición `SinAzucar30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/sin-azucar-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/sin-azucar-30-dias-efectos.mp4` · solo imagen:
+`out/sin-azucar-30-dias.mp4` · subtítulos aparte: `out/sin-azucar-30-dias.srt` (también van grabados) · texto
+para publicar: `out/sin-azucar-30-dias.txt` · guion con tiempos: `guiones/sin-azucar-30-dias.md` · texto para
+ElevenLabs: `guiones/sin-azucar-30-dias-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/azucar/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_azucar.py public/azucar/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_azucar.sh                                         # imagen por tramos (WebGL por CPU) → out/sin-azucar-30-dias.mp4
+DESDE=0 HASTA=5 tools/render_azucar.sh                         # o por tandas de tramos (el vídeo se une al tener todos)
+python3 tools/sintetizar_azucar.py                             # música + efectos + voz → out/sin-azucar-30-dias-final.mp4
+node tools/fotos_azucar.mjs carpeta 15 toma:higado@4           # fotogramas de prueba (un solo empaquetado)
+```
+
+`src/index-azucar.ts` es un punto de entrada que solo registra este vídeo (empaqueta más rápido).
+
+Escenas (línea de tiempo 1 día · 3 días · 1 semana · 2 semanas · 1 mes): introducción (terrones de azúcar que
+flotan y caen tachados) · 1 día (vaso sanguíneo con la glucosa que deja de subir y bajar; páncreas que libera
+menos insulina y panel de energía sin bajones) · 3 días (cerebro con antojos y poca dopamina; dolor de cabeza
+pasajero) · 1 semana (energía estable; muela con bacterias que fabrican menos ácido) · 2 semanas (células del
+hígado cuyas gotas de grasa encogen, panel del 7,2 % al 3,8 %; el azúcar se cambia por otros alimentos) ·
+1 mes (lengua con papilas y receptores del dulce más sensibles; una fresa que sabe a postre; corazón) · final
+(consejos y «¿CUÁNTOS DÍAS AGUANTARÍAS?»).
+
+- Plazos orientativos. Datos: Schwarz et al., Gastroenterology 2017 (niños; grasa del hígado del 7,2 % al 3,8 %
+  en 10 días cambiando el azúcar por almidón, sin comer menos) y Wise et al., Am J Clin Nutr 2016 (con menos
+  azúcar, lo dulce sabe más dulce). Aviso final: con diabetes, hablar antes con el médico.
+- La música es dulce y luminosa (96 ppm, arpegio tipo marimba); los granos de azúcar, los antojos, las
+  punzadas, el ácido, la grasa que se va y los latidos suenan a la vez que la animación.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_azucar.py` (luego vuelve a generar la voz y `tools/voz_azucar.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/azucar/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/azucar/tomas.tsx` |
+| Terrón, muela, lengua, fresa | `src/videos/azucar/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/azucar/hud.tsx` |
+| Música y efectos | `tools/sintetizar_azucar.py` |
+| Sin subtítulos grabados | `--props='{"subtitulos":false}'` |
+
+---
+
 # Vídeo 11 · ¿Qué le pasa a tu cuerpo si te duchas con agua fría cada día durante 30 días?
 
 Composición `DuchaFria30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
