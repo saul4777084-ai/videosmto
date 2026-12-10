@@ -1,17 +1,17 @@
-# Graph Report - videosmto  (2026-12-09)
+# Graph Report - videosmto  (2026-12-10)
 
 ## Corpus Check
-- 516 files · ~446,720 words
+- 523 files · ~454,920 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 22 file(s) not represented in the graph (top: .woff2 15, .geojson 4, (none) 3)
+- Unclassified: 24 file(s) not represented in the graph (top: .woff2 17, .geojson 4, (none) 3)
 
 ## Summary
-- 4369 nodes · 10348 edges · 280 communities (262 shown, 18 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 458 edges (avg confidence: 0.85)
+- 4420 nodes · 10597 edges · 277 communities (265 shown, 12 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 474 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `869ba815`
+- Built from commit: `31f789d0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -54,7 +54,7 @@
 - remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
 - remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
 - skills/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
-- framesDe
+- Dyatlov/escenas.ts
 - Flujo de trabajo
 - skills/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
 - Delaying, trimming
@@ -82,7 +82,7 @@
 - Escribir el guion
 - Escenarios3D.tsx
 - remotion-create/SKILL.md
-- titular.tsx
+- basicas.tsx
 - remotion-captions/REFERENCE.md
 - Color correction
 - Color correction
@@ -223,7 +223,7 @@
 - 3D Flyover — troubleshooting
 - skills/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts
 - Lienzo
-- devDependencies
+- package.json
 - CatalogoEscenarios.tsx
 - remotion-best-practices/remotion-markup/images.md
 - Video matting
@@ -239,7 +239,7 @@
 - .claude/CLAUDE.md
 - Remotion Maps
 - Find Skills
-- TurnoNoche3/escenas.ts
+- Monitor/Ilustraciones.tsx
 - MillonHoy/Ilustraciones.tsx
 - Dyatlov/Ilustraciones.tsx
 - scripts
@@ -247,7 +247,7 @@
 - voces/README.md
 - Clipper (privado)
 - Planta13c/Ilustraciones.tsx
-- Golpe
+- MillonHoy/escenas.ts
 - Moving Map Render Stability
 - VueltaMundo/Ilustraciones.tsx
 - Napoleon/Ilustraciones.tsx
@@ -259,13 +259,13 @@
 - VueltaMundo/escenas.ts
 - Mapa.tsx
 - comun/tipos.ts
-- Planta13b/efectos.ts
+- prog
 - 1. El descubrimiento de América (1 min, con voz)
 - 2. La llegada de Colón (35 s, sin voz)
 - 3. Consecuencias de un baño roto (20 s)
 - 4. Vaginosis bacteriana (40 s, con avatar)
 - ¿Cuánto tiempo sobrevivirías atrapado en temperaturas bajo cero? (1:41) — `videos/reel-frio.mp4`
-- ¿Cómo logró Napoleón conquistar casi toda Europa?
+- MillonHoyV2/efectos.ts
 - ¿Qué pasaría si recibieras un millón de dólares hoy? (reel 3D)
 - ¿Qué pasaría si hoy ganaras un millón de dólares? (52 s) — `videos/reel-millon-hoy.mp4` y `videos/reel-millon-hoy-v2.mp4`
 - El Paso Dyatlov — caso real (80 s, voz de Aiden) — `videos/Dyatlov.mp4`
@@ -276,58 +276,55 @@
 - Turno de noche — Gasolinera, parte 2 (51 s, con voz) — `videos/TurnoNoche2.mp4`
 - Turno de noche — Gasolinera, parte 3 y final (53 s, con voz de Aiden) — `videos/TurnoNoche3.mp4`
 - Planta 13 — parte 1 (73 s, con voz) — `videos/Planta13.mp4`
-- dependencies
+- MapaSahara.tsx
 - Planta 13 — parte 2 (57 s, voz de Aiden) — `videos/Planta13-2.mp4`
 - Frio/escenas.ts
 - ¿Por qué el desierto del Sahara es tan enorme? (77 s) — `videos/reel-sahara.mp4`
-- Marioneta.tsx
+- Novedades.tsx
 - Planta 13 — parte 3, final (64 s, voz de Aiden) — `videos/Planta13-3.mp4`
 - Planta13/escenas.ts
-- Autobus/escenas.ts
+- src/Root.tsx
 - Las caras de Bélmez — caso real (72 s, voz de Aiden) — `videos/Belmez.mp4`
 - Using calculateMetadata
-- package.json
-- Efectos.tsx
+- Personaje2D.tsx
+- Monitor/escenas.ts
 - $SANTORYU$ CLIPS en tu Android
-- @remotion/cli
-- postprocessing
-- react@19.3.1
-- @react-three/postprocessing
-- @remotion/three
-- @remotion/zod-types@4.0.543
+- Colon.tsx
+- El monitor del bebé — parte 1 (61 s, voz de Aiden) — `videos/Monitor.mp4`
+- El último autobús — parte 1 (62 s, voz de Aiden) — `videos/Autobus.mp4`
 
 ## God Nodes (most connected - your core abstractions)
-1. `Lienzo()` - 170 edges
-2. `Mov()` - 164 edges
-3. `lerp()` - 96 edges
-4. `framesDe()` - 60 edges
-5. `ReelBase()` - 57 edges
+1. `Lienzo()` - 186 edges
+2. `Mov()` - 180 edges
+3. `lerp()` - 106 edges
+4. `framesDe()` - 64 edges
+5. `ReelBase()` - 59 edges
 6. `Mat()` - 53 edges
 7. `colocar()` - 41 edges
 8. `env()` - 39 edges
 9. `Chip()` - 39 edges
-10. `Rotulo()` - 38 edges
+10. `CamaraSeguridad()` - 38 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Reglas del proyecto (videos para redes)` --references--> `ReelBase()`  [INFERRED]
   CLAUDE.md → src/comun/ReelBase.tsx
 - `ContadorPill()` --calls--> `alfa()`  [EXTRACTED]
   .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/estilos.ts
+- `fr()` --calls--> `dur()`  [EXTRACTED]
+  src/Dyatlov/efectos.ts → src/Dyatlov/escenas.ts
+- `fr()` --calls--> `dur()`  [EXTRACTED]
+  src/Planta13/efectos.ts → src/Planta13/escenas.ts
 - `PortadaCheck()` --calls--> `Portada()`  [EXTRACTED]
   .agents/skills/becario-reels/assets/plantilla/src/Root.tsx → .agents/skills/becario-reels/assets/plantilla/src/Portada.tsx
-- `fr()` --calls--> `dur()`  [EXTRACTED]
-  src/TurnoNoche3/efectos.ts → src/TurnoNoche3/escenas.ts
-- `LineaPuntos()` --calls--> `lerp()`  [EXTRACTED]
-  .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/anim.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (280 total, 18 thin omitted)
+## Communities (277 total, 12 thin omitted)
 
 ### Community 0 - "Colon/Ilustraciones.tsx"
-Cohesion: 0.11
-Nodes (52): america(), canarias(), clamp, crearIlustraciones(), final(), flota(), indias(), Mar() (+44 more)
+Cohesion: 0.13
+Nodes (47): america(), canarias(), clamp, crearIlustraciones(), final(), flota(), indias(), Mar() (+39 more)
 
 ### Community 1 - "numpy"
 Cohesion: 0.06
@@ -335,23 +332,23 @@ Nodes (98): banda(), barrido(), burbuja(), campana(), clic(), cristal(), ding(),
 
 ### Community 2 - "tarjetas.tsx"
 Cohesion: 0.14
-Nodes (52): Chat(), Movil(), Cta(), Palabra(), Perfil(), Galeria(), Barras(), barras (+44 more)
+Nodes (41): Galeria(), Barras(), barras, CARTA, Cifras(), cifras, Comparacion(), comparacion (+33 more)
 
 ### Community 3 - "remotion-markup/REFERENCE.md"
 Cohesion: 0.04
 Nodes (46): Measuring DOM nodes in Remotion, Measuring element dimensions, `<HtmlInCanvasMotionBlur>`, Motion blur, Color picker, 3D content, Advanced Images, Advanced sequencing (+38 more)
 
 ### Community 4 - "linea.ts"
-Cohesion: 0.09
-Nodes (33): BIBLIOTECA, FINAL, NOMBRES_FINALES, POSE_BASE, aparicion(), aviso(), AVISOS, cambiadas (+25 more)
+Cohesion: 0.06
+Nodes (57): BIBLIOTECA, CON_PERSONAJE, PLAN, POSES, SUBTITULOS, ADELANTO, ALTO, ANCHO (+49 more)
 
 ### Community 5 - "remotion-markup/SKILL.md"
 Cohesion: 0.04
 Nodes (44): Cropping, Color picker, 3D content, Advanced Images, Advanced sequencing, Arabic and right-to-left text, Assets, Audio visualization (+36 more)
 
 ### Community 6 - "Mov"
-Cohesion: 0.19
-Nodes (35): Mov(), parpadeo(), dur(), en(), AbrePlano(), Acabado(), BajaPlano(), CamPlano() (+27 more)
+Cohesion: 0.23
+Nodes (30): Mov(), dur(), en(), AbrePlano(), Acabado(), BajaPlano(), CamPlano(), EdificioPlano() (+22 more)
 
 ### Community 7 - "alinear.py"
 Cohesion: 0.09
@@ -366,12 +363,12 @@ Cohesion: 0.09
 Nodes (26): abrirNavegador(), args, elegir(), empaquetar(), enseñarResumen(), ff(), ffmpeg(), FINAL_PEDIDO (+18 more)
 
 ### Community 10 - "ReelBase"
-Cohesion: 0.09
-Nodes (25): graphify, Reglas del proyecto (videos para redes), ReelBelmez(), AvatarPoses(), movimiento(), POSE_DE, Props, Capa() (+17 more)
+Cohesion: 0.05
+Nodes (47): graphify, Reglas del proyecto (videos para redes), AvatarPoses(), movimiento(), POSE_DE, Props, Brazo, capa() (+39 more)
 
 ### Community 11 - "ref_remotion"
-Cohesion: 0.08
-Nodes (37): cta, BORDE, C, CON_PERSONAJE, ESTILO, LIENZO, MedidasPose, PLAN (+29 more)
+Cohesion: 0.09
+Nodes (30): BORDE, C, ESTILO, FINAL, LIENZO, MedidasPose, NOMBRES_FINALES, PLAN_BASE (+22 more)
 
 ### Community 12 - "remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx"
 Cohesion: 0.10
@@ -410,8 +407,8 @@ Cohesion: 0.08
 Nodes (18): ANCHOR_BBOX, biggestPoly(), borders, COUNTRIES, countryMeta, __dir, flowKm, FRAME_BBOX (+10 more)
 
 ### Community 21 - "TurnoNoche3/Ilustraciones.tsx"
-Cohesion: 0.13
-Nodes (46): Grano(), Base, CabezaDesconocido(), CaraDesconocido(), DefsVolumen(), Dependiente(), Desconocido(), elipse() (+38 more)
+Cohesion: 0.09
+Nodes (58): Grano(), Base, CabezaDesconocido(), CaraDesconocido(), DefsVolumen(), Dependiente(), Desconocido(), elipse() (+50 more)
 
 ### Community 22 - "fotos.tsx"
 Cohesion: 0.22
@@ -422,16 +419,16 @@ Cohesion: 0.11
 Nodes (73): Gancho3D(), agua(), alcohol(), anna(), Bloque(), Camiseta(), confusion(), corazon() (+65 more)
 
 ### Community 24 - "MillonHoyV2/Ilustraciones.tsx"
-Cohesion: 0.14
-Nodes (45): Accion2D, alcance(), BOCA, Cara, CEJAS, ik(), mezcla(), P (+37 more)
+Cohesion: 0.23
+Nodes (33): Billete(), Camara(), clamp, deudas(), emergencias(), en(), FABRICAS, final() (+25 more)
 
 ### Community 25 - "apps.tsx"
-Cohesion: 0.08
-Nodes (37): chat, E, editor, EditorEscena(), movil, V, VistaMini(), iconos() (+29 more)
+Cohesion: 0.16
+Nodes (29): Chat(), chat, E, editor, EditorEscena(), Movil(), movil, V (+21 more)
 
 ### Community 26 - "BanoRoto/Ilustraciones.tsx"
-Cohesion: 0.14
-Nodes (19): EFECTOS, DURACION_TOTAL, ESCENA, ESCENAS, Ilustracion, Azulejos(), Charco(), clamp (+11 more)
+Cohesion: 0.28
+Nodes (11): Azulejos(), Charco(), clamp, EscenaDanos(), EscenaFuga(), EscenaInodoro(), EscenaMoho(), EscenaReparar() (+3 more)
 
 ### Community 27 - "remotion-captions/SKILL.md"
 Cohesion: 0.10
@@ -442,16 +439,16 @@ Cohesion: 0.09
 Nodes (18): Getting audio duration, Getting audio duration with Mediabunny, In Node.js and Bun, Usage, Using with staticFile in Remotion, Getting video dimensions, Getting video dimensions with Mediabunny, Usage (+10 more)
 
 ### Community 29 - "comun/tipos.ts"
-Cohesion: 0.10
-Nodes (20): @remotion/media@^4.0.543, @remotion/media, Efecto, EFECTOS_DISPONIBLES, FPS, iniciosDe(), COLORES, DURACION_MUESTRARIO (+12 more)
+Cohesion: 0.09
+Nodes (26): EFECTOS, DURACION_TOTAL, ESCENA, ESCENAS, Ilustracion, Ilustraciones, ReelBanoRoto(), EFECTOS (+18 more)
 
 ### Community 30 - "remotion-interactivity/SKILL.md"
 Cohesion: 0.10
 Nodes (18): Effects should be inline too, Animate using `interpolate()`, Choose schema fields, Effects should be inline too, Give interactive elements a descriptive name, Keep all CSS styles inline, Keep composition metadata inline, Keep SVG paths editable with `Interactive.Path` (+10 more)
 
 ### Community 31 - "src/tipos.ts"
-Cohesion: 0.11
-Nodes (22): ALTO, ANCHO, FPS, SEMI, SOLAPE, Tarjeta(), Ejemplo(), ejemplo (+14 more)
+Cohesion: 0.15
+Nodes (16): useFlota(), Tarjeta(), Ejemplo(), ejemplo, PROPIAS, DefEscena, EscenaPlan, FinalT (+8 more)
 
 ### Community 32 - "remotion-interactivity/REFERENCE.md"
 Cohesion: 0.07
@@ -477,9 +474,9 @@ Nodes (15): A, AB, B, clip, __dir, even, havKm(), hs (+7 more)
 Cohesion: 0.12
 Nodes (15): A, AB, B, clip, __dir, even, havKm(), hs (+7 more)
 
-### Community 38 - "framesDe"
-Cohesion: 0.10
-Nodes (19): DURACION_TOTAL, Escena, framesDe(), EFECTOS, CON_VOZ, DURACION_TOTAL, ESCENAS, Ilustracion (+11 more)
+### Community 38 - "Dyatlov/escenas.ts"
+Cohesion: 0.22
+Nodes (9): EFECTOS, fr(), CON_VOZ, DURACION_TOTAL, ESCENAS, Ilustracion, SIN_VOZ, DIBUJOS (+1 more)
 
 ### Community 39 - "Flujo de trabajo"
 Cohesion: 0.11
@@ -503,7 +500,7 @@ Nodes (13): alargar_si_cortado(), cargar(), color_cabeza(), componentes(), fondo
 
 ### Community 44 - "Descripciones para publicar"
 Cohesion: 0.33
-Nodes (5): Consejos para publicar, Descripciones para publicar, El último autobús — parte 1 (62 s, voz de Aiden) — `videos/Autobus.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
+Nodes (5): Consejos para publicar, ¿Cómo logró Napoleón conquistar casi toda Europa?, Descripciones para publicar, Facebook, TikTok
 
 ### Community 45 - "manifest.json"
 Cohesion: 0.17
@@ -554,8 +551,8 @@ Cohesion: 0.13
 Nodes (14): Available transition types, Calculating total composition duration, Custom presentation, Duration calculation, Getting the duration of a transition, Mixing transitions and overlays, Overlay example, Overlay props (+6 more)
 
 ### Community 57 - "Sahara/Ilustraciones.tsx"
-Cohesion: 0.06
-Nodes (82): AFRICA_CAM, AMERICA_CAM, Ancha(), ANIMALES, arco(), Arena(), Aspa(), Atlas() (+74 more)
+Cohesion: 0.08
+Nodes (34): AFRICA_CAM, AMERICA_CAM, ANIMALES, ATLAS_CAM, Bamboleo(), Celda(), clamp, CORRIENTE (+26 more)
 
 ### Community 58 - "Napoleon/escenas.ts"
 Cohesion: 0.17
@@ -571,11 +568,11 @@ Nodes (13): compilerOptions, esModuleInterop, forceConsistentCasingInFileNames, 
 
 ### Community 61 - "Belmez/Ilustraciones.tsx"
 Cohesion: 0.08
-Nodes (74): ARRANQUE_PICO, EFECTOS, FLASHES, fr(), GOLPES_PICO, SELLO(), CON_VOZ, dur() (+66 more)
+Nodes (75): ARRANQUE_PICO, EFECTOS, FLASHES, fr(), GOLPES_PICO, SELLO(), CON_VOZ, dur() (+67 more)
 
 ### Community 62 - "Autobus/Ilustraciones.tsx"
-Cohesion: 0.09
-Nodes (56): TIMBRE(), dur(), en(), Acabado(), Acelero(), AsientoPlano(), EspejoInterior(), EspejoPlano() (+48 more)
+Cohesion: 0.15
+Nodes (35): fr(), TIMBRE(), dur(), en(), Ilustracion, Acabado(), Acelero(), AsientoPlano() (+27 more)
 
 ### Community 63 - "Escribir el guion"
 Cohesion: 0.15
@@ -589,9 +586,9 @@ Nodes (46): Aurora(), Baston(), Bombilla(), cacheTiras, Cactus(), Caramelo(), Ca
 Cohesion: 0.15
 Nodes (10): Designing a video, Empty folder, Follow-up, Interactivity Best Practices, Is this a multi-scene video?, Is this a timeline of clips?, Non-empty folder, Open the preview before building the video (+2 more)
 
-### Community 66 - "titular.tsx"
-Cohesion: 0.20
-Nodes (17): Abanico(), altoAbanico(), anchoAbanico(), Etiqueta(), PalabraTitulo(), preparar(), Titular(), titular (+9 more)
+### Community 66 - "basicas.tsx"
+Cohesion: 0.11
+Nodes (31): Cta(), cta, Palabra(), Perfil(), Abanico(), altoAbanico(), anchoAbanico(), Etiqueta() (+23 more)
 
 ### Community 67 - "remotion-captions/REFERENCE.md"
 Cohesion: 0.13
@@ -706,8 +703,8 @@ Cohesion: 0.20
 Nodes (9): Animated flight route example, Basic map example, Camera guidance, Core rules, Lines, Markers and labels, Prerequisites, Rendering (+1 more)
 
 ### Community 95 - "ref_react"
-Cohesion: 0.09
-Nodes (15): Arc(), arcLength, Atom(), HelloWorld(), HelloWorldProps, Logo, LogoInner(), LogoProps (+7 more)
+Cohesion: 0.16
+Nodes (6): Arc(), arcLength, Atom(), LogoInner(), LogoProps, logoSchema
 
 ### Community 96 - "Map Explainer — architecture reference"
 Cohesion: 0.22
@@ -1074,8 +1071,8 @@ Cohesion: 0.40
 Nodes (4): 1.0 · 25-10-2026, 1.1 · 25-10-2026, 1.2 · 29-10-2026, Cambios
 
 ### Community 188 - "motor/Subtitulos.tsx"
-Cohesion: 0.13
-Nodes (25): SUB_Y, ADELANTO, s2f(), pesoTexto(), useFuentes(), finFrase(), aparicion(), B (+17 more)
+Cohesion: 0.15
+Nodes (19): SUB_Y, s2f(), finFrase(), aparicion(), B, Caja(), cierra(), Grupo (+11 more)
 
 ### Community 189 - "Using calculateMetadata"
 Cohesion: 0.07
@@ -1134,12 +1131,12 @@ Cohesion: 0.40
 Nodes (4): 3D Flyover — troubleshooting, Gotchas checklist, Symptom → fix, The headless dead-end (why we render through Remotion)
 
 ### Community 207 - "Lienzo"
-Cohesion: 0.12
-Nodes (61): CamaraSeguridad(), Monitores(), Lienzo(), Lluvia(), Espaldas(), dur(), en(), Acabado() (+53 more)
+Cohesion: 0.10
+Nodes (69): CamaraSeguridad(), dosCifras(), hora(), ModoCamara, Monitores(), Pantalla, Props, reloj() (+61 more)
 
-### Community 208 - "devDependencies"
-Cohesion: 0.11
-Nodes (17): devDependencies, eslint@10.12.0, prettier@3.8.1, @remotion/eslint-config-flat@4.0.543, @types/d3-geo@^3.1.1, @types/react@19.3.0, @types/topojson-client@^3.1.5, @types/web@0.0.166 (+9 more)
+### Community 208 - "package.json"
+Cohesion: 0.04
+Nodes (59): allowScripts, esbuild, dependencies, d3-geo@^3.1.2, postprocessing@^6.37.6, react@19.3.1, react-dom@19.3.1, @react-three/fiber@^9.1.2 (+51 more)
 
 ### Community 209 - "CatalogoEscenarios.tsx"
 Cohesion: 0.12
@@ -1177,49 +1174,49 @@ Nodes (6): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbo
 Cohesion: 0.14
 Nodes (13): Common Skill Categories, Find Skills, How to Help Users Find Skills, Step 1: Understand What They Need, Step 2: Check the Leaderboard First, Step 3: Search for Skills, Step 4: Verify Quality Before Recommending, Step 5: Present Options to the User (+5 more)
 
-### Community 224 - "TurnoNoche3/escenas.ts"
-Cohesion: 0.17
-Nodes (12): APAGONES, EFECTOS, ENCENDIDOS, fr(), PISADAS, CON_VOZ, DURACION_TOTAL, ESCENAS (+4 more)
+### Community 224 - "Monitor/Ilustraciones.tsx"
+Cohesion: 0.11
+Nodes (54): CatalogoManos(), CatalogoPersonaje2D(), CatalogoPersonajesTerror(), Fondo(), POSES, Rotulo(), Conserje(), Props (+46 more)
 
 ### Community 225 - "MillonHoy/Ilustraciones.tsx"
-Cohesion: 0.06
-Nodes (59): g, td, te, ti, tint, tinv, tp, tt (+51 more)
+Cohesion: 0.28
+Nodes (25): Billete(), clamp, Deudas(), dinero(), Emergencias(), Emoji(), en(), Etiqueta() (+17 more)
 
 ### Community 226 - "Dyatlov/Ilustraciones.tsx"
-Cohesion: 0.13
-Nodes (54): Acabado(), DemoLago(), DemoLinterna(), DemoLluviaCristal(), DemoLobo(), DemoNuevosPersonajes(), DemoVela(), DemoVHS() (+46 more)
+Cohesion: 0.20
+Nodes (40): DemoLobo(), ALUD(), CORTE(), dur(), en(), Acabado(), Acampan(), Alud() (+32 more)
 
 ### Community 227 - "scripts"
 Cohesion: 0.40
 Nodes (5): scripts, build, dev, lint, upgrade
 
 ### Community 228 - "Inmovil/escenas.ts"
-Cohesion: 0.14
-Nodes (16): EFECTOS, Clave, DURACION_TOTAL, enfasisDe(), ESCENA, Escenario, ESCENARIOS, ESCENAS (+8 more)
+Cohesion: 0.21
+Nodes (10): EFECTOS, Clave, DURACION_TOTAL, enfasisDe(), ESCENA, Escenario, ESCENARIOS, ESCENAS (+2 more)
 
 ### Community 230 - "Clipper (privado)"
 Cohesion: 0.22
 Nodes (8): 1. Instalar (una vez, en tu ordenador), 2. Arrancar con contraseña, 3. Abrirlo desde el móvil o cualquier sitio (Tailscale), 4. En el móvil, 4b. Instalarlo como app ($SANTORYU$), 4c. Conectar TikTok (una vez), 5. Sin ordenador (Android con Termux), Clipper (privado)
 
 ### Community 231 - "Planta13c/Ilustraciones.tsx"
-Cohesion: 0.10
-Nodes (74): Iris(), lerp(), Polvo(), InteriorCabina(), Porteria(), SALTO_FINAL(), dur(), en() (+66 more)
+Cohesion: 0.07
+Nodes (91): Iris(), lerp(), parpadeo(), Polvo(), suave, Cabina(), Edificio(), InteriorCabina() (+83 more)
 
-### Community 232 - "Golpe"
-Cohesion: 0.22
-Nodes (9): Golpe, EFECTOS, CON_VOZ, DURACION_TOTAL, ESCENAS, Ilustracion, SIN_VOZ, DIBUJOS (+1 more)
+### Community 232 - "MillonHoy/escenas.ts"
+Cohesion: 0.08
+Nodes (24): EFECTOS, g, td, te, ti, tint, tinv, tp (+16 more)
 
 ### Community 233 - "Moving Map Render Stability"
 Cohesion: 0.33
 Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
 
 ### Community 234 - "VueltaMundo/Ilustraciones.tsx"
-Cohesion: 0.10
-Nodes (65): Globo(), haciaDerecha(), mezclar(), puntoEnRuta(), Ruta(), austerlitz(), Chip(), Espadas() (+57 more)
+Cohesion: 0.11
+Nodes (56): Barco(), aPantalla(), haciaDerecha(), mezclar(), proyeccionDe(), puntoEnRuta(), Ruta(), austerlitz() (+48 more)
 
 ### Community 235 - "Napoleon/Ilustraciones.tsx"
-Cohesion: 0.14
-Nodes (33): aPantalla(), canones(), clamp, codigo(), coloresImperio(), Contador(), corcega(), cuerpos() (+25 more)
+Cohesion: 0.13
+Nodes (30): canones(), clamp, codigo(), coloresImperio(), Contador(), corcega(), cuerpos(), EUROPA (+22 more)
 
 ### Community 236 - "Moving Map Render Stability"
 Cohesion: 0.33
@@ -1230,8 +1227,8 @@ Cohesion: 0.08
 Nodes (32): ajustar(), analizar(), App, bucle_auto(), capturar_directo(), duracion(), editar(), editor() (+24 more)
 
 ### Community 238 - "Paises/Ilustraciones.tsx"
-Cohesion: 0.12
-Nodes (26): Calendario(), aPantalla(), proyeccionDe(), Dibujo, alemania(), camaraHacia(), CENTRO, centro() (+18 more)
+Cohesion: 0.15
+Nodes (35): Calendario(), Globo(), emperador(), Rotulo(), Sello(), alemania(), camaraHacia(), CENTRO (+27 more)
 
 ### Community 239 - "tiktok.py"
 Cohesion: 0.16
@@ -1247,15 +1244,15 @@ Nodes (13): EFECTOS, Clave, DURACION_TOTAL, enfasisDe(), ESCENA, Escenario, ESCE
 
 ### Community 242 - "Mapa.tsx"
 Cohesion: 0.09
-Nodes (25): d3-geo, topojson-client, world-atlas, espanaPeninsula, LonLat, NIEBLA_A, NIEBLA_B, P() (+17 more)
+Nodes (23): Camara, espanaPeninsula, LonLat, NIEBLA_A, NIEBLA_B, P(), paises, Props (+15 more)
 
 ### Community 243 - "comun/tipos.ts"
-Cohesion: 0.14
-Nodes (13): EFECTOS, DURACION_TOTAL, DURACIONES, ESCENA, ESCENAS, Ilustracion, DIBUJOS, ReelDescubrimiento() (+5 more)
+Cohesion: 0.21
+Nodes (8): EFECTOS, DURACION_TOTAL, DURACIONES, ESCENA, ESCENAS, Ilustracion, DIBUJOS, ReelDescubrimiento()
 
-### Community 244 - "Planta13b/efectos.ts"
-Cohesion: 0.15
-Nodes (13): ABRE_CAJON, EFECTOS, fr(), GOLPE_CUELGO, LEVANTA, PAGINAS, CON_VOZ, DURACION_TOTAL (+5 more)
+### Community 244 - "prog"
+Cohesion: 0.26
+Nodes (26): Ancha(), arco(), Arena(), Aspa(), Atlas(), camaraEntre(), Cielo(), Corriente() (+18 more)
 
 ### Community 245 - "1. El descubrimiento de América (1 min, con voz)"
 Cohesion: 0.67
@@ -1277,9 +1274,9 @@ Nodes (3): 4. Vaginosis bacteriana (40 s, con avatar), Facebook, TikTok
 Cohesion: 0.67
 Nodes (3): ¿Cuánto tiempo sobrevivirías atrapado en temperaturas bajo cero? (1:41) — `videos/reel-frio.mp4`, Facebook / YouTube Shorts, TikTok / Reels
 
-### Community 250 - "¿Cómo logró Napoleón conquistar casi toda Europa?"
-Cohesion: 0.67
-Nodes (3): ¿Cómo logró Napoleón conquistar casi toda Europa?, Facebook, TikTok
+### Community 250 - "MillonHoyV2/efectos.ts"
+Cohesion: 0.09
+Nodes (20): EFECTOS, m, ta, tas, tc, tcu, td, te (+12 more)
 
 ### Community 251 - "¿Qué pasaría si recibieras un millón de dólares hoy? (reel 3D)"
 Cohesion: 0.67
@@ -1321,25 +1318,25 @@ Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Turno de noche �
 Cohesion: 0.67
 Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Planta 13 — parte 1 (57 s, voz de Aiden) — `videos/Planta13.mp4`
 
-### Community 261 - "dependencies"
-Cohesion: 0.13
-Nodes (15): dependencies, d3-geo@^3.1.2, react-dom@19.3.1, @react-three/fiber@^9.1.2, remotion@4.0.543, three@^0.171.0, topojson-client@^3.1.0, @types/three@^0.171.0 (+7 more)
+### Community 261 - "MapaSahara.tsx"
+Cohesion: 0.11
+Nodes (22): AREA_SAHARA_KM2, Camara, CENTRO_SAHARA, contornoSahara(), kmEntre(), LonLat, mezclarCamara(), NORTE (+14 more)
 
 ### Community 262 - "Planta 13 — parte 2 (57 s, voz de Aiden) — `videos/Planta13-2.mp4`"
 Cohesion: 0.67
 Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Planta 13 — parte 2 (57 s, voz de Aiden) — `videos/Planta13-2.mp4`
 
 ### Community 263 - "Frio/escenas.ts"
-Cohesion: 0.15
-Nodes (16): EFECTOS, Clave, CON_VOZ, DURACION_TOTAL, enfasisDe(), ESCENA, Escenario, ESCENARIOS (+8 more)
+Cohesion: 0.14
+Nodes (17): Golpe, EFECTOS, Clave, CON_VOZ, DURACION_TOTAL, enfasisDe(), ESCENA, Escenario (+9 more)
 
 ### Community 264 - "¿Por qué el desierto del Sahara es tan enorme? (77 s) — `videos/reel-sahara.mp4`"
 Cohesion: 0.67
 Nodes (3): Facebook / YouTube Shorts, ¿Por qué el desierto del Sahara es tan enorme? (77 s) — `videos/reel-sahara.mp4`, TikTok / Reels
 
-### Community 265 - "Marioneta.tsx"
-Cohesion: 0.19
-Nodes (13): Brazo, capa(), CODO, CUELLO, giro(), HOMBRO, MANO_IZQ, Marioneta() (+5 more)
+### Community 265 - "Novedades.tsx"
+Cohesion: 0.30
+Nodes (13): Acabado(), DemoLago(), DemoLinterna(), DemoLluviaCristal(), DemoNuevosPersonajes(), DemoVela(), DemoVHS(), Llama() (+5 more)
 
 ### Community 266 - "Planta 13 — parte 3, final (64 s, voz de Aiden) — `videos/Planta13-3.mp4`"
 Cohesion: 0.67
@@ -1349,9 +1346,9 @@ Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Planta 13 — pa
 Cohesion: 0.18
 Nodes (11): EFECTOS, fr(), SALTOS_GIRA, TIMBRES, CON_VOZ, DURACION_TOTAL, ESCENAS, Ilustracion (+3 more)
 
-### Community 268 - "Autobus/escenas.ts"
-Cohesion: 0.22
-Nodes (9): EFECTOS, fr(), CON_VOZ, DURACION_TOTAL, ESCENAS, Ilustracion, SIN_VOZ, DIBUJOS (+1 more)
+### Community 268 - "src/Root.tsx"
+Cohesion: 0.08
+Nodes (29): EFECTOS, CON_VOZ, DURACION_TOTAL, ESCENAS, SIN_VOZ, DIBUJOS, ReelAutobus(), DURACION_TOTAL (+21 more)
 
 ### Community 269 - "Las caras de Bélmez — caso real (72 s, voz de Aiden) — `videos/Belmez.mp4`"
 Cohesion: 0.67
@@ -1361,35 +1358,47 @@ Nodes (3): Facebook / YouTube Shorts, Instagram Reels / TikTok, Las caras de Bé
 Cohesion: 0.29
 Nodes (7): Matching dimensions of a video, Return value, Setting a default outName, Setting duration based on a video, Setting duration based on multiple videos, Transforming props, Using calculateMetadata
 
-### Community 271 - "package.json"
-Cohesion: 0.18
-Nodes (10): allowScripts, esbuild, description, engines, node, license, name, private (+2 more)
+### Community 271 - "Personaje2D.tsx"
+Cohesion: 0.21
+Nodes (12): Accion2D, alcance(), BOCA, Cara, CEJAS, ik(), mezcla(), P (+4 more)
 
-### Community 272 - "Efectos.tsx"
-Cohesion: 0.22
-Nodes (8): dosCifras(), hora(), ModoCamara, Pantalla, Props, reloj(), suave, Textura()
+### Community 272 - "Monitor/escenas.ts"
+Cohesion: 0.23
+Nodes (9): EFECTOS, CON_VOZ, DURACION_TOTAL, ESCENAS, Ilustracion, SIN_VOZ, DIBUJOS, cargarFuente() (+1 more)
 
 ### Community 273 - "$SANTORYU$ CLIPS en tu Android"
 Cohesion: 0.29
 Nodes (6): 1. Instalar (solo la primera vez), 2. Usarlo (cada vez), 3. Actualizar a la última versión, 4. Subir a TikTok (opcional), $SANTORYU$ CLIPS en tu Android, Si algo falla
 
+### Community 274 - "Colon.tsx"
+Cohesion: 0.25
+Nodes (7): Brazo, BrazoSVG(), mezclar(), Pose, PoseColon, POSES, Props
+
+### Community 275 - "El monitor del bebé — parte 1 (61 s, voz de Aiden) — `videos/Monitor.mp4`"
+Cohesion: 0.67
+Nodes (3): El monitor del bebé — parte 1 (61 s, voz de Aiden) — `videos/Monitor.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
+
+### Community 276 - "El último autobús — parte 1 (62 s, voz de Aiden) — `videos/Autobus.mp4`"
+Cohesion: 0.67
+Nodes (3): El último autobús — parte 1 (62 s, voz de Aiden) — `videos/Autobus.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
+
 ## Knowledge Gaps
-- **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Dibujo` connect `Paises/Ilustraciones.tsx` to `Colon/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `Dyatlov/Ilustraciones.tsx`, `Escenas3D.tsx`, `Mov`, `Planta13c/Ilustraciones.tsx`, `ReelBase`, `Napoleon/Ilustraciones.tsx`, `VueltaMundo/Ilustraciones.tsx`, `Lienzo`, `comun/tipos.ts`, `TurnoNoche3/Ilustraciones.tsx`, `Frio/Ilustraciones.tsx`, `MillonHoyV2/Ilustraciones.tsx`, `Sahara/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `Belmez/Ilustraciones.tsx`, `Autobus/Ilustraciones.tsx`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Why does `@remotion/layout-utils` connect `motor/Subtitulos.tsx` to `plantilla/package.json`, `tarjetas.tsx`, `basicas.tsx`?**
+  _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **Should `Colon/Ilustraciones.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.10779220779220779 - nodes in this community are weakly interconnected._
-- **Why does `Lienzo()` connect `Lienzo` to `Dyatlov/Ilustraciones.tsx`, `Mov`, `Planta13c/Ilustraciones.tsx`, `Efectos.tsx`, `TurnoNoche3/Ilustraciones.tsx`, `Belmez/Ilustraciones.tsx`, `Autobus/Ilustraciones.tsx`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+  _Cohesion score 0.13387755102040816 - nodes in this community are weakly interconnected._
+- **Why does `Dibujo` connect `Colon/Ilustraciones.tsx` to `Mov`, `ReelBase`, `TurnoNoche3/Ilustraciones.tsx`, `Frio/Ilustraciones.tsx`, `MillonHoyV2/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `comun/tipos.ts`, `Sahara/Ilustraciones.tsx`, `Belmez/Ilustraciones.tsx`, `Autobus/Ilustraciones.tsx`, `Escenas3D.tsx`, `Lienzo`, `Monitor/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `Dyatlov/Ilustraciones.tsx`, `Planta13c/Ilustraciones.tsx`, `VueltaMundo/Ilustraciones.tsx`, `Napoleon/Ilustraciones.tsx`, `Paises/Ilustraciones.tsx`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `numpy` be split into smaller, more focused modules?**
   _Cohesion score 0.05790595892716867 - nodes in this community are weakly interconnected._
-- **Why does `@remotion/layout-utils` connect `motor/Subtitulos.tsx` to `plantilla/package.json`, `tarjetas.tsx`, `titular.tsx`?**
-  _High betweenness centrality (0.005) - this node is a cross-community bridge._
+- **Why does `@remotion/bundler` connect `plantilla/package.json` to `render.mjs`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `tarjetas.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.13696715583508037 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1383838383838384 - nodes in this community are weakly interconnected._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
   _Cohesion score 0.038461538461538464 - nodes in this community are weakly interconnected._

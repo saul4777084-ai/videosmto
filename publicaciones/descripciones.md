@@ -440,6 +440,26 @@ Archivo: `videos/reel-millon.mp4`
 
 ---
 
+## El monitor del bebé — parte 1 (61 s, voz de Aiden) — `videos/Monitor.mp4`
+
+### Instagram Reels / TikTok
+> **«Si llora después de las tres, no subas. Mira el monitor.»** 👶📺
+>
+> Mi primera noche cuidando al bebé de los Ortega. A las 3:10 el monitor se enciende solo… y alguien está meciendo la cuna.
+>
+> ¿Te darías la vuelta? 👇 Parte 2 en mi perfil.
+>
+> #terror #historiasdeterror #miedo #creepy #historiasanimadas #monitordebebe #niñera #paranormal #parati
+
+### Facebook / YouTube Shorts
+> **El monitor del bebé (parte 1)** 👶
+>
+> Una niñera, una sola norma y una imagen en blanco y negro: una mujer alta, de espaldas, meciendo la cuna. La madre dice que es la abuela… a la que enterraron hace dos años.
+>
+> #Terror #HistoriasDeTerror #Miedo #Creepy
+
+---
+
 ## Consejos para publicar
 - **Horario:** prueba entre las 19:00 y las 22:00 de tu zona; luego compara en las estadísticas.
 - **Portada:** elige un fotograma con el título grande (por ejemplo, «1492» o el inodoro roto).

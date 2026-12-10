@@ -1,0 +1,397 @@
+{
+ "duracion": 58.2,
+ "frases": [
+  {
+   "texto": "La señora Ortega me dejó una sola norma para cuidar a su bebé.",
+   "palabras": [
+    0.0,
+    0.24,
+    0.64,
+    1.28,
+    1.44,
+    1.84,
+    2.08,
+    2.48,
+    2.88,
+    3.04,
+    3.52,
+    3.6,
+    3.76
+   ],
+   "inicio": 0.0,
+   "segundos": 4.39,
+   "tiempos": [
+    0.0,
+    0.24,
+    0.64,
+    1.28,
+    1.44,
+    1.84,
+    2.08,
+    2.48,
+    2.88,
+    3.04,
+    3.52,
+    3.6,
+    3.76
+   ]
+  },
+  {
+   "texto": "«Si llora después de las tres, no subas. Mira el monitor.»",
+   "palabras": [
+    4.64,
+    4.96,
+    5.52,
+    5.76,
+    5.92,
+    6.16,
+    6.72,
+    7.04,
+    7.84,
+    8.32,
+    8.4
+   ],
+   "inicio": 4.39,
+   "segundos": 5.36,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.13,
+    1.37,
+    1.53,
+    1.77,
+    2.33,
+    2.65,
+    3.45,
+    3.93,
+    4.01
+   ]
+  },
+  {
+   "texto": "A las tres y diez, el monitor se enciende solo.",
+   "palabras": [
+    10.0,
+    10.32,
+    10.48,
+    10.88,
+    11.04,
+    11.6,
+    11.76,
+    12.24,
+    12.4,
+    13.04
+   ],
+   "inicio": 9.75,
+   "segundos": 3.84,
+   "tiempos": [
+    0.25,
+    0.57,
+    0.73,
+    1.13,
+    1.29,
+    1.85,
+    2.01,
+    2.49,
+    2.65,
+    3.29
+   ]
+  },
+  {
+   "texto": "El bebé está llorando.",
+   "palabras": [
+    13.84,
+    14.08,
+    14.56,
+    14.8
+   ],
+   "inicio": 13.59,
+   "segundos": 2.0,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.97,
+    1.21
+   ]
+  },
+  {
+   "texto": "En la pantalla, la cuna empieza a moverse.",
+   "palabras": [
+    15.84,
+    16.08,
+    16.24,
+    16.88,
+    17.12,
+    17.6,
+    18.0,
+    18.16
+   ],
+   "inicio": 15.59,
+   "segundos": 3.28,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.65,
+    1.29,
+    1.53,
+    2.01,
+    2.41,
+    2.57
+   ]
+  },
+  {
+   "texto": "Alguien la está meciendo.",
+   "palabras": [
+    19.12,
+    19.6,
+    19.84,
+    20.08
+   ],
+   "inicio": 18.87,
+   "segundos": 2.56,
+   "tiempos": [
+    0.25,
+    0.73,
+    0.97,
+    1.21
+   ]
+  },
+  {
+   "texto": "Una mujer alta, de espaldas, con el pelo hasta la cintura.",
+   "palabras": [
+    21.68,
+    22.08,
+    22.48,
+    23.12,
+    23.36,
+    24.16,
+    24.32,
+    24.48,
+    24.88,
+    25.12,
+    25.28
+   ],
+   "inicio": 21.43,
+   "segundos": 4.56,
+   "tiempos": [
+    0.25,
+    0.65,
+    1.05,
+    1.69,
+    1.93,
+    2.73,
+    2.89,
+    3.05,
+    3.45,
+    3.69,
+    3.85
+   ]
+  },
+  {
+   "texto": "El llanto se apaga. Y ella empieza a cantar.",
+   "palabras": [
+    26.24,
+    26.48,
+    27.04,
+    27.12,
+    27.92,
+    28.16,
+    28.56,
+    29.12,
+    29.36
+   ],
+   "inicio": 25.99,
+   "segundos": 4.16,
+   "tiempos": [
+    0.25,
+    0.49,
+    1.05,
+    1.13,
+    1.93,
+    2.17,
+    2.57,
+    3.13,
+    3.37
+   ]
+  },
+  {
+   "texto": "Llamo a la señora Ortega, temblando.",
+   "palabras": [
+    30.4,
+    30.96,
+    31.04,
+    31.12,
+    31.44,
+    32.16
+   ],
+   "inicio": 30.15,
+   "segundos": 2.8,
+   "tiempos": [
+    0.25,
+    0.81,
+    0.89,
+    0.97,
+    1.29,
+    2.01
+   ]
+  },
+  {
+   "texto": "«Tranquila, es la abuela. Siempre lo duerme ella.»",
+   "palabras": [
+    33.2,
+    34.16,
+    34.32,
+    34.4,
+    35.04,
+    35.44,
+    35.6,
+    36.16
+   ],
+   "inicio": 32.95,
+   "segundos": 4.24,
+   "tiempos": [
+    0.25,
+    1.21,
+    1.37,
+    1.45,
+    2.09,
+    2.49,
+    2.65,
+    3.21
+   ]
+  },
+  {
+   "texto": "Respiro. Hasta que añade:",
+   "palabras": [
+    37.44,
+    38.48,
+    38.72,
+    38.96
+   ],
+   "inicio": 37.19,
+   "segundos": 2.72,
+   "tiempos": [
+    0.25,
+    1.29,
+    1.53,
+    1.77
+   ]
+  },
+  {
+   "texto": "«La enterramos hace dos años.»",
+   "palabras": [
+    40.16,
+    40.4,
+    41.2,
+    41.44,
+    41.76
+   ],
+   "inicio": 39.91,
+   "segundos": 3.76,
+   "tiempos": [
+    0.25,
+    0.49,
+    1.29,
+    1.53,
+    1.85
+   ]
+  },
+  {
+   "texto": "Vuelvo a mirar el monitor.",
+   "palabras": [
+    43.92,
+    44.56,
+    44.72,
+    45.04,
+    45.2
+   ],
+   "inicio": 43.67,
+   "segundos": 2.16,
+   "tiempos": [
+    0.25,
+    0.89,
+    1.05,
+    1.37,
+    1.53
+   ]
+  },
+  {
+   "texto": "La cuna está quieta. La mujer ya no está.",
+   "palabras": [
+    46.08,
+    46.32,
+    46.88,
+    47.12,
+    47.92,
+    48.16,
+    48.72,
+    48.96,
+    49.28
+   ],
+   "inicio": 45.83,
+   "segundos": 4.0,
+   "tiempos": [
+    0.25,
+    0.49,
+    1.05,
+    1.29,
+    2.09,
+    2.33,
+    2.89,
+    3.13,
+    3.45
+   ]
+  },
+  {
+   "texto": "Y la nana… ahora suena detrás de mí.",
+   "palabras": [
+    50.08,
+    50.4,
+    50.64,
+    51.36,
+    51.68,
+    52.32,
+    52.64,
+    52.88
+   ],
+   "inicio": 49.83,
+   "segundos": 4.24,
+   "tiempos": [
+    0.25,
+    0.57,
+    0.81,
+    1.53,
+    1.85,
+    2.49,
+    2.81,
+    3.05
+   ]
+  },
+  {
+   "texto": "¿Te darías la vuelta? Parte dos en mi perfil.",
+   "palabras": [
+    54.32,
+    54.64,
+    55.12,
+    55.28,
+    56.0,
+    56.48,
+    56.88,
+    57.04,
+    57.28
+   ],
+   "inicio": 54.07,
+   "segundos": 4.13,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.05,
+    1.21,
+    1.93,
+    2.41,
+    2.81,
+    2.97,
+    3.21
+   ]
+  }
+ ]
+}
