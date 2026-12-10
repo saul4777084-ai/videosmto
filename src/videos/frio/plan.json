@@ -1,0 +1,27 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "seg5": [
+      {"toma": "piel"},
+      {"toma": "choque", "frase": "Coges aire", "palabra": "Coges", "adelanto": 0.35}
+    ],
+    "min1": [
+      {"toma": "vasos"},
+      {"toma": "nora", "frase": "Tu cerebro libera", "palabra": "Tu", "adelanto": 0.35},
+      {"toma": "respira", "frase": "Y tu respiración", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "dia1": [
+      {"toma": "rojo"},
+      {"toma": "humor", "frase": "Muchas personas", "palabra": "Muchas", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "habitua"},
+      {"toma": "grasa", "frase": "Y el frío activa", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "estudio"},
+      {"toma": "calma", "frase": "Y aprendes", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "final": [{"toma": "final"}]
+  }
+}

@@ -29,6 +29,7 @@ import {DURACION_FUMAR, FPS_FUMAR, TOMAS as TOMAS_FUMAR_C, TOMAS_FUMAR, VideoFum
 import {ComposicionesAlcohol} from './RootAlcohol';
 import {ComposicionesCaminar} from './RootCaminar';
 import {ComposicionesAgua} from './RootAgua';
+import {ComposicionesFrio} from './RootFrio';
 import {calcularMetadatosResumen, FPS_RESUMEN, ResumenPelicula} from './videos/resumen/ResumenPelicula';
 import type {PropsResumen} from './videos/resumen/tipos';
 import EJEMPLO_RESUMEN from '../resumenes/nosferatu/props.json';
@@ -120,6 +121,7 @@ export const RemotionRoot: React.FC = () => {
       {/* ¿Qué le pasa a tu cuerpo si caminas 30 minutos al día durante 30 días? */}
       <ComposicionesCaminar />
       <ComposicionesAgua />
+      <ComposicionesFrio />
       {/* ¿Qué sucede dentro de tu cuerpo si pasas 7 días sin comer? (3D médico) */}
       <Composition id="SieteDiasSinComer" component={VideoAyuno} durationInFrames={Math.round(DURACION_AYUNO * FPS_AYUNO)} fps={FPS_AYUNO} width={1080} height={1920} />
       {/* Solo el avatar, con fondo transparente, para componerlo sobre un vídeo ya renderizado */}
