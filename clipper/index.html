@@ -113,6 +113,7 @@ h3{margin:14px 0 8px;font-size:13px;color:var(--sub);text-transform:uppercase;le
     <input type="radio" name="cada" id="c300" value="300"><label for="c300">5 min</label>
   </div>
   <label class="check" style="margin-top:12px"><input id="autoVertical" type="checkbox"> Hacer vertical cada clip (tarda y gasta batería; si no, se guardan tal cual, en horizontal)</label>
+  <label class="check" style="margin-top:10px"><input id="autoLimite" type="checkbox"> ⏱ Grabar solo 2 horas (para solo al llegar; tócalo otra vez para quitarlo, también mientras graba)</label>
   <button id="auto" type="button" disabled style="width:100%;margin-top:14px;padding:16px">▶ Empezar automático</button>
   <p id="estadoAuto" class="estado" style="margin-top:8px">Graba sin parar y cada clip aparece en cuanto termina su trozo, tal cual se ve el directo. Pulsa «Hacer vertical» o «Subir a TikTok» en los que te gusten. Sigue aunque cierres la página o bloquees el teléfono (con termux-wake-lock). Gasta datos y espacio.</p>
 </div>
@@ -297,6 +298,11 @@ function pintarAuto(e) {
   $("auto").disabled = !e.activo && !directo;
   const partes = [];
   if (e.activo) partes.push(`Grabando a ${e.alto}p · un clip cada ${e.cada >= 60 ? e.cada / 60 + " min" : e.cada + " s"}${e.titulo ? " · " + e.titulo : ""}`);
+  if (e.activo && e.limite) {
+    const quedan = Math.max(0, Math.round((e.inicio + e.limite - Date.now() / 1000) / 60));
+    partes.push(`para sola en ${quedan >= 60 ? Math.floor(quedan / 60) + " h " + (quedan % 60) + " min" : quedan + " min"}`);
+  }
+  if (!e.activo && e.fin) partes.push(e.fin);
   if (e.activo && e.aviso) partes.push(e.aviso);
   if (e.activo && e.retraso > 8) partes.push(`${e.retraso} s por detrás del directo`);
   if (e.activo || e.hechos) partes.push(e.hechos === 1 ? "1 clip hecho" : `${e.hechos} clips hechos`);
@@ -304,6 +310,7 @@ function pintarAuto(e) {
   if (partes.length) $("estadoAuto").textContent = partes.join(" · ");
   if (e.error) error($("estadoAuto"), (partes.length ? partes.join(" · ") + " — " : "") + e.error);
   if (e.activo && !$("url").value) $("url").value = e.url;
+  if (e.activo) $("autoLimite").checked = !!e.limite;  // al volver a abrir la página se ve si tiene las 2 h puestas
 }
 const estadoAuto = async () => { try { pintarAuto(await (await fetch("/api/auto")).json()); } catch {} };
 
@@ -312,7 +319,7 @@ $("auto").onclick = async () => {
   try {
     pintarAuto(autoActivo ? await api("/api/auto", {accion: "parar"}) : await api("/api/auto", {
       ...directo, ...ajustes(), cada: +document.querySelector('input[name="cada"]:checked').value, auto_vertical: $("autoVertical").checked,
-      titulo_directo: tituloDirecto()}));
+      limite: $("autoLimite").checked, titulo_directo: tituloDirecto()}));
   } catch (e) { error($("estadoAuto"), e.message); $("auto").disabled = false; }
 };
 
@@ -323,6 +330,12 @@ setInterval(() => { if (!document.hidden) { refrescar(); estadoAuto(); } }, 5000
 // recuerda la casilla «Hacer vertical cada clip» en este teléfono
 try { $("autoVertical").checked = localStorage.getItem("autoVertical") === "1"; } catch {}
 $("autoVertical").onchange = () => { try { localStorage.setItem("autoVertical", $("autoVertical").checked ? "1" : "0"); } catch {} };
+// «Grabar solo 2 horas»: se recuerda en este teléfono y, si ya está grabando, se aplica al momento
+try { $("autoLimite").checked = localStorage.getItem("autoLimite") === "1"; } catch {}
+$("autoLimite").onchange = async () => {
+  try { localStorage.setItem("autoLimite", $("autoLimite").checked ? "1" : "0"); } catch {}
+  if (autoActivo) try { pintarAuto(await api("/api/auto", {accion: "limite", activo: $("autoLimite").checked})); } catch (e) { error($("estadoAuto"), e.message); }
+};
 const tituloDirecto = () => directo ? $("info").textContent.replace("EN DIRECTO · ", "") : "";
 
 // ---- TikTok

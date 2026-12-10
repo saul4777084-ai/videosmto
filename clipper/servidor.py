@@ -349,7 +349,9 @@ def capturar_directo(d):
 # Modo automático: el programa lee las listas de trozos del directo y, cada vez que hay trozos nuevos para un clip,
 # baja esos mismos números de trozo de vídeo y de audio (así van siempre a la par) sin recomprimir. Sigue aunque se
 # cierre la página. Editar (vertical, efectos) va aparte, con una cola de uno en uno.
-AUTO = {"activo": False, "cada": 60, "hechos": 0, "error": "", "url": "", "titulo": "", "alto": 0, "alto_max": 0, "aviso": "", "retraso": 0}
+AUTO = {"activo": False, "cada": 60, "hechos": 0, "error": "", "url": "", "titulo": "", "alto": 0, "alto_max": 0, "aviso": "", "retraso": 0,
+        "limite": 0, "inicio": 0, "fin": ""}  # limite: segundos de grabación antes de parar solo (0 = sin límite)
+LIMITE_HORAS = 2
 
 # Calidad del automático: baja si la conexión no da y vuelve a subir sola cuando se recupera.
 NIVELES = (480, 720, 1080, 2160)
@@ -591,6 +593,9 @@ def bucle_auto(d):
     g = Grabacion(vid)
     try:
         while not PARAR.is_set():
+            if AUTO["limite"] and time.time() - AUTO["inicio"] >= AUTO["limite"]:
+                AUTO["fin"] = f"Parado solo: ya llevaba {AUTO['limite'] / 3600:g} h grabando."
+                break
             try:
                 if calidad_tras_espera(c, time.time()):
                     AUTO["error"] = ""  # la conexión fue bien un rato: se vuelve a probar más calidad
@@ -937,6 +942,9 @@ class App(BaseHTTPRequestHandler):
                 if HILO[0]:
                     HILO[0].join(timeout=90)  # deja cerrar bien el trozo que se está grabando
                 return self.responder(200, json.dumps(estado_auto()).encode())
+            if self.path == "/api/auto" and d.get("accion") == "limite":  # activar o quitar las 2 h, también grabando
+                AUTO["limite"] = LIMITE_HORAS * 3600 if d.get("activo") else 0
+                return self.responder(200, json.dumps(estado_auto()).encode())
             if self.path == "/api/vertical":  # no necesita link: trabaja sobre un clip ya guardado
                 pedir_vertical(d)
                 return self.responder(200, json.dumps(estado_auto()).encode())
@@ -967,7 +975,8 @@ class App(BaseHTTPRequestHandler):
                 if AUTO["activo"] or (HILO[0] and HILO[0].is_alive()):
                     raise ValueError("El modo automático ya está en marcha.")
                 PARAR.clear()
-                AUTO.update(activo=True, cada=min(max(float(d.get("cada", 60)), 15), 300), hechos=0, error="",
+                AUTO.update(activo=True, cada=min(max(float(d.get("cada", 60)), 15), 300), hechos=0, error="", fin="",
+                            limite=LIMITE_HORAS * 3600 if d.get("limite") else 0, inicio=time.time(),
                             url=d["url"], titulo=str(d.get("titulo_directo", ""))[:200])
                 HILO[0] = threading.Thread(target=bucle_auto, args=(d,), daemon=True)
                 HILO[0].start()
