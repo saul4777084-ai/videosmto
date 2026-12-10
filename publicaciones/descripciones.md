@@ -697,3 +697,24 @@ añade música en la app si lo publicas así.
 > De Lisboa al canal de la Mancha y la vuelta rodeando Escocia e Irlanda: la gran flota de Felipe II contra Isabel I, en un minuto.
 >
 > #Historia #Mapas #ArmadaInvencible #FelipeII
+
+---
+
+## Si doblas un papel 42 veces llegas a la Luna (49 s, con voz de Gerardo) — `videos/reel-papel.mp4`
+
+### TikTok / Reels
+> **Dobla un papel 42 veces… y llegas a la Luna** 📄🌕
+>
+> Un folio mide 0,1 mm, pero cada doblez duplica su grosor: con 23 supera al rascacielos más alto,
+> con 30 llega al espacio, con 42 pasa la Luna y con 51 llega más allá del Sol. Eso es el crecimiento exponencial.
+>
+> ¿Cuántas veces consigues doblar un folio tú? Pruébalo y comenta tu número 👇
+>
+> #matematicas #mates #exponencial #curiosidades #sabiasque #ciencia #papel #luna #aprendeentiktok
+
+### Facebook / YouTube Shorts
+> **El poder de duplicar: de un folio a la Luna** 🚀
+>
+> 0,1 mm × 2 × 2 × 2… 42 veces = 440.000 km. Y un céntimo duplicado 30 días acaba en más de 5 millones de euros.
+>
+> #Matematicas #Curiosidades #Exponencial #Ciencia
