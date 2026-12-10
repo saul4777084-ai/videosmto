@@ -1,0 +1,955 @@
+{
+ "duracion": 90.19,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 9.28
+  },
+  {
+   "id": "min1",
+   "titulo": "1 MINUTO",
+   "inicio": 9.28,
+   "fin": 21.51
+  },
+  {
+   "id": "min10",
+   "titulo": "10 MINUTOS",
+   "inicio": 21.51,
+   "fin": 31.87
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 31.87,
+   "fin": 42.89
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 42.89,
+   "fin": 53.11
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 53.11,
+   "fin": 71.8
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 71.8,
+   "fin": 90.19
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si meditas 10 minutos al día durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si meditas diez minutos al día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.65,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.68,
+    0.8,
+    0.98,
+    1.14,
+    1.26,
+    1.56,
+    1.82,
+    2.22,
+    2.48,
+    2.84,
+    3.1,
+    3.3,
+    3.6,
+    4.04
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Vamos a verlo por dentro, minuto a minuto.",
+   "voz": "Vamos a verlo por dentro, minuto a minuto.",
+   "inicio": 5.15,
+   "fin": 8.38,
+   "pausa": 0.0,
+   "palabras": [
+    5.18,
+    5.5,
+    5.7,
+    5.94,
+    6.1,
+    6.76,
+    7.22,
+    7.48
+   ]
+  },
+  {
+   "escena": "min1",
+   "texto": "1 minuto. Cierras los ojos y respiras despacio: tu respiración se vuelve lenta y profunda.",
+   "voz": "Un minuto. Cierras los ojos y respiras despacio: tu respiración se vuelve lenta y profunda.",
+   "inicio": 9.88,
+   "fin": 16.45,
+   "pausa": 0.4,
+   "palabras": [
+    9.91,
+    10.11,
+    11.09,
+    11.59,
+    11.75,
+    12.07,
+    12.35,
+    12.83,
+    13.97,
+    14.09,
+    14.67,
+    14.87,
+    15.15,
+    15.53,
+    15.83
+   ]
+  },
+  {
+   "escena": "min1",
+   "texto": "El nervio vago avisa a tu corazón, y tu pulso empieza a bajar.",
+   "voz": "El nervio vago avisa a tu corazón, y tu pulso empieza a bajar.",
+   "inicio": 16.85,
+   "fin": 20.61,
+   "pausa": 0.0,
+   "palabras": [
+    16.88,
+    17.06,
+    17.34,
+    17.6,
+    17.96,
+    18.12,
+    18.22,
+    18.56,
+    19.1,
+    19.24,
+    19.58,
+    19.9,
+    20.14
+   ]
+  },
+  {
+   "escena": "min10",
+   "texto": "10 minutos. Tu cuerpo pasa del modo alerta al modo descanso.",
+   "voz": "Diez minutos. Tu cuerpo pasa del modo alerta al modo descanso.",
+   "inicio": 22.11,
+   "fin": 27.12,
+   "pausa": 0.4,
+   "palabras": [
+    22.14,
+    22.4,
+    23.76,
+    24.16,
+    24.44,
+    24.78,
+    25.0,
+    25.2,
+    25.74,
+    26.02,
+    26.32
+   ]
+  },
+  {
+   "escena": "min10",
+   "texto": "Tu sistema de alarma se calma, y tus músculos se relajan.",
+   "voz": "Tu sistema de alarma se calma, y tus músculos se relajan.",
+   "inicio": 27.52,
+   "fin": 30.97,
+   "pausa": 0.0,
+   "palabras": [
+    27.55,
+    27.67,
+    28.03,
+    28.19,
+    28.51,
+    28.69,
+    29.11,
+    29.53,
+    29.67,
+    30.17,
+    30.39
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Muchas personas notan la mente más clara y se sienten más tranquilas el resto del día.",
+   "voz": "Un día. Muchas personas notan la mente más clara y se sienten más tranquilas el resto del día.",
+   "inicio": 32.47,
+   "fin": 38.56,
+   "pausa": 0.4,
+   "palabras": [
+    32.5,
+    32.7,
+    33.5,
+    33.82,
+    34.36,
+    34.8,
+    34.94,
+    35.18,
+    35.46,
+    35.8,
+    36.18,
+    36.28,
+    36.64,
+    36.94,
+    37.54,
+    37.72,
+    37.98,
+    38.2
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Tus pensamientos siguen ahí, pero ya no te arrastran.",
+   "voz": "Tus pensamientos siguen ahí, pero ya no te arrastran.",
+   "inicio": 38.96,
+   "fin": 41.99,
+   "pausa": 0.0,
+   "palabras": [
+    38.99,
+    39.09,
+    39.61,
+    40.01,
+    40.83,
+    40.89,
+    41.09,
+    41.25,
+    41.41
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Puedes empezar a dormir mejor: tu mente da menos vueltas por la noche.",
+   "voz": "Una semana. Puedes empezar a dormir mejor: tu mente da menos vueltas por la noche.",
+   "inicio": 43.49,
+   "fin": 48.8,
+   "pausa": 0.4,
+   "palabras": [
+    43.52,
+    43.72,
+    44.9,
+    45.14,
+    45.48,
+    45.62,
+    45.84,
+    46.8,
+    46.9,
+    47.16,
+    47.42,
+    47.66,
+    48.16,
+    48.36,
+    48.46
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Y aprendes a notar el estrés antes de que te desborde.",
+   "voz": "Y aprendes a notar el estrés antes de que te desborde.",
+   "inicio": 49.2,
+   "fin": 52.21,
+   "pausa": 0.0,
+   "palabras": [
+    49.23,
+    49.52,
+    49.98,
+    50.06,
+    50.36,
+    50.46,
+    50.8,
+    51.28,
+    51.48,
+    51.58,
+    51.7
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. Meditar se vuelve un hábito, y el estrés del día te afecta menos.",
+   "voz": "Un mes. Meditar se vuelve un hábito, y el estrés del día te afecta menos.",
+   "inicio": 53.71,
+   "fin": 58.84,
+   "pausa": 0.4,
+   "palabras": [
+    53.74,
+    54.18,
+    55.18,
+    55.64,
+    55.86,
+    56.18,
+    56.3,
+    56.64,
+    57.02,
+    57.12,
+    57.4,
+    57.58,
+    57.86,
+    58.04,
+    58.4
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y si sigues: en un estudio, 13 minutos al día durante 8 semanas mejoraron la atención y la memoria, y bajaron la ansiedad.",
+   "voz": "Y si sigues: en un estudio, trece minutos al día durante ocho semanas mejoraron la atención y la memoria, y bajaron la ansiedad.",
+   "inicio": 59.24,
+   "fin": 67.29,
+   "pausa": 0.4,
+   "palabras": [
+    59.27,
+    59.43,
+    59.51,
+    60.51,
+    60.65,
+    60.77,
+    61.61,
+    61.77,
+    62.11,
+    62.41,
+    62.63,
+    62.89,
+    63.33,
+    63.75,
+    64.45,
+    64.61,
+    64.99,
+    65.25,
+    65.35,
+    65.71,
+    66.23,
+    66.61,
+    66.77
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Tu cerebro, como un músculo, se entrena con la práctica.",
+   "voz": "Tu cerebro, como un músculo, se entrena con la práctica.",
+   "inicio": 67.69,
+   "fin": 70.9,
+   "pausa": 0.0,
+   "palabras": [
+    67.72,
+    67.84,
+    68.42,
+    68.6,
+    68.76,
+    69.54,
+    69.66,
+    70.08,
+    70.24,
+    70.36
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Empieza con 5 minutos al día: siéntate, cierra los ojos y fíjate en tu respiración.",
+   "voz": "Empieza con cinco minutos al día: siéntate, cierra los ojos y fíjate en tu respiración.",
+   "inicio": 72.4,
+   "fin": 78.63,
+   "pausa": 0.4,
+   "palabras": [
+    72.43,
+    73.09,
+    73.37,
+    73.69,
+    74.03,
+    74.31,
+    75.15,
+    76.07,
+    76.25,
+    76.45,
+    76.77,
+    77.23,
+    77.71,
+    77.85,
+    77.97
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Meditar no sustituye un tratamiento: si tienes ansiedad o depresión, habla con un profesional.",
+   "voz": "Meditar no sustituye un tratamiento: si tienes ansiedad o depresión, habla con un profesional.",
+   "inicio": 79.03,
+   "fin": 84.85,
+   "pausa": 0.5,
+   "palabras": [
+    79.06,
+    79.72,
+    80.02,
+    80.6,
+    80.76,
+    81.86,
+    81.96,
+    82.2,
+    82.68,
+    82.88,
+    83.3,
+    83.9,
+    84.12,
+    84.22
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Cuántos minutos le darías hoy a tu mente?",
+   "voz": "¿Cuántos minutos le darías hoy a tu mente?",
+   "inicio": 85.35,
+   "fin": 87.59,
+   "pausa": 0.0,
+   "palabras": [
+    85.38,
+    85.88,
+    86.18,
+    86.46,
+    86.8,
+    87.04,
+    87.12,
+    87.2
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.56,
+   "palabras": [
+    0.6,
+    0.68,
+    0.8,
+    0.98,
+    1.14,
+    1.26
+   ]
+  },
+  {
+   "texto": "si meditas 10 minutos",
+   "inicio": 1.56,
+   "fin": 2.84,
+   "palabras": [
+    1.56,
+    1.82,
+    2.22,
+    2.48
+   ]
+  },
+  {
+   "texto": "al día durante 30 días?",
+   "inicio": 2.84,
+   "fin": 4.65,
+   "palabras": [
+    2.84,
+    3.1,
+    3.3,
+    3.6,
+    4.04
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro,",
+   "inicio": 5.18,
+   "fin": 6.76,
+   "palabras": [
+    5.18,
+    5.5,
+    5.7,
+    5.94,
+    6.1
+   ]
+  },
+  {
+   "texto": "minuto a minuto.",
+   "inicio": 6.76,
+   "fin": 8.38,
+   "palabras": [
+    6.76,
+    7.22,
+    7.48
+   ]
+  },
+  {
+   "texto": "1 minuto.",
+   "inicio": 9.91,
+   "fin": 11.09,
+   "palabras": [
+    9.91,
+    10.11
+   ]
+  },
+  {
+   "texto": "Cierras los ojos y respiras despacio:",
+   "inicio": 11.09,
+   "fin": 13.97,
+   "palabras": [
+    11.09,
+    11.59,
+    11.75,
+    12.07,
+    12.35,
+    12.83
+   ]
+  },
+  {
+   "texto": "tu respiración se vuelve lenta y profunda.",
+   "inicio": 13.97,
+   "fin": 16.45,
+   "palabras": [
+    13.97,
+    14.09,
+    14.67,
+    14.87,
+    15.15,
+    15.53,
+    15.83
+   ]
+  },
+  {
+   "texto": "El nervio vago avisa a tu corazón,",
+   "inicio": 16.88,
+   "fin": 18.56,
+   "palabras": [
+    16.88,
+    17.06,
+    17.34,
+    17.6,
+    17.96,
+    18.12,
+    18.22
+   ]
+  },
+  {
+   "texto": "y tu pulso empieza a bajar.",
+   "inicio": 18.56,
+   "fin": 20.61,
+   "palabras": [
+    18.56,
+    19.1,
+    19.24,
+    19.58,
+    19.9,
+    20.14
+   ]
+  },
+  {
+   "texto": "10 minutos.",
+   "inicio": 22.14,
+   "fin": 23.76,
+   "palabras": [
+    22.14,
+    22.4
+   ]
+  },
+  {
+   "texto": "Tu cuerpo pasa del modo",
+   "inicio": 23.76,
+   "fin": 25.2,
+   "palabras": [
+    23.76,
+    24.16,
+    24.44,
+    24.78,
+    25.0
+   ]
+  },
+  {
+   "texto": "alerta al modo descanso.",
+   "inicio": 25.2,
+   "fin": 27.12,
+   "palabras": [
+    25.2,
+    25.74,
+    26.02,
+    26.32
+   ]
+  },
+  {
+   "texto": "Tu sistema de alarma se calma,",
+   "inicio": 27.55,
+   "fin": 29.11,
+   "palabras": [
+    27.55,
+    27.67,
+    28.03,
+    28.19,
+    28.51,
+    28.69
+   ]
+  },
+  {
+   "texto": "y tus músculos se relajan.",
+   "inicio": 29.11,
+   "fin": 30.97,
+   "palabras": [
+    29.11,
+    29.53,
+    29.67,
+    30.17,
+    30.39
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 32.5,
+   "fin": 33.5,
+   "palabras": [
+    32.5,
+    32.7
+   ]
+  },
+  {
+   "texto": "Muchas personas notan la mente",
+   "inicio": 33.5,
+   "fin": 35.18,
+   "palabras": [
+    33.5,
+    33.82,
+    34.36,
+    34.8,
+    34.94
+   ]
+  },
+  {
+   "texto": "más clara y se sienten",
+   "inicio": 35.18,
+   "fin": 36.64,
+   "palabras": [
+    35.18,
+    35.46,
+    35.8,
+    36.18,
+    36.28
+   ]
+  },
+  {
+   "texto": "más tranquilas el resto del día.",
+   "inicio": 36.64,
+   "fin": 38.56,
+   "palabras": [
+    36.64,
+    36.94,
+    37.54,
+    37.72,
+    37.98,
+    38.2
+   ]
+  },
+  {
+   "texto": "Tus pensamientos siguen ahí,",
+   "inicio": 38.99,
+   "fin": 40.83,
+   "palabras": [
+    38.99,
+    39.09,
+    39.61,
+    40.01
+   ]
+  },
+  {
+   "texto": "pero ya no te arrastran.",
+   "inicio": 40.83,
+   "fin": 41.99,
+   "palabras": [
+    40.83,
+    40.89,
+    41.09,
+    41.25,
+    41.41
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 43.52,
+   "fin": 44.9,
+   "palabras": [
+    43.52,
+    43.72
+   ]
+  },
+  {
+   "texto": "Puedes empezar a dormir mejor:",
+   "inicio": 44.9,
+   "fin": 46.8,
+   "palabras": [
+    44.9,
+    45.14,
+    45.48,
+    45.62,
+    45.84
+   ]
+  },
+  {
+   "texto": "tu mente da menos",
+   "inicio": 46.8,
+   "fin": 47.66,
+   "palabras": [
+    46.8,
+    46.9,
+    47.16,
+    47.42
+   ]
+  },
+  {
+   "texto": "vueltas por la noche.",
+   "inicio": 47.66,
+   "fin": 48.8,
+   "palabras": [
+    47.66,
+    48.16,
+    48.36,
+    48.46
+   ]
+  },
+  {
+   "texto": "Y aprendes a notar el estrés",
+   "inicio": 49.23,
+   "fin": 50.8,
+   "palabras": [
+    49.23,
+    49.52,
+    49.98,
+    50.06,
+    50.36,
+    50.46
+   ]
+  },
+  {
+   "texto": "antes de que te desborde.",
+   "inicio": 50.8,
+   "fin": 52.21,
+   "palabras": [
+    50.8,
+    51.28,
+    51.48,
+    51.58,
+    51.7
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 53.74,
+   "fin": 55.18,
+   "palabras": [
+    53.74,
+    54.18
+   ]
+  },
+  {
+   "texto": "Meditar se vuelve un hábito,",
+   "inicio": 55.18,
+   "fin": 56.64,
+   "palabras": [
+    55.18,
+    55.64,
+    55.86,
+    56.18,
+    56.3
+   ]
+  },
+  {
+   "texto": "y el estrés",
+   "inicio": 56.64,
+   "fin": 57.4,
+   "palabras": [
+    56.64,
+    57.02,
+    57.12
+   ]
+  },
+  {
+   "texto": "del día te afecta menos.",
+   "inicio": 57.4,
+   "fin": 58.84,
+   "palabras": [
+    57.4,
+    57.58,
+    57.86,
+    58.04,
+    58.4
+   ]
+  },
+  {
+   "texto": "Y si sigues:",
+   "inicio": 59.27,
+   "fin": 60.51,
+   "palabras": [
+    59.27,
+    59.43,
+    59.51
+   ]
+  },
+  {
+   "texto": "en un estudio,",
+   "inicio": 60.51,
+   "fin": 61.61,
+   "palabras": [
+    60.51,
+    60.65,
+    60.77
+   ]
+  },
+  {
+   "texto": "13 minutos al día durante 8",
+   "inicio": 61.61,
+   "fin": 63.33,
+   "palabras": [
+    61.61,
+    61.77,
+    62.11,
+    62.41,
+    62.63,
+    62.89
+   ]
+  },
+  {
+   "texto": "semanas mejoraron la atención y la memoria,",
+   "inicio": 63.33,
+   "fin": 65.71,
+   "palabras": [
+    63.33,
+    63.75,
+    64.45,
+    64.61,
+    64.99,
+    65.25,
+    65.35
+   ]
+  },
+  {
+   "texto": "y bajaron la ansiedad.",
+   "inicio": 65.71,
+   "fin": 67.29,
+   "palabras": [
+    65.71,
+    66.23,
+    66.61,
+    66.77
+   ]
+  },
+  {
+   "texto": "Tu cerebro, como un músculo,",
+   "inicio": 67.72,
+   "fin": 69.54,
+   "palabras": [
+    67.72,
+    67.84,
+    68.42,
+    68.6,
+    68.76
+   ]
+  },
+  {
+   "texto": "se entrena con la práctica.",
+   "inicio": 69.54,
+   "fin": 70.9,
+   "palabras": [
+    69.54,
+    69.66,
+    70.08,
+    70.24,
+    70.36
+   ]
+  },
+  {
+   "texto": "Empieza con 5 minutos al día: siéntate,",
+   "inicio": 72.43,
+   "fin": 76.07,
+   "palabras": [
+    72.43,
+    73.09,
+    73.37,
+    73.69,
+    74.03,
+    74.31,
+    75.15
+   ]
+  },
+  {
+   "texto": "cierra los ojos",
+   "inicio": 76.07,
+   "fin": 76.77,
+   "palabras": [
+    76.07,
+    76.25,
+    76.45
+   ]
+  },
+  {
+   "texto": "y fíjate en tu respiración.",
+   "inicio": 76.77,
+   "fin": 78.63,
+   "palabras": [
+    76.77,
+    77.23,
+    77.71,
+    77.85,
+    77.97
+   ]
+  },
+  {
+   "texto": "Meditar no sustituye un tratamiento:",
+   "inicio": 79.06,
+   "fin": 81.86,
+   "palabras": [
+    79.06,
+    79.72,
+    80.02,
+    80.6,
+    80.76
+   ]
+  },
+  {
+   "texto": "si tienes ansiedad o depresión,",
+   "inicio": 81.86,
+   "fin": 83.3,
+   "palabras": [
+    81.86,
+    81.96,
+    82.2,
+    82.68,
+    82.88
+   ]
+  },
+  {
+   "texto": "habla con un profesional.",
+   "inicio": 83.3,
+   "fin": 84.85,
+   "palabras": [
+    83.3,
+    83.9,
+    84.12,
+    84.22
+   ]
+  },
+  {
+   "texto": "¿Cuántos minutos le darías",
+   "inicio": 85.38,
+   "fin": 86.8,
+   "palabras": [
+    85.38,
+    85.88,
+    86.18,
+    86.46
+   ]
+  },
+  {
+   "texto": "hoy a tu mente?",
+   "inicio": 86.8,
+   "fin": 87.59,
+   "palabras": [
+    86.8,
+    87.04,
+    87.12,
+    87.2
+   ]
+  }
+ ]
+}

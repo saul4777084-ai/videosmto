@@ -1,0 +1,13 @@
+¿Qué le pasa a tu cuerpo si meditas diez minutos al día durante treinta días? <break time="0.5s" /> Vamos a verlo por dentro, minuto a minuto.
+<break time="1.5s" />
+Un minuto. Cierras los ojos y respiras despacio: tu respiración se vuelve lenta y profunda. <break time="0.4s" /> El nervio vago avisa a tu corazón, y tu pulso empieza a bajar.
+<break time="1.5s" />
+Diez minutos. Tu cuerpo pasa del modo alerta al modo descanso. <break time="0.4s" /> Tu sistema de alarma se calma, y tus músculos se relajan.
+<break time="1.5s" />
+Un día. Muchas personas notan la mente más clara y se sienten más tranquilas el resto del día. <break time="0.4s" /> Tus pensamientos siguen ahí, pero ya no te arrastran.
+<break time="1.5s" />
+Una semana. Puedes empezar a dormir mejor: tu mente da menos vueltas por la noche. <break time="0.4s" /> Y aprendes a notar el estrés antes de que te desborde.
+<break time="1.5s" />
+Un mes. Meditar se vuelve un hábito, y el estrés del día te afecta menos. <break time="0.4s" /> Y si sigues: en un estudio, trece minutos al día durante ocho semanas mejoraron la atención y la memoria, y bajaron la ansiedad. <break time="0.4s" /> Tu cerebro, como un músculo, se entrena con la práctica.
+<break time="1.5s" />
+Empieza con cinco minutos al día: siéntate, cierra los ojos y fíjate en tu respiración. <break time="0.4s" /> Meditar no sustituye un tratamiento: si tienes ansiedad o depresión, habla con un profesional. <break time="0.5s" /> ¿Cuántos minutos le darías hoy a tu mente?

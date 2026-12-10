@@ -1,0 +1,13 @@
+¿Qué le pasa a tu cuerpo si dejas el azúcar durante treinta días? <break time="0.5s" /> Vamos a verlo por dentro, día a día.
+<break time="1.5s" />
+Un día. Sin picos de azúcar, tu glucosa en sangre deja de subir y bajar como una montaña rusa. <break time="0.4s" /> Tu páncreas libera menos insulina, y tienes menos bajones de energía.
+<break time="1.5s" />
+Tres días. Llegan los antojos: tu cerebro echa de menos la dopamina que le daba el dulce. <break time="0.4s" /> Puedes notar irritabilidad o dolor de cabeza, pero es pasajero.
+<break time="1.5s" />
+Una semana. Los antojos empiezan a bajar, y tu energía es más estable durante el día. <break time="0.4s" /> Y tus dientes lo agradecen: las bacterias de la caries tienen menos azúcar para fabricar ácido.
+<break time="1.5s" />
+Dos semanas. Tu hígado empieza a soltar grasa: en un estudio con niños, en solo diez días la grasa del hígado bajó casi a la mitad. <break time="0.4s" /> Sin comer menos: solo cambiando el azúcar por otros alimentos.
+<break time="1.5s" />
+Un mes. Tus papilas gustativas se vuelven más sensibles, y lo dulce te sabe más dulce que antes. <break time="0.4s" /> Una fruta te parece un postre. <break time="0.4s" /> Y con menos azúcar añadido, es más fácil controlar tu peso y cuidar tu corazón.
+<break time="1.5s" />
+No hace falta dejar la fruta: el problema es el azúcar añadido de refrescos, bollería y dulces. <break time="0.4s" /> Si tienes diabetes, habla antes con tu médico. <break time="0.5s" /> ¿Cuántos días aguantarías sin azúcar?
