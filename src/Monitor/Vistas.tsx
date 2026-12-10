@@ -166,8 +166,11 @@ export const Cuarto: React.FC<{
   cabeza?: number;
   mano?: number; // 0..1 mano pálida sobre la cuna
   movil?: number;
+  bebe?: boolean; // bebé en la cuna
+  ojos?: number; // brillo de los ojos de la mujer
+  delante?: React.ReactNode; // capas extra delante de la mujer (brazos, bebé en brazos…)
   id: string;
-}> = ({ f, angulo, mujer = 0, giroMujer = 0, cabeza = 0, mano = 0, movil = 0.6, id }) => {
+}> = ({ f, angulo, mujer = 0, giroMujer = 0, cabeza = 0, mano = 0, movil = 0.6, bebe = true, ojos = 0, delante, id }) => {
   const CX = 540;
   const BASE = 1330;
   // punto de la barandilla que agarra la mano (gira con la cuna)
@@ -240,12 +243,13 @@ export const Cuarto: React.FC<{
       {/* la mujer, detrás de la cuna */}
       {mujer > 0 && (
         <g opacity={mujer}>
-          <Mujer id={`${id}M`} x={CX + 90} y={BASE - 30} escala={1.32} giro={giroMujer} cabeza={cabeza} f={f} />
+          <Mujer id={`${id}M`} x={CX + 90} y={BASE - 30} escala={1.32} giro={giroMujer} cabeza={cabeza} ojos={ojos} f={f} />
+          {delante}
         </g>
       )}
       {/* cuna */}
       <g transform={`translate(${CX} ${BASE})`}>
-        <Cuna angulo={angulo} f={f} id={`${id}C`} />
+        <Cuna angulo={angulo} f={f} id={`${id}C`} bebe={bebe} />
       </g>
       {/* mano pálida en la barandilla, con el brazo que sube hacia la mujer */}
       {mano > 0 && (

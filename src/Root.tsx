@@ -45,6 +45,10 @@ import { ReelAutobus } from "./Autobus/Reel";
 import { DURACION_TOTAL as DURACION_AUTOBUS } from "./Autobus/escenas";
 import { ReelMonitor } from "./Monitor/Reel";
 import { DURACION_TOTAL as DURACION_MONITOR } from "./Monitor/escenas";
+import { ReelMonitor2 } from "./Monitor2/Reel";
+import { DURACION_TOTAL as DURACION_MONITOR2 } from "./Monitor2/escenas";
+import { ReelMonitor3 } from "./Monitor3/Reel";
+import { DURACION_TOTAL as DURACION_MONITOR3 } from "./Monitor3/escenas";
 import { CatalogoManos, CatalogoPersonaje2D, CatalogoPersonajesTerror } from "./Catalogo/Catalogo";
 import { DemoLago, DemoLinterna, DemoLluviaCristal, DemoLobo, DemoNuevosPersonajes, DemoVHS, DemoVela } from "./Catalogo/Novedades";
 import { DURACION_TOTAL as DURACION_DYATLOV } from "./Dyatlov/escenas";
@@ -230,6 +234,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelDyatlov" component={ReelDyatlov} durationInFrames={DURACION_DYATLOV} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelAutobus" component={ReelAutobus} durationInFrames={DURACION_AUTOBUS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMonitor" component={ReelMonitor} durationInFrames={DURACION_MONITOR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelMonitor2" component={ReelMonitor2} durationInFrames={DURACION_MONITOR2} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelMonitor3" component={ReelMonitor3} durationInFrames={DURACION_MONITOR3} fps={FPS} width={1080} height={1920} />
       <Composition id="CatalogoTerror" component={CatalogoPersonajesTerror} durationInFrames={60} fps={FPS} width={1080} height={1920} />
       <Composition id="CatalogoManos" component={CatalogoManos} durationInFrames={60} fps={FPS} width={1080} height={1920} />
       <Composition id="CatalogoPersonaje2D" component={CatalogoPersonaje2D} durationInFrames={60} fps={FPS} width={1080} height={1920} />

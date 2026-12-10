@@ -9,10 +9,10 @@ import { Dibujo } from "../comun/tipos";
 import { dur, en, Ilustracion } from "./escenas";
 import { Cuarto, FotoAbuela, Mesa, Movilfono, PANTALLA, Receptor, Salon, Vela } from "./Vistas";
 
-const LETRA_MANO = "'Caveat', 'DejaVu Sans', cursive";
+export const LETRA_MANO = "'Caveat', 'DejaVu Sans', cursive";
 
 // etalonaje frío, viñeta, grano y aberración en los bordes
-const Acabado: React.FC<{ f: number; vineta?: number; frio?: number }> = ({ f, vineta = 0.8, frio = 1 }) => (
+export const Acabado: React.FC<{ f: number; vineta?: number; frio?: number }> = ({ f, vineta = 0.8, frio = 1 }) => (
   <>
     <AbsoluteFill style={{ background: "linear-gradient(rgba(30,60,90,0.18), rgba(5,12,20,0.32))", mixBlendMode: "multiply", opacity: frio, pointerEvents: "none" }} />
     <Vineta fuerza={vineta} />
@@ -22,10 +22,10 @@ const Acabado: React.FC<{ f: number; vineta?: number; frio?: number }> = ({ f, v
 );
 
 // balanceo de la cuna (grados)
-const meceo = (f: number, fuerza = 1) => Math.sin(f / 8.5) * 4.2 * fuerza;
+export const meceo = (f: number, fuerza = 1) => Math.sin(f / 8.5) * 4.2 * fuerza;
 
 // la imagen de la cámara del bebé dentro del receptor: un div sobre la pantalla del SVG
-const PantallaReceptor: React.FC<{ cx: number; cy: number; s: number; on: number; f: number; children: React.ReactNode; inicio?: string; saltos?: number[] }> = ({
+export const PantallaReceptor: React.FC<{ cx: number; cy: number; s: number; on: number; f: number; children: React.ReactNode; inicio?: string; saltos?: number[] }> = ({
   cx,
   cy,
   s,
@@ -56,7 +56,7 @@ const PantallaReceptor: React.FC<{ cx: number; cy: number; s: number; on: number
   ) : null;
 
 // cámara del bebé a pantalla completa
-const CamCompleta: React.FC<{ f: number; inicio: string; saltos?: number[]; children: React.ReactNode }> = ({ f, inicio, saltos, children }) => (
+export const CamCompleta: React.FC<{ f: number; inicio: string; saltos?: number[]; children: React.ReactNode }> = ({ f, inicio, saltos, children }) => (
   <CamaraSeguridad f={f} etiqueta="CAM 1 · HABITACIÓN BEBÉ" inicio={inicio} modo="DIRECTO" saltos={saltos}>
     {children}
   </CamaraSeguridad>
@@ -389,7 +389,7 @@ const Tranquila: Dibujo = ({ f }) => {
 };
 
 // ------------------------------------------------------------------ 11–12. la foto de la abuela en la cómoda
-const Comoda: React.FC<{ f: number; luto: number; vela: number; tarjeta: number; id: string }> = ({ f, luto, vela, tarjeta, id }) => (
+export const Comoda: React.FC<{ f: number; luto: number; vela: number; tarjeta: number; id: string }> = ({ f, luto, vela, tarjeta, id }) => (
   <Lienzo fondo="#06080a">
     <defs>
       <radialGradient id={`${id}Luz`} cx="0.5" cy="0.6" r="0.6">

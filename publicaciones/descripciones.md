@@ -460,6 +460,46 @@ Archivo: `videos/reel-millon.mp4`
 
 ---
 
+## El monitor del bebé — parte 2 (65 s, voz Edge Jorge) — `videos/Monitor2.mp4`
+
+### Instagram Reels / TikTok
+> **La mujer del monitor ya no está de espaldas.** 👁️📺
+>
+> Me está mirando a mí. Señala hacia el salón… y la madre me escribe: «Pase lo que pase, no subas». La cuna está vacía. Y alguien baja por la escalera.
+>
+> ¿Qué harías tú? 👇 Parte 3 en mi perfil.
+>
+> #terror #historiasdeterror #miedo #creepy #historiasanimadas #monitordebebe #parte2 #paranormal #parati
+
+### Facebook / YouTube Shorts
+> **El monitor del bebé (parte 2)** 👁️
+>
+> La nana suena arriba, la cuna se queda vacía y unos pasos descalzos bajan por la escalera. Una norma: no subas.
+>
+> #Terror #HistoriasDeTerror #Miedo #Creepy
+
+---
+
+## El monitor del bebé — parte 3, final (75 s, voz Edge Jorge) — `videos/Monitor3.mp4`
+
+### Instagram Reels / TikTok
+> **Ella no venía a por el bebé. Lo estaba escondiendo.** 🤫👶
+>
+> El final de la historia del monitor: algo cruza el salón, la abuela se lleva un dedo a los labios… y por fin entiendo la norma: «Si subes, le enseñas el camino».
+>
+> ¿Te lo esperabas? 👇 Sígueme para más historias.
+>
+> #terror #historiasdeterror #miedo #creepy #historiasanimadas #monitordebebe #final #paranormal #parati
+
+### Facebook / YouTube Shorts
+> **El monitor del bebé (parte 3, final)** 🤫
+>
+> La abuela que aparecía en la cámara no era la amenaza: protegía al bebé de lo que andaba por la casa.
+>
+> #Terror #HistoriasDeTerror #Miedo #Creepy
+
+---
+
 ## Consejos para publicar
 - **Horario:** prueba entre las 19:00 y las 22:00 de tu zona; luego compara en las estadísticas.
 - **Portada:** elige un fotograma con el título grande (por ejemplo, «1492» o el inodoro roto).
