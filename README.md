@@ -330,6 +330,52 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 11 · ¿Qué le pasa a tu cuerpo si te duchas con agua fría cada día durante 30 días?
+
+Composición `DuchaFria30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/ducha-fria-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/ducha-fria-30-dias-efectos.mp4` · solo imagen:
+`out/ducha-fria-30-dias.mp4` · subtítulos aparte: `out/ducha-fria-30-dias.srt` (también van grabados) · texto
+para publicar: `out/ducha-fria-30-dias.txt` · guion con tiempos: `guiones/ducha-fria-30-dias.md` · texto para
+ElevenLabs: `guiones/ducha-fria-30-dias-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/frio/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_frio.py public/frio/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_frio.sh                                       # imagen por tramos (WebGL por CPU) → out/ducha-fria-30-dias.mp4
+DESDE=0 HASTA=5 tools/render_frio.sh                       # o por tandas de tramos (el vídeo se une al tener todos)
+python3 tools/sintetizar_frio.py                           # música + efectos + voz → out/ducha-fria-30-dias-final.mp4
+node tools/fotos_frio.mjs carpeta 15 toma:estudio@6        # fotogramas de prueba (un solo empaquetado)
+```
+
+`src/index-frio.ts` es un punto de entrada que solo registra este vídeo (empaqueta más rápido).
+
+Escenas (línea de tiempo 5 s · 1 min · 1 día · 1 semana · 1 mes): introducción (cuerpo bajo la ducha que se
+vuelve holograma) · 5 segundos (corte de piel con el agua helada que cae: sensores de frío que se encienden y
+mandan la señal por los nervios; pulmones que cogen aire de golpe y corazón que se acelera, panel del choque por
+frío con el pulso de 72 a 118 lpm) · 1 minuto (vaso de la piel que se estrecha y guarda el calor dentro;
+cerebro que libera noradrenalina; respiración que se calma, de 28 a 14 por minuto) · 1 día (al salir, los vasos
+se abren y la piel se enrojece; cuerpo con más energía y ánimo) · 1 semana (comparación del choque el día 1 y la
+semana 1; células de grasa parda con mitocondrias que brillan y desprenden calor) · 1 mes (multitud del estudio:
+un 29 % menos de bajas, con los mismos días enfermo; ondas de calma) · final (consejos y «¿TE ATREVES MAÑANA?»).
+
+- Plazos orientativos. El dato del estudio es de Buijze et al., PLoS One 2016 (3.018 personas; −29 % de bajas por
+  enfermedad, sin menos días enfermos). Aviso final: con problemas de corazón o de tensión, consultar al médico.
+- La música es fría y luminosa (100 ppm, arpegio de campanas de hielo); la ducha, la bocanada, los latidos, la
+  escarcha y el calor suenan a la vez que la animación.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_frio.py` (luego vuelve a generar la voz y `tools/voz_frio.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/frio/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/frio/tomas.tsx` |
+| Ducha, corte de piel, grasa parda, multitud | `src/videos/frio/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/frio/hud.tsx` |
+| Música y efectos | `tools/sintetizar_frio.py` |
+| Sin subtítulos grabados | `--props='{"subtitulos":false}'` |
+
+---
+
 # Vídeo 10 · ¿Qué le pasa a tu cuerpo si bebes suficiente agua cada día durante 30 días?
 
 Composición `Agua30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
