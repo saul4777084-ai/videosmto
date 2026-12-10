@@ -807,3 +807,24 @@ añade música en la app si lo publicas así.
 > Modelos 3D de Sketchfab: «Zeus Statue» de Mariano Oliva · «Thor by Evan Jiang» de EstebanSalazar ·
 > «Mjolnir» de TheDevilsEye · «Thor and the Midgard Serpent» de Mr. The Rich · «Black Snake Dragon» de
 > Jerspectaculair · «Charging Bull» de Zafio (CC BY-SA 4.0) · «Nordic Longhouse» de yonimantz (CC BY 4.0).
+
+---
+
+## Errores que se volvieron leyenda — videojuegos (71 s, con voz de Gerardo) — `videos/reel-bugs.mp4`
+
+### TikTok / Reels
+> **Errores de programación que se volvieron leyenda** 👾🎮
+>
+> Los marcianos que aceleran, los combos, la policía loca del primer GTA, el cerdo que se convirtió en Creeper
+> y la plaga de World of Warcraft que estudiaron científicos… y el «bug» más famoso, que nunca existió.
+>
+> ¿A: los combos o B: el Creeper? Comenta 👇
+>
+> #videojuegos #gamer #curiosidades #retrogaming #minecraft #streetfighter #gta #worldofwarcraft #bugs #sabiasque
+
+### Facebook / YouTube Shorts
+> **5 errores de videojuegos que se volvieron leyenda (y un mito)** 🎮
+>
+> Fallos de programación que los creadores decidieron dejar… y acabaron cambiando la historia de los videojuegos.
+>
+> #Videojuegos #Gamer #Curiosidades #RetroGaming
