@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1796928317.8516583,
-    "seen": 1796928470.3832233,
-    "ast_hash": "494a5ba49df6b7fd01efdd6e2e04856f",
+    "mtime": 1796936246.2985659,
+    "seen": 1796936920.900296,
+    "ast_hash": "a1291ecd22031e9dbdc0dcc9d3ab13bf",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796928446.8447092,
-    "seen": 1796928470.3836098,
-    "ast_hash": "c271a1ca035ac54237fc48b30366870c",
+    "mtime": 1796936355.6252015,
+    "seen": 1796936920.9008574,
+    "ast_hash": "a97e91bd8eba09207c23106a1686c652",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -5619,6 +5619,66 @@
     "mtime": 1796927161.425795,
     "seen": 1796928470.3839352,
     "ast_hash": "2009b81abba722bd45d27817023cd782",
+    "semantic_hash": ""
+  },
+  "src/Bugs/Ilustraciones.tsx": {
+    "mtime": 1796936266.8454123,
+    "seen": 1796936920.8963168,
+    "ast_hash": "0a6c5551fd1f86c600e8c9877b8be375",
+    "semantic_hash": ""
+  },
+  "src/Bugs/Reel.tsx": {
+    "mtime": 1796936070.9765022,
+    "seen": 1796936920.896319,
+    "ast_hash": "c41fc23201d1fea493bd158ca0a9420f",
+    "semantic_hash": ""
+  },
+  "src/Bugs/efectos.ts": {
+    "mtime": 1796936242.2499034,
+    "seen": 1796936920.8963203,
+    "ast_hash": "ee7fb34f426fcc2269cf6ad1dbfc61a7",
+    "semantic_hash": ""
+  },
+  "src/Bugs/escenas.ts": {
+    "mtime": 1796936070.976376,
+    "seen": 1796936920.8963213,
+    "ast_hash": "9806f8d6651e1ba3badf4fd824c92af8",
+    "semantic_hash": ""
+  },
+  "src/Bugs/guion.json": {
+    "mtime": 1796935989.596699,
+    "seen": 1796936920.896322,
+    "ast_hash": "25f69216abc376114a261357056c72ae",
+    "semantic_hash": ""
+  },
+  "src/Bugs/tiempos.json": {
+    "mtime": 1796936055.4368763,
+    "seen": 1796936920.8963234,
+    "ast_hash": "145f24d3ea778aa9a12bc39fa8913e35",
+    "semantic_hash": ""
+  },
+  "src/Bugs/voz_texto.txt": {
+    "mtime": 1796935989.5971797,
+    "seen": 1796936920.9008658,
+    "ast_hash": "9b7fdc0a0d67f67d5e6ae500d85de9f8",
+    "semantic_hash": ""
+  },
+  "public/voz/bugs.mp3": {
+    "mtime": 1796936042.845183,
+    "seen": 1796936920.9011579,
+    "ast_hash": "713c9aa3ecf58938351f3ed6464c2bc8",
+    "semantic_hash": ""
+  },
+  "videos/reel-bugs.mp4": {
+    "mtime": 1796936895.9572337,
+    "seen": 1796936920.9012141,
+    "ast_hash": "56ccef5dcd106e821389a354592c7af6",
+    "semantic_hash": ""
+  },
+  "videos/reel-zeus-thor.mp4": {
+    "mtime": 1796935012.5422616,
+    "seen": 1796936920.9012759,
+    "ast_hash": "c0eb132effc259bc04add625922c02f9",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
