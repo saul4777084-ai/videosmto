@@ -288,7 +288,7 @@ export const PanelEstudio: React.FC<{tAbs: number}> = ({tAbs}) => {
     </div>
   );
   return (
-    <Caja o={o} color={CIAN} ancho={430}>
+    <Caja o={o} color={CIAN} ancho={430} top={360}>
       <Cabecera>ESTUDIO CON</Cabecera>
       <div style={{fontWeight: 800, fontSize: 52, color: '#fff', lineHeight: 1.05, marginTop: 2, textShadow: `0 0 22px ${CIAN}`}}>
         {n.toLocaleString('es-ES')}

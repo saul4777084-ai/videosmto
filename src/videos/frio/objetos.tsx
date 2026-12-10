@@ -33,7 +33,7 @@ export const Ducha: React.FC<{t: number; p?: V3; on?: number; frio?: number; alt
     () => ({
       metal: new THREE.MeshPhysicalMaterial({color: '#c8d4e0', metalness: 1, roughness: 0.18, clearcoat: 1}),
       cara: new THREE.MeshStandardMaterial({color: '#202a34', metalness: 0.6, roughness: 0.4}),
-      agua: new THREE.MeshStandardMaterial({color: '#bfeaff', emissive: '#5ad8ff', emissiveIntensity: 1.2, transparent: true, opacity: 0.55, depthWrite: false, toneMapped: false}),
+      agua: new THREE.MeshStandardMaterial({color: '#bfeaff', emissive: '#5ad8ff', emissiveIntensity: 1.2, transparent: true, opacity: 0.4, depthWrite: false, toneMapped: false}),
       gota: brillo('#e8faff', 1.6),
     }),
     [],
@@ -69,7 +69,7 @@ export const Ducha: React.FC<{t: number; p?: V3; on?: number; frio?: number; alt
           const r0 = Math.sqrt(rnd(i + 3)) * 0.085;
           const r = r0 + f * ancho * (0.4 + rnd(i + 4) * 0.6);
           o.position.set(p[0] + Math.cos(a) * r, p[1] - 0.03 - f * alto, p[2] + Math.sin(a) * r + f * 0.05);
-          o.scale.set(0.0018, 0.05 + rnd(i + 5) * 0.05, 0.0018);
+          o.scale.set(0.0011, 0.04 + rnd(i + 5) * 0.04, 0.0011);
           o.scale.multiplyScalar(on);
         }}
       />
@@ -119,7 +119,7 @@ export const PielCorte: React.FC<{t: number; sensores?: number; vasos?: number; 
   const mats = useMemo(
     () => ({
       epi: matOrgano({color: '#e8b49a', color2: '#f8d4c0', motas: 9, borde: '#bfefff', bordeInt: 0.9, rug: 0.55, barniz: 0.6}),
-      dermis: matOrgano({color: '#d8807a', color2: '#f0a8a0', vasos: '#a8203a', vasosEsc: 5, motas: 6, borde: '#ffb0a0', bordeInt: 0.5, rug: 0.5, barniz: 0.4, opacidad: 0.88}),
+      dermis: matOrgano({color: '#d8807a', color2: '#f0a8a0', vasos: '#a8203a', vasosEsc: 5, motas: 6, borde: '#ffb0a0', bordeInt: 0.5, rug: 0.5, barniz: 0.4, opacidad: 0.62}),
       grasa: matOrgano({color: '#e8c060', color2: '#f8e0a0', motas: 3, borde: '#ffe0a0', bordeInt: 0.8, rug: 0.25, barniz: 1, opacidad: 0.9}),
       vaso: matOrgano({color: '#b0101e', color2: '#ff5a5a', motas: 2, borde: '#ff8a7a', bordeInt: 1.1, rug: 0.3, barniz: 1}),
       nervio: matOrgano({color: '#e8e0b0', color2: '#fff8d8', motas: 3, borde: '#ffffff', bordeInt: 0.7, rug: 0.4}),
@@ -133,7 +133,7 @@ export const PielCorte: React.FC<{t: number; sensores?: number; vasos?: number; 
   animarMat(mats.vaso, t, 0.2 * vasos);
   animarMat(mats.nervio, t, sensores * 0.4);
   mats.sensor.emissiveIntensity = 0.3 + sensores * 3.5 * (0.8 + 0.2 * Math.sin(t * 9));
-  mats.epi.color.set(mezcla('#e8b49a', '#c8d8ec', helada * 0.6));
+  mats.epi.color.set(mezcla('#e8b49a', '#c8d8ec', helada * 0.3));
   const nervios = useMemo(() => SENSORES.map((s) => new THREE.TubeGeometry(s.curva, 40, 0.008, 6, false)), []);
   const troncal = useMemo(() => new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(0.2, -0.47, 0), new THREE.Vector3(1.0, -0.49, 0), new THREE.Vector3(1.8, -0.5, 0)]), 30, 0.03, 10, false), []);
   // capilares de la dermis: tubos horizontales ondulados
@@ -176,7 +176,7 @@ export const PielCorte: React.FC<{t: number; sensores?: number; vasos?: number; 
         n={SENSORES.length}
         f={(i, o) => {
           o.position.set(...SENSORES[i].p);
-          o.scale.setScalar(0.03 * (1 + sensores * 0.25 * Math.sin(t * 8 + i)));
+          o.scale.setScalar(0.045 * (1 + sensores * 0.25 * Math.sin(t * 8 + i)));
         }}
       />
     </group>
@@ -273,7 +273,7 @@ export const GrasaParda: React.FC<{t: number; activa?: number}> = ({t, activa = 
 
 /* ------------------------------------------------------------------ multitud del estudio */
 
-export const FILAS = 6;
+export const FILAS = 8;
 export const COLUMNAS = 8;
 /** Dos grupos de personas (izquierda: ducha caliente; derecha: final con agua fría). */
 export const PERSONAS: {p: V3; grupo: 0 | 1; k: number}[] = (() => {
@@ -281,8 +281,8 @@ export const PERSONAS: {p: V3; grupo: 0 | 1; k: number}[] = (() => {
   for (const g of [0, 1] as const)
     for (let f = 0; f < FILAS; f++)
       for (let c = 0; c < COLUMNAS / 2; c++) {
-        const x = (g === 0 ? -1 : 1) * (0.55 + c * 0.42) + (rnd(f * 9 + c + g * 50) - 0.5) * 0.06;
-        r.push({p: [x, 0, -f * 0.5], grupo: g, k: rnd(f * 13 + c * 7 + g * 101)});
+        const x = (g === 0 ? -1 : 1) * (0.28 + c * 0.27 + (f % 2) * 0.06) + (rnd(f * 9 + c + g * 50) - 0.5) * 0.04;
+        r.push({p: [x, 0, -f * 0.36], grupo: g, k: rnd(f * 13 + c * 7 + g * 101)});
       }
   return r;
 })();
@@ -290,8 +290,8 @@ export const PERSONAS: {p: V3; grupo: 0 | 1; k: number}[] = (() => {
 /**
  * Personas como siluetas holográficas instanciadas. `color(i)` decide el color de cada una.
  */
-export const Multitud: React.FC<{t: number; color: (i: number) => string; s?: number}> = ({t, color, s = 0.32}) => {
-  const mat = useMemo(() => new THREE.MeshStandardMaterial({color: '#ffffff', emissive: '#ffffff', emissiveIntensity: 0.35, roughness: 0.5, metalness: 0.1, toneMapped: false}), []);
+export const Multitud: React.FC<{t: number; color: (i: number) => string; s?: number}> = ({t, color, s = 0.26}) => {
+  const mat = useMemo(() => new THREE.MeshStandardMaterial({color: '#ffffff', roughness: 0.45, metalness: 0.05}), []);
   return (
     <Enjambre
       geo={geoHombre()}

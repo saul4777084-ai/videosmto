@@ -82,9 +82,9 @@ export const TomaPiel: React.FC<PropsToma & {marcas: {golpea: number; sensores: 
     <LienzoCola foco={dist(pos, [0.1, -0.25, 0])} rango={0.8} niebla={0.12} fondo="#02060e" post={{bloom: 1.1, bokeh: 2.5}}>
       <Cam pos={suma(pos, mano(t, 2 + golpe * 3))} mira={[0.1, -0.28, 0]} fov={38} />
       <ambientLight intensity={0.2} color="#8ab0ff" />
-      <directionalLight position={[1, 3, 2]} intensity={1.5} color="#fff4f0" />
+      <directionalLight position={[1, 3, 2]} intensity={0.9} color="#fff4f0" />
       <directionalLight position={[-2, 1, -2]} intensity={1.6} color="#3a9aff" />
-      <pointLight position={[0, 0.6, 0.6]} intensity={0.4 + golpe * 1.2} distance={2.5} color={C_FRIO} />
+      <pointLight position={[0, 0.6, 0.6]} intensity={0.2 + golpe * 0.6} distance={2.5} color={C_FRIO} />
       <pointLight position={[1.4, -0.45, 0.4]} intensity={aviso * 1.5} distance={1.5} color="#bff4ff" />
       <PielCorte t={t} sensores={sens} vasos={1} helada={golpe} />
       {/* gotas de agua fría que caen y golpean la superficie */}
@@ -295,8 +295,8 @@ export const TomaRespira: React.FC<PropsToma & {marcas: {poco: number; calmarse:
   const tr = integrar(t, ritmo);
   const calma = entre(t, marcas.poco - 0.5, marcas.calmarse + 0.6);
   const c = ruta(t, [
-    {t: 0, pos: [0, 0.35, 3.6], mira: [0, 0.15, 0], fov: 36},
-    {t: d, pos: [0.5, 0.25, 2.9], mira: [0, 0.1, 0], fov: 36},
+    {t: 0, pos: [0, 0.35, 4.9], mira: [0, 0.12, 0], fov: 36},
+    {t: d, pos: [0.55, 0.25, 4.2], mira: [0, 0.1, 0], fov: 36},
   ]);
   const mA = useMemo(() => brillo('#c8f4ff', 2.2), []);
   const esf = useMemo(() => new THREE.IcosahedronGeometry(1, 1), []);
@@ -499,8 +499,8 @@ export const TomaGrasa: React.FC<PropsToma & {marcas: {parda: number; quema: num
 /** Estudio con más de 3.000 personas: dos grupos; los que terminaban con agua fría faltaban menos al trabajo. */
 export const TomaEstudio: React.FC<PropsToma & {marcas: {personas: number; fria: number; enfermedad: number; menos: number; mejor: number}}> = ({t, d, marcas}) => {
   const c = ruta(t, [
-    {t: 0, pos: [0, 1.6, 3.0], mira: [0, 0.2, -1.3], fov: 40},
-    {t: d, pos: [0.15, 1.25, 2.3], mira: [0, 0.22, -1.2], fov: 40},
+    {t: 0, pos: [0, 2.6, 4.4], mira: [0, 0.75, -1.3], fov: 40},
+    {t: d, pos: [0.12, 2.25, 3.8], mira: [0, 0.68, -1.25], fov: 40},
   ]);
   const grupos = entre(t, marcas.fria - 0.4, marcas.fria + 0.4);
   const bajas = entre(t, marcas.enfermedad - 0.4, marcas.enfermedad + 0.4);
@@ -514,13 +514,13 @@ export const TomaEstudio: React.FC<PropsToma & {marcas: {personas: number; fria:
     }
     return r;
   }, []);
-  const aparecer = (i: number) => entre(t, 0.1 + (rango[i] / 24) * 1.2, 0.5 + (rango[i] / 24) * 1.2);
+  const aparecer = (i: number) => entre(t, 0.1 + (rango[i] / 32) * 1.2, 0.5 + (rango[i] / 32) * 1.2);
   const color = (i: number) => {
     const q = PERSONAS[i];
     const base = new THREE.Color('#c8d4e8').lerp(new THREE.Color(q.grupo === 0 ? '#ff9a5a' : C_FRIO), grupos);
     const j = rango[i];
-    const deBaja = q.grupo === 0 ? j < 7 : j < 5;
-    const enfermoTrabajando = q.grupo === 1 && j >= 5 && j < 7;
+    const deBaja = q.grupo === 0 ? j < 10 : j < 7;
+    const enfermoTrabajando = q.grupo === 1 && j >= 7 && j < 10;
     if (deBaja) base.lerp(new THREE.Color('#ff2a3a'), bajas);
     if (enfermoTrabajando) base.lerp(new THREE.Color(C_NORA), mismos);
     return '#' + base.multiplyScalar(0.25 + 0.75 * aparecer(i)).getHexString();
@@ -533,8 +533,9 @@ export const TomaEstudio: React.FC<PropsToma & {marcas: {personas: number; fria:
       <directionalLight position={[-2, 1, -3]} intensity={1.2} color="#3a9aff" />
       <pointLight position={[-1.2, 0.8, -0.8]} intensity={grupos * 0.8} distance={3} color="#ff9a5a" />
       <pointLight position={[1.2, 0.8, -0.8]} intensity={grupos * 0.8} distance={3} color={C_FRIO} />
-      <Multitud t={t} color={color} />
-      <Suelo color="#5a8aff" />
+      <group position={[0, 0, -0.1]}>
+        <Multitud t={t} color={color} />
+      </group>
       <Particulas t={t} n={700} centro={[0, 0.6, -1.2]} tam={[5, 2, 4]} size={0.012} op={0.45} color="#d0e8ff" />
       <Haz p={[0, 2.6, -1.2]} r={[0.3, 0, 0]} largo={3.2} ancho={2} color="#8ab8ff" int={0.04} />
     </LienzoCola>
@@ -570,7 +571,7 @@ export const TomaCalma: React.FC<PropsToma & {marcas: {calma: number; incomodo: 
           const f = (t * (0.35 - calma * 0.12) + i / 4) % 1;
           o.position.set(0, 1.32, 0.05);
           o.rotation.set(0, 0, 0);
-          o.scale.setScalar((0.12 + f * 0.5) * calma * (1 - f * 0.3));
+          o.scale.setScalar((0.05 + f * 0.15) * calma * (1 - f * 0.4));
         }}
       />
       <Particulas t={t} n={800} centro={[0, 1.3, 0]} tam={[2.2, 2, 2]} size={0.01} op={0.5} color="#c8fff0" />
