@@ -1,0 +1,27 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "dia1": [
+      {"toma": "glucosa"},
+      {"toma": "pancreas", "frase": "Tu páncreas", "palabra": "Tu", "adelanto": 0.35}
+    ],
+    "dia3": [
+      {"toma": "antojos"},
+      {"toma": "dolor", "frase": "Puedes notar", "palabra": "Puedes", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "estable"},
+      {"toma": "dientes", "frase": "Y tus dientes", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "sem2": [
+      {"toma": "higado"},
+      {"toma": "cambio", "frase": "Sin comer", "palabra": "Sin", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "lengua"},
+      {"toma": "fruta", "frase": "Una fruta", "palabra": "Una", "adelanto": 0.35},
+      {"toma": "corazon", "frase": "Y con menos", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "final": [{"toma": "final"}]
+  }
+}

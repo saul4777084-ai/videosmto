@@ -18,7 +18,7 @@ const rotY = (p: V3, a: number): V3 => [p[0] * Math.cos(a) + p[2] * Math.sin(a),
 const lerp3 = (a: V3, b: V3, k: number): V3 => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
 
 /** Iluminación dramática de quirófano virtual para el cuerpo completo. */
-const LucesCuerpo: React.FC<{piel?: number; calido?: number}> = ({piel = 0, calido = 0}) => (
+export const LucesCuerpo: React.FC<{piel?: number; calido?: number}> = ({piel = 0, calido = 0}) => (
   <>
     <ambientLight intensity={0.07 + piel * 0.05} color="#4a6aaa" />
     <directionalLight position={[-2, 3, -3]} intensity={1.7} color="#5ab0ff" />
@@ -32,7 +32,7 @@ const LucesCuerpo: React.FC<{piel?: number; calido?: number}> = ({piel = 0, cali
 );
 
 /** Anillo indicador que siempre mira a la cámara y late. */
-const Anillo: React.FC<{p: V3; cam: V3; color: string; on: number; r?: number; t: number}> = ({p, cam, color, on, r = 0.06, t}) => {
+export const Anillo: React.FC<{p: V3; cam: V3; color: string; on: number; r?: number; t: number}> = ({p, cam, color, on, r = 0.06, t}) => {
   const mat = useMemo(() => new THREE.MeshBasicMaterial({color, transparent: true, toneMapped: false, depthTest: false, depthWrite: false}), [color]);
   const ref = useMemo(() => new THREE.Object3D(), []);
   ref.position.set(...p);
@@ -175,7 +175,7 @@ export const TomaEstomagoCola: React.FC<PropsToma> = ({t, d}) => {
 };
 
 /** Interior de un vaso sanguíneo con glóbulos rojos y azúcar (glucosa y fructosa) que viaja. */
-const TunelVaso: React.FC<PropsToma & {densidad: (t: number) => number; fructosa?: boolean; tinte?: string}> = ({t, densidad, fructosa = true, tinte = '#ffd0b8'}) => {
+export const TunelVaso: React.FC<PropsToma & {densidad: (t: number) => number; fructosa?: boolean; tinte?: string}> = ({t, densidad, fructosa = true, tinte = '#ffd0b8'}) => {
   const {geo, curva} = useMemo(() => {
     const pts: [number, number, number][] = [];
     for (let i = 0; i < 16; i++) pts.push([Math.sin(i * 0.7) * 2.2, Math.cos(i * 0.5) * 1.4, -i * 5]);
@@ -460,7 +460,7 @@ export const TomaHigadoGraso: React.FC<PropsToma> = ({t, d}) => {
   );
 };
 
-const geoCelula = (() => {
+export const geoCelula = (() => {
   let g: THREE.BufferGeometry | null = null;
   return () => {
     if (g) return g;
