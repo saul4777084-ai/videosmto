@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1796926073.480352,
-    "seen": 1796926109.168522,
-    "ast_hash": "55d8d5706ff478b02dc6c823af38db7f",
+    "mtime": 1796926267.8077466,
+    "seen": 1796927477.0705054,
+    "ast_hash": "ee77d62b3347c9d2f1b710f6b12660fd",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -4998,9 +4998,9 @@
     "semantic_hash": ""
   },
   "src/Monitor2/Reel.tsx": {
-    "mtime": 1796925879.6820006,
-    "seen": 1796926109.1681015,
-    "ast_hash": "217647914197fb2d48d126a4e612c2aa",
+    "mtime": 1796926267.7898495,
+    "seen": 1796927477.070066,
+    "ast_hash": "0595de67332aa53847f338e419fe01be",
     "semantic_hash": ""
   },
   "src/Monitor2/efectos.ts": {
@@ -5010,9 +5010,9 @@
     "semantic_hash": ""
   },
   "src/Monitor2/escenas.ts": {
-    "mtime": 1796925701.8441799,
-    "seen": 1796926109.1681037,
-    "ast_hash": "5aec64134166e0fe2ff39e2b144dcf1b",
+    "mtime": 1796926267.8037124,
+    "seen": 1796927477.070069,
+    "ast_hash": "35a569ea07f33ae6a774cce7d085c7dd",
     "semantic_hash": ""
   },
   "src/Monitor2/guion.json": {
@@ -5022,9 +5022,9 @@
     "semantic_hash": ""
   },
   "src/Monitor2/tiempos.json": {
-    "mtime": 1796925576.9539154,
-    "seen": 1796926109.1681054,
-    "ast_hash": "2b0d834cbf96bead36c606d5e956a915",
+    "mtime": 1796926212.0860562,
+    "seen": 1796927477.0700717,
+    "ast_hash": "e89d8cd57405db8163b850ba91aac8b6",
     "semantic_hash": ""
   },
   "src/Monitor3/Ilustraciones.tsx": {
@@ -5034,9 +5034,9 @@
     "semantic_hash": ""
   },
   "src/Monitor3/Reel.tsx": {
-    "mtime": 1796925879.685514,
-    "seen": 1796926109.168107,
-    "ast_hash": "adbb1c670b43969767407a3c786b0ac6",
+    "mtime": 1796926267.7944376,
+    "seen": 1796927477.0700746,
+    "ast_hash": "79c686ee072938e8a56656af1cf87245",
     "semantic_hash": ""
   },
   "src/Monitor3/efectos.ts": {
@@ -5046,9 +5046,9 @@
     "semantic_hash": ""
   },
   "src/Monitor3/escenas.ts": {
-    "mtime": 1796925701.8459687,
-    "seen": 1796926109.1681087,
-    "ast_hash": "0c5918efcb10dd177d15b843f8e06fd0",
+    "mtime": 1796926267.8044202,
+    "seen": 1796927477.0700777,
+    "ast_hash": "969df3337317022ecaa6e228a0af5d94",
     "semantic_hash": ""
   },
   "src/Monitor3/guion.json": {
@@ -5058,21 +5058,33 @@
     "semantic_hash": ""
   },
   "src/Monitor3/tiempos.json": {
-    "mtime": 1796925590.9764514,
-    "seen": 1796926109.1681104,
-    "ast_hash": "f95490d0dac78893630dc2d1404c47b5",
+    "mtime": 1796926259.0093293,
+    "seen": 1796927477.0700803,
+    "ast_hash": "ccf81da373921863625a532e826437bf",
     "semantic_hash": ""
   },
   "public/voz/monitor2.mp3": {
-    "mtime": 1796925548.9979808,
-    "seen": 1796926109.1687796,
-    "ast_hash": "4a36c7fe26ed894563880048e39e8214",
+    "mtime": 1796926205.11002,
+    "seen": 1796927477.070734,
+    "ast_hash": "e0200f3610ae457b36c225b4b34f79c9",
     "semantic_hash": ""
   },
   "public/voz/monitor3.mp3": {
-    "mtime": 1796925580.7019827,
-    "seen": 1796926109.1687808,
-    "ast_hash": "7151c8a43835b33879a815110a6fc1de",
+    "mtime": 1796926245.2140224,
+    "seen": 1796927477.0707357,
+    "ast_hash": "879e9d4a8567659d5209b1036cd6c1db",
+    "semantic_hash": ""
+  },
+  "videos/Monitor2.mp4": {
+    "mtime": 1796926840.6540577,
+    "seen": 1796927477.0707543,
+    "ast_hash": "83a44d40fe92f372a4bed50dfa5a9469",
+    "semantic_hash": ""
+  },
+  "videos/Monitor3.mp4": {
+    "mtime": 1796927407.4540913,
+    "seen": 1796927477.0707562,
+    "ast_hash": "d0966807cf983680fcbae18f48de59d5",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

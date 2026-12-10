@@ -1,7 +1,7 @@
 # Graph Report - videosmto  (2026-12-10)
 
 ## Corpus Check
-- 537 files · ~464,028 words
+- 537 files · ~464,032 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 24 file(s) not represented in the graph (top: .woff2 17, .geojson 4, (none) 3)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3917e20b`
+- Built from commit: `ed44e1d3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -306,14 +306,14 @@
 ## Surprising Connections (you probably didn't know these)
 - `Reglas del proyecto (videos para redes)` --references--> `ReelBase()`  [INFERRED]
   CLAUDE.md → src/comun/ReelBase.tsx
+- `LineaPuntos()` --calls--> `lerp()`  [EXTRACTED]
+  .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/anim.ts
 - `PortadaCheck()` --calls--> `Portada()`  [EXTRACTED]
   .agents/skills/becario-reels/assets/plantilla/src/Root.tsx → .agents/skills/becario-reels/assets/plantilla/src/Portada.tsx
 - `fr()` --calls--> `dur()`  [EXTRACTED]
   src/Planta13b/efectos.ts → src/Planta13b/escenas.ts
 - `CORRIENTE` --calls--> `aPantalla()`  [EXTRACTED]
   src/Sahara/Ilustraciones.tsx → src/Sahara/MapaSahara.tsx
-- `fr()` --calls--> `dur()`  [EXTRACTED]
-  src/Planta13/efectos.ts → src/Planta13/escenas.ts
 
 ## Import Cycles
 - None detected.
@@ -1046,11 +1046,11 @@ Nodes (3): ¿Cómo logró Napoleón conquistar casi toda Europa?, Facebook, TikT
 
 ### Community 182 - "El monitor del bebé — parte 2 (65 s, voz Edge Jorge) — `videos/Monitor2.mp4`"
 Cohesion: 0.67
-Nodes (3): El monitor del bebé — parte 2 (65 s, voz Edge Jorge) — `videos/Monitor2.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
+Nodes (3): El monitor del bebé — parte 2 (51 s, voz de Aiden) — `videos/Monitor2.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
 
 ### Community 183 - "El monitor del bebé — parte 3, final (75 s, voz Edge Jorge) — `videos/Monitor3.mp4`"
 Cohesion: 0.67
-Nodes (3): El monitor del bebé — parte 3, final (75 s, voz Edge Jorge) — `videos/Monitor3.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
+Nodes (3): El monitor del bebé — parte 3, final (58 s, voz de Aiden) — `videos/Monitor3.mp4`, Facebook / YouTube Shorts, Instagram Reels / TikTok
 
 ### Community 184 - "Map element data sources"
 Cohesion: 0.33
@@ -1379,15 +1379,15 @@ Nodes (3): El último autobús — parte 1 (62 s, voz de Aiden) — `videos/Auto
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `@remotion/layout-utils` connect `motor/Subtitulos.tsx` to `plantilla/package.json`, `tarjetas.tsx`, `titular.tsx`?**
-  _High betweenness centrality (0.013) - this node is a cross-community bridge._
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **Should `Colon/Ilustraciones.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.13387755102040816 - nodes in this community are weakly interconnected._
 - **Why does `Dibujo` connect `Colon/Ilustraciones.tsx` to `Mov`, `ReelBase`, `TurnoNoche3/Ilustraciones.tsx`, `Frio/Ilustraciones.tsx`, `MillonHoyV2/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `comun/tipos.ts`, `Sahara/Ilustraciones.tsx`, `Belmez/Ilustraciones.tsx`, `Autobus/Ilustraciones.tsx`, `Escenas3D.tsx`, `Lienzo`, `Monitor3/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `Dyatlov/Ilustraciones.tsx`, `Planta13c/Ilustraciones.tsx`, `VueltaMundo/Ilustraciones.tsx`, `Napoleon/Ilustraciones.tsx`, `Paises/Ilustraciones.tsx`?**
-  _High betweenness centrality (0.009) - this node is a cross-community bridge._
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **Should `numpy` be split into smaller, more focused modules?**
   _Cohesion score 0.05790595892716867 - nodes in this community are weakly interconnected._
 - **Why does `@remotion/bundler` connect `plantilla/package.json` to `render.mjs`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+  _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **Should `tarjetas.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.1259259259259259 - nodes in this community are weakly interconnected._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
