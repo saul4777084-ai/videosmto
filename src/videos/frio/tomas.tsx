@@ -499,8 +499,8 @@ export const TomaGrasa: React.FC<PropsToma & {marcas: {parda: number; quema: num
 /** Estudio con más de 3.000 personas: dos grupos; los que terminaban con agua fría faltaban menos al trabajo. */
 export const TomaEstudio: React.FC<PropsToma & {marcas: {personas: number; fria: number; enfermedad: number; menos: number; mejor: number}}> = ({t, d, marcas}) => {
   const c = ruta(t, [
-    {t: 0, pos: [0, 2.6, 4.4], mira: [0, 0.75, -1.3], fov: 40},
-    {t: d, pos: [0.12, 2.25, 3.8], mira: [0, 0.68, -1.25], fov: 40},
+    {t: 0, pos: [0, 3.2, 6.3], mira: [0, 0.6, -1.3], fov: 40},
+    {t: d, pos: [0.12, 2.85, 5.7], mira: [0, 0.55, -1.25], fov: 40},
   ]);
   const grupos = entre(t, marcas.fria - 0.4, marcas.fria + 0.4);
   const bajas = entre(t, marcas.enfermedad - 0.4, marcas.enfermedad + 0.4);

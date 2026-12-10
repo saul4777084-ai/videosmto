@@ -291,7 +291,7 @@ export const PanelEstudio: React.FC<{tAbs: number}> = ({tAbs}) => {
     <Caja o={o} color={CIAN} ancho={430} top={360}>
       <Cabecera>ESTUDIO CON</Cabecera>
       <div style={{fontWeight: 800, fontSize: 52, color: '#fff', lineHeight: 1.05, marginTop: 2, textShadow: `0 0 22px ${CIAN}`}}>
-        {n.toLocaleString('es-ES')}
+        {n >= 1000 ? `${Math.floor(n / 1000)}.${String(n % 1000).padStart(3, '0')}` : n}
         <span style={{fontSize: 24}}> personas</span>
       </div>
       {leyenda(NARANJA, 'Ducha caliente', g)}
