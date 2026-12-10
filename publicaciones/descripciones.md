@@ -718,3 +718,24 @@ añade música en la app si lo publicas así.
 > 0,1 mm × 2 × 2 × 2… 42 veces = 440.000 km. Y un céntimo duplicado 30 días acaba en más de 5 millones de euros.
 >
 > #Matematicas #Curiosidades #Exponencial #Ciencia
+
+---
+
+## El Imperio romano (77 s, con voz de Gerardo) — `videos/reel-roma.mp4`
+
+### TikTok / Reels
+> **De una aldea junto al Tíber a gobernar desde Inglaterra hasta Irak** 🏛️🗺️
+>
+> Rómulo (753 a. C.), Italia, las guerras púnicas contra Cartago, Hispania, la Galia de César, Augusto y Egipto,
+> el máximo con Trajano en el 117… y la división entre Occidente y Oriente hasta la caída de Constantinopla en 1453.
+>
+> ¿Qué imperio quieres ver en el mapa? Comenta 👇
+>
+> #historia #mapas #imperioromano #roma #juliocesar #augusto #trajano #cartago #curiosidades #sabiasque
+
+### Facebook / YouTube Shorts
+> **El Imperio romano, paso a paso sobre el mapa** 🗺️
+>
+> De una aldea a 5 millones de km²: así creció (y cayó) Roma, del 753 a. C. al 1453.
+>
+> #Historia #Mapas #ImperioRomano #Roma
