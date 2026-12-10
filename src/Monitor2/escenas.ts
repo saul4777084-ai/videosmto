@@ -1,4 +1,4 @@
-// "El monitor del bebé" — parte 2. Voz Edge (es-MX-JorgeNeural) en public/voz/monitor2.mp3 (sin créditos de ElevenLabs).
+// "El monitor del bebé" — parte 2. Voz de Aiden (ElevenLabs) en public/voz/monitor2.mp3, con pausas.
 import { Escena } from "../comun/tipos";
 import { crearSerie } from "../Monitor/serie";
 import alineado from "./tiempos.json";

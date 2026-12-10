@@ -4,7 +4,7 @@ import { EFECTOS } from "./efectos";
 import { CON_VOZ, ESCENAS } from "./escenas";
 import { DIBUJOS } from "./Ilustraciones";
 
-// "El monitor del bebé — parte 3". Sin avatar (terror realista). Voz Edge es-MX-JorgeNeural (sin créditos de ElevenLabs).
+// "El monitor del bebé — parte 3". Sin avatar (terror realista). Voz de Aiden (ElevenLabs), procesada y con pausas.
 export const ReelMonitor3: React.FC = () => (
   <ReelBase
     escenas={ESCENAS}

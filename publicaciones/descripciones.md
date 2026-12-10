@@ -460,7 +460,7 @@ Archivo: `videos/reel-millon.mp4`
 
 ---
 
-## El monitor del bebé — parte 2 (65 s, voz Edge Jorge) — `videos/Monitor2.mp4`
+## El monitor del bebé — parte 2 (51 s, voz de Aiden) — `videos/Monitor2.mp4`
 
 ### Instagram Reels / TikTok
 > **La mujer del monitor ya no está de espaldas.** 👁️📺
@@ -480,7 +480,7 @@ Archivo: `videos/reel-millon.mp4`
 
 ---
 
-## El monitor del bebé — parte 3, final (75 s, voz Edge Jorge) — `videos/Monitor3.mp4`
+## El monitor del bebé — parte 3, final (58 s, voz de Aiden) — `videos/Monitor3.mp4`
 
 ### Instagram Reels / TikTok
 > **Ella no venía a por el bebé. Lo estaba escondiendo.** 🤫👶
