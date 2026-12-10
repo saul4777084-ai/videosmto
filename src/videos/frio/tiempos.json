@@ -1,0 +1,1065 @@
+{
+ "duracion": 97.57,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 9.21
+  },
+  {
+   "id": "seg5",
+   "titulo": "5 SEGUNDOS",
+   "inicio": 9.21,
+   "fin": 21.42
+  },
+  {
+   "id": "min1",
+   "titulo": "1 MINUTO",
+   "inicio": 21.42,
+   "fin": 36.56
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 36.56,
+   "fin": 49.81
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 49.81,
+   "fin": 63.1
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 63.1,
+   "fin": 81.86
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 81.86,
+   "fin": 97.57
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si te duchas con agua fría cada día durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si te duchas con agua fría cada día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 5.24,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.69,
+    0.81,
+    1.03,
+    1.21,
+    1.33,
+    1.67,
+    1.93,
+    2.05,
+    2.39,
+    2.61,
+    2.77,
+    3.15,
+    3.45,
+    3.77,
+    4.11,
+    4.53
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Vamos a verlo por dentro, segundo a segundo.",
+   "voz": "Vamos a verlo por dentro, segundo a segundo.",
+   "inicio": 5.74,
+   "fin": 8.31,
+   "pausa": 0.0,
+   "palabras": [
+    5.77,
+    6.07,
+    6.29,
+    6.51,
+    6.69,
+    7.29,
+    7.59,
+    7.81
+   ]
+  },
+  {
+   "escena": "seg5",
+   "texto": "5 segundos. El agua fría golpea tu piel, y miles de sensores de frío avisan a tu cerebro.",
+   "voz": "Cinco segundos. El agua fría golpea tu piel, y miles de sensores de frío avisan a tu cerebro.",
+   "inicio": 9.81,
+   "fin": 15.95,
+   "pausa": 0.4,
+   "palabras": [
+    9.86,
+    10.21,
+    11.33,
+    11.49,
+    11.65,
+    11.99,
+    12.43,
+    12.59,
+    12.83,
+    13.37,
+    13.63,
+    13.87,
+    14.29,
+    14.47,
+    14.79,
+    15.19,
+    15.33,
+    15.45
+   ]
+  },
+  {
+   "escena": "seg5",
+   "texto": "Coges aire de golpe y tu corazón se acelera: es el choque por frío.",
+   "voz": "Coges aire de golpe y tu corazón se acelera: es el choque por frío.",
+   "inicio": 16.35,
+   "fin": 20.52,
+   "pausa": 0.0,
+   "palabras": [
+    16.38,
+    16.7,
+    16.96,
+    17.16,
+    17.44,
+    17.8,
+    17.92,
+    18.22,
+    18.46,
+    19.3,
+    19.46,
+    19.6,
+    19.92,
+    20.12
+   ]
+  },
+  {
+   "escena": "min1",
+   "texto": "1 minuto. Los vasos de tu piel se estrechan para guardar el calor dentro del cuerpo.",
+   "voz": "Un minuto. Los vasos de tu piel se estrechan para guardar el calor dentro del cuerpo.",
+   "inicio": 22.02,
+   "fin": 27.48,
+   "pausa": 0.4,
+   "palabras": [
+    22.05,
+    22.65,
+    23.87,
+    24.09,
+    24.41,
+    24.55,
+    24.65,
+    24.89,
+    25.07,
+    25.49,
+    25.73,
+    26.11,
+    26.21,
+    26.49,
+    26.71,
+    27.01
+   ]
+  },
+  {
+   "escena": "min1",
+   "texto": "Tu cerebro libera noradrenalina, y te sientes alerta y despierto.",
+   "voz": "Tu cerebro libera noradrenalina, y te sientes alerta y despierto.",
+   "inicio": 27.88,
+   "fin": 31.69,
+   "pausa": 0.4,
+   "palabras": [
+    27.91,
+    28.19,
+    28.61,
+    29.01,
+    29.87,
+    30.15,
+    30.27,
+    30.51,
+    31.03,
+    31.13
+   ]
+  },
+  {
+   "escena": "min1",
+   "texto": "Y tu respiración, poco a poco, vuelve a calmarse.",
+   "voz": "Y tu respiración, poco a poco, vuelve a calmarse.",
+   "inicio": 32.09,
+   "fin": 35.66,
+   "pausa": 0.0,
+   "palabras": [
+    32.12,
+    32.34,
+    32.46,
+    33.48,
+    33.72,
+    33.88,
+    34.64,
+    34.94,
+    35.06
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Al salir, los vasos se abren de nuevo, y tu piel se enrojece y entra en calor.",
+   "voz": "Un día. Al salir, los vasos se abren de nuevo, y tu piel se enrojece y entra en calor.",
+   "inicio": 37.16,
+   "fin": 43.63,
+   "pausa": 0.4,
+   "palabras": [
+    37.2,
+    37.64,
+    38.68,
+    38.84,
+    39.46,
+    39.52,
+    39.84,
+    40.02,
+    40.24,
+    40.36,
+    40.58,
+    41.16,
+    41.3,
+    41.54,
+    41.76,
+    42.36,
+    42.78,
+    43.06,
+    43.22
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Muchas personas dicen sentirse con más energía y de mejor humor el resto de la mañana.",
+   "voz": "Muchas personas dicen sentirse con más energía y de mejor humor el resto de la mañana.",
+   "inicio": 44.03,
+   "fin": 48.91,
+   "pausa": 0.0,
+   "palabras": [
+    44.06,
+    44.28,
+    44.76,
+    45.1,
+    45.74,
+    45.9,
+    46.16,
+    46.62,
+    46.98,
+    47.1,
+    47.36,
+    47.64,
+    47.92,
+    48.22,
+    48.36,
+    48.46
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Tu cuerpo se acostumbra: el choque es más suave y tu corazón se acelera menos.",
+   "voz": "Una semana. Tu cuerpo se acostumbra: el choque es más suave y tu corazón se acelera menos.",
+   "inicio": 50.41,
+   "fin": 56.69,
+   "pausa": 0.4,
+   "palabras": [
+    50.44,
+    50.88,
+    52.0,
+    52.14,
+    52.44,
+    52.62,
+    53.16,
+    53.72,
+    54.08,
+    54.26,
+    54.44,
+    54.82,
+    55.1,
+    55.22,
+    55.6,
+    55.84,
+    56.18
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Y el frío activa la grasa parda, un tejido que quema energía para producir calor.",
+   "voz": "Y el frío activa la grasa parda, un tejido que quema energía para producir calor.",
+   "inicio": 57.09,
+   "fin": 62.2,
+   "pausa": 0.0,
+   "palabras": [
+    57.12,
+    57.6,
+    57.72,
+    57.98,
+    58.54,
+    58.64,
+    58.88,
+    59.68,
+    59.84,
+    60.2,
+    60.36,
+    60.62,
+    61.08,
+    61.36,
+    61.82
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. En un estudio con más de 3.000 personas, quienes acababan la ducha con agua fría faltaron casi un 30 % menos al trabajo por enfermedad.",
+   "voz": "Un mes. En un estudio con más de tres mil personas, quienes acababan la ducha con agua fría faltaron casi un treinta por ciento menos al trabajo por enfermedad.",
+   "inicio": 63.7,
+   "fin": 73.37,
+   "pausa": 0.4,
+   "palabras": [
+    63.73,
+    63.97,
+    65.13,
+    65.39,
+    65.51,
+    65.81,
+    66.09,
+    66.25,
+    66.51,
+    66.77,
+    67.63,
+    67.81,
+    68.35,
+    68.51,
+    68.75,
+    68.97,
+    69.11,
+    69.73,
+    70.09,
+    70.41,
+    70.69,
+    71.05,
+    71.41,
+    71.87,
+    72.13,
+    72.51,
+    72.73
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "No enfermaban menos, pero lo llevaban mejor.",
+   "voz": "No enfermaban menos, pero lo llevaban mejor.",
+   "inicio": 73.77,
+   "fin": 76.44,
+   "pausa": 0.4,
+   "palabras": [
+    73.8,
+    74.06,
+    74.5,
+    75.24,
+    75.5,
+    75.64,
+    76.0
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y aprendes algo valioso: mantener la calma cuando algo es incómodo.",
+   "voz": "Y aprendes algo valioso: mantener la calma cuando algo es incómodo.",
+   "inicio": 76.84,
+   "fin": 80.96,
+   "pausa": 0.0,
+   "palabras": [
+    76.88,
+    77.04,
+    77.46,
+    77.68,
+    78.64,
+    78.96,
+    79.22,
+    79.58,
+    79.78,
+    80.16,
+    80.32
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Empieza con 30 segundos de agua fría al final de tu ducha, y ve subiendo poco a poco.",
+   "voz": "Empieza con treinta segundos de agua fría al final de tu ducha, y ve subiendo poco a poco.",
+   "inicio": 82.46,
+   "fin": 88.05,
+   "pausa": 0.4,
+   "palabras": [
+    82.49,
+    83.11,
+    83.35,
+    83.67,
+    84.13,
+    84.43,
+    84.57,
+    84.97,
+    85.13,
+    85.35,
+    85.55,
+    85.67,
+    86.01,
+    86.32,
+    86.63,
+    87.11,
+    87.49,
+    87.67
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Si tienes problemas de corazón o de tensión, consulta antes con tu médico.",
+   "voz": "Si tienes problemas de corazón o de tensión, consulta antes con tu médico.",
+   "inicio": 88.45,
+   "fin": 92.77,
+   "pausa": 0.5,
+   "palabras": [
+    88.48,
+    88.8,
+    89.04,
+    89.38,
+    89.62,
+    90.02,
+    90.34,
+    90.44,
+    91.3,
+    91.78,
+    92.0,
+    92.2,
+    92.32
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Te atreverías a probarlo mañana?",
+   "voz": "¿Te atreverías a probarlo mañana?",
+   "inicio": 93.27,
+   "fin": 94.97,
+   "pausa": 0.0,
+   "palabras": [
+    93.3,
+    93.42,
+    93.9,
+    94.06,
+    94.44
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.67,
+   "palabras": [
+    0.6,
+    0.69,
+    0.81,
+    1.03,
+    1.21,
+    1.33
+   ]
+  },
+  {
+   "texto": "si te duchas con agua fría",
+   "inicio": 1.67,
+   "fin": 3.15,
+   "palabras": [
+    1.67,
+    1.93,
+    2.05,
+    2.39,
+    2.61,
+    2.77
+   ]
+  },
+  {
+   "texto": "cada día durante 30 días?",
+   "inicio": 3.15,
+   "fin": 5.24,
+   "palabras": [
+    3.15,
+    3.45,
+    3.77,
+    4.11,
+    4.53
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro,",
+   "inicio": 5.77,
+   "fin": 7.29,
+   "palabras": [
+    5.77,
+    6.07,
+    6.29,
+    6.51,
+    6.69
+   ]
+  },
+  {
+   "texto": "segundo a segundo.",
+   "inicio": 7.29,
+   "fin": 8.31,
+   "palabras": [
+    7.29,
+    7.59,
+    7.81
+   ]
+  },
+  {
+   "texto": "5 segundos.",
+   "inicio": 9.86,
+   "fin": 11.33,
+   "palabras": [
+    9.86,
+    10.21
+   ]
+  },
+  {
+   "texto": "El agua fría golpea tu piel,",
+   "inicio": 11.33,
+   "fin": 12.83,
+   "palabras": [
+    11.33,
+    11.49,
+    11.65,
+    11.99,
+    12.43,
+    12.59
+   ]
+  },
+  {
+   "texto": "y miles de sensores",
+   "inicio": 12.83,
+   "fin": 14.29,
+   "palabras": [
+    12.83,
+    13.37,
+    13.63,
+    13.87
+   ]
+  },
+  {
+   "texto": "de frío avisan a tu cerebro.",
+   "inicio": 14.29,
+   "fin": 15.95,
+   "palabras": [
+    14.29,
+    14.47,
+    14.79,
+    15.19,
+    15.33,
+    15.45
+   ]
+  },
+  {
+   "texto": "Coges aire de golpe",
+   "inicio": 16.38,
+   "fin": 17.44,
+   "palabras": [
+    16.38,
+    16.7,
+    16.96,
+    17.16
+   ]
+  },
+  {
+   "texto": "y tu corazón se acelera:",
+   "inicio": 17.44,
+   "fin": 19.3,
+   "palabras": [
+    17.44,
+    17.8,
+    17.92,
+    18.22,
+    18.46
+   ]
+  },
+  {
+   "texto": "es el choque por frío.",
+   "inicio": 19.3,
+   "fin": 20.52,
+   "palabras": [
+    19.3,
+    19.46,
+    19.6,
+    19.92,
+    20.12
+   ]
+  },
+  {
+   "texto": "1 minuto.",
+   "inicio": 22.05,
+   "fin": 23.87,
+   "palabras": [
+    22.05,
+    22.65
+   ]
+  },
+  {
+   "texto": "Los vasos de tu piel",
+   "inicio": 23.87,
+   "fin": 24.89,
+   "palabras": [
+    23.87,
+    24.09,
+    24.41,
+    24.55,
+    24.65
+   ]
+  },
+  {
+   "texto": "se estrechan para guardar",
+   "inicio": 24.89,
+   "fin": 26.11,
+   "palabras": [
+    24.89,
+    25.07,
+    25.49,
+    25.73
+   ]
+  },
+  {
+   "texto": "el calor dentro del cuerpo.",
+   "inicio": 26.11,
+   "fin": 27.48,
+   "palabras": [
+    26.11,
+    26.21,
+    26.49,
+    26.71,
+    27.01
+   ]
+  },
+  {
+   "texto": "Tu cerebro libera noradrenalina,",
+   "inicio": 27.91,
+   "fin": 29.87,
+   "palabras": [
+    27.91,
+    28.19,
+    28.61,
+    29.01
+   ]
+  },
+  {
+   "texto": "y te sientes alerta y despierto.",
+   "inicio": 29.87,
+   "fin": 31.69,
+   "palabras": [
+    29.87,
+    30.15,
+    30.27,
+    30.51,
+    31.03,
+    31.13
+   ]
+  },
+  {
+   "texto": "Y tu respiración,",
+   "inicio": 32.12,
+   "fin": 33.48,
+   "palabras": [
+    32.12,
+    32.34,
+    32.46
+   ]
+  },
+  {
+   "texto": "poco a poco,",
+   "inicio": 33.48,
+   "fin": 34.64,
+   "palabras": [
+    33.48,
+    33.72,
+    33.88
+   ]
+  },
+  {
+   "texto": "vuelve a calmarse.",
+   "inicio": 34.64,
+   "fin": 35.66,
+   "palabras": [
+    34.64,
+    34.94,
+    35.06
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 37.2,
+   "fin": 38.68,
+   "palabras": [
+    37.2,
+    37.64
+   ]
+  },
+  {
+   "texto": "Al salir, los vasos se abren de nuevo,",
+   "inicio": 38.68,
+   "fin": 40.58,
+   "palabras": [
+    38.68,
+    38.84,
+    39.46,
+    39.52,
+    39.84,
+    40.02,
+    40.24,
+    40.36
+   ]
+  },
+  {
+   "texto": "y tu piel se enrojece",
+   "inicio": 40.58,
+   "fin": 42.36,
+   "palabras": [
+    40.58,
+    41.16,
+    41.3,
+    41.54,
+    41.76
+   ]
+  },
+  {
+   "texto": "y entra en calor.",
+   "inicio": 42.36,
+   "fin": 43.63,
+   "palabras": [
+    42.36,
+    42.78,
+    43.06,
+    43.22
+   ]
+  },
+  {
+   "texto": "Muchas personas dicen sentirse",
+   "inicio": 44.06,
+   "fin": 45.74,
+   "palabras": [
+    44.06,
+    44.28,
+    44.76,
+    45.1
+   ]
+  },
+  {
+   "texto": "con más energía y de mejor",
+   "inicio": 45.74,
+   "fin": 47.36,
+   "palabras": [
+    45.74,
+    45.9,
+    46.16,
+    46.62,
+    46.98,
+    47.1
+   ]
+  },
+  {
+   "texto": "humor el resto de la mañana.",
+   "inicio": 47.36,
+   "fin": 48.91,
+   "palabras": [
+    47.36,
+    47.64,
+    47.92,
+    48.22,
+    48.36,
+    48.46
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 50.44,
+   "fin": 52.0,
+   "palabras": [
+    50.44,
+    50.88
+   ]
+  },
+  {
+   "texto": "Tu cuerpo se acostumbra:",
+   "inicio": 52.0,
+   "fin": 53.16,
+   "palabras": [
+    52.0,
+    52.14,
+    52.44,
+    52.62
+   ]
+  },
+  {
+   "texto": "el choque es más suave",
+   "inicio": 53.16,
+   "fin": 54.82,
+   "palabras": [
+    53.16,
+    53.72,
+    54.08,
+    54.26,
+    54.44
+   ]
+  },
+  {
+   "texto": "y tu corazón se acelera menos.",
+   "inicio": 54.82,
+   "fin": 56.69,
+   "palabras": [
+    54.82,
+    55.1,
+    55.22,
+    55.6,
+    55.84,
+    56.18
+   ]
+  },
+  {
+   "texto": "Y el frío activa la grasa parda,",
+   "inicio": 57.12,
+   "fin": 59.68,
+   "palabras": [
+    57.12,
+    57.6,
+    57.72,
+    57.98,
+    58.54,
+    58.64,
+    58.88
+   ]
+  },
+  {
+   "texto": "un tejido que quema",
+   "inicio": 59.68,
+   "fin": 60.62,
+   "palabras": [
+    59.68,
+    59.84,
+    60.2,
+    60.36
+   ]
+  },
+  {
+   "texto": "energía para producir calor.",
+   "inicio": 60.62,
+   "fin": 62.2,
+   "palabras": [
+    60.62,
+    61.08,
+    61.36,
+    61.82
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 63.73,
+   "fin": 65.13,
+   "palabras": [
+    63.73,
+    63.97
+   ]
+  },
+  {
+   "texto": "En un estudio",
+   "inicio": 65.13,
+   "fin": 65.81,
+   "palabras": [
+    65.13,
+    65.39,
+    65.51
+   ]
+  },
+  {
+   "texto": "con más de 3.000 personas,",
+   "inicio": 65.81,
+   "fin": 67.63,
+   "palabras": [
+    65.81,
+    66.09,
+    66.25,
+    66.51,
+    66.77
+   ]
+  },
+  {
+   "texto": "quienes acababan la ducha con agua",
+   "inicio": 67.63,
+   "fin": 69.11,
+   "palabras": [
+    67.63,
+    67.81,
+    68.35,
+    68.51,
+    68.75,
+    68.97
+   ]
+  },
+  {
+   "texto": "fría faltaron casi un 30 %",
+   "inicio": 69.11,
+   "fin": 71.41,
+   "palabras": [
+    69.11,
+    69.73,
+    70.09,
+    70.41,
+    70.69,
+    71.05
+   ]
+  },
+  {
+   "texto": "menos al trabajo por enfermedad.",
+   "inicio": 71.41,
+   "fin": 73.37,
+   "palabras": [
+    71.41,
+    71.87,
+    72.13,
+    72.51,
+    72.73
+   ]
+  },
+  {
+   "texto": "No enfermaban menos,",
+   "inicio": 73.8,
+   "fin": 75.24,
+   "palabras": [
+    73.8,
+    74.06,
+    74.5
+   ]
+  },
+  {
+   "texto": "pero lo llevaban mejor.",
+   "inicio": 75.24,
+   "fin": 76.44,
+   "palabras": [
+    75.24,
+    75.5,
+    75.64,
+    76.0
+   ]
+  },
+  {
+   "texto": "Y aprendes algo valioso:",
+   "inicio": 76.88,
+   "fin": 78.64,
+   "palabras": [
+    76.88,
+    77.04,
+    77.46,
+    77.68
+   ]
+  },
+  {
+   "texto": "mantener la calma cuando algo es incómodo.",
+   "inicio": 78.64,
+   "fin": 80.96,
+   "palabras": [
+    78.64,
+    78.96,
+    79.22,
+    79.58,
+    79.78,
+    80.16,
+    80.32
+   ]
+  },
+  {
+   "texto": "Empieza con 30 segundos de agua",
+   "inicio": 82.49,
+   "fin": 84.57,
+   "palabras": [
+    82.49,
+    83.11,
+    83.35,
+    83.67,
+    84.13,
+    84.43
+   ]
+  },
+  {
+   "texto": "fría al final de tu ducha,",
+   "inicio": 84.57,
+   "fin": 86.01,
+   "palabras": [
+    84.57,
+    84.97,
+    85.13,
+    85.35,
+    85.55,
+    85.67
+   ]
+  },
+  {
+   "texto": "y ve subiendo poco a poco.",
+   "inicio": 86.01,
+   "fin": 88.05,
+   "palabras": [
+    86.01,
+    86.32,
+    86.63,
+    87.11,
+    87.49,
+    87.67
+   ]
+  },
+  {
+   "texto": "Si tienes problemas",
+   "inicio": 88.48,
+   "fin": 89.38,
+   "palabras": [
+    88.48,
+    88.8,
+    89.04
+   ]
+  },
+  {
+   "texto": "de corazón o de tensión,",
+   "inicio": 89.38,
+   "fin": 91.3,
+   "palabras": [
+    89.38,
+    89.62,
+    90.02,
+    90.34,
+    90.44
+   ]
+  },
+  {
+   "texto": "consulta antes con tu médico.",
+   "inicio": 91.3,
+   "fin": 92.77,
+   "palabras": [
+    91.3,
+    91.78,
+    92.0,
+    92.2,
+    92.32
+   ]
+  },
+  {
+   "texto": "¿Te atreverías a probarlo mañana?",
+   "inicio": 93.3,
+   "fin": 94.97,
+   "palabras": [
+    93.3,
+    93.42,
+    93.9,
+    94.06,
+    94.44
+   ]
+  }
+ ]
+}
