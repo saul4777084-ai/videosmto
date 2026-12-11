@@ -45,7 +45,8 @@
 - **Recopilatorios con clips reales (estilo "curiosidades/comidas de Japón"):** el usuario manda los clips; yo
   identifico qué sale en cada uno, escribo el guion que encaje, y edito con cortes rápidos, subtítulo de una palabra
   centrado en mayúsculas, stickers, música de fondo y un efecto de sonido por corte. **Voz: Gerardo de ElevenLabs**
-  ("Gerardo – Cool Latin American voice", voice_id `NDcVpQJv7Naa7ZKrqtEk`). Nunca reutilizar clips de otros creadores.
+  ("Gerardo – Cool Latin American voice", voice_id `NDcVpQJv7Naa7ZKrqtEk`, la que usamos siempre, la de Napoleón; NO la «Gerardo» educativa
+  `gz88C1n3f9jCTEepgJN9`). Nunca reutilizar clips de otros creadores.
 - **Sonidos reales:** generados con ElevenLabs Sound Effects, guardados como `public/sfx/r_*.wav` (lista `reales` en
   `EFECTOS_DISPONIBLES`); los sintéticos de escena con `python3 scripts/sonidos_extra.py public/sfx --escena`.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
