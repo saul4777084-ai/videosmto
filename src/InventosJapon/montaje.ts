@@ -28,8 +28,8 @@ const tramo = (de: number, a: number, src: number, srcFin: number, seccion: Tram
 
 const SECCIONES = {
   jabon: { src: 4.25, srcFin: 21.95 },
-  cepillo: { src: 21.98, srcFin: 38.05 },
-  abridor: { src: 38.08, srcFin: 51.0 },
+  cepillo: { src: 21.98, srcFin: 37.5 },
+  abridor: { src: 37.55, srcFin: 51.0 },
 };
 
 export const TRAMOS: Tramo[] = [
@@ -54,7 +54,7 @@ function enVideo(src: number): number {
 // cortes internos del clip original (detección de escena con ffmpeg)
 const CORTES_SRC = [
   5.67, 6.9, 7.93, 9.33, 10.97, 13.0, 13.6, 15.1, 16.13, 19.17, 20.8, 23.3, 25.37, 26.17, 27.1, 29.93, 30.6, 31.53, 32.13,
-  33.07, 34.47, 35.33, 36.57, 37.3, 37.93, 40.93, 42.83, 44.4, 46.7, 48.93,
+  33.07, 34.47, 35.33, 36.57, 37.3, 40.93, 42.83, 44.4, 46.7, 48.93,
 ];
 export const CORTES = CORTES_SRC.map(enVideo);
 export const CAMBIOS = [1.6, 3.2, F[1].inicio, F[4].inicio, F[7].inicio, INICIO_CIERRE];
@@ -162,9 +162,9 @@ export const SONIDOS: Sonido[] = [
 
 // cierre: tres tarjetas con un trozo de cada invento
 export const TARJETAS = [
-  { n: "#3", nombre: "JABÓN DE ACERO", src: 19.2 },
-  { n: "#2", nombre: "CEPILLO MINI", src: 27.1 },
-  { n: "#1", nombre: "ABRIDOR DE LATAS", src: 47.0 },
+  { n: "#3", nombre: "JABÓN DE ACERO", src: 16.2 },
+  { n: "#2", nombre: "CEPILLO MINI", src: 26.2 },
+  { n: "#1", nombre: "ABRIDOR DE LATAS", src: 46.8 },
 ];
 
 // palabras clave en amarillo en el subtítulo
