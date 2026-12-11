@@ -42,6 +42,10 @@
 - **Voz preferida:** Aiden de ElevenLabs (voice_id `6xnxeygeMfFgAqKpWy1A`, modelo eleven_v4). Procesarla (highpass,
   compresor, loudnorm −13 LUFS), meter pausas entre frases, alinear con `alinear_voz.py` y dejar efectos/música bajos
   (volumenEfectos 0.32, música 0.12–0.14) para que la voz destaque. Sin créditos: voz Edge `es-MX-JorgeNeural`.
+- **Recopilatorios con clips reales (estilo "curiosidades/comidas de Japón"):** el usuario manda los clips; yo
+  identifico qué sale en cada uno, escribo el guion que encaje, y edito con cortes rápidos, subtítulo de una palabra
+  centrado en mayúsculas, stickers, música de fondo y un efecto de sonido por corte. **Voz: Gerardo de ElevenLabs**
+  ("Gerardo – Cool Latin American voice", voice_id `NDcVpQJv7Naa7ZKrqtEk`). Nunca reutilizar clips de otros creadores.
 - **Sonidos reales:** generados con ElevenLabs Sound Effects, guardados como `public/sfx/r_*.wav` (lista `reales` en
   `EFECTOS_DISPONIBLES`); los sintéticos de escena con `python3 scripts/sonidos_extra.py public/sfx --escena`.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
