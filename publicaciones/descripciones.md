@@ -500,6 +500,22 @@ Archivo: `videos/reel-millon.mp4`
 
 ---
 
+## 3 inventos que parecen sacados de Japón — `videos/reel-inventos-japon.mp4` (0:45, voz de Gerardo)
+
+### TikTok / Instagram Reels
+> 3 inventos que parecen sacados de Japón 🇯🇵 ¿Cuál comprarías tú? 👇
+>
+> #inventos #japon #gadgets #curiosidades #cosasutiles #sabiasque #parati #fyp
+
+### Facebook / YouTube Shorts
+> **3 inventos que parecen sacados de Japón** 🇯🇵
+>
+> Un jabón de acero que quita el olor a ajo, un cepillo de dientes que no necesita agua y un abridor que convierte la lata en vaso. ¿Con cuál te quedas?
+>
+> #Inventos #Japón #Gadgets #Curiosidades #Shorts
+
+---
+
 ## Consejos para publicar
 - **Horario:** prueba entre las 19:00 y las 22:00 de tu zona; luego compara en las estadísticas.
 - **Portada:** elige un fotograma con el título grande (por ejemplo, «1492» o el inodoro roto).
