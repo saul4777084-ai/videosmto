@@ -113,10 +113,9 @@ export const STICKERS: Sticker[] = [
 export type Sonido = [segundo: number, efecto: Efecto, volumen: number];
 
 export const SONIDOS: Sonido[] = [
-  // cada cambio grande de plano: whoosh; cada corte interno: swoosh suave
+  // solo un whoosh suave al pasar de un invento a otro (los cortes internos van sin sonido)
   [0, "subida", 0.35],
-  ...CAMBIOS.map((t): Sonido => [t - 0.12, "whoosh", 0.45]),
-  ...CORTES.map((t): Sonido => [t - 0.08, "swoosh", 0.22]),
+  ...[F[1].inicio, F[4].inicio, F[7].inicio, INICIO_CIERRE].map((t): Sonido => [t - 0.12, "whoosh", 0.32]),
   // gancho
   [0.15, "pop", 0.5],
   [w(0, "encantar."), "boing", 0.45],
@@ -148,7 +147,6 @@ export const SONIDOS: Sonido[] = [
   [w(6, "comer."), "pop", 0.45],
   // abridor
   [w(7, "entera"), "pop", 0.4],
-  [w(8, "encima,"), "swoosh", 0.4],
   [w(8, "aprietas,"), "clic", 0.5],
   [enVideo(44.4), "clic", 0.4],
   [enVideo(46.7), "clic", 0.4],
