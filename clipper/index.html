@@ -176,7 +176,7 @@ h3{margin:14px 0 8px;font-size:13px;color:var(--sub);text-transform:uppercase;le
 </details>
 
 <div id="trabajando"></div>
-<p id="resumen" class="estado" style="margin:0 0 10px"></p>
+<p class="estado" style="margin:0 0 10px;display:flex;align-items:center;justify-content:space-between;gap:10px"><span id="resumen"></span><button id="borrarTodos" class="sec" type="button" hidden>Borrar todos</button></p>
 <div id="lista"></div>
 </main>
 <script>if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{});</script>
@@ -266,6 +266,7 @@ function tarjetaClip({archivo, hora, mb, tiktok}) {
 function pintar(clips) {
   const nueva = clips.map(c => c.archivo).join();
   $("resumen").textContent = clips.length ? `${clips.length} ${clips.length === 1 ? "clip" : "clips"} · ${clips.reduce((a, c) => a + c.mb, 0).toFixed(0)} MB en el teléfono` : "";
+  $("borrarTodos").hidden = !clips.length;
   if (nueva === firma) {  // no repintar si nada cambió (no corta un vídeo que se esté viendo): solo el estado de TikTok
     const por = Object.fromEntries(clips.map(c => [c.archivo, c.tiktok]));
     $("lista").querySelectorAll(".clip").forEach(el => pintarTT(el, por[el.dataset.archivo]));
@@ -275,6 +276,17 @@ function pintar(clips) {
   $("lista").replaceChildren(...clips.map(tarjetaClip));
 }
 const refrescar = async () => { try { pintar(await (await fetch("/api/clips")).json()); } catch {} };
+// borrar todos: confirmación en el propio botón (doble toque), se cancela sola a los 4 s
+$("borrarTodos").onclick = async () => {
+  const b = $("borrarTodos");
+  if (b.dataset.seguro !== "1") {
+    b.dataset.seguro = "1"; b.textContent = "¿Borrar TODOS? Toca otra vez";
+    clearTimeout(b._t); b._t = setTimeout(() => { b.dataset.seguro = ""; b.textContent = "Borrar todos"; }, 4000);
+    return;
+  }
+  clearTimeout(b._t); b.dataset.seguro = ""; b.textContent = "Borrar todos";
+  try { pintar(await api("/api/borrar_todos", {})); } catch {}
+};
 
 let autoActivo = false;
 function pintarAuto(e) {

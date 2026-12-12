@@ -550,6 +550,16 @@ class App(BaseHTTPRequestHandler):
                 if p.endswith(".mp4") and os.path.isfile(p):
                     os.remove(p)
                 return self.responder(200, json.dumps(lista_clips()).encode())
+            if self.path == "/api/borrar_todos":
+                # respeta los clips que se están subiendo a TikTok o pasando a vertical ahora mismo
+                ocupados = {a for a, e in SUBIDAS["clips"].items() if e.get("estado") in ("subiendo", "haciendo_vertical")}
+                for p in glob.glob(os.path.join(CLIPS, "*.mp4")):
+                    if os.path.basename(p) not in ocupados:
+                        try:
+                            os.remove(p)
+                        except OSError:
+                            pass
+                return self.responder(200, json.dumps(lista_clips()).encode())
             if self.path == "/api/auto" and d.get("accion") == "parar":
                 PARAR.set()
                 if HILO[0]:
