@@ -3366,9 +3366,9 @@
     "semantic_hash": ""
   },
   "clipper/servidor.py": {
-    "mtime": 1796879175.474004,
-    "seen": 1796926109.1679456,
-    "ast_hash": "354cd0ea878b9f337377cb74f45de31e",
+    "mtime": 1797096228.5508933,
+    "seen": 1797096298.4115312,
+    "ast_hash": "2221e1404df7c25bb1a8734f528d0abe",
     "semantic_hash": ""
   },
   "scripts/voz_clonada.py": {
@@ -3396,9 +3396,9 @@
     "semantic_hash": ""
   },
   "clipper/index.html": {
-    "mtime": 1796879175.474004,
-    "seen": 1796926109.168521,
-    "ast_hash": "54ac930300737979614ac1967aa94bf4",
+    "mtime": 1797096234.841529,
+    "seen": 1797096298.4120798,
+    "ast_hash": "ee1ac58647a20412fe2063c390c87eb3",
     "semantic_hash": ""
   },
   "voces/README.md": {
@@ -5106,9 +5106,9 @@
     "semantic_hash": ""
   },
   "src/InventosJapon/montaje.ts": {
-    "mtime": 1796953302.7565675,
-    "seen": 1796953472.2624223,
-    "ast_hash": "1d8732f23d1f5029d7ec569758b3988d",
+    "mtime": 1797095619.2707725,
+    "seen": 1797096298.4116404,
+    "ast_hash": "19bd18913a333e608b2af2effe20f777",
     "semantic_hash": ""
   },
   "src/InventosJapon/tiempos.json": {
@@ -5133,6 +5133,12 @@
     "mtime": 1796953183.048563,
     "seen": 1796953472.262969,
     "ast_hash": "543a05c0f7b2cb4e1b9996d5d3c7ae35",
+    "semantic_hash": ""
+  },
+  "videos/reel-inventos-japon.mp4": {
+    "mtime": 1797095987.866879,
+    "seen": 1797096298.412352,
+    "ast_hash": "147b045348dd1fc727a719a3e49806ca",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

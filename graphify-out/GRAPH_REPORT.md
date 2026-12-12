@@ -1,7 +1,7 @@
-# Graph Report - videosmto  (2026-12-11)
+# Graph Report - videosmto  (2026-12-12)
 
 ## Corpus Check
-- 542 files · ~467,756 words
+- 542 files · ~467,887 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 26 file(s) not represented in the graph (top: .woff2 19, .geojson 4, (none) 3)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9e4f4928`
+- Built from commit: `71f7b09c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -313,14 +313,14 @@
 ## Surprising Connections (you probably didn't know these)
 - `Reglas del proyecto (videos para redes)` --references--> `ReelBase()`  [INFERRED]
   CLAUDE.md → src/comun/ReelBase.tsx
-- `ContadorPill()` --calls--> `alfa()`  [EXTRACTED]
-  .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/estilos.ts
-- `LineaPuntos()` --calls--> `lerp()`  [EXTRACTED]
-  .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/anim.ts
 - `PortadaCheck()` --calls--> `Portada()`  [EXTRACTED]
   .agents/skills/becario-reels/assets/plantilla/src/Root.tsx → .agents/skills/becario-reels/assets/plantilla/src/Portada.tsx
 - `fr()` --calls--> `dur()`  [EXTRACTED]
   src/Planta13b/efectos.ts → src/Planta13b/escenas.ts
+- `fr()` --calls--> `dur()`  [EXTRACTED]
+  src/TurnoNoche3/efectos.ts → src/TurnoNoche3/escenas.ts
+- `LineaPuntos()` --calls--> `lerp()`  [EXTRACTED]
+  .agents/skills/becario-reels/assets/plantilla/src/piezas/basicas.tsx → .agents/skills/becario-reels/assets/plantilla/src/motor/anim.ts
 
 ## Import Cycles
 - None detected.
@@ -1414,14 +1414,14 @@ Nodes (3): ¿Cuánto tiempo sobrevivirías atrapado en temperaturas bajo cero? (
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `@remotion/layout-utils` connect `motor/Subtitulos.tsx` to `ref_remotion`, `plantilla/package.json`, `tarjetas.tsx`?**
-  _High betweenness centrality (0.012) - this node is a cross-community bridge._
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **Should `Colon/Ilustraciones.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.1377551020408163 - nodes in this community are weakly interconnected._
 - **Why does `Dibujo` connect `Paises/Ilustraciones.tsx` to `Colon/Ilustraciones.tsx`, `Mov`, `ReelBase.tsx`, `TurnoNoche3/Ilustraciones.tsx`, `Frio/Ilustraciones.tsx`, `MillonHoyV2/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `Sahara/Ilustraciones.tsx`, `Belmez/Ilustraciones.tsx`, `Autobus/Ilustraciones.tsx`, `Escenas3D.tsx`, `Lienzo`, `Monitor3/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `Dyatlov/Ilustraciones.tsx`, `Planta13c/Ilustraciones.tsx`, `VueltaMundo/Ilustraciones.tsx`, `Napoleon/Ilustraciones.tsx`, `comun/tipos.ts`?**
   _High betweenness centrality (0.008) - this node is a cross-community bridge._
 - **Should `numpy` be split into smaller, more focused modules?**
   _Cohesion score 0.052890771200630356 - nodes in this community are weakly interconnected._
-- **Why does `@remotion/bundler` connect `plantilla/package.json` to `render.mjs`?**
+- **Why does `Lienzo()` connect `Lienzo` to `Monitor3/Ilustraciones.tsx`, `Dyatlov/Ilustraciones.tsx`, `Mov`, `Planta13c/Ilustraciones.tsx`, `TurnoNoche3/Ilustraciones.tsx`, `Catalogo.tsx`, `Belmez/Ilustraciones.tsx`, `Autobus/Ilustraciones.tsx`?**
   _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **Should `tarjetas.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.12337662337662338 - nodes in this community are weakly interconnected._
