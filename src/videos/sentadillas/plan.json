@@ -1,0 +1,27 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "rep1": [
+      {"toma": "senal"},
+      {"toma": "cuadriceps", "frase": "Tus cuádriceps", "palabra": "Tus", "adelanto": 0.35}
+    ],
+    "rep20": [
+      {"toma": "corazon"},
+      {"toma": "glucosa", "frase": "Y tus músculos", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "dia1": [
+      {"toma": "roturas"},
+      {"toma": "repara", "frase": "No es ácido", "palabra": "No", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "facil"},
+      {"toma": "neuronas", "frase": "Tu cerebro aprende", "palabra": "Tu", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "escaleras"},
+      {"toma": "estudio", "frase": "Un estudio", "palabra": "Un", "adelanto": 0.35},
+      {"toma": "huesos", "frase": "Y la carga", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "final": [{"toma": "final"}]
+  }
+}
