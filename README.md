@@ -330,6 +330,58 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 14 · ¿Qué le pasa a tu cuerpo si haces 20 sentadillas al día durante 30 días?
+
+Composición `Sentadillas30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/sentadillas-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/sentadillas-30-dias-efectos.mp4` · solo imagen:
+`out/sentadillas-30-dias.mp4` · subtítulos aparte: `out/sentadillas-30-dias.srt` (también van grabados) · texto
+para publicar: `out/sentadillas-30-dias.txt` · guion con tiempos: `guiones/sentadillas-30-dias.md` · texto para
+ElevenLabs: `guiones/sentadillas-30-dias-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/sentadillas/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_sentadillas.py public/sentadillas/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_sentadillas.sh                                              # imagen por tramos (WebGL por CPU) → out/sentadillas-30-dias.mp4
+DESDE=0 HASTA=5 tools/render_sentadillas.sh                              # o por tandas de tramos (el vídeo se une al tener todos)
+python3 tools/sintetizar_sentadillas.py                                  # música + efectos + voz → out/sentadillas-30-dias-final.mp4
+node tools/fotos_sentadillas.mjs carpeta 15 toma:huesos@3                # fotogramas de prueba (un solo empaquetado)
+```
+
+`src/index-sentadillas.ts` es un punto de entrada que solo registra este vídeo (empaqueta más rápido).
+
+Escenas (línea de tiempo ×1 · ×20 · 1 día · 1 semana · 1 mes): introducción (persona que hace sentadillas y se
+vuelve holograma) · 1 sentadilla (la orden baja del cerebro por la médula y los nervios hasta las piernas, que
+se contraen; cuádriceps y glúteos encendidos) · 20 sentadillas (corazón que se acelera, de 72 a 120 lpm, y sangre
+que baja por las arterias de las piernas; fibras musculares que abren sus «puertas» a la glucosa sin insulina) ·
+1 día (microrroturas rojas en las fibras: las agujetas; células reparadoras verdes que las cierran; el ácido
+láctico, tachado) · 1 semana (sentadillas fluidas con menos esfuerzo; neurona motora que pasa de encender pocas
+fibras a destiempo a muchas a la vez) · 1 mes (piernas que suben una escalera; gráfico del estudio con la fuerza
+de los nervios primero y la del músculo después; ondas de carga por fémur y tibia y rodillas sujetas) · final
+(consejos y «¿CUÁNTAS HARÍAS HOY?»).
+
+- Plazos orientativos. Estudio citado: Moritani y deVries, Am J Phys Med 1979 (8 semanas de entrenamiento; al
+  principio la fuerza ganada se debe sobre todo a factores nerviosos y después al crecimiento del músculo). El
+  gráfico es un esquema. Aviso final: con lesiones o dolor de rodillas, consultar antes a un profesional.
+- La persona es articulada (tronco, brazos, muslos, piernas y pies, cada pieza hecha con primitivas SDF y
+  marching cubes): `poseSentadilla(q)` calcula la sentadilla con los pies quietos en el suelo y
+  `poseEscalon(fase)` el paso en la escalera (`src/videos/sentadillas/persona.ts`).
+- La música es rítmica (104 ppm, bombo suave y arpegio); los roces y golpes de cada repetición, los latidos que
+  se aceleran, las chispas de los nervios, los chasquidos de las roturas y las pisadas suenan con la animación.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_sentadillas.py` (luego vuelve a generar la voz y `tools/voz_sentadillas.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/sentadillas/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/sentadillas/tomas.tsx` |
+| Persona articulada, poses, nervios y arterias | `src/videos/sentadillas/persona.ts` |
+| Atleta (piel, holograma, músculos, huesos), esterilla | `src/videos/sentadillas/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/sentadillas/hud.tsx` |
+| Música y efectos | `tools/sintetizar_sentadillas.py` |
+| Sin subtítulos grabados | `--props='{"subtitulos":false}'` |
+
+---
+
 # Vídeo 13 · ¿Qué le pasa a tu cuerpo si meditas 10 minutos al día durante 30 días?
 
 Composición `Meditar30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
