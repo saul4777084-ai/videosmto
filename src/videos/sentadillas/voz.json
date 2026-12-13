@@ -1,0 +1,350 @@
+{
+ "audio": "voz_elevenlabs.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si haces 20 sentadillas al día durante 30 días?",
+   "a": 0.07,
+   "b": 4.23,
+   "dur": 4.16,
+   "palabras": [
+    0,
+    0.09,
+    0.21,
+    0.41,
+    0.57,
+    0.67,
+    0.99,
+    1.29,
+    1.55,
+    1.77,
+    2.45,
+    2.69,
+    2.91,
+    3.21,
+    3.57
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro, sentadilla a sentadilla.",
+   "a": 4.79,
+   "b": 8.06,
+   "dur": 3.27,
+   "palabras": [
+    0.03,
+    0.35,
+    0.55,
+    0.77,
+    0.93,
+    1.63,
+    2.23,
+    2.49
+   ]
+  },
+  {
+   "texto": "1 sentadilla. Tu cerebro manda una señal por los nervios, y los músculos de tus piernas se contraen.",
+   "a": 9.3,
+   "b": 15.62,
+   "dur": 6.32,
+   "palabras": [
+    0.04,
+    0.68,
+    1.96,
+    1.98,
+    2.4,
+    2.76,
+    2.88,
+    3.22,
+    3.38,
+    3.54,
+    3.94,
+    4.3,
+    4.44,
+    4.82,
+    4.98,
+    5.14,
+    5.52,
+    5.72
+   ]
+  },
+  {
+   "texto": "Tus cuádriceps y tus glúteos, de los músculos más grandes del cuerpo, hacen casi todo el trabajo.",
+   "a": 16.23,
+   "b": 22.14,
+   "dur": 5.91,
+   "palabras": [
+    0.03,
+    0.13,
+    0.85,
+    0.95,
+    1.09,
+    1.63,
+    1.99,
+    2.09,
+    2.53,
+    2.85,
+    3.23,
+    3.43,
+    3.79,
+    4.47,
+    4.87,
+    5.27,
+    5.47
+   ]
+  },
+  {
+   "texto": "20 sentadillas. Tu corazón late más rápido y lleva más sangre a tus piernas.",
+   "a": 23.74,
+   "b": 29.0,
+   "dur": 5.26,
+   "palabras": [
+    0.04,
+    0.68,
+    1.9,
+    2.02,
+    2.34,
+    2.66,
+    2.86,
+    3.28,
+    3.62,
+    3.8,
+    4.06,
+    4.46,
+    4.58,
+    4.7
+   ]
+  },
+  {
+   "texto": "Y tus músculos absorben azúcar de la sangre sin necesitar insulina.",
+   "a": 29.32,
+   "b": 33.42,
+   "dur": 4.1,
+   "palabras": [
+    0.03,
+    0.38,
+    0.52,
+    0.96,
+    1.52,
+    1.88,
+    2.06,
+    2.18,
+    2.5,
+    2.88,
+    3.44
+   ]
+  },
+  {
+   "texto": "1 día. Pueden aparecer agujetas: pequeñas roturas en las fibras de tus músculos.",
+   "a": 35.09,
+   "b": 40.39,
+   "dur": 5.3,
+   "palabras": [
+    0.04,
+    0.39,
+    1.37,
+    1.59,
+    1.91,
+    2.97,
+    3.35,
+    3.77,
+    3.97,
+    4.07,
+    4.41,
+    4.55,
+    4.67
+   ]
+  },
+  {
+   "texto": "No es ácido láctico: es tu cuerpo reparando las fibras para hacerlas más fuertes.",
+   "a": 40.89,
+   "b": 45.96,
+   "dur": 5.07,
+   "palabras": [
+    0.03,
+    0.29,
+    0.47,
+    0.75,
+    1.79,
+    1.97,
+    2.09,
+    2.43,
+    2.97,
+    3.13,
+    3.49,
+    3.75,
+    4.21,
+    4.43
+   ]
+  },
+  {
+   "texto": "1 semana. Las sentadillas ya te cuestan menos.",
+   "a": 47.59,
+   "b": 51.32,
+   "dur": 3.73,
+   "palabras": [
+    0.03,
+    0.73,
+    1.73,
+    1.85,
+    2.45,
+    2.75,
+    2.91,
+    3.27
+   ]
+  },
+  {
+   "texto": "Tu cerebro aprende el movimiento: activa más fibras a la vez y con mejor coordinación.",
+   "a": 51.99,
+   "b": 57.22,
+   "dur": 5.23,
+   "palabras": [
+    0.03,
+    0.25,
+    0.59,
+    1.05,
+    1.13,
+    2.11,
+    2.53,
+    2.73,
+    3.11,
+    3.29,
+    3.35,
+    3.65,
+    3.97,
+    4.17,
+    4.49
+   ]
+  },
+  {
+   "texto": "1 mes. Tienes más fuerza en las piernas, y subir escaleras te cuesta menos.",
+   "a": 58.57,
+   "b": 63.83,
+   "dur": 5.26,
+   "palabras": [
+    0.03,
+    0.67,
+    1.37,
+    1.81,
+    1.95,
+    2.27,
+    2.47,
+    2.59,
+    3.09,
+    3.51,
+    3.69,
+    4.25,
+    4.47,
+    4.79
+   ]
+  },
+  {
+   "texto": "Un estudio clásico lo midió: las primeras semanas, la fuerza viene sobre todo de tu sistema nervioso; después, el músculo empieza a crecer.",
+   "a": 64.39,
+   "b": 73.02,
+   "dur": 8.63,
+   "palabras": [
+    0.03,
+    0.27,
+    0.53,
+    1.07,
+    1.23,
+    2.03,
+    2.15,
+    2.51,
+    2.81,
+    3.35,
+    3.65,
+    3.93,
+    4.25,
+    4.65,
+    4.85,
+    4.97,
+    5.37,
+    6.17,
+    6.61,
+    7.09,
+    7.53,
+    7.83,
+    8.05
+   ]
+  },
+  {
+   "texto": "Y la carga ayuda a mantener fuertes tus huesos, y unos muslos fuertes sujetan mejor tus rodillas.",
+   "a": 73.48,
+   "b": 79.11,
+   "dur": 5.63,
+   "palabras": [
+    0,
+    0.08,
+    0.2,
+    0.4,
+    0.74,
+    0.92,
+    1.22,
+    1.82,
+    1.96,
+    2.42,
+    2.92,
+    3.08,
+    3.44,
+    4.04,
+    4.48,
+    4.8,
+    4.98
+   ]
+  },
+  {
+   "texto": "Baja despacio, con la espalda recta y los talones en el suelo.",
+   "a": 80.35,
+   "b": 84.48,
+   "dur": 4.13,
+   "palabras": [
+    0.03,
+    0.67,
+    1.65,
+    1.73,
+    1.83,
+    2.19,
+    2.65,
+    2.91,
+    3.07,
+    3.45,
+    3.65,
+    3.75
+   ]
+  },
+  {
+   "texto": "Si tienes una lesión o te duelen las rodillas, consulta antes con un profesional.",
+   "a": 85.14,
+   "b": 89.72,
+   "dur": 4.58,
+   "palabras": [
+    0.04,
+    0.12,
+    0.4,
+    0.62,
+    1.06,
+    1.44,
+    1.56,
+    1.8,
+    2.02,
+    2.86,
+    3.36,
+    3.62,
+    3.88,
+    3.98
+   ]
+  },
+  {
+   "texto": "¿Cuántas sentadillas harías hoy?",
+   "a": 90.55,
+   "b": 92.22,
+   "dur": 1.67,
+   "palabras": [
+    0.03,
+    0.39,
+    0.95,
+    1.33
+   ]
+  }
+ ]
+}
