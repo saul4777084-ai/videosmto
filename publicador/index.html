@@ -2,13 +2,16 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Publicador</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0f1115">
+<link rel="icon" href="/app/icono-192.png"><link rel="apple-touch-icon" href="/app/icono-192.png">
 <style>
   :root { --fondo:#0f1115; --caja:#181b22; --borde:#2a2f3a; --texto:#e8eaf0; --suave:#9aa3b2; --ok:#3ecf8e; --mal:#ff5d5d; --aviso:#f5b94a; --azul:#5b8cff; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--fondo); color:var(--texto); font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
-  main { max-width:860px; margin:0 auto; padding:16px; }
+  main { max-width:860px; margin:0 auto; padding:max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
   h1 { font-size:22px; margin:6px 0 2px; } h2 { font-size:17px; margin:0 0 10px; }
   .sub { color:var(--suave); margin-bottom:14px; }
   section { background:var(--caja); border:1px solid var(--borde); border-radius:14px; padding:14px; margin-bottom:14px; }
@@ -228,6 +231,7 @@ async function conectarFacebook() {
 }
 async function desconectar(red) { if (confirm("¿Desconectar " + RED[red] + "?")) { await api("/api/desconectar", { red }); refrescar(); } }
 refrescar(); setInterval(refrescar, 5000);
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
 </script>
 </body>
 </html>
