@@ -13,28 +13,33 @@ import { E1279 } from "../Mongoles/Ilustraciones";
 // El motor «Tierra» dibuja a 1080×1920: lo subimos 285 px para quedarnos con la franja central.
 export const ANCHO_FB = 1080;
 export const ALTO_FB = 1350;
-const DESPLAZ = (1920 - ALTO_FB) / 2; // 285
-const F = 400; // todo ya aparecido
+export const DESPLAZ = (1920 - ALTO_FB) / 2; // 285
+export const F = 400; // todo ya aparecido
 const ORO = "#f2c230";
 const NARANJA_CAJA = "#d9773a";
 const VERDE_CAJA = "#156e46";
 
 // cámara plana: y = altura (en la lámina de 1350) del punto central
-const C = (lon: number, lat: number, zoom: number, y = 700): CamaraT => ({ lon, lat, zoom, y: y + DESPLAZ, plana: true });
+export const C = (lon: number, lat: number, zoom: number, y = 700): CamaraT => ({ lon, lat, zoom, y: y + DESPLAZ, plana: true });
 
-const Lamina: React.FC<{ cam: CamaraT; mapa: (trazo: Parameters<NonNullable<React.ComponentProps<typeof Tierra>["children"]>>[1]) => React.ReactNode; children: React.ReactNode }> = ({
+type Fuentes = React.ComponentProps<typeof Tierra>["fuentes"];
+export type TrazoFB = Parameters<NonNullable<React.ComponentProps<typeof Tierra>["children"]>>[1];
+export const Lamina: React.FC<{ cam: CamaraT; mapa: (trazo: TrazoFB) => React.ReactNode; children: React.ReactNode; fuentes?: Fuentes; fronteras?: number; banda?: number }> = ({
   cam,
   mapa,
   children,
+  fuentes = ["mundo", "europa", "asia"],
+  fronteras = 0,
+  banda = 30,
 }) => (
   <AbsoluteFill style={{ background: "#1f5f9e", overflow: "hidden" }}>
     <div style={{ position: "absolute", left: 0, top: -DESPLAZ, width: 1080, height: 1920 }}>
-      <Tierra estilo="dibujo" fronteras={0} fuentes={["mundo", "europa", "asia"]} camara={cam} f={F}>
+      <Tierra estilo="dibujo" fronteras={fronteras} fuentes={fuentes} camara={cam} f={F}>
         {(_p, trazo) => <>{mapa(trazo)}</>}
       </Tierra>
     </div>
     <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 55%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)" }} />
-    <AbsoluteFill style={{ background: "linear-gradient(rgba(6,16,34,0.78) 0%, rgba(6,16,34,0.35) 20%, rgba(0,0,0,0) 30%)" }} />
+    <AbsoluteFill style={{ background: `linear-gradient(rgba(6,16,34,0.85) 0%, rgba(6,16,34,0.45) ${banda * 0.7}%, rgba(0,0,0,0) ${banda}%)` }} />
     {children}
     <Creditos />
   </AbsoluteFill>

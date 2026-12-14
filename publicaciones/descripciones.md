@@ -895,3 +895,42 @@ Se regeneran con `node scripts/fotos_fb.mjs CARPETA FBRoma FBVikingos FBMarcoPol
 > **El Imperio otomano en su máximo** 🌙🗺️ De Argel a Bagdad y de Viena a La Meca: tres continentes y más de 5 millones de km².
 > ¿Qué imperio quieres ver ahora? 👇
 > #ImperioOtomano #Historia #Mapas #Turquia
+
+---
+
+## Preguntas y curiosidades para Facebook (4:5) — `videos/imagenes-fb/pregunta-*.jpg`
+Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publícala horas después en un comentario fijado
+(o al día siguiente, con «¡Respuesta!»). Stills en `src/ImagenesFB/Preguntas.tsx`.
+
+### pregunta-1-groenlandia-o-africa.jpg
+> 🗺️ En el mapa parecen casi iguales… ¿Qué es más grande: Groenlandia o África? A, B o C 👇
+> #Mapas #Geografia #Curiosidades #SabiasQue
+- **Respuesta:** B) África. Mide unos 30 millones de km² y Groenlandia 2,2: África es **14 veces más grande**.
+  El mapa de Mercator agranda lo que está cerca de los polos.
+
+### pregunta-2-roma-o-nueva-york.jpg
+> 🤔 Sin mirar Google: ¿qué ciudad está más al norte, Roma o Nueva York? 👇
+> #Mapas #Geografia #Curiosidades #Roma #NuevaYork
+- **Respuesta:** A) Roma (41,9° N) está más al norte que Nueva York (40,7° N). Europa es más cálida por la corriente del Golfo.
+
+### pregunta-3-reto-brasil.jpg
+> 🇧🇷 Brasil tiene frontera con casi toda Sudamérica… menos con 2 países. ¿Cuáles son? 👇
+> #Brasil #Sudamerica #Geografia #Reto
+- **Respuesta:** Chile y Ecuador.
+
+### pregunta-4-sabias-circulo.jpg
+> 🌏 ¿Sabías que dentro de este círculo vive más gente que en todo el resto del mundo junto? ¿Te lo esperabas? 👇
+> #SabiasQue #Curiosidades #Mapas #Asia #Poblacion
+- **Dato:** círculo de unos 3.300 km de radio con centro en Birmania (cálculo de Danny Quah): dentro están India, China,
+  Bangladés, Japón, Indonesia… más de la mitad de la humanidad.
+
+### pregunta-5-ciudad-no-romana.jpg
+> 🏛️ Solo para expertos: ¿cuál de estas ciudades NUNCA fue parte del Imperio romano? A, B, C o D 👇
+> #ImperioRomano #Historia #Mapas #Reto
+- **Respuesta:** C) Berlín. Roma nunca conquistó la Germania al este del Rin. Londres (Londinium), Estambul (Bizancio)
+  y El Cairo (Egipto) sí fueron romanas.
+
+### pregunta-6-adivina-el-pais.jpg
+> 🧩 Adivina el país: ¿cuál es el que está en rojo? A, B, C o D 👇
+> #Geografia #Sudamerica #Mapas #AdivinaElPais
+- **Respuesta:** B) Bolivia.
