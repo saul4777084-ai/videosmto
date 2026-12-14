@@ -870,3 +870,28 @@ añade música en la app si lo publicas así.
 > Seis siglos de expansión, apogeo y caída en poco más de un minuto.
 >
 > #ImperioOtomano #Historia #Mapas #Turquia
+
+---
+
+## Imágenes de mapas para Facebook (4:5, 1080×1350) — `videos/imagenes-fb/`
+Se regeneran con `node scripts/fotos_fb.mjs CARPETA FBRoma FBVikingos FBMarcoPolo FBOtomanos` (stills de `src/ImagenesFB`).
+
+### fb-roma.jpg
+> **Así de grande llegó a ser el Imperio romano** 🏛️🗺️ En el año 117, con Trajano, iba de Britania a Mesopotamia:
+> unos 5 millones de km². ¿Tu país formó parte? Comenta 👇
+> #ImperioRomano #Historia #Mapas #Roma
+
+### fb-vikingos.jpg
+> **Hasta dónde llegaron los vikingos** ⚔️🗺️ De Escandinavia a Sevilla, Constantinopla, Islandia, Groenlandia… y América,
+> 500 años antes que Colón. ¿Lo sabías? 👇
+> #Vikingos #Historia #Mapas #Curiosidades
+
+### fb-marcopolo.jpg
+> **El viaje de Marco Polo en un mapa** 🐫🗺️ Ida por la Ruta de la Seda y vuelta por mar: 24 años fuera de casa (1271–1295).
+> ¿Qué viaje quieres ver en el mapa? 👇
+> #MarcoPolo #RutaDeLaSeda #Historia #Mapas
+
+### fb-otomanos.jpg
+> **El Imperio otomano en su máximo** 🌙🗺️ De Argel a Bagdad y de Viena a La Meca: tres continentes y más de 5 millones de km².
+> ¿Qué imperio quieres ver ahora? 👇
+> #ImperioOtomano #Historia #Mapas #Turquia

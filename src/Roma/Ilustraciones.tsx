@@ -81,7 +81,7 @@ const AUGUSTO = cw([
   [8, 34.5], [5, 35.6], [4.5, 36.95], [3, 37.3], [-2, 36.3], [-5.4, 35.95], [-6.5, 36.2], [-9.5, 36.5], [-10, 37],
 ]);
 // máximo con Trajano (117 d. C.): Dacia, Mauritania, Armenia, Mesopotamia y Arabia; Britania hasta el muro de Adriano
-const TRAJANO = cw([
+export const TRAJANO = cw([
   [-10, 44], [-5.5, 48.8], [-2, 49.8], [1.5, 51.0], [4.2, 52.3], [6.2, 51.9], [7, 50.6], [8.3, 50.2], [9.5, 49.5], [10.5, 48.9], [12, 49.0], [13.5, 48.5],
   [16.4, 48.2], [17, 48], [18.8, 47.8], [19.0, 47.0], [18.9, 45.8], [20.3, 45.0], [21.0, 45.8], [22, 46.6], [23.5, 47.4], [25, 47.3], [25.8, 46.5],
   [26.0, 45.6], [25.2, 45.0], [24.4, 43.7], [26, 43.9], [28, 44.1], [28.8, 44.9], [29.7, 45.2], [34, 43.6], [41.6, 41.6], [44.5, 41.3], [46.5, 40.5],
@@ -89,14 +89,14 @@ const TRAJANO = cw([
   [38.2, 27.5], [37, 27], [35.6, 27.5], [35.5, 23.5], [33, 22.5], [30, 24], [29, 26], [27, 28.5], [25, 30.5], [20, 30.5], [19.5, 30.3], [15, 31],
   [13, 31.5], [10.5, 32], [9.5, 33.5], [8, 34], [5, 34.5], [0, 35.0], [-2, 34.6], [-5, 33.5], [-6.8, 33.8], [-9, 34], [-10, 37],
 ]);
-const BRITANIA = cw([[-6, 50], [2, 51], [1.8, 53], [0, 54.5], [-1.5, 55.1], [-3.1, 55.0], [-5, 54.8], [-5.5, 53.5], [-5.5, 51.5], [-6, 50]]);
+export const BRITANIA = cw([[-6, 50], [2, 51], [1.8, 53], [0, 54.5], [-1.5, 55.1], [-3.1, 55.0], [-5, 54.8], [-5.5, 53.5], [-5.5, 51.5], [-6, 50]]);
 const DIVISION = 19.4; // la línea de Teodosio: Iliria y Libia partidas
 const OCCIDENTE = [cortar(AUGUSTO, DIVISION, "oeste"), BRITANIA];
 const ORIENTE_P = cortar(AUGUSTO, DIVISION, "este");
 
 const capa = (poligono: LonLat[], revelar?: number, desde?: LonLat, color = ROMA, opacidad?: number): Capa => ({ poligono, color, revelar, desde, opacidad });
 
-const L: Record<string, LonLat> = {
+export const L: Record<string, LonLat> = {
   roma: [12.48, 41.89],
   cartago: [10.32, 36.85],
   ampurias: [3.12, 42.13],

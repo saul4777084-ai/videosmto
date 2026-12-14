@@ -23,13 +23,13 @@ const Anio: React.FC<{ f: number; inicio: number; texto: string; y?: number; x?:
   <Caja f={f} inicio={inicio} texto={texto} y={y} x={x} tam={72} />
 );
 
-const ESCANDINAVIA = ["Norway", "Sweden", "Denmark"];
+export const ESCANDINAVIA = ["Norway", "Sweden", "Denmark"];
 // el Danelaw: al noreste de la calzada de Watling Street (Londres–Chester)
-const DANELAW: LonLat[] = [[-3.1, 53.4], [-3.3, 54.2], [-3.1, 55.0], [-1.5, 55.6], [0, 54.5], [1.9, 53], [1.9, 51.4], [-0.1, 51.5], [-3.1, 53.4]];
-const NORMANDIA: LonLat[] = [[-1.95, 48.7], [-1.95, 49.72], [1.5, 50.1], [1.8, 49.3], [1.6, 48.6], [0.1, 48.5], [-1.5, 48.6], [-1.95, 48.7]];
+export const DANELAW: LonLat[] = [[-3.1, 53.4], [-3.3, 54.2], [-3.1, 55.0], [-1.5, 55.6], [0, 54.5], [1.9, 53], [1.9, 51.4], [-0.1, 51.5], [-3.1, 53.4]];
+export const NORMANDIA: LonLat[] = [[-1.95, 48.7], [-1.95, 49.72], [1.5, 50.1], [1.8, 49.3], [1.6, 48.6], [0.1, 48.5], [-1.5, 48.6], [-1.95, 48.7]];
 const capa = (poligono: LonLat[], revelar?: number, desde?: LonLat, color = VIK, opacidad?: number): Capa => ({ poligono, color, revelar, desde, opacidad });
 
-const L: Record<string, LonLat> = {
+export const L: Record<string, LonLat> = {
   bergen: [5.32, 60.39],
   lindisfarne: [-1.8, 55.67],
   londres: [-0.13, 51.51],
@@ -47,15 +47,15 @@ const L: Record<string, LonLat> = {
 };
 
 // rutas (aproximadas)
-const R_LINDIS: LonLat[] = [L.bergen, [3.5, 59.2], [1, 57.8], [-1.2, 56.3], [-1.75, 55.72]];
-const R_NORMANDIA: LonLat[] = [[8.3, 56.2], [6.5, 54.6], [4, 53.2], [2, 51.4], [0.6, 50.1], [0.15, 49.47], [1.1, 49.44]];
-const R_SEVILLA: LonLat[] = [[0.1, 49.6], [-2.5, 49.8], [-5, 48.6], [-6.5, 46.5], [-9.2, 43.6], [-9.9, 41], [-9.8, 38.6], [-9.1, 37.0], [-7.2, 36.8], [-6.38, 36.85], [-6.1, 37.1], [-5.99, 37.39]];
-const R_RUS: LonLat[] = [[18.1, 59.33], [20.5, 59.6], [24, 59.9], [28, 60.0], [30.2, 59.95], [31.3, 58.6], [31.0, 56.5], [30.8, 54.8], [30.6, 52.4], [30.52, 50.45], [32.0, 48.5], [34.3, 47.6], [33.2, 46.6], [31.8, 46.4], [30.8, 44.5], [29.6, 42.5], [29.1, 41.3]];
-const R_ISLANDIA: LonLat[] = [L.bergen, [1, 61.2], [-3.5, 61.9], [-7, 62.1], [-12, 63.4], [-17, 63.4], [-21.9, 64.0]];
-const R_GROEN: LonLat[] = [[-22.5, 64.4], [-27, 64.3], [-33, 62.8], [-39, 61.2], [-43, 59.8], [-45.5, 60.7]];
-const R_LEIF: LonLat[] = [[-46, 60.6], [-50, 61.2], [-55, 59.5], [-59, 57], [-58, 54], [-55.6, 51.8]];
-const R_COLON: LonLat[] = [L.palos, [-12, 32], [-17, 28.1], [-35, 26], [-55, 24.5], [-70, 24.3], [-74.4, 24.1]];
-const R_VUELTA: LonLat[] = [[-55.4, 51.8], [-53, 54.5], [-52, 58], [-49, 60.5], [-46.2, 60.8]];
+export const R_LINDIS: LonLat[] = [L.bergen, [3.5, 59.2], [1, 57.8], [-1.2, 56.3], [-1.75, 55.72]];
+export const R_NORMANDIA: LonLat[] = [[8.3, 56.2], [6.5, 54.6], [4, 53.2], [2, 51.4], [0.6, 50.1], [0.15, 49.47], [1.1, 49.44]];
+export const R_SEVILLA: LonLat[] = [[0.1, 49.6], [-2.5, 49.8], [-5, 48.6], [-6.5, 46.5], [-9.2, 43.6], [-9.9, 41], [-9.8, 38.6], [-9.1, 37.0], [-7.2, 36.8], [-6.38, 36.85], [-6.1, 37.1], [-5.99, 37.39]];
+export const R_RUS: LonLat[] = [[18.1, 59.33], [20.5, 59.6], [24, 59.9], [28, 60.0], [30.2, 59.95], [31.3, 58.6], [31.0, 56.5], [30.8, 54.8], [30.6, 52.4], [30.52, 50.45], [32.0, 48.5], [34.3, 47.6], [33.2, 46.6], [31.8, 46.4], [30.8, 44.5], [29.6, 42.5], [29.1, 41.3]];
+export const R_ISLANDIA: LonLat[] = [L.bergen, [1, 61.2], [-3.5, 61.9], [-7, 62.1], [-12, 63.4], [-17, 63.4], [-21.9, 64.0]];
+export const R_GROEN: LonLat[] = [[-22.5, 64.4], [-27, 64.3], [-33, 62.8], [-39, 61.2], [-43, 59.8], [-45.5, 60.7]];
+export const R_LEIF: LonLat[] = [[-46, 60.6], [-50, 61.2], [-55, 59.5], [-59, 57], [-58, 54], [-55.6, 51.8]];
+export const R_COLON: LonLat[] = [L.palos, [-12, 32], [-17, 28.1], [-35, 26], [-55, 24.5], [-70, 24.3], [-74.4, 24.1]];
+export const R_VUELTA: LonLat[] = [[-55.4, 51.8], [-53, 54.5], [-52, 58], [-49, 60.5], [-46.2, 60.8]];
 
 const Mapa: React.FC<React.ComponentProps<typeof Tierra>> = (props) => <Tierra estilo="dibujo" fronteras={0} fuentes={["mundo", "europa"]} {...props} />;
 

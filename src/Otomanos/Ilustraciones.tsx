@@ -32,10 +32,10 @@ const CRIMEA = cw([[28.5, 46.8], [33.0, 46.9], [36.6, 45.5], [36.4, 45.0], [33.5
 const LEVANTE_1914 = cw([[35.8, 36.9], [37.0, 37.0], [40.0, 37.2], [42.0, 37.1], [44.0, 37.5], [46.0, 35.5], [46.0, 33.0], [48.5, 30.5], [47.6, 29.4], [43.0, 30.5], [38.0, 29.5], [39.5, 26.5], [40.8, 23.5], [41.5, 20.5], [40.2, 19.8], [38.8, 21.5], [37.5, 24.5], [35.8, 27.5], [34.9, 29.5], [34.3, 31.5], [35.2, 33.5]]);
 const TRACIA_1914 = cw([[26.0, 42.0], [28.0, 42.0], [29.0, 41.2], [26.5, 40.4]]);
 
-const MAXIMO = [ANATOLIA, BALCANES, LEVANTE_EGIPTO, HUNGRIA, IRAK, NORTE_AFRICA, CRIMEA];
+export const MAXIMO = [ANATOLIA, BALCANES, LEVANTE_EGIPTO, HUNGRIA, IRAK, NORTE_AFRICA, CRIMEA];
 const capa = (poligono: LonLat[], revelar?: number, desde?: LonLat, color = OTOMANO, opacidad?: number): Capa => ({ poligono, color, revelar, desde, opacidad });
 
-const L: Record<string, LonLat> = {
+export const L: Record<string, LonLat> = {
   sogut: [30.18, 40.02],
   bursa: [29.06, 40.19],
   galipoli: [26.67, 40.41],

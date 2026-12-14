@@ -1,4 +1,4 @@
-import { Composition, Folder } from "remotion";
+import { Composition, Folder, Still } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
@@ -77,6 +77,7 @@ import { ReelMarcoPolo } from "./MarcoPolo/Reel";
 import { DURACION_TOTAL as DURACION_MARCOPOLO } from "./MarcoPolo/escenas";
 import { ReelOtomanos } from "./Otomanos/Reel";
 import { DURACION_TOTAL as DURACION_OTOMANOS } from "./Otomanos/escenas";
+import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { DURACION_TOTAL as DURACION_PAPEL } from "./Papel/escenas";
 import { DURACION_TOTAL as DURACION_ARMADA } from "./Armada/escenas";
 import { DURACION_TOTAL as DURACION_ANIBAL } from "./Anibal/escenas";
@@ -233,6 +234,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelRoma" component={ReelRoma} durationInFrames={DURACION_ROMA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMarcoPolo" component={ReelMarcoPolo} durationInFrames={DURACION_MARCOPOLO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelOtomanos" component={ReelOtomanos} durationInFrames={DURACION_OTOMANOS} fps={FPS} width={1080} height={1920} />
+      {Object.entries(IMAGENES_FB).map(([id, C]) => (
+        <Still key={id} id={id} component={C} width={ANCHO_FB} height={ALTO_FB} />
+      ))}
       <Composition id="ReelPapel" component={ReelPapel} durationInFrames={DURACION_PAPEL} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasEstilos" component={MuestrasEstilos} durationInFrames={MUESTRAS_ESTILOS * 30} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasMapas" component={MuestrasMapas} durationInFrames={MUESTRAS * 30} fps={FPS} width={1080} height={1920} />

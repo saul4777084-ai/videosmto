@@ -15,7 +15,7 @@ const ORO = "#f2c230";
 const VUELTA = "#9fd0ff";
 const NARANJA_CAJA = "#d9773a";
 
-const L: Record<string, LonLat> = {
+export const L: Record<string, LonLat> = {
   venecia: [12.34, 45.44],
   acre: [35.07, 32.93],
   tabriz: [46.29, 38.08],
@@ -35,14 +35,14 @@ const L: Record<string, LonLat> = {
 };
 
 // ida (1271–1275)
-const R_MAR: LonLat[] = [L.venecia, [12.9, 44.9], [14, 44], [16, 42.6], [18.6, 40.3], [20, 38.2], [23, 36], [26.5, 35.4], [30, 34.6], [33, 33.6], L.acre];
-const R_PERSIA: LonLat[] = [L.acre, [36.2, 36.2], [39, 38.2], [43.5, 38.4], L.tabriz, [51.4, 35.7], [54.4, 31.9], L.ormuz, [58, 30.3], [61.5, 34.3], [66.9, 36.76], [71.5, 37.0], L.pamir];
-const R_GOBI: LonLat[] = [L.pamir, L.kasgar, [79.9, 37.1], [85, 38.3], [89, 39.5], L.dunhuang, [98.5, 39.7], [103.8, 38.5], [108, 40.5], [112, 41.5], L.shangdu];
-const R_IDA = [...R_MAR, ...R_PERSIA.slice(1), ...R_GOBI.slice(1)];
+export const R_MAR: LonLat[] = [L.venecia, [12.9, 44.9], [14, 44], [16, 42.6], [18.6, 40.3], [20, 38.2], [23, 36], [26.5, 35.4], [30, 34.6], [33, 33.6], L.acre];
+export const R_PERSIA: LonLat[] = [L.acre, [36.2, 36.2], [39, 38.2], [43.5, 38.4], L.tabriz, [51.4, 35.7], [54.4, 31.9], L.ormuz, [58, 30.3], [61.5, 34.3], [66.9, 36.76], [71.5, 37.0], L.pamir];
+export const R_GOBI: LonLat[] = [L.pamir, L.kasgar, [79.9, 37.1], [85, 38.3], [89, 39.5], L.dunhuang, [98.5, 39.7], [103.8, 38.5], [108, 40.5], [112, 41.5], L.shangdu];
+export const R_IDA = [...R_MAR, ...R_PERSIA.slice(1), ...R_GOBI.slice(1)];
 // vuelta (1292–1295)
-const R_VUELTA_MAR: LonLat[] = [L.quanzhou, [116, 22], [111, 17], [108, 11], [105, 6], [101, 3], [98, 4.8], [95.3, 5.8], [88, 6.5], [81.5, 6], [77, 8], [74, 13], [72.5, 19], [68, 23.5], [61, 25], L.ormuz];
-const R_VUELTA_TIERRA: LonLat[] = [L.ormuz, [54.4, 31.9], [51.4, 35.7], L.tabriz, [43, 39.9], L.trebisonda, [35, 42], [29.1, 41.2], [26, 39.5], [23, 36.5], [20, 38.3], [18.6, 40.4], [16, 42.6], [13.8, 44.2], L.venecia];
-const R_ENVIOS: LonLat[][] = [
+export const R_VUELTA_MAR: LonLat[] = [L.quanzhou, [116, 22], [111, 17], [108, 11], [105, 6], [101, 3], [98, 4.8], [95.3, 5.8], [88, 6.5], [81.5, 6], [77, 8], [74, 13], [72.5, 19], [68, 23.5], [61, 25], L.ormuz];
+export const R_VUELTA_TIERRA: LonLat[] = [L.ormuz, [54.4, 31.9], [51.4, 35.7], L.tabriz, [43, 39.9], L.trebisonda, [35, 42], [29.1, 41.2], [26, 39.5], [23, 36.5], [20, 38.3], [18.6, 40.4], [16, 42.6], [13.8, 44.2], L.venecia];
+export const R_ENVIOS: LonLat[][] = [
   [L.pekin, [114.3, 34.8], [112, 30.5], [108, 27.5], L.kunming],
   [L.pekin, [117.2, 34.3], [119, 32], L.hangzhou],
   [L.hangzhou, [120, 28], L.quanzhou],
