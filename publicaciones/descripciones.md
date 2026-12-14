@@ -934,3 +934,9 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > 🧩 Adivina el país: ¿cuál es el que está en rojo? A, B, C o D 👇
 > #Geografia #Sudamerica #Mapas #AdivinaElPais
 - **Respuesta:** B) Bolivia.
+
+## reel-inventos-japon-2.mp4 — «3 cosas de Japón que te van a dejar sin palabras»
+> 🇯🇵 3 cosas de Japón que te van a dejar sin palabras… y la última parece magia 🪄 ¿Cuál probarías tú? 👇
+> #Japon #Curiosidades #Kanazawa #Tokio #Viajes #SabiasQue
+- Voz de Gerardo (ElevenLabs). Clips: tiritas que cierran heridas, cata de leche de Hokkaido en Milk Land (Tokio)
+  y la piscina de Leandro Erlich en el Museo de Arte Contemporáneo Siglo XXI de Kanazawa.
