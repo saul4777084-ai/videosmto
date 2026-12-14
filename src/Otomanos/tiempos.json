@@ -1,0 +1,425 @@
+{
+ "duracion": 76.55,
+ "frases": [
+  {
+   "texto": "Un pequeño clan turco llegó a gobernar en tres continentes.",
+   "palabras": [
+    0.0,
+    0.32,
+    0.72,
+    1.04,
+    1.44,
+    1.76,
+    1.84,
+    2.32,
+    2.48,
+    2.88
+   ],
+   "inicio": 0.0,
+   "segundos": 4.39,
+   "tiempos": [
+    0.0,
+    0.32,
+    0.72,
+    1.04,
+    1.44,
+    1.76,
+    1.84,
+    2.32,
+    2.48,
+    2.88
+   ]
+  },
+  {
+   "texto": "Hacia el año 1299, Osmán fundó un pequeño estado en Anatolia.",
+   "palabras": [
+    4.64,
+    5.04,
+    5.2,
+    5.52,
+    7.2,
+    7.76,
+    8.16,
+    8.32,
+    8.64,
+    8.88,
+    9.04
+   ],
+   "inicio": 4.39,
+   "segundos": 6.16,
+   "tiempos": [
+    0.25,
+    0.65,
+    0.81,
+    1.13,
+    2.81,
+    3.37,
+    3.77,
+    3.93,
+    4.25,
+    4.49,
+    4.65
+   ]
+  },
+  {
+   "texto": "De su nombre viene la palabra otomano.",
+   "palabras": [
+    10.8,
+    11.12,
+    11.28,
+    11.6,
+    11.92,
+    12.08,
+    12.56
+   ],
+   "inicio": 10.55,
+   "segundos": 3.36,
+   "tiempos": [
+    0.25,
+    0.57,
+    0.73,
+    1.05,
+    1.37,
+    1.53,
+    2.01
+   ]
+  },
+  {
+   "texto": "En el siglo catorce cruzaron a Europa y se adueñaron de los Balcanes.",
+   "palabras": [
+    14.16,
+    14.4,
+    14.56,
+    15.0,
+    15.44,
+    16.0,
+    16.16,
+    16.4,
+    16.48,
+    16.64,
+    17.36,
+    17.44,
+    17.6
+   ],
+   "inicio": 13.91,
+   "segundos": 5.12,
+   "tiempos": [
+    0.25,
+    0.49,
+    0.65,
+    1.09,
+    1.53,
+    2.09,
+    2.25,
+    2.49,
+    2.57,
+    2.73,
+    3.45,
+    3.53,
+    3.69
+   ]
+  },
+  {
+   "texto": "En 1453, Mehmed el Conquistador tomó Constantinopla.",
+   "palabras": [
+    19.28,
+    19.6,
+    20.48,
+    21.36,
+    22.24,
+    22.88,
+    23.2
+   ],
+   "inicio": 19.03,
+   "segundos": 5.84,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.45,
+    2.33,
+    3.21,
+    3.85,
+    4.17
+   ]
+  },
+  {
+   "texto": "La convirtió en su capital: la actual Estambul.",
+   "palabras": [
+    25.12,
+    25.44,
+    26.0,
+    26.16,
+    26.32,
+    26.96,
+    27.12,
+    27.52
+   ],
+   "inicio": 24.87,
+   "segundos": 4.0,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.13,
+    1.29,
+    1.45,
+    2.09,
+    2.25,
+    2.65
+   ]
+  },
+  {
+   "texto": "Después conquistaron Siria, Egipto y las ciudades santas de La Meca y Medina.",
+   "palabras": [
+    29.12,
+    29.76,
+    30.48,
+    31.12,
+    31.68,
+    31.76,
+    31.84,
+    32.24,
+    32.56,
+    32.64,
+    32.88,
+    33.28,
+    33.44
+   ],
+   "inicio": 28.87,
+   "segundos": 5.76,
+   "tiempos": [
+    0.25,
+    0.89,
+    1.61,
+    2.25,
+    2.81,
+    2.89,
+    2.97,
+    3.37,
+    3.69,
+    3.77,
+    4.01,
+    4.41,
+    4.57
+   ]
+  },
+  {
+   "texto": "Con Solimán el Magnífico llegaron a las puertas de Viena en 1529.",
+   "palabras": [
+    34.88,
+    35.2,
+    35.76,
+    35.92,
+    36.56,
+    37.04,
+    37.12,
+    37.2,
+    37.52,
+    37.68,
+    38.16,
+    38.32
+   ],
+   "inicio": 34.63,
+   "segundos": 5.92,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.13,
+    1.29,
+    1.93,
+    2.41,
+    2.49,
+    2.57,
+    2.89,
+    3.05,
+    3.53,
+    3.69
+   ]
+  },
+  {
+   "texto": "Sus flotas dominaban el Mediterráneo, hasta la derrota de Lepanto en 1571.",
+   "palabras": [
+    40.8,
+    41.12,
+    41.68,
+    42.24,
+    42.4,
+    43.36,
+    43.6,
+    43.68,
+    44.08,
+    44.24,
+    44.88,
+    45.04
+   ],
+   "inicio": 40.55,
+   "segundos": 6.8,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.13,
+    1.69,
+    1.85,
+    2.81,
+    3.05,
+    3.13,
+    3.53,
+    3.69,
+    4.33,
+    4.49
+   ]
+  },
+  {
+   "texto": "En 1683 volvieron a sitiar Viena y fracasaron: empezó el declive.",
+   "palabras": [
+    47.6,
+    47.92,
+    49.44,
+    49.92,
+    50.08,
+    50.48,
+    50.88,
+    50.96,
+    51.76,
+    52.24,
+    52.4
+   ],
+   "inicio": 47.35,
+   "segundos": 6.4,
+   "tiempos": [
+    0.25,
+    0.57,
+    2.09,
+    2.57,
+    2.73,
+    3.13,
+    3.53,
+    3.61,
+    4.41,
+    4.89,
+    5.05
+   ]
+  },
+  {
+   "texto": "Aun así, en su máximo ocupó más de 5 millones de kilómetros cuadrados.",
+   "palabras": [
+    54.0,
+    54.56,
+    55.04,
+    55.2,
+    55.36,
+    55.84,
+    56.32,
+    56.48,
+    56.64,
+    56.96,
+    57.36,
+    57.52,
+    58.24
+   ],
+   "inicio": 53.75,
+   "segundos": 6.0,
+   "tiempos": [
+    0.25,
+    0.81,
+    1.29,
+    1.45,
+    1.61,
+    2.09,
+    2.57,
+    2.73,
+    2.89,
+    3.21,
+    3.61,
+    3.77,
+    4.49
+   ]
+  },
+  {
+   "texto": "Tras perder la Primera Guerra Mundial, el imperio se desmoronó.",
+   "palabras": [
+    60.0,
+    60.4,
+    60.88,
+    61.04,
+    61.44,
+    61.76,
+    62.32,
+    62.56,
+    62.96,
+    63.2
+   ],
+   "inicio": 59.75,
+   "segundos": 5.04,
+   "tiempos": [
+    0.25,
+    0.65,
+    1.13,
+    1.29,
+    1.69,
+    2.01,
+    2.57,
+    2.81,
+    3.21,
+    3.45
+   ]
+  },
+  {
+   "texto": "En 1922 cayó el último sultán, y en 1923 nació Turquía.",
+   "palabras": [
+    65.04,
+    65.36,
+    66.64,
+    67.04,
+    67.2,
+    67.6,
+    68.16,
+    68.4,
+    68.56,
+    69.92,
+    70.4
+   ],
+   "inicio": 64.79,
+   "segundos": 6.88,
+   "tiempos": [
+    0.25,
+    0.57,
+    1.85,
+    2.25,
+    2.41,
+    2.81,
+    3.37,
+    3.61,
+    3.77,
+    5.13,
+    5.61
+   ]
+  },
+  {
+   "texto": "¿Qué imperio quieres ver ahora en el mapa? Comenta.",
+   "palabras": [
+    71.92,
+    72.36,
+    72.8,
+    73.2,
+    73.44,
+    73.68,
+    73.84,
+    74.08,
+    75.04
+   ],
+   "inicio": 71.67,
+   "segundos": 4.88,
+   "tiempos": [
+    0.25,
+    0.69,
+    1.13,
+    1.53,
+    1.77,
+    2.01,
+    2.17,
+    2.41,
+    3.37
+   ]
+  }
+ ]
+}

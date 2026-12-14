@@ -73,6 +73,10 @@ import { ReelRoma } from "./Roma/Reel";
 import { ReelVikingos } from "./Vikingos/Reel";
 import { DURACION_TOTAL as DURACION_VIKINGOS } from "./Vikingos/escenas";
 import { DURACION_TOTAL as DURACION_ROMA } from "./Roma/escenas";
+import { ReelMarcoPolo } from "./MarcoPolo/Reel";
+import { DURACION_TOTAL as DURACION_MARCOPOLO } from "./MarcoPolo/escenas";
+import { ReelOtomanos } from "./Otomanos/Reel";
+import { DURACION_TOTAL as DURACION_OTOMANOS } from "./Otomanos/escenas";
 import { DURACION_TOTAL as DURACION_PAPEL } from "./Papel/escenas";
 import { DURACION_TOTAL as DURACION_ARMADA } from "./Armada/escenas";
 import { DURACION_TOTAL as DURACION_ANIBAL } from "./Anibal/escenas";
@@ -227,6 +231,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelArmada" component={ReelArmada} durationInFrames={DURACION_ARMADA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelVikingos" component={ReelVikingos} durationInFrames={DURACION_VIKINGOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelRoma" component={ReelRoma} durationInFrames={DURACION_ROMA} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelMarcoPolo" component={ReelMarcoPolo} durationInFrames={DURACION_MARCOPOLO} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelOtomanos" component={ReelOtomanos} durationInFrames={DURACION_OTOMANOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelPapel" component={ReelPapel} durationInFrames={DURACION_PAPEL} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasEstilos" component={MuestrasEstilos} durationInFrames={MUESTRAS_ESTILOS * 30} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasMapas" component={MuestrasMapas} durationInFrames={MUESTRAS * 30} fps={FPS} width={1080} height={1920} />

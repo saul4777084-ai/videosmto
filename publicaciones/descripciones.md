@@ -828,3 +828,45 @@ añade música en la app si lo publicas así.
 > Fallos de programación que los creadores decidieron dejar… y acabaron cambiando la historia de los videojuegos.
 >
 > #Videojuegos #Gamer #Curiosidades #RetroGaming
+
+---
+
+## El viaje de Marco Polo — mapa (58 s, con voz de Gerardo) — `videos/reel-marcopolo.mp4`
+
+### TikTok / Reels
+> **Salió de Venecia con 17 años y volvió 24 años después** 🗺️🐫
+>
+> Mediterráneo, Persia, el Pamir, el desierto de Gobi y la corte de Kublai Kan… y la vuelta por mar escoltando
+> a una princesa. Su libro acabó inspirando a Cristóbal Colón.
+>
+> ¿Qué viaje quieres ver en el mapa? Comenta 👇
+>
+> #marcopolo #historia #mapas #rutadelaseda #kublaikan #curiosidades #sabiasque #viajes #edadmedia #geografia
+
+### Facebook / YouTube Shorts
+> **El viaje de Marco Polo en un mapa** 🗺️
+>
+> 24 años, miles de kilómetros y un libro que cambió la historia de los viajes.
+>
+> #MarcoPolo #Historia #Mapas #RutaDeLaSeda
+
+---
+
+## El Imperio otomano — mapa (77 s, voz Edge Jorge) — `videos/reel-otomanos.mp4`
+
+### TikTok / Reels
+> **De un pequeño clan turco a un imperio en tres continentes** 🗺️🌙
+>
+> Osmán, la caída de Constantinopla en 1453, Solimán a las puertas de Viena, Lepanto… y cómo acabó
+> convirtiéndose en Turquía.
+>
+> ¿Qué imperio quieres ver ahora en el mapa? Comenta 👇
+>
+> #imperiootomano #historia #mapas #constantinopla #estambul #turquia #curiosidades #sabiasque #imperios #geografia
+
+### Facebook / YouTube Shorts
+> **El Imperio otomano en un mapa: de 1299 a 1923** 🗺️
+>
+> Seis siglos de expansión, apogeo y caída en poco más de un minuto.
+>
+> #ImperioOtomano #Historia #Mapas #Turquia
