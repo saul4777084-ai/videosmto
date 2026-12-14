@@ -852,7 +852,7 @@ añade música en la app si lo publicas así.
 
 ---
 
-## El Imperio otomano — mapa (77 s, voz Edge Jorge) — `videos/reel-otomanos.mp4`
+## El Imperio otomano — mapa (67 s, con voz de Gerardo) — `videos/reel-otomanos.mp4`
 
 ### TikTok / Reels
 > **De un pequeño clan turco a un imperio en tres continentes** 🗺️🌙
