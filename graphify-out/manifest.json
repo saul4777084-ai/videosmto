@@ -4116,21 +4116,21 @@
     "semantic_hash": ""
   },
   "publicador/servidor.py": {
-    "mtime": 1797276104.1131814,
-    "seen": 1797276194.1382492,
-    "ast_hash": "7e3ed8d9f6ce2c1a0f737f0212a41459",
+    "mtime": 1797276479.164466,
+    "seen": 1797276516.2106996,
+    "ast_hash": "726900d158c04edfb1235d27efdb635b",
     "semantic_hash": ""
   },
   "publicador/README.md": {
-    "mtime": 1797276181.0355556,
-    "seen": 1797276194.1390676,
-    "ast_hash": "71d7671b1b0222ab5a3821b85b77a9da",
+    "mtime": 1797276511.0116,
+    "seen": 1797276516.2112384,
+    "ast_hash": "0cc079225380bdc3da24003951b7a70e",
     "semantic_hash": ""
   },
   "publicador/index.html": {
-    "mtime": 1797276122.2345352,
-    "seen": 1797276194.1390696,
-    "ast_hash": "925ae59102bbe8d1c42d3b4a8b39bbe0",
+    "mtime": 1797276479.1649485,
+    "seen": 1797276516.21124,
+    "ast_hash": "eb05bf527078ccd641e014b82a770254",
     "semantic_hash": ""
   },
   "src/TurnoNoche2/Ilustraciones.tsx": {
@@ -5283,6 +5283,30 @@
     "mtime": 1797275649.189003,
     "seen": 1797276194.1391802,
     "ast_hash": "0631028840f41cacf7377b940a1a9b7d",
+    "semantic_hash": ""
+  },
+  "publicador/app/manifest.json": {
+    "mtime": 1797276479.152371,
+    "seen": 1797276516.2106905,
+    "ast_hash": "784ba2b5f1b07f403e9ff187ae4cfa54",
+    "semantic_hash": ""
+  },
+  "publicador/app/sw.js": {
+    "mtime": 1797276479.1542113,
+    "seen": 1797276516.210694,
+    "ast_hash": "e857f0ff5151cb08e610adfaced28328",
+    "semantic_hash": ""
+  },
+  "publicador/app/icono-192.png": {
+    "mtime": 1797276467.962036,
+    "seen": 1797276516.2113235,
+    "ast_hash": "038143745198541c9dc9f74e78bb903b",
+    "semantic_hash": ""
+  },
+  "publicador/app/icono-512.png": {
+    "mtime": 1797276467.942036,
+    "seen": 1797276516.2113247,
+    "ast_hash": "73914959f9973fb8182b32021361a43b",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

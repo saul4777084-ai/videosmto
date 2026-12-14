@@ -562,6 +562,14 @@ def vista_estado():
         }
 
 
+APP_ARCHIVOS = {  # app instalable (icono, manifest, service worker)
+    "/manifest.json": ("manifest.json", "application/manifest+json"),
+    "/sw.js": ("sw.js", "text/javascript"),
+    "/app/icono-192.png": ("icono-192.png", "image/png"),
+    "/app/icono-512.png": ("icono-512.png", "image/png"),
+}
+
+
 class App(BaseHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -595,6 +603,10 @@ class App(BaseHTTPRequestHandler):
         return f"http://{self.headers.get('Host', f'localhost:{PUERTO}')}"
 
     def do_GET(self):
+        # Archivos de la app: sin contraseña, porque Chrome los pide sin credenciales. No tienen nada privado.
+        if self.path.split("?")[0] in APP_ARCHIVOS:
+            nombre, tipo = APP_ARCHIVOS[self.path.split("?")[0]]
+            return self.responder(open(os.path.join(AQUI, "app", nombre), "rb").read(), tipo=tipo)
         if not self.autorizado():
             return
         u = urllib.parse.urlparse(self.path)

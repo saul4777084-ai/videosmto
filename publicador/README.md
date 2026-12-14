@@ -33,6 +33,26 @@ Opciones: `PUBLICADOR_PUERTO` (8790 por defecto), `PUBLICADOR_VIDEOS` (otra carp
 
 **Primero prueba con «Simulacro»:** hace todo (cola, horarios, textos) menos subir los vídeos.
 
+## 1a. Instalarlo como app (SANTORYU PUBLICA)
+
+Con el servidor en marcha, abre **http://localhost:8790** en **Chrome** → menú ⋮ → **Instalar app**
+(o *Añadir a pantalla de inicio*). Sale el icono de SANTORYU PUBLICA y se abre a pantalla completa,
+sin barra del navegador. Los archivos de la app están en `publicador/app/`.
+
+- La app necesita el servidor encendido: si la abres y pone «Sin conexión con el servidor», arráncalo antes.
+- Instálala desde `localhost` (el mismo aparato donde corre el servidor) o desde una dirección `https://`
+  (por ejemplo con `tailscale serve --bg 8790`). Desde `http://192.168…` Chrome solo crea un acceso directo.
+
+**En el móvil, con Termux** (si ya tienes el Clipper instalado así):
+```
+cd ~/videosmto && git pull && git sparse-checkout add publicador publicaciones src
+pip install anthropic
+termux-wake-lock && PUBLICADOR_VIDEOS=~/storage/movies PUBLICADOR_CLAVE="tu-clave" python publicador/servidor.py
+```
+`PUBLICADOR_VIDEOS` es la carpeta del móvil donde guardas los vídeos para publicar (aquí, *Películas*;
+la primera vez ejecuta `termux-setup-storage` y acepta el permiso). Así no hace falta bajar la carpeta
+`videos/` del repositorio, que pesa casi 500 MB. Luego abre http://localhost:8790 en Chrome e instala la app.
+
 ## 1b. Títulos, descripciones y hashtags automáticos (IA)
 
 Si un vídeo nuevo no tiene su sección en `publicaciones/descripciones.md`, el publicador se la pide a Claude:
