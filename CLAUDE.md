@@ -1,9 +1,11 @@
 # Reglas del proyecto (videos para redes)
 
 - **Idioma:** responde siempre en español.
-- **Avatar:** todos los videos con avatar lo muestran **en la esquina inferior izquierda, pequeño y de la
-  cintura hacia arriba**, usando las poses de `public/poses/` (componente `src/comun/AvatarPoses.tsx`).
-  Es la opción por defecto de `ReelBase` (`avatar="poses"`); no la cambies salvo que el usuario lo pida.
+- **Avatar:** todos los videos con avatar lo muestran **SIEMPRE en la esquina inferior DERECHA, pequeño y de la
+  cintura hacia arriba** (lo pidió el usuario: «mi avatar que siempre salga en la esquina derecha»), usando las poses
+  de `public/poses/` (componente `src/comun/AvatarPoses.tsx`). Es la opción por defecto de `ReelBase`
+  (`avatar="poses"`, `ladoAvatar="derecha"`); no la cambies salvo que el usuario lo pida. Deja libre esa esquina
+  (x > 720, y > 1420) al colocar rótulos y dibujos.
   **Excepción: los videos de mapas (estilo Napoleón, Colón, vuelta al mundo…) van siempre SIN avatar**
   (`mostrarAvatar={false}`), lo pidió el usuario.
   Gestos disponibles: reposo, senalar, explicar, presentar, alarma, cruzar, negar, contar, saludar, leer.

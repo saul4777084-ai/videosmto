@@ -20,14 +20,14 @@ type Props<I extends string> = {
   volumenEfectos?: number; // multiplica el volumen de los efectos (1 = normal; baja con voz si tapan palabras)
   tamSubtitulos?: number; // tamaño de letra de los subtítulos (74 por defecto)
   zoomSuave?: boolean; // acercamiento leve en todas las escenas (false = solo en las que tienen "enfasis")
-  ladoAvatar?: "izquierda" | "derecha"; // esquina inferior del avatar (izquierda por defecto)
+  ladoAvatar?: "izquierda" | "derecha"; // esquina inferior del avatar (derecha por defecto: lo pidió el usuario)
   estiloSubtitulos?: "clasico" | "fino" | "mapa";
   oscurecerArriba?: boolean; // degradado oscuro arriba para leer los subtítulos
 };
 
 // Plantilla de reel: escenas ilustradas con fundido, subtítulos palabra por palabra,
 // avatar marioneta siempre visible y efectos de sonido sincronizados.
-export function ReelBase<I extends string>({ escenas, dibujos, efectos, volumenMusica = 0.16, musica = "sfx/musica.wav", mostrarAvatar = true, voz, avatar = "poses", zoomSuave = true, ladoAvatar = "izquierda", estiloSubtitulos = "clasico", oscurecerArriba = true , tamSubtitulos, volumenEfectos = 1 }: Props<I>) {
+export function ReelBase<I extends string>({ escenas, dibujos, efectos, volumenMusica = 0.16, musica = "sfx/musica.wav", mostrarAvatar = true, voz, avatar = "poses", zoomSuave = true, ladoAvatar = "derecha", estiloSubtitulos = "clasico", oscurecerArriba = true , tamSubtitulos, volumenEfectos = 1 }: Props<I>) {
   const frame = useCurrentFrame();
   const inicios = iniciosDe(escenas);
   const duracion = duracionDe(escenas);
