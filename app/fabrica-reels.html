@@ -1,5 +1,5 @@
 <title>Fábrica de Reels</title>
-<meta name="claude:search" content="Página para encargar vídeos verticales para redes con todas las opciones: tipo de vídeo, estilo visual, personajes y escenarios 3D, tono, voz, música, efectos, subtítulos, avatar, partes, portada y publicación. Tiene plantillas rápidas, un resumen del pedido y una lista de pedidos con su estado. Parecido a un panel de encargos o a un configurador de vídeo.">
+<meta name="claude:search" content="Página para encargar vídeos verticales para redes con todas las opciones: tipo de vídeo, estilo visual, personajes y escenarios 3D, tono, voz, música, efectos, subtítulos, avatar, partes, portada y publicación. Los estilos, los personajes 3D y los escenarios se eligen con fotos de referencia. Tiene plantillas rápidas, un resumen del pedido y una lista de pedidos con su estado. Parecido a un panel de encargos o a un configurador de vídeo.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
 <style>
@@ -54,6 +54,21 @@ textarea{ min-height:96px; resize:vertical }
 .chips input:checked + label{ background:var(--ink); color:var(--bg); border-color:var(--ink) }
 .chips input:focus-visible + label{ outline:2px solid var(--rec); outline-offset:2px }
 .chips input:disabled + label{ opacity:.45; cursor:default }
+.tarjetas{ display:grid; grid-template-columns:repeat(auto-fill, minmax(92px, 1fr)); gap:8px }
+.tarjetas input{ position:absolute; opacity:0; pointer-events:none }
+.tarjetas label{ position:relative; display:grid; border:2px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg); cursor:pointer; font-weight:500 }
+.tarjetas label:hover{ border-color:var(--muted) }
+.tarjetas img, .tarjetas .sinfoto{ display:block; width:100%; aspect-ratio:3/4; height:auto; object-fit:cover }
+.tarjetas .sinfoto{ display:grid; place-items:center; font:800 2.4rem var(--display); color:var(--muted); background:repeating-linear-gradient(-45deg, var(--surface) 0 10px, var(--bg) 10px 20px) }
+.tarjetas .pie{ display:grid; padding:6px 8px 8px; font-size:.82rem; line-height:1.25 }
+.tarjetas .pie small{ color:var(--muted); font-size:.75rem }
+.tarjetas input:checked + label{ border-color:var(--rec); box-shadow:0 0 0 2px var(--rec) }
+.tarjetas input:checked + label::after{ content:"✓"; position:absolute; top:6px; right:6px; width:24px; height:24px; border-radius:50%; background:var(--rec); color:var(--rec-ink); font:700 .85rem/24px var(--body); text-align:center }
+.tarjetas input:focus-visible + label{ outline:2px solid var(--rec); outline-offset:2px }
+.tira{ display:flex; gap:6px; overflow-x:auto }
+.tira img{ width:64px; height:auto; aspect-ratio:3/4; object-fit:cover; border-radius:8px; flex:none }
+.mini{ width:44px; height:auto; aspect-ratio:3/4; object-fit:cover; border-radius:8px; flex:none }
+.cab .tema{ flex:1 }
 .dos{ display:grid; gap:16px }
 @media (min-width:640px){ .dos{ grid-template-columns:minmax(0,1fr) minmax(0,1fr) } }
 .plantillas{ display:flex; gap:8px; flex-wrap:wrap }
@@ -162,6 +177,7 @@ button:disabled{ opacity:.55; cursor:default }
       <section class="claqueta" aria-labelledby="tRes">
         <div class="linea" aria-hidden="true"></div>
         <h2 id="tRes">Tu pedido</h2>
+        <div class="tira" id="tira" aria-hidden="true"></div>
         <dl id="resumen"></dl>
         <button class="principal" id="enviar" type="submit" form="form">Crear vídeo</button>
         <p class="aviso" id="avisoForm" role="status" style="color:inherit;opacity:.85"></p>
@@ -192,16 +208,16 @@ const G = {
   guion: { def:"claude", ops:[["claude","Lo escribe Claude",""],["mio","Tengo mi guion",""]]},
   estilo: { def:"libre", ops:[
     ["libre","Que elija Claude","Elige tú el estilo que mejor cuente el tema."],
-    ["2d","Personaje 2D","Personaje 2D (src/comun/Personaje2D.tsx) con su línea de tiempo de acciones, como en src/MillonHoyV2."],
-    ["3d","Mundo 3D","Mundo 3D (src/comun/Mundo3D.tsx, render con --gl=swangle) con personajes de Personajes3D.tsx y escenarios de Escenarios3D.tsx; renderiza por tramos con --frames si pasa de ~25 min."],
-    ["mapa","Mapa histórico","Mapa con fronteras reales (src/Colon/Mapa.tsx: cámara, niebla, rutas). Sin avatar."],
-    ["globo","Globo terráqueo","Globo que gira (src/comun/Globo.tsx, ejemplo src/VueltaMundo). Sin avatar."],
-    ["terror","Terror realista","Kit de terror realista (src/comun/Terror/: Mujer, Conserje, PersonaRealista, ManoRealista, cámara de seguridad, efectos), como src/Planta13."],
-    ["iso","Isométrico","Escenas isométricas (src/comun/Iso.tsx), como src/Belmez."],
-    ["nieve","Cine de montaña","Realista cinematográfico de nieve y montaña (src/Dyatlov/Vistas.tsx)."]]},
-  personajes: { multi:true, def:[], ops:["Capitana Brisa","Tobías","Zorp","Ramsés","Lulú","Hada Merengue","Sheriff Rosa","Dani"].map((n) => [n, n, n]) },
+    ["2d","Personaje 2D","Personaje 2D (src/comun/Personaje2D.tsx) con su línea de tiempo de acciones, como en src/MillonHoyV2.", "s_2d"],
+    ["3d","Mundo 3D","Mundo 3D (src/comun/Mundo3D.tsx, render con --gl=swangle) con personajes de Personajes3D.tsx y escenarios de Escenarios3D.tsx; renderiza por tramos con --frames si pasa de ~25 min.", "s_3d"],
+    ["mapa","Mapa histórico","Mapa con fronteras reales (src/Colon/Mapa.tsx: cámara, niebla, rutas). Sin avatar.", "s_mapa"],
+    ["globo","Globo terráqueo","Globo que gira (src/comun/Globo.tsx, ejemplo src/VueltaMundo). Sin avatar.", "s_globo"],
+    ["terror","Terror realista","Kit de terror realista (src/comun/Terror/: Mujer, Conserje, PersonaRealista, ManoRealista, cámara de seguridad, efectos), como src/Planta13.", "s_terror"],
+    ["iso","Isométrico","Escenas isométricas (src/comun/Iso.tsx), como src/Belmez.", "s_iso"],
+    ["nieve","Cine de montaña","Realista cinematográfico de nieve y montaña (src/Dyatlov/Vistas.tsx).", "s_nieve"]]},
+  personajes: { multi:true, def:[], ops:[["Capitana Brisa","capitanaBrisa","pirata"],["Tobías","tobias","pingüino"],["Zorp","zorp","alienígena"],["Ramsés","ramses","momia"],["Lulú","lulu","malabarista"],["Hada Merengue","hadaMerengue","hada"],["Sheriff Rosa","sheriffRosa","vaquera"],["Dani","dani","futbolista"]].map(([n, f, t]) => [n, n, n, "p_" + f, t]) },
   escenario: { def:"auto", ops:[["auto","Que elija Claude","el que mejor encaje"],
-    ...[["isla","Isla pirata"],["polo","Polo Norte"],["marte","Marte"],["egipto","Egipto"],["feria","Feria"],["golosinas","Golosinas"],["oeste","Oeste"],["estadio","Estadio"]].map(([v,l]) => [v,l,l])]},
+    ...[["isla","Isla pirata"],["polo","Polo Norte"],["marte","Marte"],["egipto","Egipto"],["feria","Feria"],["golosinas","Golosinas"],["oeste","Oeste"],["estadio","Estadio"]].map(([v,l]) => [v,l,l,"e_" + v])]},
   avatar: { def:"poses", ops:[["poses","Sí, pequeño abajo a la izquierda","Avatar con poses en la esquina inferior izquierda (por defecto de ReelBase)."],["no","Sin avatar","Sin avatar (mostrarAvatar={false})."]]},
   tono: { def:"auto", ops:[["auto","Que elija Claude","el que pida el tema"],["divertido","Divertido","divertido y rápido"],["curioso","Curioso","de datos curiosos, con sorpresa"],["misterio","Misterio","de misterio, con intriga"],["terror","Terror","de terror, inquietante"],["educativo","Educativo","educativo y claro"],["epico","Épico","épico y grandioso"],["emotivo","Emotivo","emotivo"]]},
   duracion: { def:"45", ops:["30","45","60","90","120"].map((s) => [s, s + " s", s]) },
@@ -244,10 +260,16 @@ const lista = (g, vs) => (vs || []).map((v) => G[g].ops.find((o) => o[0] === v))
 // Pinta las fichas de cada grupo
 for (const [g, def] of Object.entries(G)) {
   const caja = document.querySelector(`[data-g="${g}"]`);
-  def.ops.forEach(([v, etiqueta], i) => {
+  const conFotos = def.ops.some((o) => o[3]);
+  if (conFotos) caja.className = "tarjetas";
+  def.ops.forEach(([v, etiqueta, , img, sub], i) => {
     const id = `${g}_${i}`;
     const inp = h("input", { type: def.multi ? "checkbox" : "radio", name: g, id, value: v });
-    caja.append(inp, h("label", { for: id, text: etiqueta }));
+    if (!conFotos) { caja.append(inp, h("label", { for: id, text: etiqueta })); return; }
+    const foto = img ? h("img", { src: `ref/${img}.jpg`, alt: "", loading: "lazy", width: "240", height: "320" }) : h("span", { class: "sinfoto", text: "?" });
+    const pie = h("span", { class: "pie" }, h("b", { text: etiqueta }));
+    if (sub) pie.append(h("small", { text: sub }));
+    caja.append(inp, h("label", { for: id }, foto, pie));
   });
 }
 
@@ -314,7 +336,16 @@ function filas(o) {
   return f;
 }
 
+function fotosDe(o) {
+  if (o.tipo === "clips") return [];
+  const f = [op("estilo", o.estilo)[3]];
+  if (o.estilo === "3d") { f.push(...lista("personajes", o.personajes).map((x) => x[3])); if (o.escenario !== "auto") f.push(op("escenario", o.escenario)[3]); }
+  return f.filter(Boolean);
+}
+
 function pintarResumen(o) {
+  $("tira").replaceChildren(...fotosDe(o).map((f) => h("img", { src: `ref/${f}.jpg`, alt: "", width: "240", height: "320" })));
+  $("tira").hidden = !$("tira").childElementCount;
   $("resumen").replaceChildren(...filas(o).flatMap(([k, v]) => [h("dt", { text: k }), h("dd", { text: v })]));
 }
 
@@ -442,8 +473,10 @@ function pintar(textoCopia) {
     }
     if (p.sesion) acciones.append(h("a", { class: "boton", href: "https://claude.ai/code/" + p.sesion, target: "_blank", rel: "noopener", text: "Abrir en Claude" }));
 
+    const mini = p.tipo ? fotosDe(p)[0] : op("estilo", p.estilo)[3];
     const li = h("li", { class: "pedido" },
       h("div", { class: "cab" },
+        mini ? h("img", { class: "mini", src: `ref/${mini}.jpg`, alt: "", width: "240", height: "320" }) : "",
         h("p", { class: "tema", text: p.tema }),
         h("span", { class: "pill e-" + estado, text: ESTADOS[estado] })),
       h("p", { class: "meta", text: `${meta(p)} · ${fecha}` }));
