@@ -1,5 +1,5 @@
 // "El Imperio otomano" — mapa plano dibujado (aspecto de Napoleón) con el motor «Tierra». Sin avatar.
-// Voz: es-MX-JorgeNeural (edge-tts, gratis; no quedaban créditos de ElevenLabs para dos voces).
+// Voz: Gerardo (ElevenLabs, «Gerardo - Cool Latin American voice»).
 // Datos: Osmán I funda el beylik hacia 1299 (Söğüt/Bursa); «otomano» viene de Osmán (Uthman); paso a Europa en 1354
 // (Galípoli) y Balcanes (Kosovo, 1389); Mehmed II toma Constantinopla en 1453 y la hace capital; Selim I conquista Siria
 // y Egipto (1516–1517) y el jerifato de La Meca se somete; Solimán el Magnífico: Mohács (1526) y primer sitio de Viena

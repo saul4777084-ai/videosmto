@@ -7,7 +7,7 @@ import { crearIlustraciones } from "./Ilustraciones";
 const DIBUJOS = crearIlustraciones(ESCENARIOS);
 
 // Vídeo de mapas: SIN avatar (lo pidió el usuario) y sin voz mientras tiempos.json sea "provisional".
-// El Imperio otomano: mapa dibujado con el aspecto de Napoleón, voz Edge (Jorge); subtítulos clásicos (60).
+// El Imperio otomano: mapa dibujado con el aspecto de Napoleón, voz de Gerardo; subtítulos clásicos (60).
 export const ReelOtomanos: React.FC = () => (
   <ReelBase
     escenas={ESCENAS}
