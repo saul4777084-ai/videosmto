@@ -40,6 +40,9 @@
   (Alternativa: estilo "mapa" + `src/comun/PiezasTierra.tsx`, el de los vídeos de mapas virales.)
   Texturas: `scripts/texturas_mapa.py [region]` (añade regiones en REGIONES). Sin voz: `scripts/tiempos_sin_voz.py`.
   Fotogramas sueltos para revisar: `node scripts/fotos.mjs COMPOSICION CARPETA FRAME...`.
+  **Render de mapas (Tierra) SIEMPRE con `--concurrency=1`:** con varias pestañas Chromium mete fotogramas rotos y
+  rutas/etiquetas que parpadean. No renderices nada más en paralelo. Comprueba el MP4 con
+  `python3 scripts/parpadeo.py VIDEO.mp4` (detecta fotogramas que cambian y vuelven) antes de entregarlo.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 
