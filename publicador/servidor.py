@@ -5,7 +5,8 @@ Vigila la carpeta videos/ y, a las horas que elijas, publica el siguiente vídeo
 redes activadas, con la descripción que tenga en publicaciones/descripciones.md.
 
 Uso:  PUBLICADOR_CLAVE="tu-clave" python3 publicador/servidor.py      → http://localhost:8790
-Solo usa la biblioteca estándar de Python (sin pip). Ver publicador/README.md.
+Solo usa la biblioteca estándar de Python. Para que escriba solo los títulos, descripciones y hashtags
+(redactor.py) hace falta además `pip install anthropic` y una clave de Claude. Ver publicador/README.md.
 """
 import base64
 import hmac
@@ -21,6 +22,8 @@ import urllib.parse
 import urllib.request
 from datetime import datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+import redactor
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
@@ -41,10 +44,14 @@ CONFIG_INICIAL = {
     "youtube": {"client_id": "", "client_secret": "", "refresh_token": "", "privacidad": "public"},
     "tiktok": {"client_key": "", "client_secret": "", "redirect_uri": "", "access_token": "", "refresh_token": "", "expira": 0, "privacidad": "PUBLIC_TO_EVERYONE"},
     "facebook": {"page_id": "", "page_token": "", "pagina": "", "version": "v23.0"},
+    # Textos con IA: si un vídeo no tiene sección en descripciones.md, Claude la escribe
+    "redactor": {"auto": True, "clave": "", "modelo": redactor.MODELO, "notas": ""},
 }
 
 candado = threading.RLock()
 publicando = threading.Lock()
+redactando = threading.Lock()
+REINTENTO_IA = 3600  # segundos entre intentos del redactor si falla
 
 
 # ------------------------------------------------------------------ guardar y leer
@@ -103,6 +110,14 @@ def limpiar(linea):
     return linea.replace("**", "").strip()
 
 
+def tiene_texto(nombre):
+    try:
+        md = open(DESCRIPCIONES, encoding="utf-8").read()
+    except FileNotFoundError:
+        return False
+    return f"videos/{nombre}`" in md or f"videos/{nombre})" in md
+
+
 def textos_de(nombre):
     """Busca en descripciones.md la sección del vídeo y saca el texto de TikTok y el de YouTube/Facebook."""
     base = {"tiktok": "", "titulo": "", "descripcion": ""}
@@ -158,6 +173,7 @@ def buscar_videos():
                     "estado": "antiguo" if primer_arranque else "pendiente",
                     "orden": max([v.get("orden", 0) for v in estado["videos"].values()] + [0]) + 1,
                     "textos": textos_de(a),
+                    "origen": "md" if tiene_texto(a) else "nombre",
                     "redes": {},
                     "visto": datetime.now().isoformat(timespec="seconds"),
                 }
@@ -388,6 +404,67 @@ def conectada(red):
     return bool(c["page_token"] if red == "facebook" else c["refresh_token"])
 
 
+def redactor_listo():
+    r = config["redactor"]
+    return redactor.sdk_disponible() and bool(r["clave"] or os.environ.get("ANTHROPIC_API_KEY"))
+
+
+def sin_texto(v, nombre):
+    """True si el vídeo solo tiene el título sacado del nombre del archivo."""
+    if "origen" not in v:
+        v["origen"] = "md" if tiene_texto(nombre) else "nombre"
+    if v["origen"] == "nombre" and tiene_texto(nombre):  # alguien escribió su sección a mano
+        v["origen"], v["textos"] = "md", textos_de(nombre)
+    return v["origen"] == "nombre"
+
+
+def redactar_video(nombre, forzar=False):
+    """Pide a Claude los textos del vídeo, los guarda en la cola y en descripciones.md. True si salió bien."""
+    with redactando:
+        with candado:
+            v = estado["videos"][nombre]
+            v["ia"] = {"estado": "escribiendo", "fecha": time.time()}
+        log(f"✍️ Escribiendo título, descripción y hashtags de {nombre}…")
+        try:
+            r = config["redactor"]
+            md = open(DESCRIPCIONES, encoding="utf-8").read() if os.path.exists(DESCRIPCIONES) else ""
+            t = redactor.redactar(nombre, os.path.join(CARPETA_VIDEOS, nombre), md, r["clave"], r["modelo"], r["notas"])
+            with candado:
+                if not forzar and tiene_texto(nombre) and v.get("origen") == "md":  # ya lo había escrito alguien mientras tanto
+                    v["ia"] = {"estado": "hecho", "fecha": time.time()}
+                    guardar_json(RUTA_ESTADO, estado)
+                    return True
+                if not tiene_texto(nombre):
+                    redactor.anadir_a_descripciones(DESCRIPCIONES, t["seccion_md"])
+                v["textos"] = {k: t[k] for k in ("tiktok", "titulo", "descripcion")}
+                v["origen"] = "ia"
+                v["ia"] = {"estado": "hecho", "fecha": time.time()}
+                guardar_json(RUTA_ESTADO, estado)
+            log(f"✓ Textos listos para {nombre}: «{t['titulo']}»")
+            return True
+        except Exception as e:  # noqa: BLE001
+            detalle = str(e) if isinstance(e, redactor.ErrorRedactor) else f"{type(e).__name__}: {e}"
+            with candado:
+                v["ia"] = {"estado": "error", "fecha": time.time(), "error": ocultar(detalle)}
+                guardar_json(RUTA_ESTADO, estado)
+            log(f"✗ Redactor ({nombre}): {ocultar(detalle)}")
+            if not isinstance(e, redactor.ErrorRedactor):
+                traceback.print_exc()
+            return False
+
+
+def redactar_pendientes():
+    """Escribe en segundo plano los textos de los vídeos en cola que no tienen sección propia."""
+    if not config["redactor"]["auto"] or not redactor_listo() or redactando.locked():
+        return
+    with candado:
+        faltan = [n for n, v in sorted(estado["videos"].items(), key=lambda kv: kv[1]["orden"])
+                  if v["estado"] == "pendiente" and os.path.exists(os.path.join(CARPETA_VIDEOS, n)) and sin_texto(v, n)
+                  and not (v.get("ia", {}).get("estado") == "error" and time.time() - v["ia"]["fecha"] < REINTENTO_IA)]
+    if faltan:
+        threading.Thread(target=redactar_video, args=(faltan[0],), daemon=True).start()
+
+
 def publicar(nombre):
     """Publica un vídeo en todas las redes activadas donde aún no esté. Devuelve True si todo fue bien."""
     if not publicando.acquire(blocking=False):
@@ -399,6 +476,12 @@ def publicar(nombre):
             v = estado["videos"][nombre]
             if not any(v["textos"].values()):
                 v["textos"] = textos_de(nombre)
+            falta = sin_texto(v, nombre)
+        if falta and config["redactor"]["auto"] and redactor_listo():
+            if not redactar_video(nombre):
+                log(f"No publico {nombre} sin textos; lo reintento en el próximo turno")
+                return False
+        with candado:
             textos = dict(v["textos"])
         todo_ok = True
         for red in REDES:
@@ -434,6 +517,7 @@ def bucle():
     while True:
         try:
             buscar_videos()
+            redactar_pendientes()
             ahora = datetime.now()
             turno = ahora.strftime("%Y-%m-%d ") + ahora.strftime("%H:%M")
             if config["automatico"] and ahora.strftime("%H:%M") in [h.zfill(5) for h in config["horarios"]] and turno not in estado["turnos"]:
@@ -456,7 +540,8 @@ def bucle():
 def vista_estado():
     with candado:
         videos = [
-            {"nombre": n, **{k: v[k] for k in ("estado", "orden", "textos", "redes")}, "existe": os.path.exists(os.path.join(CARPETA_VIDEOS, n))}
+            {"nombre": n, **{k: v[k] for k in ("estado", "orden", "textos", "redes")}, "existe": os.path.exists(os.path.join(CARPETA_VIDEOS, n)),
+             "origen": v.get("origen", "md"), "ia": {k: x for k, x in v.get("ia", {}).items() if k != "fecha"}}
             for n, v in sorted(estado["videos"].items(), key=lambda kv: (kv[1]["estado"] != "pendiente", kv[1]["orden"]))
         ]
         return {
@@ -466,6 +551,9 @@ def vista_estado():
                 "tiktok": {"conectada": conectada("tiktok"), "client_key": config["tiktok"]["client_key"], "tiene_secreto": bool(config["tiktok"]["client_secret"]), "redirect_uri": config["tiktok"]["redirect_uri"], "privacidad": config["tiktok"]["privacidad"]},
                 "facebook": {"conectada": conectada("facebook"), "pagina": config["facebook"]["pagina"], "version": config["facebook"]["version"]},
             },
+            "redactor": {"auto": config["redactor"]["auto"], "tiene_clave": bool(config["redactor"]["clave"] or os.environ.get("ANTHROPIC_API_KEY")),
+                         "modelo": config["redactor"]["modelo"], "notas": config["redactor"]["notas"], "sdk": redactor.sdk_disponible(),
+                         "trabajando": redactando.locked()},
             "videos": videos,
             "proximo": proximo_turno(),
             "siguiente": siguiente_pendiente(),
@@ -586,6 +674,21 @@ class App(BaseHTTPRequestHandler):
             guardar()
             log(f"Facebook conectado a la página «{config['facebook']['pagina']}»")
             return {"paginas": paginas}
+        if ruta == "/api/redactor":
+            with candado:
+                r = config["redactor"]
+                if "auto" in d:
+                    r["auto"] = bool(d["auto"])
+                if d.get("clave"):
+                    r["clave"] = d["clave"].strip()
+                if d.get("borrar_clave"):
+                    r["clave"] = ""
+                if d.get("modelo"):
+                    r["modelo"] = d["modelo"].strip()
+                if "notas" in d:
+                    r["notas"] = str(d["notas"])[:2000]
+                guardar()
+            return None
         if ruta == "/api/desconectar":
             red = d["red"]
             with candado:
@@ -611,11 +714,19 @@ class App(BaseHTTPRequestHandler):
                         v["orden"], cola[j]["orden"] = cola[j]["orden"], v["orden"]
                 elif acc == "textos":
                     v["textos"] = {k: str(d["textos"].get(k, "")) for k in ("tiktok", "titulo", "descripcion")}
+                    v["origen"] = "manual"
                 elif acc == "recargar":
                     v["textos"] = textos_de(n)
+                    v["origen"] = "md" if tiene_texto(n) else "nombre"
                 guardar_json(RUTA_ESTADO, estado)
             if acc == "publicar":
                 threading.Thread(target=publicar, args=(n,), daemon=True).start()
+            if acc == "redactar":
+                if not redactor_listo():
+                    raise ErrorRed("Pon antes la clave de Claude (y pip install anthropic)")
+                if redactando.locked():
+                    raise ErrorRed("Ya estoy escribiendo otro; espera un momento")
+                threading.Thread(target=redactar_video, args=(n, True), daemon=True).start()
             return None
         raise ErrorRed("acción desconocida")
 
@@ -630,6 +741,7 @@ def main():
     host = os.environ.get("PUBLICADOR_HOST", "127.0.0.1")
     print(f"Publicador en http://localhost:{PUERTO}  (vídeos: {CARPETA_VIDEOS})")
     print("Contraseña activada (usuario: publicador)" if CLAVE else "Sin contraseña: úsalo solo en este aparato")
+    print("Redactor IA: " + ("listo" if redactor_listo() else "sin clave o sin `pip install anthropic`") + (" (automático)" if config["redactor"]["auto"] else " (manual)"))
     print(f"Próximo turno: {proximo_turno()} · modo {'automático' if config['automatico'] else 'manual'}{' · SIMULACRO' if config['simulacro'] else ''}")
     ThreadingHTTPServer((host, PUERTO), App).serve_forever()
 

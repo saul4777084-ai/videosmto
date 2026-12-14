@@ -3780,9 +3780,9 @@
     "semantic_hash": ""
   },
   "app/fabrica-reels.html": {
-    "mtime": 1795124762.2335885,
-    "seen": 1795126110.688915,
-    "ast_hash": "f4d2f3235f7aeee1743efbc443c23212",
+    "mtime": 1797275677.6918283,
+    "seen": 1797276194.1390572,
+    "ast_hash": "a030a0cc922597fdbabed47585d67d33",
     "semantic_hash": ""
   },
   "src/Inmovil/Astronautas3D.tsx": {
@@ -4116,21 +4116,21 @@
     "semantic_hash": ""
   },
   "publicador/servidor.py": {
-    "mtime": 1795370502.1676855,
-    "seen": 1795370573.0366862,
-    "ast_hash": "544c8dc6cf5ed99297daabe0348015f4",
+    "mtime": 1797276104.1131814,
+    "seen": 1797276194.1382492,
+    "ast_hash": "7e3ed8d9f6ce2c1a0f737f0212a41459",
     "semantic_hash": ""
   },
   "publicador/README.md": {
-    "mtime": 1795370558.5092561,
-    "seen": 1795370573.0372791,
-    "ast_hash": "475b2debd9e7b09944a6026670435371",
+    "mtime": 1797276181.0355556,
+    "seen": 1797276194.1390676,
+    "ast_hash": "71d7671b1b0222ab5a3821b85b77a9da",
     "semantic_hash": ""
   },
   "publicador/index.html": {
-    "mtime": 1795370462.3292503,
-    "seen": 1795370573.0372808,
-    "ast_hash": "9b1773306c3ab9a8e25e879ac2d229ac",
+    "mtime": 1797276122.2345352,
+    "seen": 1797276194.1390696,
+    "ast_hash": "925ae59102bbe8d1c42d3b4a8b39bbe0",
     "semantic_hash": ""
   },
   "src/TurnoNoche2/Ilustraciones.tsx": {
@@ -5139,6 +5139,150 @@
     "mtime": 1797095987.866879,
     "seen": 1797096298.412352,
     "ast_hash": "147b045348dd1fc727a719a3e49806ca",
+    "semantic_hash": ""
+  },
+  "publicador/redactor.py": {
+    "mtime": 1797276068.3740215,
+    "seen": 1797276194.1382453,
+    "ast_hash": "8211eaadde6327b1cbfe07e59d22a0b9",
+    "semantic_hash": ""
+  },
+  "app/ref/e_egipto.jpg": {
+    "mtime": 1797275648.9580066,
+    "seen": 1797276194.13915,
+    "ast_hash": "6221fdd043b57b3a89d3a9892239f562",
+    "semantic_hash": ""
+  },
+  "app/ref/e_estadio.jpg": {
+    "mtime": 1797275649.0764754,
+    "seen": 1797276194.1391518,
+    "ast_hash": "5012145d1c47a0b37f764dc12000d824",
+    "semantic_hash": ""
+  },
+  "app/ref/e_feria.jpg": {
+    "mtime": 1797275648.9900067,
+    "seen": 1797276194.1391532,
+    "ast_hash": "8a21f997a643c64603eb0ac61efb2e0d",
+    "semantic_hash": ""
+  },
+  "app/ref/e_golosinas.jpg": {
+    "mtime": 1797275649.0140066,
+    "seen": 1797276194.1391544,
+    "ast_hash": "959c7fd9943510e2fac454a396fb2703",
+    "semantic_hash": ""
+  },
+  "app/ref/e_isla.jpg": {
+    "mtime": 1797275648.866565,
+    "seen": 1797276194.1391556,
+    "ast_hash": "964816a09cd10041e6774bb83fc94376",
+    "semantic_hash": ""
+  },
+  "app/ref/e_marte.jpg": {
+    "mtime": 1797275648.9258432,
+    "seen": 1797276194.1391568,
+    "ast_hash": "5991e8064fe124144ee0c6b583f11a31",
+    "semantic_hash": ""
+  },
+  "app/ref/e_oeste.jpg": {
+    "mtime": 1797275649.0447733,
+    "seen": 1797276194.1391585,
+    "ast_hash": "efc303a385cb2eeb67412a777748b2a1",
+    "semantic_hash": ""
+  },
+  "app/ref/e_polo.jpg": {
+    "mtime": 1797275648.8987937,
+    "seen": 1797276194.1391602,
+    "ast_hash": "18b86102674d804fdd3e3478de1f2bbb",
+    "semantic_hash": ""
+  },
+  "app/ref/p_capitanaBrisa.jpg": {
+    "mtime": 1797275648.6876764,
+    "seen": 1797276194.1391616,
+    "ast_hash": "6badb87f7c4c3e0043b6c9bcec102968",
+    "semantic_hash": ""
+  },
+  "app/ref/p_dani.jpg": {
+    "mtime": 1797275648.8307815,
+    "seen": 1797276194.1391628,
+    "ast_hash": "97b34865853246dab41dabdcc190f7ff",
+    "semantic_hash": ""
+  },
+  "app/ref/p_hadaMerengue.jpg": {
+    "mtime": 1797275648.7903311,
+    "seen": 1797276194.1391644,
+    "ast_hash": "f32f73e084d08866e844e7110e9c48ea",
+    "semantic_hash": ""
+  },
+  "app/ref/p_lulu.jpg": {
+    "mtime": 1797275648.7704382,
+    "seen": 1797276194.1391656,
+    "ast_hash": "5819916522cfd37102f36765e60a201b",
+    "semantic_hash": ""
+  },
+  "app/ref/p_ramses.jpg": {
+    "mtime": 1797275648.7502031,
+    "seen": 1797276194.139167,
+    "ast_hash": "244b7827f5f2819750d7acab9cad578e",
+    "semantic_hash": ""
+  },
+  "app/ref/p_sheriffRosa.jpg": {
+    "mtime": 1797275648.8099558,
+    "seen": 1797276194.1391683,
+    "ast_hash": "eeb65ba7f256e6ff9429f3a424c4c7f3",
+    "semantic_hash": ""
+  },
+  "app/ref/p_tobias.jpg": {
+    "mtime": 1797275648.7098708,
+    "seen": 1797276194.1391697,
+    "ast_hash": "3a682d028afcf99dec4db3e3742c6022",
+    "semantic_hash": ""
+  },
+  "app/ref/p_zorp.jpg": {
+    "mtime": 1797275648.7301397,
+    "seen": 1797276194.1391711,
+    "ast_hash": "5fe4e45bf5eefb4b7870154be02df468",
+    "semantic_hash": ""
+  },
+  "app/ref/s_2d.jpg": {
+    "mtime": 1797275649.184304,
+    "seen": 1797276194.1391723,
+    "ast_hash": "a88c5f6fdb69f20ca27180737ee51150",
+    "semantic_hash": ""
+  },
+  "app/ref/s_3d.jpg": {
+    "mtime": 1797275649.1543407,
+    "seen": 1797276194.139174,
+    "ast_hash": "964816a09cd10041e6774bb83fc94376",
+    "semantic_hash": ""
+  },
+  "app/ref/s_globo.jpg": {
+    "mtime": 1797275649.1186285,
+    "seen": 1797276194.139175,
+    "ast_hash": "510922bed3f86721a1570cc2b572c644",
+    "semantic_hash": ""
+  },
+  "app/ref/s_iso.jpg": {
+    "mtime": 1797275649.191387,
+    "seen": 1797276194.1391761,
+    "ast_hash": "7768756f180eeb7a87d4bc74b7380bad",
+    "semantic_hash": ""
+  },
+  "app/ref/s_mapa.jpg": {
+    "mtime": 1797275649.1867204,
+    "seen": 1797276194.1391776,
+    "ast_hash": "56c6a7c6d641763e158c82b86e4637a4",
+    "semantic_hash": ""
+  },
+  "app/ref/s_nieve.jpg": {
+    "mtime": 1797275649.193671,
+    "seen": 1797276194.1391788,
+    "ast_hash": "f7f33816b7cb76463886a49fb0dd01b7",
+    "semantic_hash": ""
+  },
+  "app/ref/s_terror.jpg": {
+    "mtime": 1797275649.189003,
+    "seen": 1797276194.1391802,
+    "ast_hash": "0631028840f41cacf7377b940a1a9b7d",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

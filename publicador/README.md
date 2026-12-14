@@ -10,7 +10,7 @@ Publica tus vídeos solo en **TikTok**, **YouTube Shorts** y **Facebook** (Reels
 
 ## 1. Arrancar
 
-Solo necesita Python 3: no hay que instalar nada más.
+Solo necesita Python 3 (para los textos automáticos, además `pip install anthropic` y ffmpeg: ver 1b).
 
 Windows (PowerShell):
 ```powershell
@@ -32,6 +32,25 @@ Opciones: `PUBLICADOR_PUERTO` (8790 por defecto), `PUBLICADOR_VIDEOS` (otra carp
 `PUBLICADOR_HOST=0.0.0.0` para abrirlo desde el móvil en tu red (solo con contraseña puesta).
 
 **Primero prueba con «Simulacro»:** hace todo (cola, horarios, textos) menos subir los vídeos.
+
+## 1b. Títulos, descripciones y hashtags automáticos (IA)
+
+Si un vídeo nuevo no tiene su sección en `publicaciones/descripciones.md`, el publicador se la pide a Claude:
+mira 6 fotogramas del vídeo, su guion (`src/<Video>/guion.json`, si lo encuentra) y el estilo de tus últimas
+descripciones, y escribe el texto de TikTok/Reels (gancho + 6–9 hashtags) y el título y la descripción de
+YouTube/Facebook (3–5 hashtags). Lo guarda en la cola y lo añade a `descripciones.md` con la marca
+«textos escritos por el Publicador», así puedes revisarlo o cambiarlo antes de que se publique.
+
+1. Instala la librería (una vez): `pip install anthropic`. Necesitas también ffmpeg para que vea el vídeo.
+   En Termux, si `pip` falla al compilar, instala antes `pkg install rust` y repite.
+2. Crea una clave en https://console.anthropic.com (API Keys) y pégala en la tarjeta **✨ Textos automáticos**.
+   Se guarda solo en `publicador/config.json` (no se sube a GitHub). También vale la variable `ANTHROPIC_API_KEY`.
+3. Con «Escribirlos solo» activado, los escribe en cuanto llega el vídeo. Si falla, lo reintenta cada hora y
+   **no publica ese vídeo sin texto**: espera al siguiente turno. El botón **✨ Escribir con IA** de cada vídeo
+   los vuelve a escribir cuando quieras (no toca lo que ya hay en `descripciones.md`).
+4. En «Indicaciones fijas» puedes poner tu firma, hashtags fijos o el tono que quieres.
+
+Cada vídeo cuesta unos céntimos de la API de Claude.
 
 ## 2. Conectar las redes (una sola vez)
 

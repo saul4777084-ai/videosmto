@@ -53,6 +53,20 @@
   </section>
 
   <section>
+    <h2>✨ Textos automáticos (IA)</h2>
+    <div class="gris">Si un vídeo no tiene su sección en <b>descripciones.md</b>, Claude mira el vídeo y su guion y escribe el <b>título</b>, la <b>descripción</b> y los <b>hashtags</b> con el estilo de tus publicaciones. Los guarda en descripciones.md y en la cola, y puedes cambiarlos antes de que se publiquen.</div>
+    <div class="fila" style="margin-top:8px"><span id="est-ia"></span></div>
+    <label class="toggle" style="margin-top:8px"><input type="checkbox" id="ia-auto"> Escribirlos solo en cuanto llega un vídeo nuevo</label>
+    <label>Clave de la API de Claude (console.anthropic.com → API Keys)</label>
+    <div class="fila"><input type="password" id="ia-clave" style="flex:1" placeholder="sk-ant-…"><button class="peligro" onclick="borrarClave()">Borrar clave</button></div>
+    <label>Indicaciones fijas (opcional): tu firma, hashtags que siempre quieres, tono…</label>
+    <textarea id="ia-notas" placeholder="Ej.: termina siempre con «Sígueme para la parte 2». Usa siempre #historiasdeterror en los de miedo."></textarea>
+    <label>Modelo</label>
+    <input type="text" id="ia-modelo">
+    <div class="fila" style="margin-top:10px"><button class="prim" onclick="guardarIA()">Guardar</button></div>
+  </section>
+
+  <section>
     <h2>Cola de vídeos</h2>
     <div class="gris" style="margin-bottom:6px">Cada vídeo nuevo que aparezca en <b>videos/</b> entra solo en la cola con su texto de <b>descripciones.md</b>. Los que ya estaban al instalar salen como «antiguo»: pulsa «Poner en cola» si quieres publicarlos.</div>
     <div id="videos"></div>
@@ -129,6 +143,7 @@ async function api(ruta, datos) {
   return j;
 }
 const RED = { tiktok: "TikTok", youtube: "YouTube", facebook: "Facebook" };
+const ORIGEN = { md: ["ok", "texto de descripciones.md"], ia: ["ok", "✨ texto escrito por IA"], manual: ["ok", "texto editado a mano"], nombre: ["aviso", "sin texto propio"] };
 const ESTADO = { pendiente: ["aviso", "en cola"], publicado: ["ok", "publicado"], error: ["mal", "con errores"], antiguo: ["", "antiguo"], omitido: ["", "fuera de la cola"] };
 
 function pintar(e) {
@@ -148,6 +163,12 @@ function pintar(e) {
     $("yt-id").value = c.youtube.client_id; $("yt-priv").value = c.youtube.privacidad;
     $("tt-key").value = c.tiktok.client_key; $("tt-redirect").value = c.tiktok.redirect_uri; $("tt-priv").value = c.tiktok.privacidad;
   }
+  const ia = e.redactor;
+  $("est-ia").innerHTML = !ia.sdk ? '<span class="chip mal">falta instalar: pip install anthropic</span>'
+    : !ia.tiene_clave ? '<span class="chip mal">falta la clave de Claude</span>'
+    : ia.trabajando ? '<span class="chip aviso">escribiendo…</span>' : `<span class="chip ok">listo${ia.auto ? " · automático" : " · manual"}</span>`;
+  const enIA = document.activeElement?.closest("section") === $("ia-auto").closest("section");
+  if (!enIA) { $("ia-auto").checked = ia.auto; $("ia-notas").value = ia.notas; $("ia-modelo").value = ia.modelo; $("ia-clave").placeholder = ia.tiene_clave ? "(guardada)" : "sk-ant-…"; }
   if (!editando) {
     $("videos").innerHTML = e.videos.map((v) => {
       const [cls, txt] = ESTADO[v.estado] || ["", v.estado];
@@ -159,8 +180,11 @@ function pintar(e) {
       return `<div class="video">
         <div class="fila"><span class="nombre">${n}</span> <span class="chip ${cls}">${txt}</span> ${redes} ${v.existe ? "" : '<span class="chip mal">archivo no encontrado</span>'}</div>
         ${errores}
+        <div class="gris" style="margin-top:4px">«${esc(v.textos.titulo)}» · <span class="chip ${(ORIGEN[v.origen] || ORIGEN.md)[0]}">${(ORIGEN[v.origen] || ORIGEN.md)[1]}</span>
+          ${v.ia.estado === "escribiendo" ? ' <span class="chip aviso">✍️ escribiendo…</span>' : ""}${v.ia.estado === "error" ? ` <span class="chip mal" title="${esc(v.ia.error)}">IA: ${esc(v.ia.error)}</span>` : ""}</div>
         <div class="fila" style="margin-top:6px">
           ${v.estado === "pendiente" ? `<button onclick="acc('${n}','subir')">↑</button><button onclick="acc('${n}','bajar')">↓</button><button onclick="acc('${n}','quitar')">Quitar de la cola</button>` : `<button onclick="acc('${n}','cola')">Poner en cola</button>`}
+          <button onclick="acc('${n}','redactar')">✨ Escribir con IA</button>
           <button class="prim" onclick="if(confirm('¿Publicar ${n} ahora en las redes activadas?')) acc('${n}','publicar')">Publicar ahora</button>
         </div>
         <details ontoggle="editando=[...document.querySelectorAll('details')].some(d=>d.open)">
@@ -177,7 +201,7 @@ function pintar(e) {
   reg.textContent = e.registro.join("\n") || "Sin actividad todavía."; if (abajo) reg.scrollTop = reg.scrollHeight;
 }
 async function refrescar() { try { pintar(await (await fetch("/api/estado")).json()); } catch (e) { $("resumen").textContent = "Sin conexión con el servidor"; } }
-async function acc(nombre, accion) { await api("/api/video", { nombre, accion }); aviso(accion === "publicar" ? "Publicando… mira el registro" : "Hecho"); editando = false; refrescar(); }
+async function acc(nombre, accion) { await api("/api/video", { nombre, accion }); aviso(accion === "publicar" ? "Publicando… mira el registro" : accion === "redactar" ? "Escribiendo los textos… tarda unos segundos" : "Hecho"); editando = false; refrescar(); }
 async function guardarTextos(n) {
   await api("/api/video", { nombre: n, accion: "textos", textos: { tiktok: $("tk-" + n).value, titulo: $("ti-" + n).value, descripcion: $("de-" + n).value } });
   aviso("Textos guardados"); editando = false; refrescar();
@@ -187,6 +211,11 @@ async function guardarAjustes() {
     redes: { tiktok: $("red-tiktok").checked, youtube: $("red-youtube").checked, facebook: $("red-facebook").checked } });
   aviso("Guardado"); document.activeElement.blur(); refrescar();
 }
+async function guardarIA() {
+  await api("/api/redactor", { auto: $("ia-auto").checked, clave: $("ia-clave").value, notas: $("ia-notas").value, modelo: $("ia-modelo").value });
+  $("ia-clave").value = ""; aviso("Guardado"); document.activeElement.blur(); refrescar();
+}
+async function borrarClave() { if (confirm("¿Borrar la clave de Claude de este aparato?")) { await api("/api/redactor", { borrar_clave: true }); refrescar(); } }
 async function guardarCred(red) {
   const d = red === "youtube" ? { client_id: $("yt-id").value, client_secret: $("yt-secreto").value, privacidad: $("yt-priv").value }
     : { client_key: $("tt-key").value, client_secret: $("tt-secreto").value, redirect_uri: $("tt-redirect").value, privacidad: $("tt-priv").value };
