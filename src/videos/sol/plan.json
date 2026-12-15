@@ -1,0 +1,27 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "min5": [
+      {"toma": "ojo"},
+      {"toma": "melatonina", "frase": "Le dice", "palabra": "Le", "adelanto": 0.35}
+    ],
+    "min15": [
+      {"toma": "piel"},
+      {"toma": "organos", "frase": "Después, tu hígado", "palabra": "Después", "adelanto": 0.35}
+    ],
+    "noche1": [{"toma": "noche"}],
+    "sem1": [
+      {"toma": "serotonina"},
+      {"toma": "animo", "frase": "Es un mensajero", "palabra": "Es", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "intestino"},
+      {"toma": "huesos", "frase": "Y ese calcio", "palabra": "Y", "adelanto": 0.35},
+      {"toma": "factores", "frase": "Cuánta vitamina", "palabra": "Cuánta", "adelanto": 0.35}
+    ],
+    "final": [
+      {"toma": "quemadura"},
+      {"toma": "final", "frase": "Nunca mires", "palabra": "Nunca", "adelanto": 0.35}
+    ]
+  }
+}
