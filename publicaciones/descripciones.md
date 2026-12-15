@@ -940,3 +940,9 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Japon #Curiosidades #Kanazawa #Tokio #Viajes #SabiasQue
 - Voz de Gerardo (ElevenLabs). Clips: tiritas que cierran heridas, cata de leche de Hokkaido en Milk Land (Tokio)
   y la piscina de Leandro Erlich en el Museo de Arte Contemporáneo Siglo XXI de Kanazawa.
+
+## reel-inventos-japon-3.mp4 — «5 cosas que parecen sacadas de Japón»
+> 🇯🇵 5 cosas que parecen sacadas de Japón… y la número 1 no te la vas a creer 🐱 ¿Cuál querrías tú? 👇
+> #Japon #Inventos #Curiosidades #Tokio #Gadgets #SabiasQue
+- Voz de Gerardo (ElevenLabs). Clips: cenicero de papel desechable, paraguas que repele el agua, separador de
+  huevos con forma de pollito, pastel en lata y el gato gigante en 3D de Shinjuku (Tokio).

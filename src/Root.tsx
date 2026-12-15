@@ -77,6 +77,7 @@ import { ReelMarcoPolo } from "./MarcoPolo/Reel";
 import { DURACION_TOTAL as DURACION_MARCOPOLO } from "./MarcoPolo/escenas";
 import { ReelOtomanos } from "./Otomanos/Reel";
 import { DURACION_INVENTOS2, ReelInventosJapon2 } from "./InventosJapon2/Reel";
+import { DURACION_INVENTOS3, ReelInventosJapon3 } from "./InventosJapon3/Reel";
 import { DURACION_TOTAL as DURACION_OTOMANOS } from "./Otomanos/escenas";
 import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { PREGUNTAS_FB } from "./ImagenesFB/Preguntas";
@@ -237,6 +238,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelMarcoPolo" component={ReelMarcoPolo} durationInFrames={DURACION_MARCOPOLO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelOtomanos" component={ReelOtomanos} durationInFrames={DURACION_OTOMANOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon2" component={ReelInventosJapon2} durationInFrames={DURACION_INVENTOS2} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelInventosJapon3" component={ReelInventosJapon3} durationInFrames={DURACION_INVENTOS3} fps={FPS} width={1080} height={1920} />
       {Object.entries({ ...IMAGENES_FB, ...PREGUNTAS_FB }).map(([id, C]) => (
         <Still key={id} id={id} component={C} width={ANCHO_FB} height={ALTO_FB} />
       ))}
