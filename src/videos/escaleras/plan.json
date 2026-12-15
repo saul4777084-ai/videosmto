@@ -1,0 +1,70 @@
+{
+  "escenas": {
+    "intro": [
+      {
+        "toma": "intro"
+      }
+    ],
+    "min1": [
+      {
+        "toma": "peso"
+      },
+      {
+        "toma": "energia",
+        "frase": "Es de lo más",
+        "palabra": "Es",
+        "adelanto": 0.35
+      },
+      {
+        "toma": "corazon",
+        "frase": "Tu corazón se acelera",
+        "palabra": "Tu",
+        "adelanto": 0.35
+      }
+    ],
+    "dia1": [
+      {
+        "toma": "glucosa"
+      }
+    ],
+    "sem2": [
+      {
+        "toma": "cansas"
+      },
+      {
+        "toma": "bombea",
+        "frase": "Tu corazón bombea",
+        "palabra": "Tu",
+        "adelanto": 0.35
+      }
+    ],
+    "mes1": [
+      {
+        "toma": "estudio"
+      },
+      {
+        "toma": "forma",
+        "frase": "En 6 semanas",
+        "palabra": "En",
+        "adelanto": 0.35
+      },
+      {
+        "toma": "huesos",
+        "frase": "Y tus piernas",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "final": [
+      {
+        "toma": "consejos"
+      },
+      {
+        "toma": "final",
+        "frase": "Con problemas",
+        "palabra": "Con",
+        "adelanto": 0.35
+      }
+    ]
+  }
+}
