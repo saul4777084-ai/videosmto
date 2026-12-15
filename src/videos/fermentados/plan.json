@@ -1,0 +1,70 @@
+{
+  "escenas": {
+    "intro": [
+      {
+        "toma": "intro"
+      }
+    ],
+    "dia1": [
+      {
+        "toma": "cuchara"
+      },
+      {
+        "toma": "acido",
+        "frase": "Muchas no",
+        "palabra": "Muchas",
+        "adelanto": 0.35
+      },
+      {
+        "toma": "lactosa",
+        "frase": "Y si te sienta",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "sem1": [
+      {
+        "toma": "microbiota"
+      },
+      {
+        "toma": "visitas",
+        "frase": "Las del yogur",
+        "palabra": "Las",
+        "adelanto": 0.35
+      }
+    ],
+    "sem2": [
+      {
+        "toma": "fibra"
+      },
+      {
+        "toma": "barrera",
+        "frase": "Y así refuerzan",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "mes1": [
+      {
+        "toma": "estudio"
+      },
+      {
+        "toma": "inflamacion",
+        "frase": "Y en su sangre",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "final": [
+      {
+        "toma": "etiquetas"
+      },
+      {
+        "toma": "final",
+        "frase": "Si tienes",
+        "palabra": "Si",
+        "adelanto": 0.35
+      }
+    ]
+  }
+}
