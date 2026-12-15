@@ -29,7 +29,8 @@ export const proyeccionT = (c: CamaraT) =>
   c.plana
     ? geoMercator()
         .scale(RADIO * c.zoom)
-        .center([c.lon, c.lat])
+        .rotate([-c.lon, 0]) // el corte de ±180° queda a espaldas de la cámara: se puede centrar en el Pacífico
+        .center([0, c.lat])
         .translate([W / 2, c.y ?? 1000])
         .precision(0.5)
     : proyeccionDe(c);

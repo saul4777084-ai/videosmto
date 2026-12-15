@@ -45,6 +45,7 @@ REGIONES = {
     "sudamerica": (6, 16, 29, 11, 12),  # Amazonas y Río de la Plata
     "mexico": (8, 56, 112, 5, 4),  # centro de México: Veracruz, Tlaxcala, volcanes y valle de México
     "valle": (10, 228, 454, 4, 4),  # valle de México (lago de Texcoco, Tenochtitlan), con mucho detalle
+    "panama": (9, 140, 241, 5, 4),  # istmo de Panamá: canal, lago Gatún, Colón y Balboa
 }
 
 

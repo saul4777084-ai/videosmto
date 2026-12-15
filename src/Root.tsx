@@ -79,6 +79,12 @@ import { ReelOtomanos } from "./Otomanos/Reel";
 import { DURACION_INVENTOS2, ReelInventosJapon2 } from "./InventosJapon2/Reel";
 import { DURACION_INVENTOS3, ReelInventosJapon3 } from "./InventosJapon3/Reel";
 import { DURACION_TOTAL as DURACION_OTOMANOS } from "./Otomanos/escenas";
+import { ReelBolivar } from "./Bolivar/Reel";
+import { DURACION_TOTAL as DURACION_BOLIVAR } from "./Bolivar/escenas";
+import { ReelPanama } from "./Panama/Reel";
+import { DURACION_TOTAL as DURACION_PANAMA } from "./Panama/escenas";
+import { ReelImperioEspanol } from "./ImperioEspanol/Reel";
+import { DURACION_TOTAL as DURACION_IMPERIOESPANOL } from "./ImperioEspanol/escenas";
 import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { PREGUNTAS_FB } from "./ImagenesFB/Preguntas";
 import { DURACION_TOTAL as DURACION_PAPEL } from "./Papel/escenas";
@@ -237,6 +243,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelRoma" component={ReelRoma} durationInFrames={DURACION_ROMA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMarcoPolo" component={ReelMarcoPolo} durationInFrames={DURACION_MARCOPOLO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelOtomanos" component={ReelOtomanos} durationInFrames={DURACION_OTOMANOS} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelBolivar" component={ReelBolivar} durationInFrames={DURACION_BOLIVAR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelPanama" component={ReelPanama} durationInFrames={DURACION_PANAMA} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelImperioEspanol" component={ReelImperioEspanol} durationInFrames={DURACION_IMPERIOESPANOL} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon2" component={ReelInventosJapon2} durationInFrames={DURACION_INVENTOS2} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon3" component={ReelInventosJapon3} durationInFrames={DURACION_INVENTOS3} fps={FPS} width={1080} height={1920} />
       {Object.entries({ ...IMAGENES_FB, ...PREGUNTAS_FB }).map(([id, C]) => (
