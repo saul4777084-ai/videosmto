@@ -345,8 +345,8 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
-        <Caja f={f} inicio={e.en("47")} texto="Con solo 47 años" y={1400} fondo="rgba(14,16,22,0.92)" tam={50} />
-        <Sello f={f} inicio={ro + 6} texto="Se rompe" x={540} y={1540} tam={72} giro={-8} />
+        <Caja f={f} inicio={e.en("47")} texto="Con solo 47 años" y={1320} fondo="rgba(14,16,22,0.92)" tam={50} />
+        <Sello f={f} inicio={ro + 6} texto="Se rompe" x={540} y={1560} tam={72} giro={-8} />
         <Anio f={f} inicio={e.en("1830")} texto="1830" y={1700} />
         <Creditos />
       </AbsoluteFill>

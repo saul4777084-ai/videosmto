@@ -10,3 +10,5 @@ for i in range(1,n-1):
     if m>30: res.append((i,int(m)))
 print(n,"fotogramas; parpadeos:",len(res))
 print(res[:80])
+# los peores (por encima de ~350 píxeles suele ser un fallo real; por debajo, animaciones normales)
+print("peores:", sorted(res, key=lambda r: -r[1])[:12])
