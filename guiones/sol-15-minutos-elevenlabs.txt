@@ -1,0 +1,13 @@
+¿Qué le pasa a tu cuerpo si tomas el sol quince minutos al día durante treinta días? <break time="0.5s" /> Vamos a verlo por dentro, rayo a rayo.
+<break time="1.5s" />
+Cinco minutos. La luz entra por tus ojos y llega al reloj interno de tu cerebro. <break time="0.4s" /> Le dice que es de día: tu cuerpo deja de producir melatonina, la hormona del sueño, y te despejas.
+<break time="1.5s" />
+Quince minutos. Los rayos ultravioleta B llegan a tu piel, y tu piel empieza a fabricar vitamina D. <break time="0.4s" /> Después, tu hígado y tus riñones la transforman en su forma activa.
+<break time="1.5s" />
+Una noche. Como tu reloj se puso en hora por la mañana, la melatonina llega antes y te cuesta menos dormirte.
+<break time="1.5s" />
+Una semana. Un estudio midió la serotonina que sale del cerebro: era mayor en los días con más horas de sol. <break time="0.3s" /> Es un mensajero químico relacionado con el ánimo.
+<break time="1.5s" />
+Un mes. Con más vitamina D, tu intestino absorbe mejor el calcio de lo que comes. <break time="0.4s" /> Y ese calcio ayuda a mantener fuertes tus huesos. <break time="0.4s" /> Cuánta vitamina D fabricas depende de la hora, la estación y tu tipo de piel.
+<break time="1.5s" />
+Pero no te quemes: el exceso de sol daña tu piel y aumenta el riesgo de cáncer de piel. <break time="0.4s" /> Nunca mires al sol directamente, y si vas a estar más tiempo, protégete. <break time="0.5s" /> ¿Cuándo fue la última vez que saliste al sol?

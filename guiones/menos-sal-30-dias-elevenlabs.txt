@@ -1,0 +1,13 @@
+¿Qué le pasa a tu cuerpo si reduces la sal durante treinta días? <break time="0.5s" /> La mayoría comemos casi el doble de lo recomendado. Vamos a verlo por dentro.
+<break time="1.5s" />
+Con mucha sal, tu cuerpo retiene agua para diluirla. <break time="0.4s" /> Hay más líquido dentro de tus vasos, y tu corazón empuja contra más presión.
+<break time="1.5s" />
+Un día. Comes menos sal, y tus riñones empiezan a eliminar el agua que sobraba. <break time="0.4s" /> Y tienes menos sed.
+<break time="1.5s" />
+Tres días. Puedes notar menos hinchazón en las manos y en los tobillos.
+<break time="1.5s" />
+Dos semanas. Tu lengua empieza a adaptarse: poco a poco, la comida con menos sal te sabe mejor. <break time="0.4s" /> Y tus arterias soportan menos presión en cada latido.
+<break time="1.5s" />
+Un mes. Un gran estudio lo comprobó: con menos sal durante treinta días, la tensión arterial bajó. <break time="0.3s" /> Y bajó más en las personas que tenían la tensión alta. <break time="0.4s" /> Con los años, una tensión más baja protege tu corazón, tus riñones y tu cerebro.
+<break time="1.5s" />
+Mira las etiquetas: la mayor parte de la sal viene de alimentos procesados, no del salero. <break time="0.4s" /> Si tienes la tensión alta o una enfermedad, consulta con tu médico. <break time="0.5s" /> ¿Cuánta sal crees que comes al día?

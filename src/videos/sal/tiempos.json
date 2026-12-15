@@ -1,0 +1,862 @@
+{
+ "duracion": 79.69,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 10.29
+  },
+  {
+   "id": "antes",
+   "titulo": "CON MUCHA SAL",
+   "inicio": 10.29,
+   "fin": 20.79
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 20.79,
+   "fin": 29.77
+  },
+  {
+   "id": "dia3",
+   "titulo": "3 DÍAS",
+   "inicio": 29.77,
+   "fin": 35.67
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 35.67,
+   "fin": 47.49
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 47.49,
+   "fin": 64.22
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 64.22,
+   "fin": 79.69
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si reduces la sal durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si reduces la sal durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.15,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.71,
+    0.83,
+    1.07,
+    1.25,
+    1.37,
+    1.69,
+    1.95,
+    2.41,
+    2.57,
+    2.81,
+    3.09,
+    3.51
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "La mayoría comemos casi el doble de lo recomendado. Vamos a verlo por dentro.",
+   "voz": "La mayoría comemos casi el doble de lo recomendado. Vamos a verlo por dentro.",
+   "inicio": 4.65,
+   "fin": 9.39,
+   "pausa": 0.0,
+   "palabras": [
+    4.68,
+    4.92,
+    5.24,
+    5.72,
+    6.08,
+    6.38,
+    6.72,
+    6.84,
+    6.92,
+    8.14,
+    8.4,
+    8.58,
+    8.82,
+    9.0
+   ]
+  },
+  {
+   "escena": "antes",
+   "texto": "Con mucha sal, tu cuerpo retiene agua para diluirla.",
+   "voz": "Con mucha sal, tu cuerpo retiene agua para diluirla.",
+   "inicio": 10.89,
+   "fin": 14.62,
+   "pausa": 0.4,
+   "palabras": [
+    10.92,
+    11.56,
+    11.86,
+    12.54,
+    12.64,
+    12.92,
+    13.34,
+    13.68,
+    13.9
+   ]
+  },
+  {
+   "escena": "antes",
+   "texto": "Hay más líquido dentro de tus vasos, y tu corazón empuja contra más presión.",
+   "voz": "Hay más líquido dentro de tus vasos, y tu corazón empuja contra más presión.",
+   "inicio": 15.02,
+   "fin": 19.89,
+   "pausa": 0.0,
+   "palabras": [
+    15.05,
+    15.23,
+    15.49,
+    15.91,
+    16.21,
+    16.43,
+    16.57,
+    17.01,
+    17.49,
+    17.61,
+    17.97,
+    18.73,
+    19.05,
+    19.31
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Comes menos sal, y tus riñones empiezan a eliminar el agua que sobraba.",
+   "voz": "Un día. Comes menos sal, y tus riñones empiezan a eliminar el agua que sobraba.",
+   "inicio": 21.39,
+   "fin": 26.98,
+   "pausa": 0.4,
+   "palabras": [
+    21.42,
+    22.06,
+    22.9,
+    23.26,
+    23.54,
+    23.92,
+    24.34,
+    24.5,
+    24.88,
+    25.42,
+    25.5,
+    25.96,
+    26.06,
+    26.26,
+    26.4
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Y tienes menos sed.",
+   "voz": "Y tienes menos sed.",
+   "inicio": 27.38,
+   "fin": 28.87,
+   "pausa": 0.0,
+   "palabras": [
+    27.41,
+    27.73,
+    28.09,
+    28.47
+   ]
+  },
+  {
+   "escena": "dia3",
+   "texto": "3 días. Puedes notar menos hinchazón en las manos y en los tobillos.",
+   "voz": "Tres días. Puedes notar menos hinchazón en las manos y en los tobillos.",
+   "inicio": 30.37,
+   "fin": 34.77,
+   "pausa": 0.0,
+   "palabras": [
+    30.4,
+    31.02,
+    31.74,
+    32.08,
+    32.44,
+    32.66,
+    33.2,
+    33.32,
+    33.46,
+    33.78,
+    33.98,
+    34.04,
+    34.16
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Tu lengua empieza a adaptarse: poco a poco, la comida con menos sal te sabe mejor.",
+   "voz": "Dos semanas. Tu lengua empieza a adaptarse: poco a poco, la comida con menos sal te sabe mejor.",
+   "inicio": 36.27,
+   "fin": 43.08,
+   "pausa": 0.4,
+   "palabras": [
+    36.3,
+    36.92,
+    37.94,
+    38.1,
+    38.42,
+    38.72,
+    38.94,
+    40.04,
+    40.24,
+    40.36,
+    40.9,
+    40.98,
+    41.24,
+    41.52,
+    41.76,
+    42.08,
+    42.28,
+    42.52
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y tus arterias soportan menos presión en cada latido.",
+   "voz": "Y tus arterias soportan menos presión en cada latido.",
+   "inicio": 43.48,
+   "fin": 46.59,
+   "pausa": 0.0,
+   "palabras": [
+    43.48,
+    43.6,
+    43.74,
+    44.26,
+    44.8,
+    45.12,
+    45.6,
+    45.78,
+    46.06
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. Un gran estudio lo comprobó: con menos sal durante 30 días, la tensión arterial bajó.",
+   "voz": "Un mes. Un gran estudio lo comprobó: con menos sal durante treinta días, la tensión arterial bajó.",
+   "inicio": 48.09,
+   "fin": 54.88,
+   "pausa": 0.3,
+   "palabras": [
+    48.12,
+    48.46,
+    49.34,
+    49.54,
+    49.7,
+    50.08,
+    50.28,
+    51.3,
+    51.42,
+    51.64,
+    51.92,
+    52.14,
+    52.56,
+    53.38,
+    53.42,
+    53.78,
+    54.2
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y bajó más en las personas que tenían la tensión alta.",
+   "voz": "Y bajó más en las personas que tenían la tensión alta.",
+   "inicio": 55.18,
+   "fin": 57.91,
+   "pausa": 0.4,
+   "palabras": [
+    55.18,
+    55.27,
+    55.53,
+    55.79,
+    55.93,
+    56.03,
+    56.45,
+    56.65,
+    56.97,
+    57.15,
+    57.49
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Con los años, una tensión más baja protege tu corazón, tus riñones y tu cerebro.",
+   "voz": "Con los años, una tensión más baja protege tu corazón, tus riñones y tu cerebro.",
+   "inicio": 58.31,
+   "fin": 63.32,
+   "pausa": 0.0,
+   "palabras": [
+    58.34,
+    58.5,
+    58.66,
+    59.28,
+    59.42,
+    59.78,
+    59.98,
+    60.26,
+    60.74,
+    60.88,
+    61.78,
+    61.86,
+    62.34,
+    62.64,
+    62.76
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Mira las etiquetas: la mayor parte de la sal viene de alimentos procesados, no del salero.",
+   "voz": "Mira las etiquetas: la mayor parte de la sal viene de alimentos procesados, no del salero.",
+   "inicio": 64.82,
+   "fin": 70.69,
+   "pausa": 0.4,
+   "palabras": [
+    64.85,
+    65.37,
+    65.59,
+    66.73,
+    66.83,
+    67.03,
+    67.35,
+    67.51,
+    67.63,
+    67.89,
+    68.15,
+    68.33,
+    68.67,
+    69.85,
+    70.05,
+    70.21
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Si tienes la tensión alta o una enfermedad, consulta con tu médico.",
+   "voz": "Si tienes la tensión alta o una enfermedad, consulta con tu médico.",
+   "inicio": 71.09,
+   "fin": 75.01,
+   "pausa": 0.5,
+   "palabras": [
+    71.12,
+    71.26,
+    71.52,
+    71.68,
+    72.0,
+    72.34,
+    72.62,
+    72.82,
+    73.74,
+    74.26,
+    74.4,
+    74.54
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Cuánta sal crees que comes al día?",
+   "voz": "¿Cuánta sal crees que comes al día?",
+   "inicio": 75.51,
+   "fin": 77.09,
+   "pausa": 0.0,
+   "palabras": [
+    75.54,
+    75.8,
+    75.96,
+    76.26,
+    76.38,
+    76.56,
+    76.78
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.69,
+   "palabras": [
+    0.6,
+    0.71,
+    0.83,
+    1.07,
+    1.25,
+    1.37
+   ]
+  },
+  {
+   "texto": "si reduces la sal durante 30 días?",
+   "inicio": 1.69,
+   "fin": 4.15,
+   "palabras": [
+    1.69,
+    1.95,
+    2.41,
+    2.57,
+    2.81,
+    3.09,
+    3.51
+   ]
+  },
+  {
+   "texto": "La mayoría comemos casi",
+   "inicio": 4.68,
+   "fin": 6.08,
+   "palabras": [
+    4.68,
+    4.92,
+    5.24,
+    5.72
+   ]
+  },
+  {
+   "texto": "el doble de lo recomendado.",
+   "inicio": 6.08,
+   "fin": 8.14,
+   "palabras": [
+    6.08,
+    6.38,
+    6.72,
+    6.84,
+    6.92
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 8.14,
+   "fin": 9.39,
+   "palabras": [
+    8.14,
+    8.4,
+    8.58,
+    8.82,
+    9.0
+   ]
+  },
+  {
+   "texto": "Con mucha sal,",
+   "inicio": 10.92,
+   "fin": 12.54,
+   "palabras": [
+    10.92,
+    11.56,
+    11.86
+   ]
+  },
+  {
+   "texto": "tu cuerpo retiene agua para diluirla.",
+   "inicio": 12.54,
+   "fin": 14.62,
+   "palabras": [
+    12.54,
+    12.64,
+    12.92,
+    13.34,
+    13.68,
+    13.9
+   ]
+  },
+  {
+   "texto": "Hay más líquido dentro de tus vasos,",
+   "inicio": 15.05,
+   "fin": 17.01,
+   "palabras": [
+    15.05,
+    15.23,
+    15.49,
+    15.91,
+    16.21,
+    16.43,
+    16.57
+   ]
+  },
+  {
+   "texto": "y tu corazón empuja contra más presión.",
+   "inicio": 17.01,
+   "fin": 19.89,
+   "palabras": [
+    17.01,
+    17.49,
+    17.61,
+    17.97,
+    18.73,
+    19.05,
+    19.31
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 21.42,
+   "fin": 22.9,
+   "palabras": [
+    21.42,
+    22.06
+   ]
+  },
+  {
+   "texto": "Comes menos sal,",
+   "inicio": 22.9,
+   "fin": 23.92,
+   "palabras": [
+    22.9,
+    23.26,
+    23.54
+   ]
+  },
+  {
+   "texto": "y tus riñones empiezan",
+   "inicio": 23.92,
+   "fin": 25.42,
+   "palabras": [
+    23.92,
+    24.34,
+    24.5,
+    24.88
+   ]
+  },
+  {
+   "texto": "a eliminar el agua que sobraba.",
+   "inicio": 25.42,
+   "fin": 26.98,
+   "palabras": [
+    25.42,
+    25.5,
+    25.96,
+    26.06,
+    26.26,
+    26.4
+   ]
+  },
+  {
+   "texto": "Y tienes menos sed.",
+   "inicio": 27.41,
+   "fin": 28.87,
+   "palabras": [
+    27.41,
+    27.73,
+    28.09,
+    28.47
+   ]
+  },
+  {
+   "texto": "3 días.",
+   "inicio": 30.4,
+   "fin": 31.74,
+   "palabras": [
+    30.4,
+    31.02
+   ]
+  },
+  {
+   "texto": "Puedes notar menos hinchazón",
+   "inicio": 31.74,
+   "fin": 33.2,
+   "palabras": [
+    31.74,
+    32.08,
+    32.44,
+    32.66
+   ]
+  },
+  {
+   "texto": "en las manos y en los tobillos.",
+   "inicio": 33.2,
+   "fin": 34.77,
+   "palabras": [
+    33.2,
+    33.32,
+    33.46,
+    33.78,
+    33.98,
+    34.04,
+    34.16
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 36.3,
+   "fin": 37.94,
+   "palabras": [
+    36.3,
+    36.92
+   ]
+  },
+  {
+   "texto": "Tu lengua empieza a adaptarse:",
+   "inicio": 37.94,
+   "fin": 40.04,
+   "palabras": [
+    37.94,
+    38.1,
+    38.42,
+    38.72,
+    38.94
+   ]
+  },
+  {
+   "texto": "poco a poco,",
+   "inicio": 40.04,
+   "fin": 40.9,
+   "palabras": [
+    40.04,
+    40.24,
+    40.36
+   ]
+  },
+  {
+   "texto": "la comida con menos",
+   "inicio": 40.9,
+   "fin": 41.76,
+   "palabras": [
+    40.9,
+    40.98,
+    41.24,
+    41.52
+   ]
+  },
+  {
+   "texto": "sal te sabe mejor.",
+   "inicio": 41.76,
+   "fin": 43.08,
+   "palabras": [
+    41.76,
+    42.08,
+    42.28,
+    42.52
+   ]
+  },
+  {
+   "texto": "Y tus arterias soportan menos",
+   "inicio": 43.48,
+   "fin": 45.12,
+   "palabras": [
+    43.48,
+    43.6,
+    43.74,
+    44.26,
+    44.8
+   ]
+  },
+  {
+   "texto": "presión en cada latido.",
+   "inicio": 45.12,
+   "fin": 46.59,
+   "palabras": [
+    45.12,
+    45.6,
+    45.78,
+    46.06
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 48.12,
+   "fin": 49.34,
+   "palabras": [
+    48.12,
+    48.46
+   ]
+  },
+  {
+   "texto": "Un gran estudio lo comprobó:",
+   "inicio": 49.34,
+   "fin": 51.3,
+   "palabras": [
+    49.34,
+    49.54,
+    49.7,
+    50.08,
+    50.28
+   ]
+  },
+  {
+   "texto": "con menos sal durante 30 días,",
+   "inicio": 51.3,
+   "fin": 53.38,
+   "palabras": [
+    51.3,
+    51.42,
+    51.64,
+    51.92,
+    52.14,
+    52.56
+   ]
+  },
+  {
+   "texto": "la tensión arterial bajó.",
+   "inicio": 53.38,
+   "fin": 54.88,
+   "palabras": [
+    53.38,
+    53.42,
+    53.78,
+    54.2
+   ]
+  },
+  {
+   "texto": "Y bajó más en las personas",
+   "inicio": 55.18,
+   "fin": 56.45,
+   "palabras": [
+    55.18,
+    55.27,
+    55.53,
+    55.79,
+    55.93,
+    56.03
+   ]
+  },
+  {
+   "texto": "que tenían la tensión alta.",
+   "inicio": 56.45,
+   "fin": 57.91,
+   "palabras": [
+    56.45,
+    56.65,
+    56.97,
+    57.15,
+    57.49
+   ]
+  },
+  {
+   "texto": "Con los años,",
+   "inicio": 58.34,
+   "fin": 59.28,
+   "palabras": [
+    58.34,
+    58.5,
+    58.66
+   ]
+  },
+  {
+   "texto": "una tensión más baja protege tu corazón,",
+   "inicio": 59.28,
+   "fin": 61.78,
+   "palabras": [
+    59.28,
+    59.42,
+    59.78,
+    59.98,
+    60.26,
+    60.74,
+    60.88
+   ]
+  },
+  {
+   "texto": "tus riñones y tu cerebro.",
+   "inicio": 61.78,
+   "fin": 63.32,
+   "palabras": [
+    61.78,
+    61.86,
+    62.34,
+    62.64,
+    62.76
+   ]
+  },
+  {
+   "texto": "Mira las etiquetas:",
+   "inicio": 64.85,
+   "fin": 66.73,
+   "palabras": [
+    64.85,
+    65.37,
+    65.59
+   ]
+  },
+  {
+   "texto": "la mayor parte",
+   "inicio": 66.73,
+   "fin": 67.35,
+   "palabras": [
+    66.73,
+    66.83,
+    67.03
+   ]
+  },
+  {
+   "texto": "de la sal viene de alimentos procesados,",
+   "inicio": 67.35,
+   "fin": 69.85,
+   "palabras": [
+    67.35,
+    67.51,
+    67.63,
+    67.89,
+    68.15,
+    68.33,
+    68.67
+   ]
+  },
+  {
+   "texto": "no del salero.",
+   "inicio": 69.85,
+   "fin": 70.69,
+   "palabras": [
+    69.85,
+    70.05,
+    70.21
+   ]
+  },
+  {
+   "texto": "Si tienes la tensión",
+   "inicio": 71.12,
+   "fin": 72.0,
+   "palabras": [
+    71.12,
+    71.26,
+    71.52,
+    71.68
+   ]
+  },
+  {
+   "texto": "alta o una enfermedad,",
+   "inicio": 72.0,
+   "fin": 73.74,
+   "palabras": [
+    72.0,
+    72.34,
+    72.62,
+    72.82
+   ]
+  },
+  {
+   "texto": "consulta con tu médico.",
+   "inicio": 73.74,
+   "fin": 75.01,
+   "palabras": [
+    73.74,
+    74.26,
+    74.4,
+    74.54
+   ]
+  },
+  {
+   "texto": "¿Cuánta sal crees que comes al día?",
+   "inicio": 75.54,
+   "fin": 77.09,
+   "palabras": [
+    75.54,
+    75.8,
+    75.96,
+    76.26,
+    76.38,
+    76.56,
+    76.78
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+¿Qué le pasa a tu cuerpo si pasas diez horas sentado al día durante treinta días? <break time="0.5s" /> Vamos a verlo por dentro, hora a hora.
+<break time="1.5s" />
+Una hora. Los músculos de tus piernas, los más grandes del cuerpo, casi no se mueven. <break time="0.4s" /> Y tu cuerpo gasta muy poca energía: casi lo mismo que tumbado.
+<break time="1.5s" />
+Tres horas. La sangre circula más despacio por tus piernas y se acumula en tus pantorrillas. <break time="0.4s" /> Un estudio lo midió: tras tres horas sentados, la arteria del muslo se dilataba peor. <break time="0.3s" /> Pero con cinco minutos de paseo cada hora, eso no pasó.
+<break time="1.5s" />
+Un día. Después de comer, el azúcar de tu sangre tarda más en bajar si no te mueves. <break time="0.4s" /> Y si miras la pantalla hacia abajo, tu cuello soporta mucha más carga.
+<break time="1.5s" />
+Dos semanas. En otro estudio, jóvenes sanos que dejaron casi de caminar durante dos semanas se volvieron menos sensibles a la insulina. <break time="0.3s" /> Y acumularon más grasa dentro del abdomen.
+<break time="1.5s" />
+Un mes. Tus caderas se notan más rígidas y tu espalda, más cargada. <break time="0.4s" /> Con los años, pasar tanto tiempo sentado se relaciona con más riesgo de diabetes tipo dos y de enfermedades del corazón. <break time="0.4s" /> La buena noticia: una hora al día de actividad moderada, como caminar rápido, puede compensar gran parte de ese riesgo.
+<break time="1.5s" />
+Levántate cada treinta minutos, camina un poco y estira las piernas. <break time="0.5s" /> ¿Cuántas horas pasas tú sentado al día?
