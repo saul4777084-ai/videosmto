@@ -1,0 +1,69 @@
+{
+  "escenas": {
+    "intro": [
+      {
+        "toma": "intro"
+      }
+    ],
+    "antes": [
+      {
+        "toma": "bacterias"
+      },
+      {
+        "toma": "placa",
+        "frase": "Con los restos",
+        "palabra": "Con",
+        "adelanto": 0.35
+      }
+    ],
+    "dia1": [
+      {
+        "toma": "hilo"
+      },
+      {
+        "toma": "vuelven",
+        "frase": "Pero en unas horas",
+        "palabra": "Pero",
+        "adelanto": 0.35
+      }
+    ],
+    "sem1": [
+      {
+        "toma": "sangrado"
+      }
+    ],
+    "sem2": [
+      {
+        "toma": "estudio"
+      }
+    ],
+    "mes1": [
+      {
+        "toma": "sana"
+      },
+      {
+        "toma": "sarro",
+        "frase": "Y menos sarro",
+        "palabra": "Y",
+        "adelanto": 0.35
+      },
+      {
+        "toma": "anos",
+        "frase": "Con los años",
+        "palabra": "Con",
+        "adelanto": 0.35
+      }
+    ],
+    "final": [
+      {
+        "toma": "tecnica"
+      },
+      {
+        "toma": "final",
+        "frase": "Si te sangran",
+        "palabra": "Si",
+        "adelanto": 0.35
+      }
+    ]
+  }
+}
