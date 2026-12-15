@@ -330,6 +330,139 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 17 · ¿Qué le pasa a tu cuerpo si reduces la sal durante 30 días?
+
+Composición `MenosSal30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/menos-sal-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/menos-sal-30-dias-efectos.mp4` · solo imagen:
+`out/menos-sal-30-dias.mp4` · subtítulos aparte: `out/menos-sal-30-dias.srt` (también van grabados) · texto para
+publicar: `out/menos-sal-30-dias.txt` · guion con tiempos: `guiones/menos-sal-30-dias.md` · texto para ElevenLabs:
+`guiones/menos-sal-30-dias-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/sal/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_sal.py public/sal/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_sal.sh                                      # imagen por tramos (WebGL por CPU) → out/menos-sal-30-dias.mp4
+DESDE=0 HASTA=5 tools/render_sal.sh                      # o por tandas de tramos (el vídeo se une al tener todos)
+python3 tools/sintetizar_sal.py                          # música + efectos + voz → out/menos-sal-30-dias-final.mp4
+node tools/fotos_sal.mjs carpeta 15 toma:lengua@3        # fotogramas de prueba (un solo empaquetado)
+```
+
+Escenas (línea de tiempo antes · 1 día · 3 días · 2 semanas · 1 mes): introducción (persona y salero; sal al día:
+media mundial ≈ 10,8 g frente a menos de 5 g de la OMS) · con mucha sal (dentro de un vaso sanguíneo, cristales
+de sal que atraen agua; arteria más llena que empuja contra más presión) · 1 día (riñones que eliminan el agua y
+la sal de más; menos sed) · 3 días (manos y tobillos que se deshinchan) · 2 semanas (lengua con papilas que se
+adaptan; arteria más tranquila en cada latido) · 1 mes (manguito de tensión y corazón que pasa de rojo a verde;
+panel del estudio DASH-Sodio; corazón, riñones y cerebro protegidos) · final (alimentos procesados con la sal
+escondida frente al salero; consejos y «¿CUÁNTA SAL COMES AL DÍA?»).
+
+- Plazos orientativos. Fuentes: Sacks y col., NEJM 2001 (DASH-Sodio: 412 adultos, 30 días con cada nivel de sal;
+  con la dieta habitual, −6,7 mmHg de tensión sistólica de sal alta a baja, y más en personas con hipertensión);
+  OMS, informe mundial sobre el sodio 2023; Harnack y col., Circulation 2017 (origen del sodio en EE. UU.).
+  Aviso final: con tensión alta, enfermedad renal o medicación, consultar al médico antes de cambiar la dieta.
+- Reutiliza la persona articulada de las sentadillas, el vaso sanguíneo y los riñones del vídeo del agua y la
+  lengua del vídeo del azúcar (con `color` para los receptores). Propios: salero, cristales cúbicos y alimentos
+  procesados (`src/videos/sal/objetos.tsx`).
+- Música en La menor (96 ppm) que se tensa con «mucha sal» y se abre en Do mayor al final; sacudidas del salero,
+  gotas, latidos, el manguito que se infla y el crujido de la bolsa suenan con la animación.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_sal.py` (luego vuelve a generar la voz y `tools/voz_sal.py`) |
+| Qué tomas tiene cada escena (ancladas a palabras) | `src/videos/sal/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/sal/tomas.tsx` |
+| Salero, cristales, alimentos procesados y colores | `src/videos/sal/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/sal/hud.tsx` |
+| Música y efectos | `tools/sintetizar_sal.py` |
+
+---
+
+# Vídeo 16 · ¿Qué le pasa a tu cuerpo si tomas el sol 15 minutos al día durante 30 días?
+
+Composición `Sol15Minutos` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/sol-15-minutos-final.mp4`** (−14 LUFS) · sin voz: `out/sol-15-minutos-efectos.mp4` · solo imagen:
+`out/sol-15-minutos.mp4` · subtítulos aparte: `out/sol-15-minutos.srt` · texto para publicar:
+`out/sol-15-minutos.txt` · guion con tiempos: `guiones/sol-15-minutos.md` · texto para ElevenLabs:
+`guiones/sol-15-minutos-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/sol/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_sol.py public/sol/voz_elevenlabs.mp3   # encaja la voz
+tools/render_sol.sh                                      # imagen por tramos → out/sol-15-minutos.mp4 (admite DESDE/HASTA)
+python3 tools/sintetizar_sol.py                          # música + efectos + voz → out/sol-15-minutos-final.mp4
+node tools/fotos_sol.mjs carpeta 15 toma:piel@3          # fotogramas de prueba
+```
+
+Escenas (línea de tiempo 5 min · 15 min · 1 noche · 1 semana · 1 mes): introducción (persona al sol que se vuelve
+holograma) · 5 minutos (la luz entra por los ojos y viaja al reloj interno; la melatonina se apaga) · 15 minutos
+(corte de piel con rayos UVB que fabrican vitamina D; hígado y riñones la activan) · 1 noche (en la cama, la
+melatonina llega antes) · 1 semana (serotonina que sale del cerebro por la yugular; sinapsis del ánimo) · 1 mes
+(intestino que absorbe calcio; huesos que brillan; arco del sol según la hora y la estación) · final (piel que se
+quema con el exceso, sombrilla, consejos y «¿CUÁNDO SALISTE AL SOL?»).
+
+- Plazos orientativos. Estudio citado: Lambert y col., The Lancet 2002 (serotonina en la vena yugular interna,
+  mayor en los días con más horas de sol). Los paneles de melatonina y vitamina D son esquemas. Aviso: no
+  quemarse, no mirar al sol y consultar a un profesional con dudas sobre la piel o la vitamina D.
+- Música en Re mayor (100 ppm), cálida; trinos de pájaros por la mañana, grillos de noche, destellos de luz,
+  latidos y arpegios cuando se forma la vitamina D.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_sol.py` |
+| Qué tomas tiene cada escena | `src/videos/sol/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/sol/tomas.tsx` |
+| Sol (disco, halo y luz) y colores | `src/videos/sol/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/sol/hud.tsx` |
+| Música y efectos | `tools/sintetizar_sol.py` |
+
+---
+
+# Vídeo 15 · ¿Qué le pasa a tu cuerpo si pasas 10 horas sentado al día durante 30 días?
+
+Composición `Sentado10Horas` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/sentado-10-horas-final.mp4`** (−14 LUFS) · sin voz: `out/sentado-10-horas-efectos.mp4` · solo imagen:
+`out/sentado-10-horas.mp4` · subtítulos aparte: `out/sentado-10-horas.srt` · texto para publicar:
+`out/sentado-10-horas.txt` · guion con tiempos: `guiones/sentado-10-horas.md` · texto para ElevenLabs:
+`guiones/sentado-10-horas-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/sentado/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_sentado.py public/sentado/voz_elevenlabs.mp3   # encaja la voz
+tools/render_sentado.sh                                          # imagen por tramos → out/sentado-10-horas.mp4 (admite DESDE/HASTA)
+python3 tools/sintetizar_sentado.py                              # música + efectos + voz → out/sentado-10-horas-final.mp4
+node tools/fotos_sentado.mjs carpeta 15 toma:paseo@3             # fotogramas de prueba
+```
+
+Escenas (línea de tiempo 1 hora · 3 horas · 1 día · 2 semanas · 1 mes): introducción (persona sentada ante el
+portátil que se vuelve holograma) · 1 hora (músculos de las piernas apagados; gasto de energía casi como
+tumbado) · 3 horas (sangre que se frena y se acumula en las pantorrillas; arteria del muslo que se dilata peor;
+con 5 minutos de paseo, vuelve a dilatarse) · 1 día (glucosa que tarda en bajar tras comer; cuello encorvado
+sobre el móvil con mucha más carga) · 2 semanas (menos sensibilidad a la insulina y grasa en el abdomen) · 1 mes
+(caderas rígidas, espalda cargada y más riesgo con los años; la buena noticia: una hora de actividad moderada
+compensa gran parte) · final (se levanta, camina y estira; «¿CUÁNTAS HORAS PASAS SENTADO?»).
+
+- Plazos orientativos. Estudios citados: Thosar y col., Med Sci Sports Exerc 2015; Olsen y col., JAMA 2008;
+  Ekelund y col., Lancet 2016; Hansraj, Surg Technol Int 2014 (≈ 5 kg de cabeza que pasan a cargar ≈ 22 kg
+  con la cabeza inclinada unos 45°).
+- Poses nuevas con la persona articulada de las sentadillas (`src/videos/sentado/pose.ts`): sentada,
+  encorvada, levantándose, caminando y estirándose; silla, escritorio y portátil en `objetos.tsx`.
+- Música en Re menor (92 ppm); tecleo, latidos que se frenan, pasos, avisos del móvil y la grasa que se acumula
+  suenan con la animación.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_sentado.py` |
+| Qué tomas tiene cada escena | `src/videos/sentado/plan.json` |
+| Cámaras, luces y animación de cada toma | `src/videos/sentado/tomas.tsx` |
+| Poses (sentado, levantarse, caminar, estirar) | `src/videos/sentado/pose.ts` |
+| Silla, escritorio, portátil, móvil y colores | `src/videos/sentado/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/sentado/hud.tsx` |
+| Música y efectos | `tools/sintetizar_sentado.py` |
+
+---
+
 # Vídeo 14 · ¿Qué le pasa a tu cuerpo si haces 20 sentadillas al día durante 30 días?
 
 Composición `Sentadillas30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
