@@ -1,0 +1,11 @@
+¿Qué le pasa a tu cuerpo si subes escaleras en vez de usar el ascensor durante treinta días? <break time="0.5s" /> Solo unos pisos al día. Vamos a verlo por dentro.
+<break time="1.5s" />
+Un minuto. En cada escalón, tus piernas levantan todo tu peso. <break time="0.3s" /> Es de lo más intenso de tu día: gastas varias veces más energía que sentado. <break time="0.3s" /> Tu corazón se acelera y respiras más rápido.
+<break time="1.5s" />
+Un día. Si subes después de comer, tus músculos usan parte del azúcar de tu sangre.
+<break time="1.5s" />
+Dos semanas. Cada vez te cansas menos. <break time="0.3s" /> Tu corazón bombea más sangre en cada latido, y tus músculos aprovechan mejor el oxígeno.
+<break time="1.5s" />
+Un mes. Un estudio lo comprobó: adultos que no hacían ejercicio subieron sesenta escalones a buen ritmo, tres veces al día. <break time="0.3s" /> En seis semanas, su forma física mejoró. <break time="0.3s" /> Y tus piernas y tus huesos se hacen más fuertes con la carga.
+<break time="1.5s" />
+Empieza por un piso y ve sumando. Agárrate a la barandilla si lo necesitas. <break time="0.4s" /> Con problemas de corazón o de rodillas, consulta antes con tu médico. <break time="0.4s" /> ¿Cuántos pisos subes tú al día?

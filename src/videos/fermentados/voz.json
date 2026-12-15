@@ -1,0 +1,292 @@
+{
+ "audio": "voz_edge.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si comes alimentos fermentados cada día durante 30 días?",
+   "a": 0.22,
+   "b": 4.14,
+   "dur": 3.92,
+   "palabras": [
+    0,
+    0.1,
+    0.22,
+    0.44,
+    0.58,
+    0.66,
+    0.9,
+    1.12,
+    1.34,
+    1.8,
+    2.4,
+    2.62,
+    2.84,
+    3.1,
+    3.4
+   ]
+  },
+  {
+   "texto": "Yogur, kéfir, chucrut o kimchi. Vamos a verlo por dentro.",
+   "a": 5.71,
+   "b": 10.33,
+   "dur": 4.62,
+   "palabras": [
+    0.03,
+    0.71,
+    1.23,
+    1.75,
+    1.91,
+    3.13,
+    3.59,
+    3.79,
+    4.01,
+    4.17
+   ]
+  },
+  {
+   "texto": "1 día. Con cada cucharada de yogur llegan millones de bacterias vivas.",
+   "a": 12.47,
+   "b": 17.34,
+   "dur": 4.87,
+   "palabras": [
+    0.03,
+    0.59,
+    1.81,
+    2.03,
+    2.25,
+    2.67,
+    2.83,
+    3.11,
+    3.39,
+    3.61,
+    3.91,
+    4.33
+   ]
+  },
+  {
+   "texto": "Muchas no sobreviven al ácido del estómago, pero algunas llegan al intestino.",
+   "a": 18.59,
+   "b": 22.63,
+   "dur": 4.04,
+   "palabras": [
+    0.03,
+    0.39,
+    0.63,
+    1.15,
+    1.27,
+    1.51,
+    1.69,
+    2.49,
+    2.65,
+    2.95,
+    3.29,
+    3.41
+   ]
+  },
+  {
+   "texto": "Y si te sienta mal la leche, sus bacterias te ayudan a digerir la lactosa.",
+   "a": 23.63,
+   "b": 27.75,
+   "dur": 4.12,
+   "palabras": [
+    0.03,
+    0.49,
+    0.59,
+    0.73,
+    1.03,
+    1.17,
+    1.31,
+    2.01,
+    2.11,
+    2.59,
+    2.73,
+    3.01,
+    3.09,
+    3.45,
+    3.55
+   ]
+  },
+  {
+   "texto": "1 semana. En tu intestino viven billones de bacterias: tu microbiota.",
+   "a": 29.97,
+   "b": 34.97,
+   "dur": 5.0,
+   "palabras": [
+    0.03,
+    0.55,
+    1.69,
+    2.11,
+    2.23,
+    2.65,
+    2.95,
+    3.25,
+    3.45,
+    4.21,
+    4.31
+   ]
+  },
+  {
+   "texto": "Las del yogur están de paso, pero mientras tanto conviven con las tuyas.",
+   "a": 36.29,
+   "b": 40.11,
+   "dur": 3.82,
+   "palabras": [
+    0.03,
+    0.27,
+    0.41,
+    0.67,
+    0.89,
+    1.07,
+    1.75,
+    1.91,
+    2.25,
+    2.51,
+    2.93,
+    3.11,
+    3.29
+   ]
+  },
+  {
+   "texto": "2 semanas. Tus bacterias fermentan la fibra y fabrican sustancias que alimentan las células de tu intestino.",
+   "a": 42.25,
+   "b": 48.99,
+   "dur": 6.74,
+   "palabras": [
+    0.03,
+    0.63,
+    2.11,
+    2.33,
+    2.77,
+    3.29,
+    3.43,
+    3.75,
+    3.85,
+    4.25,
+    4.77,
+    4.97,
+    5.39,
+    5.55,
+    5.83,
+    6.05,
+    6.15
+   ]
+  },
+  {
+   "texto": "Y así refuerzan su pared, la barrera que te protege.",
+   "a": 50.19,
+   "b": 53.15,
+   "dur": 2.96,
+   "palabras": [
+    0.03,
+    0.27,
+    0.47,
+    0.95,
+    1.13,
+    1.71,
+    1.85,
+    2.13,
+    2.29,
+    2.41
+   ]
+  },
+  {
+   "texto": "1 mes. Un estudio lo comprobó: personas que comieron más fermentados durante 10 semanas tenían una microbiota más variada.",
+   "a": 55.25,
+   "b": 63.43,
+   "dur": 8.18,
+   "palabras": [
+    0.03,
+    0.63,
+    1.49,
+    2.13,
+    2.45,
+    2.61,
+    3.45,
+    3.77,
+    4.05,
+    4.39,
+    4.67,
+    5.25,
+    5.49,
+    5.89,
+    6.29,
+    6.63,
+    6.91,
+    7.43,
+    7.65
+   ]
+  },
+  {
+   "texto": "Y en su sangre bajaron varias señales de inflamación.",
+   "a": 64.51,
+   "b": 67.35,
+   "dur": 2.84,
+   "palabras": [
+    0.03,
+    0.41,
+    0.51,
+    0.63,
+    0.91,
+    1.31,
+    1.53,
+    1.97,
+    2.11
+   ]
+  },
+  {
+   "texto": "Elige fermentados sin azúcar añadido, y ojo: algunos, como el chucrut, llevan mucha sal.",
+   "a": 69.59,
+   "b": 75.52,
+   "dur": 5.93,
+   "palabras": [
+    0.03,
+    0.67,
+    1.27,
+    1.47,
+    1.79,
+    2.61,
+    2.81,
+    3.29,
+    3.99,
+    4.13,
+    4.55,
+    4.97,
+    5.23,
+    5.49
+   ]
+  },
+  {
+   "texto": "Si tienes las defensas bajas o una enfermedad, consulta antes con tu médico.",
+   "a": 76.56,
+   "b": 81.07,
+   "dur": 4.51,
+   "palabras": [
+    0.04,
+    0.66,
+    0.92,
+    1.1,
+    1.54,
+    1.92,
+    2.06,
+    2.2,
+    3.02,
+    3.46,
+    3.68,
+    3.88,
+    4.0
+   ]
+  },
+  {
+   "texto": "¿Cuál es tu fermentado favorito?",
+   "a": 82.41,
+   "b": 84.06,
+   "dur": 1.65,
+   "palabras": [
+    0.03,
+    0.29,
+    0.45,
+    0.53,
+    1.03
+   ]
+  }
+ ]
+}

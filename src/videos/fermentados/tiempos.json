@@ -1,0 +1,794 @@
+{
+ "duracion": 76.7,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 10.54
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 10.54,
+   "fin": 25.67
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 25.67,
+   "fin": 36.29
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 36.29,
+   "fin": 47.79
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 47.79,
+   "fin": 60.61
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 60.61,
+   "fin": 76.7
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si comes alimentos fermentados cada día durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si comes alimentos fermentados cada día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.52,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.7,
+    0.82,
+    1.04,
+    1.18,
+    1.26,
+    1.5,
+    1.72,
+    1.94,
+    2.4,
+    3.0,
+    3.22,
+    3.44,
+    3.7,
+    4.0
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Yogur, kéfir, chucrut o kimchi. Vamos a verlo por dentro.",
+   "voz": "Yogur, kéfir, chucrut o kimchi. Vamos a verlo por dentro.",
+   "inicio": 5.02,
+   "fin": 9.64,
+   "pausa": 0.0,
+   "palabras": [
+    5.05,
+    5.73,
+    6.25,
+    6.77,
+    6.93,
+    8.15,
+    8.61,
+    8.81,
+    9.03,
+    9.19
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Con cada cucharada de yogur llegan millones de bacterias vivas.",
+   "voz": "Un día. Con cada cucharada de yogur llegan millones de bacterias vivas.",
+   "inicio": 11.14,
+   "fin": 16.01,
+   "pausa": 0.3,
+   "palabras": [
+    11.17,
+    11.73,
+    12.95,
+    13.17,
+    13.39,
+    13.81,
+    13.97,
+    14.25,
+    14.53,
+    14.75,
+    15.05,
+    15.47
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Muchas no sobreviven al ácido del estómago, pero algunas llegan al intestino.",
+   "voz": "Muchas no sobreviven al ácido del estómago, pero algunas llegan al intestino.",
+   "inicio": 16.31,
+   "fin": 20.35,
+   "pausa": 0.3,
+   "palabras": [
+    16.34,
+    16.7,
+    16.94,
+    17.46,
+    17.58,
+    17.82,
+    18.0,
+    18.8,
+    18.96,
+    19.26,
+    19.6,
+    19.72
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Y si te sienta mal la leche, sus bacterias te ayudan a digerir la lactosa.",
+   "voz": "Y si te sienta mal la leche, sus bacterias te ayudan a digerir la lactosa.",
+   "inicio": 20.65,
+   "fin": 24.77,
+   "pausa": 0.0,
+   "palabras": [
+    20.68,
+    21.14,
+    21.24,
+    21.38,
+    21.68,
+    21.82,
+    21.96,
+    22.66,
+    22.76,
+    23.24,
+    23.38,
+    23.66,
+    23.74,
+    24.1,
+    24.2
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. En tu intestino viven billones de bacterias: tu microbiota.",
+   "voz": "Una semana. En tu intestino viven billones de bacterias: tu microbiota.",
+   "inicio": 26.27,
+   "fin": 31.27,
+   "pausa": 0.3,
+   "palabras": [
+    26.3,
+    26.82,
+    27.96,
+    28.38,
+    28.5,
+    28.92,
+    29.22,
+    29.52,
+    29.72,
+    30.48,
+    30.58
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Las del yogur están de paso, pero mientras tanto conviven con las tuyas.",
+   "voz": "Las del yogur están de paso, pero mientras tanto conviven con las tuyas.",
+   "inicio": 31.57,
+   "fin": 35.39,
+   "pausa": 0.0,
+   "palabras": [
+    31.6,
+    31.84,
+    31.98,
+    32.24,
+    32.46,
+    32.64,
+    33.32,
+    33.48,
+    33.82,
+    34.08,
+    34.5,
+    34.68,
+    34.86
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Tus bacterias fermentan la fibra y fabrican sustancias que alimentan las células de tu intestino.",
+   "voz": "Dos semanas. Tus bacterias fermentan la fibra y fabrican sustancias que alimentan las células de tu intestino.",
+   "inicio": 36.89,
+   "fin": 43.63,
+   "pausa": 0.3,
+   "palabras": [
+    36.92,
+    37.52,
+    39.0,
+    39.22,
+    39.66,
+    40.18,
+    40.32,
+    40.64,
+    40.74,
+    41.14,
+    41.66,
+    41.86,
+    42.28,
+    42.44,
+    42.72,
+    42.94,
+    43.04
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y así refuerzan su pared, la barrera que te protege.",
+   "voz": "Y así refuerzan su pared, la barrera que te protege.",
+   "inicio": 43.93,
+   "fin": 46.89,
+   "pausa": 0.0,
+   "palabras": [
+    43.96,
+    44.2,
+    44.4,
+    44.88,
+    45.06,
+    45.64,
+    45.78,
+    46.06,
+    46.22,
+    46.34
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. Un estudio lo comprobó: personas que comieron más fermentados durante 10 semanas tenían una microbiota más variada.",
+   "voz": "Un mes. Un estudio lo comprobó: personas que comieron más fermentados durante diez semanas tenían una microbiota más variada.",
+   "inicio": 48.39,
+   "fin": 56.57,
+   "pausa": 0.3,
+   "palabras": [
+    48.42,
+    49.02,
+    49.88,
+    50.52,
+    50.84,
+    51.0,
+    51.84,
+    52.16,
+    52.44,
+    52.78,
+    53.06,
+    53.64,
+    53.88,
+    54.28,
+    54.68,
+    55.02,
+    55.3,
+    55.82,
+    56.04
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y en su sangre bajaron varias señales de inflamación.",
+   "voz": "Y en su sangre bajaron varias señales de inflamación.",
+   "inicio": 56.87,
+   "fin": 59.71,
+   "pausa": 0.0,
+   "palabras": [
+    56.9,
+    57.28,
+    57.38,
+    57.5,
+    57.78,
+    58.18,
+    58.4,
+    58.84,
+    58.98
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Elige fermentados sin azúcar añadido, y ojo: algunos, como el chucrut, llevan mucha sal.",
+   "voz": "Elige fermentados sin azúcar añadido, y ojo: algunos, como el chucrut, llevan mucha sal.",
+   "inicio": 61.21,
+   "fin": 67.14,
+   "pausa": 0.4,
+   "palabras": [
+    61.24,
+    61.88,
+    62.48,
+    62.68,
+    63.0,
+    63.82,
+    64.02,
+    64.5,
+    65.2,
+    65.34,
+    65.76,
+    66.18,
+    66.44,
+    66.7
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Si tienes las defensas bajas o una enfermedad, consulta antes con tu médico.",
+   "voz": "Si tienes las defensas bajas o una enfermedad, consulta antes con tu médico.",
+   "inicio": 67.54,
+   "fin": 72.05,
+   "pausa": 0.4,
+   "palabras": [
+    67.58,
+    68.2,
+    68.46,
+    68.64,
+    69.08,
+    69.46,
+    69.6,
+    69.74,
+    70.56,
+    71.0,
+    71.22,
+    71.42,
+    71.54
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Cuál es tu fermentado favorito?",
+   "voz": "¿Cuál es tu fermentado favorito?",
+   "inicio": 72.45,
+   "fin": 74.1,
+   "pausa": 0.0,
+   "palabras": [
+    72.48,
+    72.74,
+    72.9,
+    72.98,
+    73.48
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.5,
+   "palabras": [
+    0.6,
+    0.7,
+    0.82,
+    1.04,
+    1.18,
+    1.26
+   ]
+  },
+  {
+   "texto": "si comes alimentos fermentados",
+   "inicio": 1.5,
+   "fin": 3.0,
+   "palabras": [
+    1.5,
+    1.72,
+    1.94,
+    2.4
+   ]
+  },
+  {
+   "texto": "cada día durante 30 días?",
+   "inicio": 3.0,
+   "fin": 4.52,
+   "palabras": [
+    3.0,
+    3.22,
+    3.44,
+    3.7,
+    4.0
+   ]
+  },
+  {
+   "texto": "Yogur, kéfir, chucrut o kimchi.",
+   "inicio": 5.05,
+   "fin": 8.15,
+   "palabras": [
+    5.05,
+    5.73,
+    6.25,
+    6.77,
+    6.93
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 8.15,
+   "fin": 9.64,
+   "palabras": [
+    8.15,
+    8.61,
+    8.81,
+    9.03,
+    9.19
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 11.17,
+   "fin": 12.95,
+   "palabras": [
+    11.17,
+    11.73
+   ]
+  },
+  {
+   "texto": "Con cada cucharada de yogur",
+   "inicio": 12.95,
+   "fin": 14.25,
+   "palabras": [
+    12.95,
+    13.17,
+    13.39,
+    13.81,
+    13.97
+   ]
+  },
+  {
+   "texto": "llegan millones de bacterias vivas.",
+   "inicio": 14.25,
+   "fin": 16.01,
+   "palabras": [
+    14.25,
+    14.53,
+    14.75,
+    15.05,
+    15.47
+   ]
+  },
+  {
+   "texto": "Muchas no sobreviven al ácido del estómago,",
+   "inicio": 16.34,
+   "fin": 18.8,
+   "palabras": [
+    16.34,
+    16.7,
+    16.94,
+    17.46,
+    17.58,
+    17.82,
+    18.0
+   ]
+  },
+  {
+   "texto": "pero algunas llegan al intestino.",
+   "inicio": 18.8,
+   "fin": 20.35,
+   "palabras": [
+    18.8,
+    18.96,
+    19.26,
+    19.6,
+    19.72
+   ]
+  },
+  {
+   "texto": "Y si te sienta mal la leche,",
+   "inicio": 20.68,
+   "fin": 22.66,
+   "palabras": [
+    20.68,
+    21.14,
+    21.24,
+    21.38,
+    21.68,
+    21.82,
+    21.96
+   ]
+  },
+  {
+   "texto": "sus bacterias te ayudan",
+   "inicio": 22.66,
+   "fin": 23.66,
+   "palabras": [
+    22.66,
+    22.76,
+    23.24,
+    23.38
+   ]
+  },
+  {
+   "texto": "a digerir la lactosa.",
+   "inicio": 23.66,
+   "fin": 24.77,
+   "palabras": [
+    23.66,
+    23.74,
+    24.1,
+    24.2
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 26.3,
+   "fin": 27.96,
+   "palabras": [
+    26.3,
+    26.82
+   ]
+  },
+  {
+   "texto": "En tu intestino viven billones de bacterias:",
+   "inicio": 27.96,
+   "fin": 30.48,
+   "palabras": [
+    27.96,
+    28.38,
+    28.5,
+    28.92,
+    29.22,
+    29.52,
+    29.72
+   ]
+  },
+  {
+   "texto": "tu microbiota.",
+   "inicio": 30.48,
+   "fin": 31.27,
+   "palabras": [
+    30.48,
+    30.58
+   ]
+  },
+  {
+   "texto": "Las del yogur están de paso,",
+   "inicio": 31.6,
+   "fin": 33.32,
+   "palabras": [
+    31.6,
+    31.84,
+    31.98,
+    32.24,
+    32.46,
+    32.64
+   ]
+  },
+  {
+   "texto": "pero mientras tanto conviven con las tuyas.",
+   "inicio": 33.32,
+   "fin": 35.39,
+   "palabras": [
+    33.32,
+    33.48,
+    33.82,
+    34.08,
+    34.5,
+    34.68,
+    34.86
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 36.92,
+   "fin": 39.0,
+   "palabras": [
+    36.92,
+    37.52
+   ]
+  },
+  {
+   "texto": "Tus bacterias fermentan la fibra",
+   "inicio": 39.0,
+   "fin": 40.64,
+   "palabras": [
+    39.0,
+    39.22,
+    39.66,
+    40.18,
+    40.32
+   ]
+  },
+  {
+   "texto": "y fabrican sustancias que alimentan",
+   "inicio": 40.64,
+   "fin": 42.28,
+   "palabras": [
+    40.64,
+    40.74,
+    41.14,
+    41.66,
+    41.86
+   ]
+  },
+  {
+   "texto": "las células de tu intestino.",
+   "inicio": 42.28,
+   "fin": 43.63,
+   "palabras": [
+    42.28,
+    42.44,
+    42.72,
+    42.94,
+    43.04
+   ]
+  },
+  {
+   "texto": "Y así refuerzan su pared,",
+   "inicio": 43.96,
+   "fin": 45.64,
+   "palabras": [
+    43.96,
+    44.2,
+    44.4,
+    44.88,
+    45.06
+   ]
+  },
+  {
+   "texto": "la barrera que te protege.",
+   "inicio": 45.64,
+   "fin": 46.89,
+   "palabras": [
+    45.64,
+    45.78,
+    46.06,
+    46.22,
+    46.34
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 48.42,
+   "fin": 49.88,
+   "palabras": [
+    48.42,
+    49.02
+   ]
+  },
+  {
+   "texto": "Un estudio lo comprobó:",
+   "inicio": 49.88,
+   "fin": 51.84,
+   "palabras": [
+    49.88,
+    50.52,
+    50.84,
+    51.0
+   ]
+  },
+  {
+   "texto": "personas que comieron más fermentados durante",
+   "inicio": 51.84,
+   "fin": 53.88,
+   "palabras": [
+    51.84,
+    52.16,
+    52.44,
+    52.78,
+    53.06,
+    53.64
+   ]
+  },
+  {
+   "texto": "10 semanas tenían una microbiota más variada.",
+   "inicio": 53.88,
+   "fin": 56.57,
+   "palabras": [
+    53.88,
+    54.28,
+    54.68,
+    55.02,
+    55.3,
+    55.82,
+    56.04
+   ]
+  },
+  {
+   "texto": "Y en su sangre bajaron",
+   "inicio": 56.9,
+   "fin": 58.18,
+   "palabras": [
+    56.9,
+    57.28,
+    57.38,
+    57.5,
+    57.78
+   ]
+  },
+  {
+   "texto": "varias señales de inflamación.",
+   "inicio": 58.18,
+   "fin": 59.71,
+   "palabras": [
+    58.18,
+    58.4,
+    58.84,
+    58.98
+   ]
+  },
+  {
+   "texto": "Elige fermentados sin azúcar añadido, y ojo: algunos,",
+   "inicio": 61.24,
+   "fin": 65.2,
+   "palabras": [
+    61.24,
+    61.88,
+    62.48,
+    62.68,
+    63.0,
+    63.82,
+    64.02,
+    64.5
+   ]
+  },
+  {
+   "texto": "como el chucrut,",
+   "inicio": 65.2,
+   "fin": 66.18,
+   "palabras": [
+    65.2,
+    65.34,
+    65.76
+   ]
+  },
+  {
+   "texto": "llevan mucha sal.",
+   "inicio": 66.18,
+   "fin": 67.14,
+   "palabras": [
+    66.18,
+    66.44,
+    66.7
+   ]
+  },
+  {
+   "texto": "Si tienes las defensas",
+   "inicio": 67.58,
+   "fin": 69.08,
+   "palabras": [
+    67.58,
+    68.2,
+    68.46,
+    68.64
+   ]
+  },
+  {
+   "texto": "bajas o una enfermedad,",
+   "inicio": 69.08,
+   "fin": 70.56,
+   "palabras": [
+    69.08,
+    69.46,
+    69.6,
+    69.74
+   ]
+  },
+  {
+   "texto": "consulta antes con tu médico.",
+   "inicio": 70.56,
+   "fin": 72.05,
+   "palabras": [
+    70.56,
+    71.0,
+    71.22,
+    71.42,
+    71.54
+   ]
+  },
+  {
+   "texto": "¿Cuál es tu fermentado favorito?",
+   "inicio": 72.48,
+   "fin": 74.1,
+   "palabras": [
+    72.48,
+    72.74,
+    72.9,
+    72.98,
+    73.48
+   ]
+  }
+ ]
+}

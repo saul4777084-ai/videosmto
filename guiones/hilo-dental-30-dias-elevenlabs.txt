@@ -1,0 +1,13 @@
+¿Qué le pasa a tu boca si usas hilo dental cada día durante treinta días? <break time="0.5s" /> El cepillo no llega bien entre los dientes. Vamos a verlo por dentro.
+<break time="1.5s" />
+Entre tus dientes viven millones de bacterias. <break time="0.3s" /> Con los restos de comida forman una capa pegajosa: la placa.
+<break time="1.5s" />
+Un día. El hilo arrastra la placa que el cepillo no alcanza. <break time="0.3s" /> Pero en unas horas las bacterias vuelven. Por eso hay que hacerlo cada día.
+<break time="1.5s" />
+Una semana. Al principio tus encías pueden sangrar un poco: es la inflamación que ya había. <break time="0.3s" /> Con la limpieza diaria, el sangrado suele ir a menos.
+<break time="1.5s" />
+Dos semanas. Un estudio clásico lo demostró: sin limpiar, la encía se inflama en pocas semanas. <break time="0.3s" /> Y al volver a limpiar, se recupera en unos días.
+<break time="1.5s" />
+Un mes. Menos placa, y encías más firmes y rosadas. <break time="0.3s" /> Y menos sarro: la placa que no quitas se endurece, y solo la puede quitar el dentista. <break time="0.3s" /> Con los años, unas encías sanas te ayudan a conservar tus dientes.
+<break time="1.5s" />
+Pasa el hilo con suavidad, abrazando cada diente, una vez al día. <break time="0.4s" /> Si te sangran las encías durante más de dos semanas, ve al dentista. <break time="0.4s" /> ¿Tú usas hilo dental cada día?

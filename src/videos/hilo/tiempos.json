@@ -1,0 +1,879 @@
+{
+ "duracion": 83.77,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 9.71
+  },
+  {
+   "id": "antes",
+   "titulo": "SIN HILO",
+   "inicio": 9.71,
+   "fin": 18.13
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 18.13,
+   "fin": 29.02
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 29.02,
+   "fin": 40.19
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 40.19,
+   "fin": 51.85
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 51.85,
+   "fin": 68.52
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 68.52,
+   "fin": 83.77
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu boca si usas hilo dental cada día durante 30 días?",
+   "voz": "¿Qué le pasa a tu boca si usas hilo dental cada día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.51,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.7,
+    0.8,
+    1.02,
+    1.2,
+    1.3,
+    1.58,
+    1.86,
+    2.14,
+    2.32,
+    2.62,
+    2.96,
+    3.26,
+    3.56,
+    3.9
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "El cepillo no llega bien entre los dientes. Vamos a verlo por dentro.",
+   "voz": "El cepillo no llega bien entre los dientes. Vamos a verlo por dentro.",
+   "inicio": 5.01,
+   "fin": 8.81,
+   "pausa": 0.0,
+   "palabras": [
+    5.04,
+    5.22,
+    5.54,
+    5.84,
+    6.04,
+    6.32,
+    6.56,
+    6.74,
+    7.5,
+    7.76,
+    7.94,
+    8.2,
+    8.38
+   ]
+  },
+  {
+   "escena": "antes",
+   "texto": "Entre tus dientes viven millones de bacterias.",
+   "voz": "Entre tus dientes viven millones de bacterias.",
+   "inicio": 10.31,
+   "fin": 13.1,
+   "pausa": 0.3,
+   "palabras": [
+    10.34,
+    10.62,
+    10.84,
+    11.2,
+    11.68,
+    12.08,
+    12.38
+   ]
+  },
+  {
+   "escena": "antes",
+   "texto": "Con los restos de comida forman una capa pegajosa: la placa.",
+   "voz": "Con los restos de comida forman una capa pegajosa: la placa.",
+   "inicio": 13.4,
+   "fin": 17.23,
+   "pausa": 0.0,
+   "palabras": [
+    13.43,
+    13.61,
+    13.75,
+    14.07,
+    14.21,
+    14.55,
+    15.03,
+    15.21,
+    15.49,
+    16.59,
+    16.79
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. El hilo arrastra la placa que el cepillo no alcanza.",
+   "voz": "Un día. El hilo arrastra la placa que el cepillo no alcanza.",
+   "inicio": 18.73,
+   "fin": 23.02,
+   "pausa": 0.3,
+   "palabras": [
+    18.76,
+    19.08,
+    20.24,
+    20.42,
+    20.62,
+    21.12,
+    21.28,
+    21.58,
+    21.78,
+    21.92,
+    22.24,
+    22.44
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Pero en unas horas las bacterias vuelven. Por eso hay que hacerlo cada día.",
+   "voz": "Pero en unas horas las bacterias vuelven. Por eso hay que hacerlo cada día.",
+   "inicio": 23.32,
+   "fin": 28.12,
+   "pausa": 0.0,
+   "palabras": [
+    23.35,
+    23.67,
+    23.83,
+    24.03,
+    24.31,
+    24.83,
+    25.31,
+    25.75,
+    26.47,
+    26.75,
+    26.99,
+    27.09,
+    27.43,
+    27.67
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Al principio tus encías pueden sangrar un poco: es la inflamación que ya había.",
+   "voz": "Una semana. Al principio tus encías pueden sangrar un poco: es la inflamación que ya había.",
+   "inicio": 29.62,
+   "fin": 35.76,
+   "pausa": 0.3,
+   "palabras": [
+    29.65,
+    29.83,
+    30.83,
+    31.09,
+    31.53,
+    31.91,
+    32.33,
+    32.73,
+    33.07,
+    33.27,
+    34.09,
+    34.29,
+    34.41,
+    34.95,
+    35.15,
+    35.35
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Con la limpieza diaria, el sangrado suele ir a menos.",
+   "voz": "Con la limpieza diaria, el sangrado suele ir a menos.",
+   "inicio": 36.06,
+   "fin": 39.29,
+   "pausa": 0.0,
+   "palabras": [
+    36.09,
+    36.23,
+    36.35,
+    36.75,
+    37.11,
+    37.61,
+    38.07,
+    38.53,
+    38.73,
+    38.81
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Un estudio clásico lo demostró: sin limpiar, la encía se inflama en pocas semanas.",
+   "voz": "Dos semanas. Un estudio clásico lo demostró: sin limpiar, la encía se inflama en pocas semanas.",
+   "inicio": 40.79,
+   "fin": 47.69,
+   "pausa": 0.3,
+   "palabras": [
+    40.82,
+    41.1,
+    42.32,
+    42.52,
+    42.8,
+    43.34,
+    43.48,
+    44.36,
+    44.58,
+    45.14,
+    45.52,
+    45.86,
+    46.08,
+    46.5,
+    46.68,
+    47.02
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y al volver a limpiar, se recupera en unos días.",
+   "voz": "Y al volver a limpiar, se recupera en unos días.",
+   "inicio": 47.99,
+   "fin": 50.95,
+   "pausa": 0.0,
+   "palabras": [
+    48.02,
+    48.26,
+    48.36,
+    48.6,
+    48.74,
+    49.14,
+    49.6,
+    50.12,
+    50.22,
+    50.4
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. Menos placa, y encías más firmes y rosadas.",
+   "voz": "Un mes. Menos placa, y encías más firmes y rosadas.",
+   "inicio": 52.45,
+   "fin": 57.58,
+   "pausa": 0.3,
+   "palabras": [
+    52.48,
+    53.16,
+    54.2,
+    54.58,
+    54.92,
+    55.48,
+    55.9,
+    56.3,
+    56.84,
+    56.96
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y menos sarro: la placa que no quitas se endurece, y solo la puede quitar el dentista.",
+   "voz": "Y menos sarro: la placa que no quitas se endurece, y solo la puede quitar el dentista.",
+   "inicio": 57.88,
+   "fin": 63.41,
+   "pausa": 0.3,
+   "palabras": [
+    57.91,
+    58.11,
+    58.31,
+    59.25,
+    59.39,
+    59.63,
+    59.81,
+    59.93,
+    60.37,
+    60.67,
+    61.17,
+    61.77,
+    62.07,
+    62.25,
+    62.45,
+    62.75,
+    62.91
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Con los años, unas encías sanas te ayudan a conservar tus dientes.",
+   "voz": "Con los años, unas encías sanas te ayudan a conservar tus dientes.",
+   "inicio": 63.71,
+   "fin": 67.62,
+   "pausa": 0.0,
+   "palabras": [
+    63.75,
+    63.89,
+    64.03,
+    64.31,
+    64.91,
+    65.35,
+    65.85,
+    65.99,
+    66.33,
+    66.39,
+    66.85,
+    67.07
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Pasa el hilo con suavidad, abrazando cada diente, una vez al día.",
+   "voz": "Pasa el hilo con suavidad, abrazando cada diente, una vez al día.",
+   "inicio": 69.12,
+   "fin": 74.0,
+   "pausa": 0.4,
+   "palabras": [
+    69.15,
+    69.83,
+    70.03,
+    70.19,
+    70.39,
+    70.87,
+    71.79,
+    72.11,
+    72.55,
+    73.19,
+    73.43,
+    73.61
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Si te sangran las encías durante más de 2 semanas, ve al dentista.",
+   "voz": "Si te sangran las encías durante más de dos semanas, ve al dentista.",
+   "inicio": 74.4,
+   "fin": 78.25,
+   "pausa": 0.4,
+   "palabras": [
+    74.43,
+    74.59,
+    74.69,
+    75.01,
+    75.17,
+    75.59,
+    75.83,
+    76.29,
+    76.43,
+    76.61,
+    76.93,
+    77.65,
+    77.79
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Tú usas hilo dental cada día?",
+   "voz": "¿Tú usas hilo dental cada día?",
+   "inicio": 78.65,
+   "fin": 81.17,
+   "pausa": 0.0,
+   "palabras": [
+    78.65,
+    79.7,
+    80.02,
+    80.18,
+    80.46,
+    80.72
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu boca",
+   "inicio": 0.6,
+   "fin": 1.58,
+   "palabras": [
+    0.6,
+    0.7,
+    0.8,
+    1.02,
+    1.2,
+    1.3
+   ]
+  },
+  {
+   "texto": "si usas hilo dental",
+   "inicio": 1.58,
+   "fin": 2.62,
+   "palabras": [
+    1.58,
+    1.86,
+    2.14,
+    2.32
+   ]
+  },
+  {
+   "texto": "cada día durante 30 días?",
+   "inicio": 2.62,
+   "fin": 4.51,
+   "palabras": [
+    2.62,
+    2.96,
+    3.26,
+    3.56,
+    3.9
+   ]
+  },
+  {
+   "texto": "El cepillo no llega",
+   "inicio": 5.04,
+   "fin": 6.04,
+   "palabras": [
+    5.04,
+    5.22,
+    5.54,
+    5.84
+   ]
+  },
+  {
+   "texto": "bien entre los dientes.",
+   "inicio": 6.04,
+   "fin": 7.5,
+   "palabras": [
+    6.04,
+    6.32,
+    6.56,
+    6.74
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 7.5,
+   "fin": 8.81,
+   "palabras": [
+    7.5,
+    7.76,
+    7.94,
+    8.2,
+    8.38
+   ]
+  },
+  {
+   "texto": "Entre tus dientes viven millones de bacterias.",
+   "inicio": 10.34,
+   "fin": 13.1,
+   "palabras": [
+    10.34,
+    10.62,
+    10.84,
+    11.2,
+    11.68,
+    12.08,
+    12.38
+   ]
+  },
+  {
+   "texto": "Con los restos de comida",
+   "inicio": 13.43,
+   "fin": 14.55,
+   "palabras": [
+    13.43,
+    13.61,
+    13.75,
+    14.07,
+    14.21
+   ]
+  },
+  {
+   "texto": "forman una capa pegajosa: la placa.",
+   "inicio": 14.55,
+   "fin": 17.23,
+   "palabras": [
+    14.55,
+    15.03,
+    15.21,
+    15.49,
+    16.59,
+    16.79
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 18.76,
+   "fin": 20.24,
+   "palabras": [
+    18.76,
+    19.08
+   ]
+  },
+  {
+   "texto": "El hilo arrastra la placa",
+   "inicio": 20.24,
+   "fin": 21.58,
+   "palabras": [
+    20.24,
+    20.42,
+    20.62,
+    21.12,
+    21.28
+   ]
+  },
+  {
+   "texto": "que el cepillo no alcanza.",
+   "inicio": 21.58,
+   "fin": 23.02,
+   "palabras": [
+    21.58,
+    21.78,
+    21.92,
+    22.24,
+    22.44
+   ]
+  },
+  {
+   "texto": "Pero en unas horas las bacterias vuelven.",
+   "inicio": 23.35,
+   "fin": 25.75,
+   "palabras": [
+    23.35,
+    23.67,
+    23.83,
+    24.03,
+    24.31,
+    24.83,
+    25.31
+   ]
+  },
+  {
+   "texto": "Por eso hay que hacerlo cada día.",
+   "inicio": 25.75,
+   "fin": 28.12,
+   "palabras": [
+    25.75,
+    26.47,
+    26.75,
+    26.99,
+    27.09,
+    27.43,
+    27.67
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 29.65,
+   "fin": 30.83,
+   "palabras": [
+    29.65,
+    29.83
+   ]
+  },
+  {
+   "texto": "Al principio tus encías",
+   "inicio": 30.83,
+   "fin": 32.33,
+   "palabras": [
+    30.83,
+    31.09,
+    31.53,
+    31.91
+   ]
+  },
+  {
+   "texto": "pueden sangrar un poco:",
+   "inicio": 32.33,
+   "fin": 34.09,
+   "palabras": [
+    32.33,
+    32.73,
+    33.07,
+    33.27
+   ]
+  },
+  {
+   "texto": "es la inflamación que ya había.",
+   "inicio": 34.09,
+   "fin": 35.76,
+   "palabras": [
+    34.09,
+    34.29,
+    34.41,
+    34.95,
+    35.15,
+    35.35
+   ]
+  },
+  {
+   "texto": "Con la limpieza diaria,",
+   "inicio": 36.09,
+   "fin": 37.11,
+   "palabras": [
+    36.09,
+    36.23,
+    36.35,
+    36.75
+   ]
+  },
+  {
+   "texto": "el sangrado suele ir a menos.",
+   "inicio": 37.11,
+   "fin": 39.29,
+   "palabras": [
+    37.11,
+    37.61,
+    38.07,
+    38.53,
+    38.73,
+    38.81
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 40.82,
+   "fin": 42.32,
+   "palabras": [
+    40.82,
+    41.1
+   ]
+  },
+  {
+   "texto": "Un estudio clásico lo demostró: sin limpiar,",
+   "inicio": 42.32,
+   "fin": 45.14,
+   "palabras": [
+    42.32,
+    42.52,
+    42.8,
+    43.34,
+    43.48,
+    44.36,
+    44.58
+   ]
+  },
+  {
+   "texto": "la encía se inflama en pocas semanas.",
+   "inicio": 45.14,
+   "fin": 47.69,
+   "palabras": [
+    45.14,
+    45.52,
+    45.86,
+    46.08,
+    46.5,
+    46.68,
+    47.02
+   ]
+  },
+  {
+   "texto": "Y al volver a limpiar,",
+   "inicio": 48.02,
+   "fin": 49.14,
+   "palabras": [
+    48.02,
+    48.26,
+    48.36,
+    48.6,
+    48.74
+   ]
+  },
+  {
+   "texto": "se recupera en unos días.",
+   "inicio": 49.14,
+   "fin": 50.95,
+   "palabras": [
+    49.14,
+    49.6,
+    50.12,
+    50.22,
+    50.4
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 52.48,
+   "fin": 54.2,
+   "palabras": [
+    52.48,
+    53.16
+   ]
+  },
+  {
+   "texto": "Menos placa, y encías más firmes y rosadas.",
+   "inicio": 54.2,
+   "fin": 57.58,
+   "palabras": [
+    54.2,
+    54.58,
+    54.92,
+    55.48,
+    55.9,
+    56.3,
+    56.84,
+    56.96
+   ]
+  },
+  {
+   "texto": "Y menos sarro:",
+   "inicio": 57.91,
+   "fin": 59.25,
+   "palabras": [
+    57.91,
+    58.11,
+    58.31
+   ]
+  },
+  {
+   "texto": "la placa que no quitas se endurece,",
+   "inicio": 59.25,
+   "fin": 61.17,
+   "palabras": [
+    59.25,
+    59.39,
+    59.63,
+    59.81,
+    59.93,
+    60.37,
+    60.67
+   ]
+  },
+  {
+   "texto": "y solo la puede quitar el dentista.",
+   "inicio": 61.17,
+   "fin": 63.41,
+   "palabras": [
+    61.17,
+    61.77,
+    62.07,
+    62.25,
+    62.45,
+    62.75,
+    62.91
+   ]
+  },
+  {
+   "texto": "Con los años,",
+   "inicio": 63.75,
+   "fin": 64.31,
+   "palabras": [
+    63.75,
+    63.89,
+    64.03
+   ]
+  },
+  {
+   "texto": "unas encías sanas te ayudan",
+   "inicio": 64.31,
+   "fin": 66.33,
+   "palabras": [
+    64.31,
+    64.91,
+    65.35,
+    65.85,
+    65.99
+   ]
+  },
+  {
+   "texto": "a conservar tus dientes.",
+   "inicio": 66.33,
+   "fin": 67.62,
+   "palabras": [
+    66.33,
+    66.39,
+    66.85,
+    67.07
+   ]
+  },
+  {
+   "texto": "Pasa el hilo con suavidad,",
+   "inicio": 69.15,
+   "fin": 70.87,
+   "palabras": [
+    69.15,
+    69.83,
+    70.03,
+    70.19,
+    70.39
+   ]
+  },
+  {
+   "texto": "abrazando cada diente,",
+   "inicio": 70.87,
+   "fin": 72.55,
+   "palabras": [
+    70.87,
+    71.79,
+    72.11
+   ]
+  },
+  {
+   "texto": "una vez al día.",
+   "inicio": 72.55,
+   "fin": 74.0,
+   "palabras": [
+    72.55,
+    73.19,
+    73.43,
+    73.61
+   ]
+  },
+  {
+   "texto": "Si te sangran las encías",
+   "inicio": 74.43,
+   "fin": 75.59,
+   "palabras": [
+    74.43,
+    74.59,
+    74.69,
+    75.01,
+    75.17
+   ]
+  },
+  {
+   "texto": "durante más de 2 semanas,",
+   "inicio": 75.59,
+   "fin": 76.93,
+   "palabras": [
+    75.59,
+    75.83,
+    76.29,
+    76.43,
+    76.61
+   ]
+  },
+  {
+   "texto": "ve al dentista.",
+   "inicio": 76.93,
+   "fin": 78.25,
+   "palabras": [
+    76.93,
+    77.65,
+    77.79
+   ]
+  },
+  {
+   "texto": "¿Tú usas hilo dental cada día?",
+   "inicio": 78.65,
+   "fin": 81.17,
+   "palabras": [
+    78.65,
+    79.7,
+    80.02,
+    80.18,
+    80.46,
+    80.72
+   ]
+  }
+ ]
+}
