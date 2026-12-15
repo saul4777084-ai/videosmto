@@ -144,14 +144,14 @@ const geoPapila = memo(() => {
 });
 
 /** Lengua con papilas; `sensible` (0..1) enciende los receptores del sabor dulce. */
-export const Lengua: React.FC<{t: number; sensible?: number}> = ({t, sensible = 0}) => {
+export const Lengua: React.FC<{t: number; sensible?: number; color?: string}> = ({t, sensible = 0, color = C_DULCE}) => {
   const mats = useMemo(
     () => ({
       lengua: matOrgano({color: '#c0505e', color2: '#ff8a96', vasos: '#8a1a2a', vasosEsc: 3, motas: 22, borde: '#ffb0c0', bordeInt: 0.5, rug: 0.5, barniz: 0.9, ondula: 0.01}),
       papila: matOrgano({color: '#e8707e', color2: '#ffb0b8', motas: 6, borde: '#ffd0e0', bordeInt: 1.0, rug: 0.35, barniz: 1}),
-      receptor: brillo(C_DULCE, 2.6),
+      receptor: brillo(color, 2.6),
     }),
-    [],
+    [color],
   );
   animarMat(mats.lengua, t);
   animarMat(mats.papila, t, sensible * 0.6);

@@ -1,0 +1,23 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "antes": [
+      {"toma": "retiene"},
+      {"toma": "presion", "frase": "Hay más líquido", "palabra": "Hay", "adelanto": 0.35}
+    ],
+    "dia1": [{"toma": "rinones"}],
+    "dia3": [{"toma": "hinchazon"}],
+    "sem2": [
+      {"toma": "lengua"},
+      {"toma": "arterias", "frase": "Y tus arterias", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "estudio"},
+      {"toma": "proteccion", "frase": "Con los años", "palabra": "Con", "adelanto": 0.35}
+    ],
+    "final": [
+      {"toma": "etiquetas"},
+      {"toma": "final", "frase": "Si tienes", "palabra": "Si", "adelanto": 0.35}
+    ]
+  }
+}
