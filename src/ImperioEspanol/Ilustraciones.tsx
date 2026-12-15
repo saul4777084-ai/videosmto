@@ -23,6 +23,7 @@ const ASIA = ["Philippines", "Guam", "N. Mariana Is."];
 const AMERICA = [...MEXICO_CA, ...CARIBE, ...SUR];
 const TODO = [...ESPANA, ...AMERICA, ...ASIA, "Eq. Guinea"];
 const PORTUGAL = ["Portugal", "Brazil", "Angola", "Mozambique", "Guinea-Bissau", "Cabo Verde", "Timor-Leste"];
+const NORTEAMERICA = ["United States of America", "Mexico"];
 const PAISES_BAJOS = ["Netherlands", "Belgium", "Luxembourg"];
 
 // zonas a mano (se recortan con la costa): Nueva España al norte del río Bravo + Luisiana, y las Floridas
@@ -82,7 +83,7 @@ const Imperio: React.FC<{ trazo: ReturnType<typeof geoPath>; cam: CamaraT; f: nu
   const op = interpolate(f, [inicio, inicio + 10], [0, 1], clamp);
   return (
     <>
-      {!sinAmerica && <Zona trazo={trazo} cam={cam} capas={[capa(NORTE, NARANJA, op), capa(FLORIDA, NARANJA, op)]} />}
+      {!sinAmerica && <Zona trazo={trazo} cam={cam} recorte={NORTEAMERICA} capas={[capa(NORTE, NARANJA, op), capa(FLORIDA, NARANJA, op)]} />}
       <Paises trazo={trazo} nombres={sinAmerica ? [...ESPANA, ...ASIA, "Cuba", "Puerto Rico"] : TODO} color={NARANJA} f={f} inicio={inicio} />
     </>
   );
@@ -347,7 +348,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
         <Vineta />
         <Banda />
         <Titular f={f} inicio={e.en("nunca")} texto={"NUNCA SE PONÍA\nEL SOL"} y={1300} tam={100} />
-        <Sello f={f} inicio={so + 4} texto="Siempre de día en algún lugar" x={540} y={1580} tam={46} giro={-4} color="#c62828" />
+        <Sello f={f} inicio={so + 4} texto="Siempre de día en algún sitio" x={540} y={1580} tam={34} giro={-4} color="#c62828" />
         <Creditos />
       </AbsoluteFill>
     );
@@ -398,6 +399,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
               <Zona
                 trazo={trazo}
                 cam={cam}
+                recorte={NORTEAMERICA}
                 capas={[
                   capa(NORTE, NARANJA, 1 - norte),
                   capa(NORTE, AZUL, norte),

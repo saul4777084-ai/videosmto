@@ -125,13 +125,21 @@ const Liso: React.FC<{ d: string; color: string; opacidad?: number }> = ({ d, co
   </g>
 );
 
-export const Zona: React.FC<{ trazo: Trazo; cam: CamaraT; capas: { poligono: LonLat[]; color: string; revelar?: number; desde?: LonLat; opacidad?: number }[] }> = ({
-  trazo,
-  cam,
-  capas,
-}) => {
+// recorte: países con los que se recorta la zona en vez de con toda la costa del mundo (más estable con la
+// cámara en el Pacífico, donde el corte de ±180° parte Eurasia y a veces el recorte global sale vacío)
+export const Zona: React.FC<{
+  trazo: Trazo;
+  cam: CamaraT;
+  capas: { poligono: LonLat[]; color: string; revelar?: number; desde?: LonLat; opacidad?: number }[];
+  recorte?: string[];
+}> = ({ trazo, cam, capas, recorte }) => {
   const id = limpio(useId());
-  const costa = trazo(TIERRA_50) ?? "";
+  const costa = recorte
+    ? recorte
+        .map((n) => paisGeo(n))
+        .map((g) => (g ? trazo(g) ?? "" : ""))
+        .join(" ")
+    : trazo(TIERRA_50) ?? "";
   return (
     <>
       <defs>
