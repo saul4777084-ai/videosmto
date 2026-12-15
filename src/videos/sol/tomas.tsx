@@ -288,8 +288,8 @@ export const TomaNoche: React.FC<PropsToma & {marcas: {reloj: number; melatonina
   const me = entre(t, marcas.melatonina - 0.6, marcas.melatonina + 0.6);
   const du = entre(t, marcas.dormirte - 0.5, marcas.dormirte + 1.0);
   const c = ruta(t, [
-    {t: 0, pos: [1.7, 1.7, 0.9], mira: [0, 0.45, -0.6], fov: 38},
-    {t: d, pos: [1.2, 1.4, 0.2], mira: [0, 0.48, -0.9], fov: 38},
+    {t: 0, pos: [1.5, 1.65, -3.1], mira: [0, 0.45, -0.75], fov: 40},
+    {t: d, pos: [1.0, 1.35, -2.75], mira: [0, 0.48, -0.95], fov: 40},
   ]);
   const cama = useMemo(() => ({base: new THREE.MeshPhysicalMaterial({color: '#1c2238', roughness: 0.8, sheen: 1, sheenColor: new THREE.Color('#6a7aff')}), almohada: new THREE.MeshPhysicalMaterial({color: '#c8d0f0', roughness: 0.7, sheen: 1, sheenColor: new THREE.Color('#ffffff')})}), []);
   const mats = useMemo(() => ({mel: brillo(C_MELATONINA, 2.4), luna: brillo('#e8f0ff', 3)}), []);
@@ -474,8 +474,8 @@ export const TomaIntestino: React.FC<PropsToma & {marcas: {intestino: number; ca
   const it = entre(t, marcas.intestino - 0.5, marcas.intestino + 0.4);
   const ca = entre(t, marcas.calcio - 0.6, marcas.calcio + 0.6);
   const c = ruta(t, [
-    {t: 0, pos: [0, 0.6, 3.4], mira: [0, 0, 0], fov: 36},
-    {t: d, pos: [0.9, 0.4, 2.6], mira: [0, -0.05, 0], fov: 36},
+    {t: 0, pos: [0, 0.45, 2.3], mira: [0, 0, 0], fov: 36},
+    {t: d, pos: [0.6, 0.3, 1.8], mira: [0, -0.02, 0], fov: 36},
   ]);
   const mats = useMemo(() => ({ca: brillo(C_CALCIO, 2.6), vitd: brillo(C_VITD, 2.4)}), []);
   const esf = useMemo(() => new THREE.IcosahedronGeometry(1, 1), []);
@@ -486,7 +486,7 @@ export const TomaIntestino: React.FC<PropsToma & {marcas: {intestino: number; ca
       <directionalLight position={[2, 3, 3]} intensity={1.4} color="#fff0e0" />
       <directionalLight position={[-2, 1, -2]} intensity={1.0} color="#ff8a6a" />
       <pointLight position={[0, 0, 1.2]} intensity={0.4 + ca * 1.2} distance={3.5} color={C_CALCIO} />
-      <Intestinos t={t} s={0.95} />
+      <Intestinos t={t} s={1.25} />
       {/* vitamina D que llega y calcio que sale del intestino hacia la sangre */}
       <Enjambre
         geo={esf}
@@ -522,8 +522,8 @@ export const TomaHuesos: React.FC<PropsToma & {marcas: {huesos: number}}> = ({t,
   const hu = entre(t, marcas.huesos - 0.8, marcas.huesos + 0.5);
   const pose = dePie(t);
   const ang = 0.6 + (t / d) * 0.6;
-  const pos = orbita([0, 0, 0], 2.7, ang, 0.9);
-  const mira: V3 = [0, 0.85, 0];
+  const pos = orbita([0, 0, 0], 3.7, ang, 1.0);
+  const mira: V3 = [0, 0.92, 0];
   const mats = useMemo(() => ({ca: brillo(C_CALCIO, 3)}), []);
   const lados = ([1, -1] as const).map((s) => articulaciones(pose, s));
   return (
