@@ -70,6 +70,8 @@ export type EstadoAtleta = {
   luzCerebro?: number;
   giro?: number;
   p?: V3;
+  /** color de los músculos encendidos (por defecto, naranja de esfuerzo) */
+  colorMusculo?: string;
 };
 
 const esfera = new THREE.SphereGeometry(1, 16, 12);
@@ -106,6 +108,7 @@ export const Atleta: React.FC<EstadoAtleta> = ({
   luzCerebro = 0,
   giro = 0,
   p = [0, 0, 0],
+  colorMusculo = C_MUSCULO,
 }) => {
   const m = useMemo(
     () => ({
@@ -144,6 +147,8 @@ export const Atleta: React.FC<EstadoAtleta> = ({
   (hm.uniforms.uT as {value: number}).value = t;
   (hm.uniforms.uOp as {value: number}).value = holo;
   hm.visible = holo > 0.01;
+  m.musc.color.set(colorMusculo);
+  m.musc.emissive.set(colorMusculo);
   m.musc.opacity = musculos * (0.55 + esfuerzo * 0.4);
   m.musc.emissiveIntensity = 1.2 + esfuerzo * 2.2;
   m.musc.visible = musculos > 0.01;

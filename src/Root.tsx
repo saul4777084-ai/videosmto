@@ -33,6 +33,7 @@ import {ComposicionesFrio} from './RootFrio';
 import {ComposicionesAzucar} from './RootAzucar';
 import {ComposicionesMeditar} from './RootMeditar';
 import {ComposicionesSentadillas} from './RootSentadillas';
+import {ComposicionesSentado} from './RootSentado';
 import {calcularMetadatosResumen, FPS_RESUMEN, ResumenPelicula} from './videos/resumen/ResumenPelicula';
 import type {PropsResumen} from './videos/resumen/tipos';
 import EJEMPLO_RESUMEN from '../resumenes/nosferatu/props.json';
@@ -128,6 +129,7 @@ export const RemotionRoot: React.FC = () => {
       <ComposicionesAzucar />
       <ComposicionesMeditar />
       <ComposicionesSentadillas />
+      <ComposicionesSentado />
       {/* ¿Qué sucede dentro de tu cuerpo si pasas 7 días sin comer? (3D médico) */}
       <Composition id="SieteDiasSinComer" component={VideoAyuno} durationInFrames={Math.round(DURACION_AYUNO * FPS_AYUNO)} fps={FPS_AYUNO} width={1080} height={1920} />
       {/* Solo el avatar, con fondo transparente, para componerlo sobre un vídeo ya renderizado */}

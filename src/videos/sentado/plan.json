@@ -1,0 +1,28 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "h1": [
+      {"toma": "piernas"},
+      {"toma": "energia", "frase": "Y tu cuerpo gasta", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "h3": [
+      {"toma": "circulacion"},
+      {"toma": "arteria", "frase": "Un estudio lo midió", "palabra": "Un", "adelanto": 0.35},
+      {"toma": "paseo", "frase": "Pero con", "palabra": "Pero", "adelanto": 0.35}
+    ],
+    "dia1": [
+      {"toma": "glucosa"},
+      {"toma": "cuello", "frase": "Y si miras", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "sem2": [
+      {"toma": "insulina"},
+      {"toma": "grasa", "frase": "Y acumularon", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "rigidez"},
+      {"toma": "riesgo", "frase": "Con los años", "palabra": "Con", "adelanto": 0.35},
+      {"toma": "buena", "frase": "La buena noticia", "palabra": "La", "adelanto": 0.35}
+    ],
+    "final": [{"toma": "final"}]
+  }
+}
