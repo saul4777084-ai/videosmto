@@ -330,6 +330,145 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 20 · ¿Qué le pasa a tu cuerpo si subes escaleras en vez de usar el ascensor durante 30 días?
+
+Composición `Escaleras30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/escaleras-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/escaleras-30-dias-efectos.mp4` · solo imagen:
+`out/escaleras-30-dias.mp4` · subtítulos aparte: `out/escaleras-30-dias.srt` (también van grabados) · texto para
+publicar: `out/escaleras-30-dias.txt` · guion con tiempos: `guiones/escaleras-30-dias.md`.
+
+La voz es una voz neuronal de Microsoft (es-ES-AlvaroNeural) generada con `tools/voz_edge.py` a partir de
+`guiones/escaleras-30-dias-elevenlabs.txt`: `public/escaleras/voz_edge.mp3`.
+
+```bash
+python3 tools/voz_edge.py guiones/escaleras-30-dias-elevenlabs.txt public/escaleras/voz_edge.mp3 es-ES-AlvaroNeural +3%
+python3 tools/voz_escaleras.py public/escaleras/voz_edge.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_escaleras.sh                                       # imagen por tramos → out/escaleras-30-dias.mp4
+python3 tools/sintetizar_escaleras.py                           # música + efectos + voz → out/escaleras-30-dias-final.mp4
+node tools/fotos_escaleras.mjs carpeta 15 toma:bombea@2         # fotogramas de prueba
+```
+
+Escenas (línea de tiempo 1 minuto · 1 día · 2 semanas · 1 mes): introducción (ascensor con puertas, pantalla y
+botón, frente a una escalera con barandilla; la persona elige la escalera y se vuelve holograma) · 1 minuto (sube
+una escalera virtual: flecha de todo su peso y muslos encendidos; a su lado alguien sentado con mucha menos
+«llama»; panel de MET; zoom al pecho con el corazón que se acelera y el vaho de la respiración) · 1 día (el azúcar
+de la sangre entra en los músculos de las piernas) · 2 semanas (sube tranquila y respira más despacio; corazón que
+bombea más glóbulos por latido y oxígeno que entra en la fibra muscular) · 1 mes (anillos que cuentan 60 escalones
+× 3; panel del estudio; el cuerpo pasa de naranja a verde; huesos visibles con cada pisada) · final (barandilla,
+consejos, alguien esperando el ascensor mientras tú saludas desde arriba, y «¿CUÁNTOS PISOS SUBES AL DÍA?»).
+
+- Plazos orientativos. Fuentes: Jenkins y col., Appl Physiol Nutr Metab 2019 (adultos sedentarios, 3 × 60
+  escalones al día, 3 días por semana durante 6 semanas: mejoró la capacidad aeróbica); Compendio de Actividades
+  Físicas (subir escaleras ≈ 4-9 MET). Aviso final: con problemas de corazón o de rodillas, consultar al médico.
+- Reutiliza la persona articulada y la escalera virtual de las sentadillas, el corazón y los glóbulos del vídeo
+  del ayuno. Propios: ascensor, escalera fija con barandilla, flechas de carga, O₂ y contador de escalones
+  (`src/videos/escaleras/objetos.tsx`).
+- Música a 110 ppm; pisadas al ritmo de la escalera, latidos que se aceleran, respiración, campanita y puertas
+  del ascensor.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_escaleras.py` (luego vuelve a generar la voz y `tools/voz_escaleras.py`) |
+| Qué tomas tiene cada escena | `src/videos/escaleras/plan.json` |
+| Cámaras, luces y animación | `src/videos/escaleras/tomas.tsx` |
+| Ascensor, escalera, barandilla y colores | `src/videos/escaleras/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/escaleras/hud.tsx` |
+| Música y efectos | `tools/sintetizar_escaleras.py` |
+
+---
+
+# Vídeo 19 · ¿Qué le pasa a tu cuerpo si comes alimentos fermentados cada día durante 30 días?
+
+Composición `Fermentados30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/fermentados-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/fermentados-30-dias-efectos.mp4` · solo imagen:
+`out/fermentados-30-dias.mp4` · subtítulos aparte: `out/fermentados-30-dias.srt` · texto para publicar:
+`out/fermentados-30-dias.txt` · guion con tiempos: `guiones/fermentados-30-dias.md`.
+
+La voz es una voz neuronal de Microsoft (es-ES-AlvaroNeural) generada con `tools/voz_edge.py`:
+`public/fermentados/voz_edge.mp3`.
+
+```bash
+python3 tools/voz_edge.py guiones/fermentados-30-dias-elevenlabs.txt public/fermentados/voz_edge.mp3 es-ES-AlvaroNeural +3%
+python3 tools/voz_fermentados.py public/fermentados/voz_edge.mp3
+tools/render_fermentados.sh
+python3 tools/sintetizar_fermentados.py
+node tools/fotos_fermentados.mjs carpeta 15 toma:acido@2
+```
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (yogur, kéfir y un tarro de kimchi
+sobre la mesa; bacterias que se asoman del yogur) · 1 día (cucharada llena de bacterias vivas que bailan; dentro
+del estómago, el ácido acaba con muchas, que se asustan y se encogen, y unas pocas bajan al intestino; bacterias
+que parten la lactosa en dos) · 1 semana (túnel del intestino con su microbiota: bacterias de muchas formas y
+colores; las del yogur desfilan de visita y saludan) · 2 semanas (bacterias que comen fibra y sueltan butirato
+dorado hacia las células; las células se juntan, aparece un escudo y los intrusos rebotan) · 1 mes (corro de
+bacterias cada vez más variado; panel del estudio; en un vaso sanguíneo se apagan las señales de inflamación) ·
+final (yogur natural frente a yogur con azúcar, chucrut con su sal, consejos y «¿CUÁL ES TU FERMENTADO FAVORITO?»).
+
+- Plazos orientativos. Fuentes: Wastyk y col., Cell 2021 (36 adultos sanos, 10 semanas: más diversidad de la
+  microbiota y 19 proteínas de inflamación más bajas); EFSA 2010 (cultivos vivos del yogur y digestión de la
+  lactosa). Aviso final: con las defensas bajas o una enfermedad, consultar al médico.
+- Las bacterias son los personajes con cara del vídeo del hilo dental (`src/videos/hilo/personajes.tsx`): las del
+  yogur, de color crema; las tuyas, de muchos colores. Propios: vasito de yogur con tapa, cuchara, kéfir, tarro,
+  lactosa, fibra, pared intestinal con vellosidades, células, escudo y señales de inflamación
+  (`src/videos/fermentados/objetos.tsx`).
+- Música a 104 ppm; vocecitas de las bacterias, cuchara, burbujas del ácido, mordiscos a la fibra, latidos y sal.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_fermentados.py` |
+| Qué tomas tiene cada escena | `src/videos/fermentados/plan.json` |
+| Cámaras, luces y animación | `src/videos/fermentados/tomas.tsx` |
+| Yogur, kéfir, tarro, intestino y colores | `src/videos/fermentados/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/fermentados/hud.tsx` |
+| Música y efectos | `tools/sintetizar_fermentados.py` |
+
+---
+
+# Vídeo 18 · ¿Qué le pasa a tu boca si usas hilo dental cada día durante 30 días?
+
+Composición `HiloDental30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/hilo-dental-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/hilo-dental-30-dias-efectos.mp4` · solo imagen:
+`out/hilo-dental-30-dias.mp4` · subtítulos aparte: `out/hilo-dental-30-dias.srt` · texto para publicar:
+`out/hilo-dental-30-dias.txt` · guion con tiempos: `guiones/hilo-dental-30-dias.md` · texto para ElevenLabs:
+`guiones/hilo-dental-30-dias-elevenlabs.txt`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/hilo/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_hilo.py public/hilo/voz_elevenlabs.mp3
+tools/render_hilo.sh
+python3 tools/sintetizar_hilo.py
+node tools/fotos_hilo.mjs carpeta 15 toma:hilo@2
+```
+
+Escenas (línea de tiempo antes · 1 día · 1 semana · 2 semanas · 1 mes): introducción (arcada de muelas; el cepillo
+no llega entre los dientes) · antes (bacterias con cara que viven en el hueco; restos de comida y placa amarilla) ·
+1 día (el hilo baja en forma de C y arrastra la placa y a las bacterias, que salen despedidas; un reloj y las
+bacterias que vuelven en unas horas) · 1 semana (encía roja e hinchada que sangra y va a menos) · 2 semanas (el
+estudio: sin limpiar, la encía se inflama; al limpiar, se recupera; gráfica del estudio) · 1 mes (encías rosadas y
+firmes; sarro endurecido y el raspador del dentista; dientes sanos con los años) · final (cómo pasar el hilo,
+cepillo y caja de hilo, y «¿USAS HILO CADA DÍA?»).
+
+- Plazos orientativos. Fuente: Löe, Theilade y Jensen, J Periodontol 1965 (gingivitis experimental: sin higiene,
+  la encía se inflamó en 10-21 días; al retomar la limpieza, se recuperó en alrededor de una semana). Aviso final:
+  si las encías sangran más de 2 semanas, ir al dentista.
+- Personajes nuevos: bacterias con cara (bastón, bolita, espiral o levadura) que parpadean, miran a la cámara,
+  sonríen o se asustan, con flagelos opcionales (`src/videos/hilo/personajes.tsx`). Reutiliza las muelas del vídeo
+  del azúcar. Propios: encía, arcada, hilo, cepillo, caja de hilo, placa, sarro y raspador.
+- Música a 100 ppm; vocecitas de las bacterias, chirrido del hilo, cepillado, reloj, latidos y raspador.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_hilo.py` |
+| Qué tomas tiene cada escena | `src/videos/hilo/plan.json` |
+| Cámaras, luces y animación | `src/videos/hilo/tomas.tsx` |
+| Bacterias con cara | `src/videos/hilo/personajes.tsx` |
+| Encía, hilo, cepillo, placa, sarro y colores | `src/videos/hilo/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/hilo/hud.tsx` |
+| Música y efectos | `tools/sintetizar_hilo.py` |
+
+---
+
 # Vídeo 17 · ¿Qué le pasa a tu cuerpo si reduces la sal durante 30 días?
 
 Composición `MenosSal30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
