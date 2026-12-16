@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1797464967.2381873,
-    "seen": 1797465021.319157,
-    "ast_hash": "f1cb35364e570cdc0e7309101c94a1b8",
+    "mtime": 1797465147.11229,
+    "seen": 1797465151.3625262,
+    "ast_hash": "bd852432e830a442d546b3fa481afb8f",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -6351,6 +6351,12 @@
     "mtime": 1797464778.076268,
     "seen": 1797465021.3197608,
     "ast_hash": "fd541bd04b0d0232cd37f1789fafbe60",
+    "semantic_hash": ""
+  },
+  "videos/reel-inventos-japon-5.mp4": {
+    "mtime": 1797465137.3842895,
+    "seen": 1797465151.3629065,
+    "ast_hash": "7b719687f7588a247bece8fe3a5eb396",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

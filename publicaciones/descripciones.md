@@ -991,3 +991,9 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > Un solo volcán en Indonesia enfrió el planeta entero: nieve en junio, hambre en Europa y hasta una novela de terror.
 >
 > #Historia #Volcanes #Curiosidades #Mapas
+
+## reel-inventos-japon-5.mp4 — «3 inventos que parecen del futuro»
+> 🚀 3 inventos que parecen del futuro… y el último te va a dar envidia 🦎 ¿Cuál quieres? 👇
+> #Inventos #Tecnologia #Japon #Futuro #Curiosidades
+- Voz de Gerardo (ElevenLabs). Clips: platos de papel en bloc, cama antiterremotos (es un concepto, el clip es
+  animación) y la cola robótica creada en Japón para ayudar a mantener el equilibrio.
