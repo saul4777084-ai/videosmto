@@ -1,41 +1,41 @@
 {
- "duracion": 72.79,
+ "duracion": 70.76,
  "escenas": [
   {
    "id": "intro",
    "titulo": "INTRODUCCIÓN",
    "inicio": 0.0,
-   "fin": 9.98
+   "fin": 10.01
   },
   {
    "id": "min1",
    "titulo": "1 MINUTO",
-   "inicio": 9.98,
-   "fin": 23.98
+   "inicio": 10.01,
+   "fin": 23.65
   },
   {
    "id": "dia1",
    "titulo": "1 DÍA",
-   "inicio": 23.98,
-   "fin": 31.36
+   "inicio": 23.65,
+   "fin": 30.98
   },
   {
    "id": "sem2",
    "titulo": "2 SEMANAS",
-   "inicio": 31.36,
-   "fin": 41.47
+   "inicio": 30.98,
+   "fin": 40.44
   },
   {
    "id": "mes1",
    "titulo": "1 MES",
-   "inicio": 41.47,
-   "fin": 58.36
+   "inicio": 40.44,
+   "fin": 56.53
   },
   {
    "id": "final",
    "titulo": "FINAL",
-   "inicio": 58.36,
-   "fin": 72.79
+   "inicio": 56.53,
+   "fin": 70.76
   }
  ],
  "frases": [
@@ -44,312 +44,312 @@
    "texto": "¿Qué le pasa a tu cuerpo si subes escaleras en vez de usar el ascensor durante 30 días?",
    "voz": "¿Qué le pasa a tu cuerpo si subes escaleras en vez de usar el ascensor durante treinta días?",
    "inicio": 0.6,
-   "fin": 4.8,
+   "fin": 5.38,
    "pausa": 0.5,
    "palabras": [
     0.6,
-    0.71,
-    0.83,
-    1.03,
-    1.19,
-    1.27,
-    1.51,
-    1.71,
-    2.01,
+    0.73,
+    0.87,
+    1.15,
+    1.31,
+    1.41,
+    1.81,
+    2.11,
     2.41,
-    2.63,
-    2.75,
     2.91,
-    3.13,
-    3.29,
-    3.65,
-    4.01,
-    4.27
+    3.15,
+    3.27,
+    3.39,
+    3.61,
+    3.77,
+    4.17,
+    4.47,
+    4.81
    ]
   },
   {
    "escena": "intro",
    "texto": "Solo unos pisos al día. Vamos a verlo por dentro.",
    "voz": "Solo unos pisos al día. Vamos a verlo por dentro.",
-   "inicio": 5.3,
-   "fin": 9.08,
+   "inicio": 5.88,
+   "fin": 9.11,
    "pausa": 0.0,
    "palabras": [
-    5.33,
-    5.73,
-    5.93,
-    6.29,
-    6.45,
-    7.75,
-    8.05,
-    8.25,
-    8.47,
-    8.63
+    5.91,
+    6.31,
+    6.57,
+    6.93,
+    7.11,
+    7.93,
+    8.11,
+    8.31,
+    8.57,
+    8.73
    ]
   },
   {
    "escena": "min1",
    "texto": "1 minuto. En cada escalón, tus piernas levantan todo tu peso.",
    "voz": "Un minuto. En cada escalón, tus piernas levantan todo tu peso.",
-   "inicio": 10.58,
-   "fin": 15.51,
+   "inicio": 10.61,
+   "fin": 15.1,
    "pausa": 0.3,
    "palabras": [
-    10.61,
-    11.13,
-    12.33,
-    12.67,
-    12.87,
-    13.69,
-    13.83,
-    14.17,
-    14.67,
-    14.89,
-    15.07
+    10.64,
+    10.82,
+    11.8,
+    12.04,
+    12.26,
+    12.78,
+    13.1,
+    13.54,
+    14.12,
+    14.48,
+    14.7
    ]
   },
   {
    "escena": "min1",
    "texto": "Es de lo más intenso de tu día: gastas varias veces más energía que sentado.",
    "voz": "Es de lo más intenso de tu día: gastas varias veces más energía que sentado.",
-   "inicio": 15.81,
-   "fin": 20.26,
+   "inicio": 15.4,
+   "fin": 19.99,
    "pausa": 0.3,
    "palabras": [
-    15.84,
-    16.24,
-    16.34,
-    16.44,
-    16.62,
-    17.04,
-    17.18,
-    17.32,
-    17.94,
-    18.26,
-    18.46,
-    18.88,
-    19.1,
-    19.54,
-    19.72
+    15.43,
+    15.61,
+    15.71,
+    15.81,
+    15.97,
+    16.49,
+    16.63,
+    16.77,
+    17.43,
+    17.83,
+    18.13,
+    18.55,
+    18.83,
+    19.29,
+    19.49
    ]
   },
   {
    "escena": "min1",
    "texto": "Tu corazón se acelera y respiras más rápido.",
    "voz": "Tu corazón se acelera y respiras más rápido.",
-   "inicio": 20.56,
-   "fin": 23.08,
+   "inicio": 20.29,
+   "fin": 22.75,
    "pausa": 0.0,
    "palabras": [
-    20.59,
-    20.85,
-    21.19,
-    21.45,
-    21.81,
-    21.91,
-    22.39,
-    22.55
+    20.32,
+    20.42,
+    20.72,
+    20.96,
+    21.38,
+    21.62,
+    22.12,
+    22.28
    ]
   },
   {
    "escena": "dia1",
    "texto": "1 día. Si subes después de comer, tus músculos usan parte del azúcar de tu sangre.",
    "voz": "Un día. Si subes después de comer, tus músculos usan parte del azúcar de tu sangre.",
-   "inicio": 24.58,
-   "fin": 30.46,
+   "inicio": 24.25,
+   "fin": 30.08,
    "pausa": 0.0,
    "palabras": [
-    24.61,
-    25.21,
-    26.43,
-    26.71,
-    26.99,
-    27.27,
-    27.45,
-    28.07,
-    28.17,
-    28.59,
-    28.91,
-    29.17,
-    29.39,
-    29.69,
-    29.87,
-    29.99
+    24.28,
+    24.88,
+    25.9,
+    26.12,
+    26.42,
+    26.72,
+    26.9,
+    27.56,
+    27.62,
+    28.1,
+    28.46,
+    28.8,
+    29.04,
+    29.36,
+    29.54,
+    29.66
    ]
   },
   {
    "escena": "sem2",
    "texto": "2 semanas. Cada vez te cansas menos.",
    "voz": "Dos semanas. Cada vez te cansas menos.",
-   "inicio": 31.96,
-   "fin": 35.3,
+   "inicio": 31.58,
+   "fin": 34.37,
    "pausa": 0.3,
    "palabras": [
-    31.99,
-    32.27,
-    33.47,
-    34.01,
-    34.25,
-    34.39,
-    34.75
+    31.61,
+    31.81,
+    32.79,
+    33.03,
+    33.31,
+    33.53,
+    33.87
    ]
   },
   {
    "escena": "sem2",
    "texto": "Tu corazón bombea más sangre en cada latido, y tus músculos aprovechan mejor el oxígeno.",
    "voz": "Tu corazón bombea más sangre en cada latido, y tus músculos aprovechan mejor el oxígeno.",
-   "inicio": 35.6,
-   "fin": 40.57,
+   "inicio": 34.67,
+   "fin": 39.54,
    "pausa": 0.0,
    "palabras": [
-    35.63,
-    35.85,
-    36.17,
-    36.67,
-    36.83,
-    37.15,
-    37.33,
-    37.47,
-    37.81,
-    38.27,
-    38.41,
-    38.83,
-    39.39,
-    39.73,
-    39.87
+    34.7,
+    34.82,
+    35.12,
+    35.66,
+    35.86,
+    36.24,
+    36.38,
+    36.54,
+    36.94,
+    37.28,
+    37.42,
+    37.84,
+    38.38,
+    38.74,
+    38.9
    ]
   },
   {
    "escena": "mes1",
    "texto": "1 mes. Un estudio lo comprobó: adultos que no hacían ejercicio subieron 60 escalones a buen ritmo, 3 veces al día.",
    "voz": "Un mes. Un estudio lo comprobó: adultos que no hacían ejercicio subieron sesenta escalones a buen ritmo, tres veces al día.",
-   "inicio": 42.07,
-   "fin": 50.26,
+   "inicio": 41.04,
+   "fin": 49.11,
    "pausa": 0.3,
    "palabras": [
-    42.1,
-    42.7,
-    44.0,
-    44.24,
-    44.5,
-    44.68,
-    45.42,
-    45.8,
-    45.96,
-    46.08,
-    46.36,
-    46.9,
-    47.28,
-    47.6,
-    48.14,
-    48.34,
-    48.44,
-    48.82,
-    49.4,
-    49.66,
-    49.9
+    41.07,
+    41.31,
+    42.33,
+    42.51,
+    42.81,
+    42.99,
+    43.93,
+    44.37,
+    44.53,
+    44.65,
+    44.93,
+    45.49,
+    45.93,
+    46.33,
+    46.99,
+    47.19,
+    47.31,
+    48.07,
+    48.27,
+    48.55,
+    48.77
    ]
   },
   {
    "escena": "mes1",
    "texto": "En 6 semanas, su forma física mejoró.",
    "voz": "En seis semanas, su forma física mejoró.",
-   "inicio": 50.56,
-   "fin": 53.75,
+   "inicio": 49.41,
+   "fin": 52.04,
    "pausa": 0.3,
    "palabras": [
-    50.59,
-    51.15,
-    51.33,
-    52.05,
-    52.17,
-    52.45,
-    52.73
+    49.44,
+    49.62,
+    49.82,
+    50.2,
+    50.66,
+    50.96,
+    51.34
    ]
   },
   {
    "escena": "mes1",
    "texto": "Y tus piernas y tus huesos se hacen más fuertes con la carga.",
    "voz": "Y tus piernas y tus huesos se hacen más fuertes con la carga.",
-   "inicio": 54.05,
-   "fin": 57.46,
+   "inicio": 52.34,
+   "fin": 55.63,
    "pausa": 0.0,
    "palabras": [
-    54.08,
-    54.64,
-    54.78,
-    55.16,
-    55.28,
-    55.44,
-    55.76,
-    55.96,
-    56.16,
-    56.36,
-    56.76,
-    56.88,
-    57.02
+    52.34,
+    52.42,
+    52.56,
+    53.1,
+    53.28,
+    53.42,
+    53.84,
+    54.02,
+    54.24,
+    54.46,
+    54.96,
+    55.08,
+    55.24
    ]
   },
   {
    "escena": "final",
    "texto": "Empieza por un piso y ve sumando. Agárrate a la barandilla si lo necesitas.",
    "voz": "Empieza por un piso y ve sumando. Agárrate a la barandilla si lo necesitas.",
-   "inicio": 58.96,
-   "fin": 64.03,
+   "inicio": 57.13,
+   "fin": 61.92,
    "pausa": 0.4,
    "palabras": [
-    58.99,
-    59.55,
-    59.77,
-    59.89,
-    60.19,
-    60.33,
-    60.43,
-    61.97,
-    62.43,
-    62.55,
-    62.59,
-    63.01,
-    63.21,
-    63.31
+    57.16,
+    57.68,
+    57.9,
+    58.04,
+    58.4,
+    58.74,
+    58.84,
+    59.86,
+    60.28,
+    60.42,
+    60.46,
+    60.96,
+    61.14,
+    61.22
    ]
   },
   {
    "escena": "final",
    "texto": "Con problemas de corazón o de rodillas, consulta antes con tu médico.",
    "voz": "Con problemas de corazón o de rodillas, consulta antes con tu médico.",
-   "inicio": 64.43,
-   "fin": 68.21,
+   "inicio": 62.32,
+   "fin": 66.13,
    "pausa": 0.4,
    "palabras": [
-    64.46,
-    64.76,
-    65.06,
-    65.32,
-    65.64,
-    65.8,
-    65.9,
-    66.68,
-    67.14,
-    67.36,
-    67.58,
-    67.7
+    62.35,
+    62.55,
+    62.83,
+    63.05,
+    63.49,
+    63.83,
+    63.91,
+    64.33,
+    65.17,
+    65.37,
+    65.57,
+    65.71
    ]
   },
   {
    "escena": "final",
    "texto": "¿Cuántos pisos subes tú al día?",
    "voz": "¿Cuántos pisos subes tú al día?",
-   "inicio": 68.61,
-   "fin": 70.19,
+   "inicio": 66.53,
+   "fin": 68.16,
    "pausa": 0.0,
    "palabras": [
-    68.64,
-    69.0,
-    69.32,
-    69.6,
-    69.7,
-    69.84
+    66.56,
+    66.86,
+    67.2,
+    67.56,
+    67.7,
+    67.82
    ]
   }
  ],
@@ -357,419 +357,419 @@
   {
    "texto": "¿Qué le pasa a tu cuerpo",
    "inicio": 0.6,
-   "fin": 1.51,
+   "fin": 1.81,
    "palabras": [
     0.6,
-    0.71,
-    0.83,
-    1.03,
-    1.19,
-    1.27
+    0.73,
+    0.87,
+    1.15,
+    1.31,
+    1.41
    ]
   },
   {
    "texto": "si subes escaleras en vez",
-   "inicio": 1.51,
-   "fin": 2.75,
+   "inicio": 1.81,
+   "fin": 3.27,
    "palabras": [
-    1.51,
-    1.71,
-    2.01,
+    1.81,
+    2.11,
     2.41,
-    2.63
+    2.91,
+    3.15
    ]
   },
   {
    "texto": "de usar el ascensor durante 30 días?",
-   "inicio": 2.75,
-   "fin": 4.8,
+   "inicio": 3.27,
+   "fin": 5.38,
    "palabras": [
-    2.75,
-    2.91,
-    3.13,
-    3.29,
-    3.65,
-    4.01,
-    4.27
+    3.27,
+    3.39,
+    3.61,
+    3.77,
+    4.17,
+    4.47,
+    4.81
    ]
   },
   {
    "texto": "Solo unos pisos al día.",
-   "inicio": 5.33,
-   "fin": 7.75,
+   "inicio": 5.91,
+   "fin": 7.93,
    "palabras": [
-    5.33,
-    5.73,
-    5.93,
-    6.29,
-    6.45
+    5.91,
+    6.31,
+    6.57,
+    6.93,
+    7.11
    ]
   },
   {
    "texto": "Vamos a verlo por dentro.",
-   "inicio": 7.75,
-   "fin": 9.08,
+   "inicio": 7.93,
+   "fin": 9.11,
    "palabras": [
-    7.75,
-    8.05,
-    8.25,
-    8.47,
-    8.63
+    7.93,
+    8.11,
+    8.31,
+    8.57,
+    8.73
    ]
   },
   {
    "texto": "1 minuto.",
-   "inicio": 10.61,
-   "fin": 12.33,
+   "inicio": 10.64,
+   "fin": 11.8,
    "palabras": [
-    10.61,
-    11.13
+    10.64,
+    10.82
    ]
   },
   {
    "texto": "En cada escalón,",
-   "inicio": 12.33,
-   "fin": 13.69,
+   "inicio": 11.8,
+   "fin": 12.78,
    "palabras": [
-    12.33,
-    12.67,
-    12.87
+    11.8,
+    12.04,
+    12.26
    ]
   },
   {
    "texto": "tus piernas levantan todo tu peso.",
-   "inicio": 13.69,
-   "fin": 15.51,
+   "inicio": 12.78,
+   "fin": 15.1,
    "palabras": [
-    13.69,
-    13.83,
-    14.17,
-    14.67,
-    14.89,
-    15.07
+    12.78,
+    13.1,
+    13.54,
+    14.12,
+    14.48,
+    14.7
    ]
   },
   {
    "texto": "Es de lo más intenso de tu día:",
-   "inicio": 15.84,
-   "fin": 17.94,
+   "inicio": 15.43,
+   "fin": 17.43,
    "palabras": [
-    15.84,
-    16.24,
-    16.34,
-    16.44,
-    16.62,
-    17.04,
-    17.18,
-    17.32
+    15.43,
+    15.61,
+    15.71,
+    15.81,
+    15.97,
+    16.49,
+    16.63,
+    16.77
    ]
   },
   {
    "texto": "gastas varias veces más energía que sentado.",
-   "inicio": 17.94,
-   "fin": 20.26,
+   "inicio": 17.43,
+   "fin": 19.99,
    "palabras": [
-    17.94,
-    18.26,
-    18.46,
-    18.88,
-    19.1,
-    19.54,
-    19.72
+    17.43,
+    17.83,
+    18.13,
+    18.55,
+    18.83,
+    19.29,
+    19.49
    ]
   },
   {
    "texto": "Tu corazón se acelera",
-   "inicio": 20.59,
-   "fin": 21.81,
+   "inicio": 20.32,
+   "fin": 21.38,
    "palabras": [
-    20.59,
-    20.85,
-    21.19,
-    21.45
+    20.32,
+    20.42,
+    20.72,
+    20.96
    ]
   },
   {
    "texto": "y respiras más rápido.",
-   "inicio": 21.81,
-   "fin": 23.08,
+   "inicio": 21.38,
+   "fin": 22.75,
    "palabras": [
-    21.81,
-    21.91,
-    22.39,
-    22.55
+    21.38,
+    21.62,
+    22.12,
+    22.28
    ]
   },
   {
    "texto": "1 día.",
-   "inicio": 24.61,
-   "fin": 26.43,
+   "inicio": 24.28,
+   "fin": 25.9,
    "palabras": [
-    24.61,
-    25.21
+    24.28,
+    24.88
    ]
   },
   {
    "texto": "Si subes después de comer,",
-   "inicio": 26.43,
-   "fin": 28.07,
+   "inicio": 25.9,
+   "fin": 27.56,
    "palabras": [
-    26.43,
-    26.71,
-    26.99,
-    27.27,
-    27.45
+    25.9,
+    26.12,
+    26.42,
+    26.72,
+    26.9
    ]
   },
   {
    "texto": "tus músculos usan parte",
-   "inicio": 28.07,
-   "fin": 29.17,
+   "inicio": 27.56,
+   "fin": 28.8,
    "palabras": [
-    28.07,
-    28.17,
-    28.59,
-    28.91
+    27.56,
+    27.62,
+    28.1,
+    28.46
    ]
   },
   {
    "texto": "del azúcar de tu sangre.",
-   "inicio": 29.17,
-   "fin": 30.46,
+   "inicio": 28.8,
+   "fin": 30.08,
    "palabras": [
-    29.17,
-    29.39,
-    29.69,
-    29.87,
-    29.99
+    28.8,
+    29.04,
+    29.36,
+    29.54,
+    29.66
    ]
   },
   {
    "texto": "2 semanas.",
-   "inicio": 31.99,
-   "fin": 33.47,
+   "inicio": 31.61,
+   "fin": 32.79,
    "palabras": [
-    31.99,
-    32.27
+    31.61,
+    31.81
    ]
   },
   {
    "texto": "Cada vez te cansas menos.",
-   "inicio": 33.47,
-   "fin": 35.3,
+   "inicio": 32.79,
+   "fin": 34.37,
    "palabras": [
-    33.47,
-    34.01,
-    34.25,
-    34.39,
-    34.75
+    32.79,
+    33.03,
+    33.31,
+    33.53,
+    33.87
    ]
   },
   {
    "texto": "Tu corazón bombea",
-   "inicio": 35.63,
-   "fin": 36.67,
+   "inicio": 34.7,
+   "fin": 35.66,
    "palabras": [
-    35.63,
-    35.85,
-    36.17
+    34.7,
+    34.82,
+    35.12
    ]
   },
   {
    "texto": "más sangre en cada latido,",
-   "inicio": 36.67,
-   "fin": 37.81,
+   "inicio": 35.66,
+   "fin": 36.94,
    "palabras": [
-    36.67,
-    36.83,
-    37.15,
-    37.33,
-    37.47
+    35.66,
+    35.86,
+    36.24,
+    36.38,
+    36.54
    ]
   },
   {
    "texto": "y tus músculos aprovechan mejor el oxígeno.",
-   "inicio": 37.81,
-   "fin": 40.57,
+   "inicio": 36.94,
+   "fin": 39.54,
    "palabras": [
-    37.81,
-    38.27,
-    38.41,
-    38.83,
-    39.39,
-    39.73,
-    39.87
+    36.94,
+    37.28,
+    37.42,
+    37.84,
+    38.38,
+    38.74,
+    38.9
    ]
   },
   {
    "texto": "1 mes.",
-   "inicio": 42.1,
-   "fin": 44.0,
+   "inicio": 41.07,
+   "fin": 42.33,
    "palabras": [
-    42.1,
-    42.7
+    41.07,
+    41.31
    ]
   },
   {
    "texto": "Un estudio lo comprobó:",
-   "inicio": 44.0,
-   "fin": 45.42,
+   "inicio": 42.33,
+   "fin": 43.93,
    "palabras": [
-    44.0,
-    44.24,
-    44.5,
-    44.68
+    42.33,
+    42.51,
+    42.81,
+    42.99
    ]
   },
   {
    "texto": "adultos que no hacían ejercicio subieron",
-   "inicio": 45.42,
-   "fin": 47.28,
+   "inicio": 43.93,
+   "fin": 45.93,
    "palabras": [
-    45.42,
-    45.8,
-    45.96,
-    46.08,
-    46.36,
-    46.9
+    43.93,
+    44.37,
+    44.53,
+    44.65,
+    44.93,
+    45.49
    ]
   },
   {
    "texto": "60 escalones a buen ritmo,",
-   "inicio": 47.28,
-   "fin": 48.82,
+   "inicio": 45.93,
+   "fin": 48.07,
    "palabras": [
-    47.28,
-    47.6,
-    48.14,
-    48.34,
-    48.44
+    45.93,
+    46.33,
+    46.99,
+    47.19,
+    47.31
    ]
   },
   {
    "texto": "3 veces al día.",
-   "inicio": 48.82,
-   "fin": 50.26,
+   "inicio": 48.07,
+   "fin": 49.11,
    "palabras": [
-    48.82,
-    49.4,
-    49.66,
-    49.9
+    48.07,
+    48.27,
+    48.55,
+    48.77
    ]
   },
   {
    "texto": "En 6 semanas,",
-   "inicio": 50.59,
-   "fin": 52.05,
+   "inicio": 49.44,
+   "fin": 50.2,
    "palabras": [
-    50.59,
-    51.15,
-    51.33
+    49.44,
+    49.62,
+    49.82
    ]
   },
   {
    "texto": "su forma física mejoró.",
-   "inicio": 52.05,
-   "fin": 53.75,
+   "inicio": 50.2,
+   "fin": 52.04,
    "palabras": [
-    52.05,
-    52.17,
-    52.45,
-    52.73
+    50.2,
+    50.66,
+    50.96,
+    51.34
    ]
   },
   {
    "texto": "Y tus piernas y tus huesos",
-   "inicio": 54.08,
-   "fin": 55.76,
+   "inicio": 52.34,
+   "fin": 53.84,
    "palabras": [
-    54.08,
-    54.64,
-    54.78,
-    55.16,
-    55.28,
-    55.44
+    52.34,
+    52.42,
+    52.56,
+    53.1,
+    53.28,
+    53.42
    ]
   },
   {
    "texto": "se hacen más fuertes con la carga.",
-   "inicio": 55.76,
-   "fin": 57.46,
+   "inicio": 53.84,
+   "fin": 55.63,
    "palabras": [
-    55.76,
-    55.96,
-    56.16,
-    56.36,
-    56.76,
-    56.88,
-    57.02
+    53.84,
+    54.02,
+    54.24,
+    54.46,
+    54.96,
+    55.08,
+    55.24
    ]
   },
   {
    "texto": "Empieza por un piso y ve sumando.",
-   "inicio": 58.99,
-   "fin": 61.97,
+   "inicio": 57.16,
+   "fin": 59.86,
    "palabras": [
-    58.99,
-    59.55,
-    59.77,
-    59.89,
-    60.19,
-    60.33,
-    60.43
+    57.16,
+    57.68,
+    57.9,
+    58.04,
+    58.4,
+    58.74,
+    58.84
    ]
   },
   {
    "texto": "Agárrate a la barandilla si lo necesitas.",
-   "inicio": 61.97,
-   "fin": 64.03,
+   "inicio": 59.86,
+   "fin": 61.92,
    "palabras": [
-    61.97,
-    62.43,
-    62.55,
-    62.59,
-    63.01,
-    63.21,
-    63.31
+    59.86,
+    60.28,
+    60.42,
+    60.46,
+    60.96,
+    61.14,
+    61.22
    ]
   },
   {
    "texto": "Con problemas de corazón o de rodillas,",
-   "inicio": 64.46,
-   "fin": 66.68,
+   "inicio": 62.35,
+   "fin": 64.33,
    "palabras": [
-    64.46,
-    64.76,
-    65.06,
-    65.32,
-    65.64,
-    65.8,
-    65.9
+    62.35,
+    62.55,
+    62.83,
+    63.05,
+    63.49,
+    63.83,
+    63.91
    ]
   },
   {
    "texto": "consulta antes con tu médico.",
-   "inicio": 66.68,
-   "fin": 68.21,
+   "inicio": 64.33,
+   "fin": 66.13,
    "palabras": [
-    66.68,
-    67.14,
-    67.36,
-    67.58,
-    67.7
+    64.33,
+    65.17,
+    65.37,
+    65.57,
+    65.71
    ]
   },
   {
    "texto": "¿Cuántos pisos subes tú al día?",
-   "inicio": 68.64,
-   "fin": 70.19,
+   "inicio": 66.56,
+   "fin": 68.16,
    "palabras": [
-    68.64,
-    69.0,
-    69.32,
-    69.6,
-    69.7,
-    69.84
+    66.56,
+    66.86,
+    67.2,
+    67.56,
+    67.7,
+    67.82
    ]
   }
  ]

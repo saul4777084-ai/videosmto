@@ -337,12 +337,10 @@ Composición `Escaleras30Dias` (1080×1920, 30 fps) · **vídeo final con voz, m
 `out/escaleras-30-dias.mp4` · subtítulos aparte: `out/escaleras-30-dias.srt` (también van grabados) · texto para
 publicar: `out/escaleras-30-dias.txt` · guion con tiempos: `guiones/escaleras-30-dias.md`.
 
-La voz es una voz neuronal de Microsoft (es-ES-AlvaroNeural) generada con `tools/voz_edge.py` a partir de
-`guiones/escaleras-30-dias-elevenlabs.txt`: `public/escaleras/voz_edge.mp3`.
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/escaleras/voz_elevenlabs.mp3`.
 
 ```bash
-python3 tools/voz_edge.py guiones/escaleras-30-dias-elevenlabs.txt public/escaleras/voz_edge.mp3 es-ES-AlvaroNeural +3%
-python3 tools/voz_escaleras.py public/escaleras/voz_edge.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+python3 tools/voz_escaleras.py public/escaleras/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
 tools/render_escaleras.sh                                       # imagen por tramos → out/escaleras-30-dias.mp4
 python3 tools/sintetizar_escaleras.py                           # música + efectos + voz → out/escaleras-30-dias-final.mp4
 node tools/fotos_escaleras.mjs carpeta 15 toma:bombea@2         # fotogramas de prueba
@@ -384,12 +382,10 @@ Composición `Fermentados30Dias` (1080×1920, 30 fps) · **vídeo final con voz,
 `out/fermentados-30-dias.mp4` · subtítulos aparte: `out/fermentados-30-dias.srt` · texto para publicar:
 `out/fermentados-30-dias.txt` · guion con tiempos: `guiones/fermentados-30-dias.md`.
 
-La voz es una voz neuronal de Microsoft (es-ES-AlvaroNeural) generada con `tools/voz_edge.py`:
-`public/fermentados/voz_edge.mp3`.
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/fermentados/voz_elevenlabs.mp3`.
 
 ```bash
-python3 tools/voz_edge.py guiones/fermentados-30-dias-elevenlabs.txt public/fermentados/voz_edge.mp3 es-ES-AlvaroNeural +3%
-python3 tools/voz_fermentados.py public/fermentados/voz_edge.mp3
+python3 tools/voz_fermentados.py public/fermentados/voz_elevenlabs.mp3
 tools/render_fermentados.sh
 python3 tools/sintetizar_fermentados.py
 node tools/fotos_fermentados.mjs carpeta 15 toma:acido@2
