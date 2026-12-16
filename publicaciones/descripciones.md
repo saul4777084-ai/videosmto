@@ -965,3 +965,24 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 - Voz de Gerardo (ElevenLabs). Colón (1492), Cortés (1521), Pizarro (1533), el galeón de Manila, Felipe II y las
   Filipinas, Portugal (1580), Nápoles, Sicilia, Milán y los Países Bajos, su máximo (≈13,7 millones de km²),
   las independencias (1810-1825) y 1898.
+
+---
+
+## El volcán que dejó al mundo sin verano (65 s, con voz de Gerardo y avatar) — `videos/reel-tambora.mp4`
+
+### TikTok / Reels
+> **El volcán que dejó al mundo sin verano** 🌋❄️
+>
+> En 1815 explotó el Tambora, en Indonesia. Al año siguiente nevó en junio en Estados Unidos, Europa se quedó sin
+> cosechas… y de aquel verano lluvioso salieron Frankenstein y, según algunos historiadores, hasta la bicicleta.
+>
+> ¿A: la nieve en verano o B: Frankenstein? Comenta 👇
+>
+> #historia #volcan #tambora #añosinverano #frankenstein #curiosidades #sabiasque #historiaenmapas #desastres
+
+### Facebook / YouTube Shorts
+> **1816: el año sin verano** 🌋
+>
+> Un solo volcán en Indonesia enfrió el planeta entero: nieve en junio, hambre en Europa y hasta una novela de terror.
+>
+> #Historia #Volcanes #Curiosidades #Mapas
