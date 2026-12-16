@@ -946,3 +946,9 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Japon #Inventos #Curiosidades #Tokio #Gadgets #SabiasQue
 - Voz de Gerardo (ElevenLabs). Clips: cenicero de papel desechable, paraguas que repele el agua, separador de
   huevos con forma de pollito, pastel en lata y el gato gigante en 3D de Shinjuku (Tokio).
+
+## reel-inventos-japon-4.mp4 — «5 cosas de Japón que hacen que el resto del mundo parezca anticuado»
+> 🇯🇵 5 cosas de Japón que hacen que el resto del mundo parezca anticuado 🦖 ¿Cuál quieres en tu casa? 👇
+> #Japon #Curiosidades #Inventos #VidaEnJapon #SabiasQue
+- Voz de Gerardo (ElevenLabs). Clips: libreta impermeable, casas estrechas, garajes al milímetro, perchas y
+  parrilla de pescado bajo los fuegos, enjuague bucal de limón en sobres.
