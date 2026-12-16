@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1797312414.7846153,
-    "seen": 1797312441.5287156,
-    "ast_hash": "567bbd28efa11d7eb115d452d10a18a7",
+    "mtime": 1797400107.9097333,
+    "seen": 1797400763.9023252,
+    "ast_hash": "3124a5a8771630be82e0a833fa550ce5",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -4086,9 +4086,9 @@
     "semantic_hash": ""
   },
   "scripts/texturas_mapa.py": {
-    "mtime": 1797312414.783493,
-    "seen": 1797312441.528307,
-    "ast_hash": "4093fc392b1ed1ba245d8e434d606aeb",
+    "mtime": 1797400028.3844104,
+    "seen": 1797400763.901631,
+    "ast_hash": "ebf2d6d9ab28e545c2bf247b43208df6",
     "semantic_hash": ""
   },
   "src/MuestrasMapas/Muestras.tsx": {
@@ -4098,14 +4098,14 @@
     "semantic_hash": ""
   },
   "src/comun/Tierra.tsx": {
-    "mtime": 1797312414.7851975,
-    "seen": 1797312441.5288491,
-    "ast_hash": "6af2961e605ea24bb8151447c3080aeb",
+    "mtime": 1797400690.6347647,
+    "seen": 1797400763.9025002,
+    "ast_hash": "30ff2094c6302ea5d399a73dd5f99a6d",
     "semantic_hash": ""
   },
   "src/comun/tierra_fuentes.json": {
-    "mtime": 1797312414.7851975,
-    "seen": 1797312441.528852,
+    "mtime": 1797400626.986013,
+    "seen": 1797400763.9025059,
     "ast_hash": "92b3743f9d383bbeb0653402884b693a",
     "semantic_hash": ""
   },
@@ -4128,21 +4128,21 @@
     "semantic_hash": ""
   },
   "public/mapas/europa_alt.png": {
-    "mtime": 1797274495.173852,
-    "seen": 1797312441.5291626,
+    "mtime": 1797400469.3633776,
+    "seen": 1797400763.9029763,
     "ast_hash": "721329b220400e99d14c1612866e97bb",
     "semantic_hash": ""
   },
   "public/mapas/europa_relieve.jpg": {
-    "mtime": 1797274495.1858518,
-    "seen": 1797312441.529167,
+    "mtime": 1797400620.8713865,
+    "seen": 1797400763.9029813,
     "ast_hash": "f20c14fe510d4c8bb8b6c586571ef08d",
     "semantic_hash": ""
   },
   "public/mapas/europa_satelite.jpg": {
-    "mtime": 1797274495.1858518,
-    "seen": 1797312441.529168,
-    "ast_hash": "edaddb893feeaeb2c6a78eeeb16124d3",
+    "mtime": 1797400619.4113865,
+    "seen": 1797400763.902983,
+    "ast_hash": "71067d6cd19fe3b8b0808e61856b19c0",
     "semantic_hash": ""
   },
   "public/mapas/mundo_alt.png": {
@@ -4308,15 +4308,15 @@
     "semantic_hash": ""
   },
   "src/comun/PiezasNapoleon.tsx": {
-    "mtime": 1797274496.2341921,
-    "seen": 1797312441.5288427,
-    "ast_hash": "3b38bcd55512deb69cc7541db1bf4694",
+    "mtime": 1797317651.1434145,
+    "seen": 1797400763.902489,
+    "ast_hash": "d544b359295e74c7d2a7dadd572abd6e",
     "semantic_hash": ""
   },
   "src/comun/PiezasTierra.tsx": {
-    "mtime": 1797274496.2341921,
-    "seen": 1797312441.5288444,
-    "ast_hash": "0f7d84b8e3fda60e19e7deae02de1c07",
+    "mtime": 1797400690.632266,
+    "seen": 1797400763.9024918,
+    "ast_hash": "a06a19ebff9be53148f0cc507cc67331",
     "semantic_hash": ""
   },
   "src/comun/fuentes.ts": {
@@ -4338,33 +4338,33 @@
     "semantic_hash": ""
   },
   "public/mapas/america_norte_alt.png": {
-    "mtime": 1797274495.0938518,
-    "seen": 1797312441.5291488,
+    "mtime": 1797400119.927357,
+    "seen": 1797400763.902957,
     "ast_hash": "bdb00e380b500ead4cb2b0b92c640d28",
     "semantic_hash": ""
   },
   "public/mapas/america_norte_dibujo.jpg": {
-    "mtime": 1797274495.097852,
-    "seen": 1797312441.5291505,
+    "mtime": 1797400243.299364,
+    "seen": 1797400763.9029596,
     "ast_hash": "560b17f9e7f1fe13f236578885849772",
     "semantic_hash": ""
   },
   "public/mapas/america_norte_mapa.jpg": {
-    "mtime": 1797274495.101852,
-    "seen": 1797312441.5291517,
-    "ast_hash": "2aff3a905a0639c1f390a6b2f61d7689",
+    "mtime": 1797400242.427364,
+    "seen": 1797400763.9029617,
+    "ast_hash": "e98c8df6d5c7fb7946dea746f29f60a8",
     "semantic_hash": ""
   },
   "public/mapas/america_norte_relieve.jpg": {
-    "mtime": 1797274495.101852,
-    "seen": 1797312441.529153,
+    "mtime": 1797400239.4833639,
+    "seen": 1797400763.9029639,
     "ast_hash": "dde15367de88bb4594d89d476e094d2f",
     "semantic_hash": ""
   },
   "public/mapas/america_norte_satelite.jpg": {
-    "mtime": 1797274495.105852,
-    "seen": 1797312441.5291545,
-    "ast_hash": "c111b3772669a0fc43370beb8ef332e9",
+    "mtime": 1797400238.4273639,
+    "seen": 1797400763.9029655,
+    "ast_hash": "9774fd99af3ca6dbfbf45b9a48d6b764",
     "semantic_hash": ""
   },
   "public/mapas/asia_dibujo.jpg": {
@@ -4380,15 +4380,15 @@
     "semantic_hash": ""
   },
   "public/mapas/europa_dibujo.jpg": {
-    "mtime": 1797274495.1818519,
-    "seen": 1797312441.529164,
+    "mtime": 1797400626.967387,
+    "seen": 1797400763.9029784,
     "ast_hash": "b5eadac8987e835f869c49b94b8fcdba",
     "semantic_hash": ""
   },
   "public/mapas/europa_mapa.jpg": {
-    "mtime": 1797274495.1858518,
-    "seen": 1797312441.5291653,
-    "ast_hash": "0b684e8f735622ec030fae21a6bc40eb",
+    "mtime": 1797400625.4593868,
+    "seen": 1797400763.9029799,
+    "ast_hash": "3abbeabf7ab54887fc93dc73fc63c333",
     "semantic_hash": ""
   },
   "public/mapas/mundo_dibujo.jpg": {
@@ -4404,33 +4404,33 @@
     "semantic_hash": ""
   },
   "public/mapas/sudamerica_alt.png": {
-    "mtime": 1797274495.341852,
-    "seen": 1797312441.5291867,
+    "mtime": 1797400272.659366,
+    "seen": 1797400763.9030113,
     "ast_hash": "290764844471f9fd074c59e884ddf8fd",
     "semantic_hash": ""
   },
   "public/mapas/sudamerica_dibujo.jpg": {
-    "mtime": 1797274495.345852,
-    "seen": 1797312441.529188,
+    "mtime": 1797400440.747376,
+    "seen": 1797400763.9030135,
     "ast_hash": "cde2fe936ac87247bc718657cc134ef3",
     "semantic_hash": ""
   },
   "public/mapas/sudamerica_mapa.jpg": {
-    "mtime": 1797274495.3498518,
-    "seen": 1797312441.529189,
-    "ast_hash": "3a8332a7f424331e99ce0094a488f3aa",
+    "mtime": 1797400439.1273758,
+    "seen": 1797400763.9030147,
+    "ast_hash": "859d7010921a36f52f2e76a4ac0fb6d2",
     "semantic_hash": ""
   },
   "public/mapas/sudamerica_relieve.jpg": {
-    "mtime": 1797274495.3538518,
-    "seen": 1797312441.529191,
+    "mtime": 1797400433.7233756,
+    "seen": 1797400763.9030163,
     "ast_hash": "dc658d87e18f03749d9f474293fddf33",
     "semantic_hash": ""
   },
   "public/mapas/sudamerica_satelite.jpg": {
-    "mtime": 1797274495.3538518,
-    "seen": 1797312441.5291927,
-    "ast_hash": "a70b9683acc4e6985477a4b8b4de697d",
+    "mtime": 1797400431.9553754,
+    "seen": 1797400763.9030178,
+    "ast_hash": "95b17922e37bda3a5dc326b4fd2a4c51",
     "semantic_hash": ""
   },
   "public/sfx/musica_clima.wav": {
@@ -4614,63 +4614,63 @@
     "semantic_hash": ""
   },
   "public/mapas/mexico_alt.png": {
-    "mtime": 1797274495.1898518,
-    "seen": 1797312441.5291688,
+    "mtime": 1797400082.1993546,
+    "seen": 1797400763.9029849,
     "ast_hash": "728490c7d64e0d538a1ba34603ca49bc",
     "semantic_hash": ""
   },
   "public/mapas/mexico_dibujo.jpg": {
-    "mtime": 1797274495.193852,
-    "seen": 1797312441.5291703,
+    "mtime": 1797400088.891355,
+    "seen": 1797400763.9029865,
     "ast_hash": "7660a0b7ab55fd8e3805fe17dc2beb6e",
     "semantic_hash": ""
   },
   "public/mapas/mexico_mapa.jpg": {
-    "mtime": 1797274495.193852,
-    "seen": 1797312441.5291715,
-    "ast_hash": "6680a06d3a99c8904893a118ce6c162c",
+    "mtime": 1797400088.7036033,
+    "seen": 1797400763.9029884,
+    "ast_hash": "d1e4592f521bc8e13a8919acc5d7eba0",
     "semantic_hash": ""
   },
   "public/mapas/mexico_relieve.jpg": {
-    "mtime": 1797274495.193852,
-    "seen": 1797312441.5291724,
+    "mtime": 1797400088.1114614,
+    "seen": 1797400763.90299,
     "ast_hash": "067e4b0aa08d214103906c0ffa4e506c",
     "semantic_hash": ""
   },
   "public/mapas/mexico_satelite.jpg": {
-    "mtime": 1797274495.193852,
-    "seen": 1797312441.5291731,
-    "ast_hash": "10fe75485ae8e54841068ef0bd01c2e5",
+    "mtime": 1797400087.923818,
+    "seen": 1797400763.9029915,
+    "ast_hash": "c5c8e80e8382f2c067b271bba929c7e6",
     "semantic_hash": ""
   },
   "public/mapas/valle_alt.png": {
-    "mtime": 1797274495.3538518,
-    "seen": 1797312441.5291936,
+    "mtime": 1797400092.8313553,
+    "seen": 1797400763.9030194,
     "ast_hash": "6605ecc42af171da8091930d5aa45493",
     "semantic_hash": ""
   },
   "public/mapas/valle_dibujo.jpg": {
-    "mtime": 1797274495.3538518,
-    "seen": 1797312441.5291948,
+    "mtime": 1797400097.5254295,
+    "seen": 1797400763.9030209,
     "ast_hash": "1108dd155cf6cc425cdc5985170eb861",
     "semantic_hash": ""
   },
   "public/mapas/valle_mapa.jpg": {
-    "mtime": 1797274495.3538518,
-    "seen": 1797312441.5291958,
-    "ast_hash": "4546ef1f1123b6404b35458c70e32947",
+    "mtime": 1797400097.327986,
+    "seen": 1797400763.9030223,
+    "ast_hash": "43a6a42f35ce1d2fb1fcd7994124d09e",
     "semantic_hash": ""
   },
   "public/mapas/valle_relieve.jpg": {
-    "mtime": 1797274495.357852,
-    "seen": 1797312441.5291967,
+    "mtime": 1797400096.7400994,
+    "seen": 1797400763.9030237,
     "ast_hash": "6400ce43449e072b8a951d1262bac89c",
     "semantic_hash": ""
   },
   "public/mapas/valle_satelite.jpg": {
-    "mtime": 1797274495.357852,
-    "seen": 1797312441.529198,
-    "ast_hash": "39b3956a0e3d4b4aa88f73c735d0ce40",
+    "mtime": 1797400096.5809817,
+    "seen": 1797400763.9030252,
+    "ast_hash": "8f5a3021b660c5d1861a7f79887041a3",
     "semantic_hash": ""
   },
   "public/voz/cortes.mp3": {
@@ -5976,15 +5976,15 @@
     "semantic_hash": ""
   },
   "scripts/parpadeo.py": {
-    "mtime": 1797281259.3387673,
-    "seen": 1797312441.5283024,
-    "ast_hash": "7c375390be422f1f071abc11920e8187",
+    "mtime": 1797314005.5683348,
+    "seen": 1797400763.901624,
+    "ast_hash": "75f6ccba3829de40c8eef1b786c827bf",
     "semantic_hash": ""
   },
   "src/Bolivar/Ilustraciones.tsx": {
-    "mtime": 1797312414.783493,
-    "seen": 1797312441.528367,
-    "ast_hash": "5e401a1fcd4a44ae4129896c946db86b",
+    "mtime": 1797314065.2721474,
+    "seen": 1797400763.9019287,
+    "ast_hash": "a7ff368ec30ed349393c8603ee8e13b1",
     "semantic_hash": ""
   },
   "src/Bolivar/Reel.tsx": {
@@ -6018,9 +6018,9 @@
     "semantic_hash": ""
   },
   "src/ImperioEspanol/Ilustraciones.tsx": {
-    "mtime": 1797312414.7836418,
-    "seen": 1797312441.5285184,
-    "ast_hash": "e10e4b7f362dcd91d0c12fbc6b8ca45b",
+    "mtime": 1797317690.5024095,
+    "seen": 1797400763.9020844,
+    "ast_hash": "24c8e46304031ddc123ef5ab65b9dbb8",
     "semantic_hash": ""
   },
   "src/ImperioEspanol/Reel.tsx": {
@@ -6108,33 +6108,33 @@
     "semantic_hash": ""
   },
   "public/mapas/panama_alt.png": {
-    "mtime": 1797312414.761351,
-    "seen": 1797312441.5291817,
+    "mtime": 1797400039.495352,
+    "seen": 1797400763.9030023,
     "ast_hash": "437a1ce4f8c7b2dad03c68017a0382bd",
     "semantic_hash": ""
   },
   "public/mapas/panama_dibujo.jpg": {
-    "mtime": 1797312414.7629595,
-    "seen": 1797312441.5291827,
+    "mtime": 1797400061.9953535,
+    "seen": 1797400763.903004,
     "ast_hash": "b11c9c17d232ea3c4b313dc09b12fca0",
     "semantic_hash": ""
   },
   "public/mapas/panama_mapa.jpg": {
-    "mtime": 1797312414.7637746,
-    "seen": 1797312441.5291836,
-    "ast_hash": "e9f707f592634fa80c32179dfc9ff71a",
+    "mtime": 1797400061.808885,
+    "seen": 1797400763.9030058,
+    "ast_hash": "82e9d17b6fc97a81c3ef41cc66988b42",
     "semantic_hash": ""
   },
   "public/mapas/panama_relieve.jpg": {
-    "mtime": 1797312414.764501,
-    "seen": 1797312441.5291846,
+    "mtime": 1797400061.1821284,
+    "seen": 1797400763.9030077,
     "ast_hash": "612b076a2cc696ad858e410a67432030",
     "semantic_hash": ""
   },
   "public/mapas/panama_satelite.jpg": {
-    "mtime": 1797312414.7650013,
-    "seen": 1797312441.5291855,
-    "ast_hash": "10154526a20ab34671eaf6a1d9475566",
+    "mtime": 1797400060.989627,
+    "seen": 1797400763.90301,
+    "ast_hash": "77403cf176077e8b07fe8a20d6a1179c",
     "semantic_hash": ""
   },
   "public/voz/bolivar.mp3": {
@@ -6159,6 +6159,36 @@
     "mtime": 1797284663.2582905,
     "seen": 1797312441.529387,
     "ast_hash": "af8dda90c82aa5b00d2dd8b501de6204",
+    "semantic_hash": ""
+  },
+  "src/MuestrasMapas/Realistas.tsx": {
+    "mtime": 1797400129.9473166,
+    "seen": 1797400763.902231,
+    "ast_hash": "79466068a521672c8c51f11f9d931641",
+    "semantic_hash": ""
+  },
+  "videos/muestras/mapas-realistas.jpg": {
+    "mtime": 1797400748.6033943,
+    "seen": 1797400763.9030724,
+    "ast_hash": "4a711b74a6d189c08d620b1e2d92de7f",
+    "semantic_hash": ""
+  },
+  "videos/reel-bolivar.mp4": {
+    "mtime": 1797317813.436471,
+    "seen": 1797400763.9032547,
+    "ast_hash": "f1a30afcc08a000a9f5f0dff367b9005",
+    "semantic_hash": ""
+  },
+  "videos/reel-imperioespanol.mp4": {
+    "mtime": 1797319240.992522,
+    "seen": 1797400763.9032793,
+    "ast_hash": "2b4602c10429ec75e75559cec67e402f",
+    "semantic_hash": ""
+  },
+  "videos/reel-panama.mp4": {
+    "mtime": 1797316028.120407,
+    "seen": 1797400763.9033034,
+    "ast_hash": "fde3ab6e26d0570a7a89c4d55bcb596c",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

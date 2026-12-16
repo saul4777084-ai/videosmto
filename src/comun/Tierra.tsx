@@ -9,7 +9,7 @@ import FUENTES from "./tierra_fuentes.json";
 import { aPantalla, CamaraGlobo, LonLat, mezclar, proyeccionDe, RADIO } from "./Globo";
 
 // «Tierra»: globo de alta calidad hecho con imagen real (no con dibujos vectoriales).
-//  · color: satélite (NASA Blue Marble) o atlas físico (tintas hipsométricas), con el relieve sombreado
+//  · color: satélite (NASA Blue Marble; Sentinel-2 de ESA WorldCover en las regiones con zoom >= 6) o atlas físico (tintas hipsométricas), con el relieve sombreado
 //  · alturas reales (AWS Terrain Tiles): el mar puede subir metro a metro (nivelMar) y entra por donde entraría
 //  · luz 3D, atmósfera, nubes que se mueven y fronteras finas encima
 //  · modo plano (camara.plana): mapa Mercator a pantalla completa, como los vídeos de mapas virales
