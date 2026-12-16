@@ -61,6 +61,7 @@ import { CatalogoPersonajes, DURACION_PERSONAJES } from "./Mundo3D/CatalogoPerso
 import { DURACION_MUESTRARIO, Muestrario } from "./Muestrario/Muestrario";
 import { MuestraDeshielo, MuestrasMapas, MUESTRAS } from "./MuestrasMapas/Muestras";
 import { MuestrasEstilos, MUESTRAS_ESTILOS } from "./MuestrasMapas/Estilos";
+import { MuestrasRealistas, MUESTRAS_REALISTAS } from "./MuestrasMapas/Realistas";
 import { ReelDeshielo } from "./Deshielo/Reel";
 import { ReelMongoles } from "./Mongoles/Reel";
 import { ReelAlejandro } from "./Alejandro/Reel";
@@ -71,6 +72,8 @@ import { ReelArmada } from "./Armada/Reel";
 import { ReelPapel } from "./Papel/Reel";
 import { ReelRoma } from "./Roma/Reel";
 import { ReelVikingos } from "./Vikingos/Reel";
+import { ReelTambora } from "./Tambora/Reel";
+import { DURACION_TOTAL as DURACION_TAMBORA } from "./Tambora/escenas";
 import { DURACION_TOTAL as DURACION_VIKINGOS } from "./Vikingos/escenas";
 import { DURACION_TOTAL as DURACION_ROMA } from "./Roma/escenas";
 import { ReelMarcoPolo } from "./MarcoPolo/Reel";
@@ -81,6 +84,12 @@ import { DURACION_INVENTOS3, ReelInventosJapon3 } from "./InventosJapon3/Reel";
 import { DURACION_INVENTOS4, ReelInventosJapon4 } from "./InventosJapon4/Reel";
 import { DURACION_INVENTOS5, ReelInventosJapon5 } from "./InventosJapon5/Reel";
 import { DURACION_TOTAL as DURACION_OTOMANOS } from "./Otomanos/escenas";
+import { ReelBolivar } from "./Bolivar/Reel";
+import { DURACION_TOTAL as DURACION_BOLIVAR } from "./Bolivar/escenas";
+import { ReelPanama } from "./Panama/Reel";
+import { DURACION_TOTAL as DURACION_PANAMA } from "./Panama/escenas";
+import { ReelImperioEspanol } from "./ImperioEspanol/Reel";
+import { DURACION_TOTAL as DURACION_IMPERIOESPANOL } from "./ImperioEspanol/escenas";
 import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { PREGUNTAS_FB } from "./ImagenesFB/Preguntas";
 import { DURACION_TOTAL as DURACION_PAPEL } from "./Papel/escenas";
@@ -236,9 +245,13 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelPizarro" component={ReelPizarro} durationInFrames={DURACION_PIZARRO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelArmada" component={ReelArmada} durationInFrames={DURACION_ARMADA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelVikingos" component={ReelVikingos} durationInFrames={DURACION_VIKINGOS} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelTambora" component={ReelTambora} durationInFrames={DURACION_TAMBORA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelRoma" component={ReelRoma} durationInFrames={DURACION_ROMA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMarcoPolo" component={ReelMarcoPolo} durationInFrames={DURACION_MARCOPOLO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelOtomanos" component={ReelOtomanos} durationInFrames={DURACION_OTOMANOS} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelBolivar" component={ReelBolivar} durationInFrames={DURACION_BOLIVAR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelPanama" component={ReelPanama} durationInFrames={DURACION_PANAMA} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelImperioEspanol" component={ReelImperioEspanol} durationInFrames={DURACION_IMPERIOESPANOL} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon2" component={ReelInventosJapon2} durationInFrames={DURACION_INVENTOS2} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon3" component={ReelInventosJapon3} durationInFrames={DURACION_INVENTOS3} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon4" component={ReelInventosJapon4} durationInFrames={DURACION_INVENTOS4} fps={FPS} width={1080} height={1920} />
@@ -249,6 +262,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelPapel" component={ReelPapel} durationInFrames={DURACION_PAPEL} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasEstilos" component={MuestrasEstilos} durationInFrames={MUESTRAS_ESTILOS * 30} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasMapas" component={MuestrasMapas} durationInFrames={MUESTRAS * 30} fps={FPS} width={1080} height={1920} />
+      <Composition id="MuestrasRealistas" component={MuestrasRealistas} durationInFrames={MUESTRAS_REALISTAS} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestraDeshielo" component={MuestraDeshielo} durationInFrames={180} fps={FPS} width={1080} height={1920} />
       <Composition
         id="ReelPaises"

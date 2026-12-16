@@ -424,7 +424,7 @@ export const Sello: React.FC<{ f: number; inicio: number; texto: string; x: numb
 export const Creditos: React.FC = () => (
   <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 18, pointerEvents: "none" }}>
     <div style={{ fontFamily: MONTSERRAT, fontWeight: 700, fontSize: 17, color: "rgba(255,255,255,0.55)", textShadow: "0 1px 3px #000" }}>
-      Imágenes: NASA Blue Marble · Alturas: AWS Terrain Tiles · Natural Earth
+      Imágenes: NASA Blue Marble · Copernicus Sentinel-2 (ESA WorldCover) · Alturas: AWS Terrain Tiles · Natural Earth
     </div>
   </AbsoluteFill>
 );

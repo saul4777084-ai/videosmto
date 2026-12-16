@@ -952,3 +952,42 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Japon #Curiosidades #Inventos #VidaEnJapon #SabiasQue
 - Voz de Gerardo (ElevenLabs). Clips: libreta impermeable, casas estrechas, garajes al milímetro, perchas y
   parrilla de pescado bajo los fuegos, enjuague bucal de limón en sobres.
+## reel-bolivar.mp4 — «Simón Bolívar: el hombre que liberó 5 países»
+> 🗺️ Un solo hombre liberó a cinco países de Sudamérica… y uno lleva su nombre 🇻🇪🇨🇴🇪🇨🇵🇪🇧🇴 ¿Qué libertador quieres ver en el mapa? 👇
+> #SimonBolivar #Historia #Mapas #Venezuela #Colombia #Sudamerica #Libertador
+- Voz de Gerardo (ElevenLabs). Mapa dibujado (estilo Napoleón): Caracas, Jamaica, cruce de los Andes, Boyacá, la Gran
+  Colombia, Carabobo, Pichincha (Sucre), Guayaquil, Junín y Ayacucho, Bolivia y su muerte en 1830.
+
+## reel-panama.mp4 — «El atajo de 80 km que cambió el mundo: el canal de Panamá»
+> 🚢 Antes, de Nueva York a San Francisco había que bajar hasta el cabo de Hornos: ¡22.000 km! Este atajo lo cambió todo 🇵🇦 ¿Qué obra gigante quieres ver en el mapa? 👇
+> #CanalDePanama #Panama #Historia #Mapas #Ingenieria #Curiosidades
+- Voz de Gerardo (ElevenLabs). Ruta por el cabo de Hornos, el fracaso francés (1881-1889), la separación de Colombia
+  (1903), las esclusas que suben los barcos 26 m, el lago Gatún, la apertura en 1914 y la entrega a Panamá en 1999.
+
+## reel-imperioespanol.mp4 — «El imperio donde nunca se ponía el sol»
+> ☀️ Durante siglos, en este imperio nunca se ponía el sol… ¿Tu país formó parte del Imperio español? 👇
+> #ImperioEspanol #Historia #Mapas #Espana #Latinoamerica #Filipinas
+- Voz de Gerardo (ElevenLabs). Colón (1492), Cortés (1521), Pizarro (1533), el galeón de Manila, Felipe II y las
+  Filipinas, Portugal (1580), Nápoles, Sicilia, Milán y los Países Bajos, su máximo (≈13,7 millones de km²),
+  las independencias (1810-1825) y 1898.
+
+---
+
+## El volcán que dejó al mundo sin verano (65 s, con voz de Gerardo y avatar) — `videos/reel-tambora.mp4`
+
+### TikTok / Reels
+> **El volcán que dejó al mundo sin verano** 🌋❄️
+>
+> En 1815 explotó el Tambora, en Indonesia. Al año siguiente nevó en junio en Estados Unidos, Europa se quedó sin
+> cosechas… y de aquel verano lluvioso salieron Frankenstein y, según algunos historiadores, hasta la bicicleta.
+>
+> ¿A: la nieve en verano o B: Frankenstein? Comenta 👇
+>
+> #historia #volcan #tambora #añosinverano #frankenstein #curiosidades #sabiasque #historiaenmapas #desastres
+
+### Facebook / YouTube Shorts
+> **1816: el año sin verano** 🌋
+>
+> Un solo volcán en Indonesia enfrió el planeta entero: nieve en junio, hambre en Europa y hasta una novela de terror.
+>
+> #Historia #Volcanes #Curiosidades #Mapas

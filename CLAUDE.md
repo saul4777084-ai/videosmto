@@ -38,7 +38,9 @@
   mar azul) con `camara.plana`, piezas de `src/comun/PiezasNapoleon.tsx` (etiquetas azul marino, años dorados serif,
   chips, sellos) y subtítulos clásicos (`tamSubtitulos={60}`). Ejemplos: `src/Deshielo`, `src/Mongoles`.
   (Alternativa: estilo "mapa" + `src/comun/PiezasTierra.tsx`, el de los vídeos de mapas virales.)
-  Texturas: `scripts/texturas_mapa.py [region]` (añade regiones en REGIONES). Sin voz: `scripts/tiempos_sin_voz.py`.
+  Texturas: `scripts/texturas_mapa.py [region]` (añade regiones en REGIONES). **Mapas realistas:** en las regiones con
+  zoom >= 6 el color de `estilo="satelite"`/`"mapa"` es satélite real Sentinel-2 sin nubes a 10 m (ESA WorldCover 2021,
+  S3 público, necesita `pip install rasterio`); muestra en la composición `MuestrasRealistas`. Mundo y Asia: Blue Marble. Sin voz: `scripts/tiempos_sin_voz.py`.
   Fotogramas sueltos para revisar: `node scripts/fotos.mjs COMPOSICION CARPETA FRAME...`.
   **Render de mapas (Tierra) SIEMPRE con `--concurrency=1`:** con varias pestañas Chromium mete fotogramas rotos y
   rutas/etiquetas que parpadean. No renderices nada más en paralelo. Comprueba el MP4 con
