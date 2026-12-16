@@ -182,6 +182,11 @@ def paleta(valores, paradas):
 
 # Mismo agua que en src/comun/Tierra.tsx (AGUA): profundidad en metros
 AGUA = [(0, (120, 205, 220)), (25, (66, 170, 208)), (200, (38, 124, 184)), (1000, (24, 88, 158)), (3000, (14, 58, 122)), (6000, (8, 34, 84))]
+# Estilo "satelite", más oscuro (lo pidió el usuario): mar más profundo y tierra algo más apagada
+AGUA_SAT = [(0, (48, 112, 138)), (25, (34, 94, 130)), (200, (22, 72, 118)), (1000, (14, 52, 100)), (3000, (8, 34, 78)), (6000, (5, 20, 52))]
+OSCURO = 0.8  # brillo de la tierra
+OSCURO_GAMMA = 1.18  # >1: medios tonos más oscuros (más contraste)
+RODILLA = 120  # por encima de este brillo, los claros suben solo a la mitad
 # Estilo "mapa" (como los vídeos de mapas virales): océano azul petróleo oscuro y casi uniforme
 # Mismo agua que AGUA_MAPA en src/comun/Tierra.tsx
 AGUA_MAPA = [(0, (44, 88, 100)), (30, (32, 74, 90)), (200, (25, 62, 81)), (1000, (21, 53, 73)), (3000, (18, 45, 65)), (6000, (13, 34, 52))]
@@ -366,8 +371,14 @@ def hacer_region(nombre, bm):
         luz_s2 = (0.74 + 0.36 * hs_t)[..., None]
         sat_t = np.clip(s2 * luz_s2, 0, 255) * s2_va + sat_t * (1 - s2_va)
     hielo_mar = (hielo * (1 - tierra) * (np.abs(lat) > 55)[:, None])[..., None]
-    mar_sat = agua * (1 - hielo_mar) + np.clip(sat * 1.04 * luz_t, 0, 255) * hielo_mar
-    Image.fromarray(np.clip(sat_t * m + mar_sat * (1 - m), 0, 255).astype(np.uint8)).save(os.path.join(SALIDA, f"{nombre}_satelite.jpg"), quality=92)
+    # el usuario lo quiere algo más oscuro: mar más profundo y tierra un poco más apagada y con más contraste
+    agua_sat = paleta(np.maximum(-alt_mar, 0), AGUA_SAT) * luz_m
+    mar_sat = agua_sat * (1 - hielo_mar) + np.clip(sat * 0.9 * luz_t, 0, 255) * hielo_mar
+    sat_osc = 255 * (np.clip(sat_t, 0, 255) / 255) ** OSCURO_GAMMA * OSCURO
+    # los claros (desiertos, nieve) se comprimen para que no deslumbren
+    lum = sat_osc.mean(-1, keepdims=True)
+    sat_osc = sat_osc * np.where(lum > RODILLA, (RODILLA + (lum - RODILLA) * 0.55) / np.maximum(lum, 1), 1)
+    Image.fromarray(np.clip(sat_osc * m + mar_sat * (1 - m), 0, 255).astype(np.uint8)).save(os.path.join(SALIDA, f"{nombre}_satelite.jpg"), quality=92)
 
     # atlas físico: tintas hipsométricas (el hielo de verdad sale blanco gracias a la Blue Marble)
     atlas = paleta(alt, TIERRA_ATLAS)
