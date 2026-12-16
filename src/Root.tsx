@@ -61,6 +61,7 @@ import { CatalogoPersonajes, DURACION_PERSONAJES } from "./Mundo3D/CatalogoPerso
 import { DURACION_MUESTRARIO, Muestrario } from "./Muestrario/Muestrario";
 import { MuestraDeshielo, MuestrasMapas, MUESTRAS } from "./MuestrasMapas/Muestras";
 import { MuestrasEstilos, MUESTRAS_ESTILOS } from "./MuestrasMapas/Estilos";
+import { MuestrasRealistas, MUESTRAS_REALISTAS } from "./MuestrasMapas/Realistas";
 import { ReelDeshielo } from "./Deshielo/Reel";
 import { ReelMongoles } from "./Mongoles/Reel";
 import { ReelAlejandro } from "./Alejandro/Reel";
@@ -254,6 +255,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelPapel" component={ReelPapel} durationInFrames={DURACION_PAPEL} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasEstilos" component={MuestrasEstilos} durationInFrames={MUESTRAS_ESTILOS * 30} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrasMapas" component={MuestrasMapas} durationInFrames={MUESTRAS * 30} fps={FPS} width={1080} height={1920} />
+      <Composition id="MuestrasRealistas" component={MuestrasRealistas} durationInFrames={MUESTRAS_REALISTAS} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestraDeshielo" component={MuestraDeshielo} durationInFrames={180} fps={FPS} width={1080} height={1920} />
       <Composition
         id="ReelPaises"
