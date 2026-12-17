@@ -1021,18 +1021,12 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   granito de Asuán (~800 km); poblado y tumbas de obreros pagados en pan, cerveza y carne; caliza blanca pulida de Tura;
   el edificio más alto del mundo hasta ~1311 (más de 3.800 años).
 
-## reel-chernobil.mp4 — «Chernóbil en el mapa: la noche que explotó el reactor 4»
-> ☢️ A la 1:23 de la madrugada, el reactor 4 de Chernóbil explotó… y la nube llegó hasta Suecia 🗺️ ¿Qué desastre quieres ver en el mapa? 👇
-> #Chernobil #Historia #Mapas #URSS #Curiosidades #Ucrania
-- Voz de Gerardo (ElevenLabs). Mapa satélite realista (Sentinel-2) con un poco más de brillo, pocos dibujos.
-  26/4/1986 a la 1:23 durante una prueba; el grafito ardió ~10 días; Pripiat (49.000 hab.) a 3 km, evacuada 36 h
-  después; la nube sobre Bielorrusia, Escandinavia y Europa; la alarma en Forsmark (Suecia); ~600.000 liquidadores;
-  sarcófago y arco de 2016; zona de exclusión de ~2.600 km².
-
-## reel-berlin.mp4 — «El Muro de Berlín en el mapa»
-> 🧱 Una ciudad partida en dos de la noche a la mañana… Así se dividió Alemania y así cayó el muro 🗺️ ¿Qué frontera quieres ver en el mapa? 👇
-> #MuroDeBerlin #Berlin #Alemania #Historia #Mapas #GuerraFria #Curiosidades
-- Voz de Gerardo (ElevenLabs). Mapa satélite realista (Sentinel-2) con un poco más de brillo, centrado en el mapa:
-  las 4 zonas de 1945, los 4 sectores de Berlín, el bloqueo de 1948 y el puente aéreo (~277.000 vuelos en 11 meses),
-  RFA y RDA (1949), ~3 millones de huidos, la alambrada del 13/8/1961, el muro de 155 km, al menos 140 muertos,
-  la caída del 9/11/1989 y la reunificación de 1990.
+## reel-apolo.mp4 — «Apolo 11: los 4 fallos que casi arruinan la llegada a la Luna»
+> 🚀 La llegada a la Luna estuvo a punto de fracasar 4 veces en los últimos minutos… y uno se arregló con un rotulador 🖊️ ¿Cuál te parece más loco, A o B? Comenta 👇
+> #Apolo11 #Luna #NASA #Historia #Espacio #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 73 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA, Apollo 11 Flight Journal): 20/7/1969, módulo «Eagle» con Armstrong y Aldrin; alarmas 1202 y 1201 a
+  ~10 km de altura; ordenador con ~4 KB de memoria de trabajo (2.048 palabras); Steve Bales (26 años) dio el «go»;
+  el piloto automático iba al cráter West, lleno de rocas; Armstrong pilotó a mano; ~25 s de combustible según la
+  cifra de entonces (análisis posteriores dan ~45 s); el disyuntor roto del motor de ascenso, accionado por Aldrin con
+  un rotulador; la bandera tumbada por el chorro al despegar.

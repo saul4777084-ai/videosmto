@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1797475677.334376,
-    "seen": 1797477176.06482,
-    "ast_hash": "19f22b35a99cdf8391d77925c5dd596d",
+    "mtime": 1797527552.5642962,
+    "seen": 1797528927.4942381,
+    "ast_hash": "813fc66bd6208aa79e22b06a63248146",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1797526934.5125911,
-    "seen": 1797526940.870677,
-    "ast_hash": "de0220ab07681e49867f4120d07e0db1",
+    "mtime": 1797527846.5726237,
+    "seen": 1797528927.4945357,
+    "ast_hash": "dae85c44ff3793574f1c5b637fe81f8d",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -6240,9 +6240,9 @@
     "semantic_hash": ""
   },
   "src/Tambora/Ilustraciones.tsx": {
-    "mtime": 1797475530.2404375,
-    "seen": 1797477176.0648386,
-    "ast_hash": "97bf1b1586f3a41c9d7a044261ccacb2",
+    "mtime": 1797527179.1279178,
+    "seen": 1797528927.4942553,
+    "ast_hash": "997127c976ae665901bea3afb8df109f",
     "semantic_hash": ""
   },
   "src/Tambora/Reel.tsx": {
@@ -6639,6 +6639,60 @@
     "mtime": 1797475108.004811,
     "seen": 1797477176.0656698,
     "ast_hash": "d54d78752cf753f78ff0143993a0ca6a",
+    "semantic_hash": ""
+  },
+  "src/Apolo/Ilustraciones.tsx": {
+    "mtime": 1797527823.9270928,
+    "seen": 1797528927.4938343,
+    "ast_hash": "c1f886b941182f4855907618f3e1fb55",
+    "semantic_hash": ""
+  },
+  "src/Apolo/Reel.tsx": {
+    "mtime": 1797527122.7586713,
+    "seen": 1797528927.4938369,
+    "ast_hash": "96cba45ab227088cf5c74014e942e4d3",
+    "semantic_hash": ""
+  },
+  "src/Apolo/efectos.ts": {
+    "mtime": 1797527122.7568636,
+    "seen": 1797528927.4938383,
+    "ast_hash": "d5b5e32af5217668503fe59eb1c2e917",
+    "semantic_hash": ""
+  },
+  "src/Apolo/escenas.ts": {
+    "mtime": 1797527122.7526145,
+    "seen": 1797528927.4938395,
+    "ast_hash": "aa33a6e87b9b9a9dddf8aab7043f23a0",
+    "semantic_hash": ""
+  },
+  "src/Apolo/guion.json": {
+    "mtime": 1797527094.7677372,
+    "seen": 1797528927.4938414,
+    "ast_hash": "c6ace0b57ee70a658de85863404752ab",
+    "semantic_hash": ""
+  },
+  "src/Apolo/tiempos.json": {
+    "mtime": 1797527153.4148793,
+    "seen": 1797528927.4938433,
+    "ast_hash": "080e2f4b7fb2fb5e12079a1df03393ad",
+    "semantic_hash": ""
+  },
+  "src/Apolo/voz_texto.txt": {
+    "mtime": 1797527094.8111775,
+    "seen": 1797528927.4945393,
+    "ast_hash": "b772913f2246aba589f3854cc15e5501",
+    "semantic_hash": ""
+  },
+  "public/voz/apolo.mp3": {
+    "mtime": 1797527130.2405982,
+    "seen": 1797528927.4947827,
+    "ast_hash": "a43d4334c584ca180c99d77f6284f69d",
+    "semantic_hash": ""
+  },
+  "videos/reel-apolo.mp4": {
+    "mtime": 1797528923.1726623,
+    "seen": 1797528927.4948306,
+    "ast_hash": "137f6730cbf21995b01b1c4f1d26e937",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

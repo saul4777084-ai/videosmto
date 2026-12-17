@@ -44,7 +44,7 @@ const geoVolcan = () => {
 
 // textura de bocanada de humo (coliflor suave), generada una vez
 let texHumo: THREE.CanvasTexture | null = null;
-const humo = () => {
+export const humo = () => {
   if (texHumo) return texHumo;
   const c = document.createElement("canvas");
   c.width = c.height = 256;
