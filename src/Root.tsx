@@ -1,3 +1,4 @@
+import { AvatarDemo, DURACION_AVATAR_DEMO } from "./AvatarDemo/Demo";
 import { Composition, Folder, Still } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
@@ -322,6 +323,7 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition id="AvatarDemo" component={AvatarDemo} durationInFrames={DURACION_AVATAR_DEMO} fps={30} width={1080} height={1920} />
     </>
   );
 };

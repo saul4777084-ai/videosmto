@@ -9,6 +9,9 @@
   **Excepción: los videos de mapas (estilo Napoleón, Colón, vuelta al mundo…) van siempre SIN avatar**
   (`mostrarAvatar={false}`), lo pidió el usuario.
   Gestos disponibles: reposo, senalar, explicar, presentar, alarma, cruzar, negar, contar, saludar, leer.
+  **Avatar 3D que se mueve por la escena** (en pruebas, lo pidió el usuario): `src/comun/Avatar3D.tsx` dentro de un
+  `Escenario3D` (traje marrón de raya diplomática, cabeza negra lisa; anda por un `camino`, señala puntos 3D, explica,
+  saluda, asiente… con animaciones de captura de movimiento de Mixamo). Muestra: composición `AvatarDemo`.
 - **Plantilla:** cada video nuevo se hace con `src/comun/ReelBase.tsx` (escenas + subtítulos + avatar + sonidos)
   en su propia carpeta `src/<Video>/` (escenas.ts, Ilustraciones.tsx, efectos.ts, Reel.tsx) y se registra en `src/Root.tsx`.
 - **Formato:** vertical 1080×1920, 30 fps.

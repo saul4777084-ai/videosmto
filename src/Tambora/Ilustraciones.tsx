@@ -134,7 +134,7 @@ const Oceano: React.FC<{ f: number; color?: string }> = ({ f, color = "#14567a" 
 };
 
 // isla con el volcán; erupción 0..1
-const Tambora: React.FC<{ f: number; erupcion: number; ceniza?: number; alto?: number; color?: string }> = ({ f, erupcion, ceniza = erupcion, alto, color }) => {
+export const Tambora: React.FC<{ f: number; erupcion: number; ceniza?: number; alto?: number; color?: string }> = ({ f, erupcion, ceniza = erupcion, alto, color }) => {
   const geo = useMemo(geoVolcan, []);
   return (
     <group>

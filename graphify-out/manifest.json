@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1797468236.9735224,
-    "seen": 1797468252.9264834,
-    "ast_hash": "1e45f0b60aaf55f1f685eaaf61ce4025",
+    "mtime": 1797474264.853086,
+    "seen": 1797475099.752988,
+    "ast_hash": "a281a9bef9e49332a60b2a6eed17f510",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1797463513.0180235,
-    "seen": 1797468252.9267824,
-    "ast_hash": "4ffa7934a7d9463e50e7beaf3cbba81a",
+    "mtime": 1797475093.6246958,
+    "seen": 1797475099.753333,
+    "ast_hash": "23060abdd90a200e12c4cef0fc6e5e22",
     "semantic_hash": ""
   },
   "README.md": {
@@ -5562,9 +5562,9 @@
     "semantic_hash": ""
   },
   "public/modelos3d/CREDITOS.md": {
-    "mtime": 1797278067.538237,
-    "seen": 1797468252.9267902,
-    "ast_hash": "617cfc4fcdb478af06d1a9827cc72a74",
+    "mtime": 1797475093.6048102,
+    "seen": 1797475099.7533407,
+    "ast_hash": "a994d6017ec0980f7573befc9d7d9839",
     "semantic_hash": ""
   },
   "src/Papel/voz_texto.txt": {
@@ -6240,9 +6240,9 @@
     "semantic_hash": ""
   },
   "src/Tambora/Ilustraciones.tsx": {
-    "mtime": 1797468237.462304,
-    "seen": 1797468252.9265,
-    "ast_hash": "99cda3e9ef8555a1b714529cc027f5d3",
+    "mtime": 1797474264.8178377,
+    "seen": 1797475099.7530088,
+    "ast_hash": "3b189d647be24ee904c3690284648b0c",
     "semantic_hash": ""
   },
   "src/Tambora/Reel.tsx": {
@@ -6537,6 +6537,24 @@
     "mtime": 1797468237.5343041,
     "seen": 1797468252.9271736,
     "ast_hash": "0ce8bdcc827e59575a9d3955e6800bce",
+    "semantic_hash": ""
+  },
+  "src/AvatarDemo/Demo.tsx": {
+    "mtime": 1797474673.252252,
+    "seen": 1797475099.7526803,
+    "ast_hash": "0d21870d27de1c8833bce0af0ee92a6e",
+    "semantic_hash": ""
+  },
+  "src/comun/Avatar3D.tsx": {
+    "mtime": 1797474891.6797233,
+    "seen": 1797475099.753077,
+    "ast_hash": "a5d97a5668a704e5a3b5ad63b7580edb",
+    "semantic_hash": ""
+  },
+  "videos/avatar-3d-muestra.mp4": {
+    "mtime": 1797475093.6048102,
+    "seen": 1797475099.753723,
+    "ast_hash": "cba0a1d62cc813307662881871072986",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

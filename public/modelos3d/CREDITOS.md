@@ -10,3 +10,7 @@ CC BY / CC BY-SA: hay que citar al autor (por ejemplo, en la descripción del v�
 - `thor-serpiente.glb` — «Thor and the Midgard Serpent» de Mr. The Rich (@MrTheRich), CC BY 4.0 — https://sketchfab.com/3d-models/2ef4c45caa35450db1b876a7f94ff79d
 - `toro.glb` — «Charging Bull» de Zafio (@zafio), CC BY-SA 4.0 — https://sketchfab.com/3d-models/3nXiIkAd3IlHVNc4hqw4VmaX3tK
 - `zeus.glb` — «Zeus Statue» de Mariano Oliva (@asphaltango), CC BY 4.0 — https://sketchfab.com/3d-models/216d3aff33b9439f87bd0e79c677f9eb
+
+Avatar 3D del usuario (`src/comun/Avatar3D.tsx`), sacados de los ejemplos de three.js (github.com/mrdoob/three.js, examples/models/gltf):
+- `avatar-cuerpo.glb` — `readyplayer.me.glb` (avatar de Ready Player Me), re-vestido en código como el avatar del usuario.
+- `avatar-xbot.glb` — `Xbot.glb` (Mixamo): solo se usan sus animaciones de captura de movimiento (reposo, andar, asentir, negar…).
