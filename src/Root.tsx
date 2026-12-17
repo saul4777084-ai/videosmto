@@ -1,3 +1,5 @@
+import { ReelPiramides } from "./Piramides/Reel";
+import { DURACION_TOTAL as DURACION_PIRAMIDES } from "./Piramides/escenas";
 import { AvatarDemo, DURACION_AVATAR_DEMO } from "./AvatarDemo/Demo";
 import { Composition, Folder, Still } from "remotion";
 import { HelloWorld } from "./HelloWorld";
@@ -324,6 +326,7 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition id="AvatarDemo" component={AvatarDemo} durationInFrames={DURACION_AVATAR_DEMO} fps={30} width={1080} height={1920} />
+      <Composition id="ReelPiramides" component={ReelPiramides} durationInFrames={DURACION_PIRAMIDES} fps={30} width={1080} height={1920} />
     </>
   );
 };

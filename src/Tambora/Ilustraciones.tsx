@@ -70,7 +70,7 @@ const humo = () => {
 };
 
 // columna de ceniza: bocanadas de humo que suben y se abren en hongo; «fuerza» 0..1, «alto» de la columna
-const Ceniza: React.FC<{ f: number; base: V3; fuerza: number; alto?: number; color?: string; n?: number }> = ({ f, base, fuerza, alto = 26, color = "#5c5654", n = 150 }) => {
+export const Ceniza: React.FC<{ f: number; base: V3; fuerza: number; alto?: number; color?: string; n?: number }> = ({ f, base, fuerza, alto = 26, color = "#5c5654", n = 150 }) => {
   if (fuerza <= 0) return null;
   const tex = humo();
   const c0 = new THREE.Color(color);
