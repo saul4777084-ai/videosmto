@@ -1,7 +1,7 @@
-#!/bin/sh
+#!/bin/bash
 # render por tramos de 400 fotogramas (sobrevive a reinicios): salta los tramos ya hechos
 cd /home/user/videosmto
-for C in ReelTitanic:2000:titanic ReelPompeya:1901:pompeya; do
+for C in ${@:-ReelTitanic:2000:titanic ReelPompeya:1901:pompeya}; do
   ID=${C%%:*}; R=${C#*:}; N=${R%%:*}; NOM=${R#*:}
   mkdir -p out/tramos_$NOM
   A=0

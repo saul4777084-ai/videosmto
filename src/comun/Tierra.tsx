@@ -185,6 +185,7 @@ type Props = {
   fuentes?: NombreFuente[]; // texturas que se cargan (mundo siempre; añade "europa", "asia"...)
   fondo?: "espacio" | "ninguno";
   hielo?: number; // 0..1: cuánto hielo queda en Groenlandia y la Antártida (1 = todo, 0 = derretido)
+  brillo?: number; // 1 = como está; 1.12 = un poco más claro (solo la imagen del mapa, no los rótulos)
   children?: (proy: ReturnType<typeof proyeccionDe>, trazo: ReturnType<typeof geoPath>) => React.ReactNode;
 };
 
@@ -198,6 +199,7 @@ export const Tierra: React.FC<Props> = ({
   fuentes = ["mundo"],
   fondo,
   hielo = 1,
+  brillo = 1,
   children,
 }) => {
   const lista = (fuentes.includes("mundo") ? fuentes : ["mundo", ...fuentes]) as NombreFuente[];
@@ -242,7 +244,7 @@ export const Tierra: React.FC<Props> = ({
           {verHalo && <circle cx={cx} cy={cy} r={R * 1.1} fill="url(#t-halo)" />}
         </svg>
       )}
-      <canvas ref={lienzo} width={W} height={H} style={{ position: "absolute", inset: 0 }} />
+      <canvas ref={lienzo} width={W} height={H} style={{ position: "absolute", inset: 0, filter: brillo !== 1 ? `brightness(${brillo}) saturate(${1 + (brillo - 1) * 0.5})` : undefined }} />
       <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
         {fronteras > 0 && (
           <path d={trazo(FRONTERAS) ?? ""} fill="none" stroke={`rgba(255,255,255,${0.55 * fronteras})`} strokeWidth={1.6} strokeLinejoin="round" />
