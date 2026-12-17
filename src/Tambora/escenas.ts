@@ -1,5 +1,5 @@
-// «El volcán que dejó al mundo sin verano» — mapa plano dibujado (aspecto de Napoleón) con el motor «Tierra».
-// CON avatar abajo a la derecha (lo pidió el usuario para este vídeo). Voz: Gerardo (ElevenLabs NDcVpQJv7Naa7ZKrqtEk).
+// «El volcán que dejó al mundo sin verano» — en 3D realista (lo pidió el usuario: «no lo hagas con mapa, hazlo con realismo»).
+// Avatar abajo a la derecha. Voz: Gerardo (ElevenLabs NDcVpQJv7Naa7ZKrqtEk).
 // Datos: Tambora (Sumbawa, Indonesia), erupción del 10-11 de abril de 1815, IEV 7, la mayor de la historia registrada;
 // se oyó en Sumatra, a más de 2.000 km; ~10.000 muertos directos y decenas de miles por hambre y enfermedad (estimaciones
 // de 70.000-90.000 en total); decenas de millones de toneladas de SO2 a la estratosfera. 1816, «el año sin verano»:
