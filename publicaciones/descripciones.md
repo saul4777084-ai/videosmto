@@ -997,3 +997,17 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Inventos #Tecnologia #Japon #Futuro #Curiosidades
 - Voz de Gerardo (ElevenLabs). Clips: platos de papel en bloc, cama antiterremotos (es un concepto, el clip es
   animación) y la cola robótica creada en Japón para ayudar a mantener el equilibrio.
+
+## reel-titanic.mp4 — «Decían que era insumergible: el Titanic en el mapa»
+> 🚢 Decían que era insumergible… y se hundió en su primer viaje 🧊 Sigue su ruta desde Belfast hasta el iceberg. ¿Qué naufragio quieres ver en el mapa? 👇
+> #Titanic #Historia #Mapas #Naufragio #Iceberg #Curiosidades
+- Voz de Gerardo (ElevenLabs). Mapa satélite realista (Sentinel-2). Belfast (269 m), Southampton (10/4/1912, +2.200
+  personas), Cherburgo y Queenstown, los avisos de hielo, el vigía a las 23:40, el corte de 90 m, botes para la mitad,
+  se parte a las 2:20, agua a -2 °C, +1.500 muertos y el Carpathia con 705 supervivientes.
+
+## reel-pompeya.mp4 — «Pompeya: la ciudad que desapareció en un día»
+> 🌋 En un solo día, esta ciudad romana desapareció bajo las cenizas… y estuvo olvidada 1.600 años. ¿Qué volcán quieres ver en el mapa? 👇
+> #Pompeya #Vesubio #Historia #Mapas #Roma #Volcanes #Curiosidades
+- Voz de Gerardo (ElevenLabs). Mapa satélite realista del golfo de Nápoles (Sentinel-2, 10 m). Pompeya a 10 km del
+  Vesubio, 11.000 habitantes, el volcán con viñedos, la erupción del año 79, la columna de 30 km, la lluvia de pómez,
+  la nube ardiente, 6 m de ceniza (Herculano 20 m), Plinio el Joven, el redescubrimiento (1748) y los moldes de yeso.

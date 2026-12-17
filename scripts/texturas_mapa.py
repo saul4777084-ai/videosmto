@@ -49,6 +49,8 @@ REGIONES = {
     "valle": (10, 228, 454, 4, 4),  # valle de México (lago de Texcoco, Tenochtitlan), con mucho detalle
     "panama": (9, 140, 241, 5, 4),  # istmo de Panamá: canal, lago Gatún, Colón y Balboa
     "sumbawa": (7, 102, 65, 8, 4),  # Java oriental, Bali, Lombok, Sumbawa (volcán Tambora) y Flores
+    "napoles": (10, 550, 381, 5, 6),  # golfo de Nápoles: Vesubio, Pompeya, Herculano, Miseno
+    "terranova": (6, 21, 21, 3, 4),  # Terranova y los Grandes Bancos (naufragio del Titanic)
 }
 
 
