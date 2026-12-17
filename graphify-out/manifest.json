@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1797475108.01774,
-    "seen": 1797477176.0652242,
-    "ast_hash": "eb92e96943dbd6779ffcb41b89a5eae9",
+    "mtime": 1797525854.6074944,
+    "seen": 1797526940.8706658,
+    "ast_hash": "7cfdebd7200a048dca7fc3345f781051",
     "semantic_hash": ""
   },
   "README.md": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1797476118.7048712,
-    "seen": 1797477176.0652335,
-    "ast_hash": "a58ad3a68c1b8d684c9eaf0830bb57a6",
+    "mtime": 1797526934.5125911,
+    "seen": 1797526940.870677,
+    "ast_hash": "de0220ab07681e49867f4120d07e0db1",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -6576,15 +6576,15 @@
     "semantic_hash": ""
   },
   "src/Piramides/Ilustraciones.tsx": {
-    "mtime": 1797476079.5720363,
-    "seen": 1797477176.0647855,
-    "ast_hash": "1c5da07c6c0208afe2fa6995766de647",
+    "mtime": 1797525854.6061954,
+    "seen": 1797526940.8703287,
+    "ast_hash": "e8b4a42ee7468630b98cc4b31cdd6623",
     "semantic_hash": ""
   },
   "src/Piramides/Reel.tsx": {
-    "mtime": 1797475530.258732,
-    "seen": 1797477176.0647871,
-    "ast_hash": "7dabe20699931f973d127f10b7f30bd3",
+    "mtime": 1797525854.6072297,
+    "seen": 1797526940.8703306,
+    "ast_hash": "fdf09de91c4bd90b9a6ffe7f33574753",
     "semantic_hash": ""
   },
   "src/Piramides/efectos.ts": {
@@ -6624,9 +6624,9 @@
     "semantic_hash": ""
   },
   "videos/reel-piramides.mp4": {
-    "mtime": 1797477171.1369336,
-    "seen": 1797477176.065658,
-    "ast_hash": "be1c9d356f7d717c0fe6cf981fc53791",
+    "mtime": 1797526934.3005912,
+    "seen": 1797526940.8710985,
+    "ast_hash": "937b17b7c08d1d4f4e97b4c46bfd1faf",
     "semantic_hash": ""
   },
   "videos/reel-pompeya.mp4": {

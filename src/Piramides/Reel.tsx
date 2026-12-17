@@ -6,15 +6,14 @@ import { crearIlustraciones } from "./Ilustraciones";
 
 const DIBUJOS = crearIlustraciones(ESCENARIOS);
 
-// Cómo se construyeron las pirámides, en 3D, con el avatar 3D del usuario DENTRO de cada escena (anda, señala, explica…),
-// por eso no lleva el avatar 2D de la esquina. Voz de Gerardo, subtítulos clásicos (60).
+// Cómo se construyeron las pirámides, en 3D. Voz de Gerardo, subtítulos clásicos (60).
+// Avatar del usuario abajo a la derecha (por defecto en ReelBase): canceló el avatar 3D dentro de la escena.
 export const ReelPiramides: React.FC = () => (
   <ReelBase
     escenas={ESCENAS}
     dibujos={DIBUJOS}
     efectos={EFECTOS}
     zoomSuave={false}
-    mostrarAvatar={false}
     tamSubtitulos={60}
     volumenEfectos={CON_VOZ ? 0.5 : 1}
     volumenMusica={CON_VOZ ? 0.06 : 0.2}

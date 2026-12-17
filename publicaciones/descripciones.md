@@ -1015,9 +1015,8 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 ## reel-piramides.mp4 — «Así se construyeron de verdad las pirámides»
 > 🏜️ Ni esclavos ni extraterrestres: así se construyeron de verdad las pirámides 💧 El truco del agua y un río perdido descubierto en 2024. ¿A o B? Comenta 👇
 > #Piramides #Egipto #Historia #Curiosidades #SabiasQue #AntiguoEgipto #Keops
-- Voz de Gerardo (ElevenLabs), 73 s, en 3D con el avatar 3D del usuario dentro de cada escena (anda, señala, explica).
+- Voz de Gerardo (ElevenLabs), 73 s, en 3D con el avatar abajo a la derecha.
 - Datos: ~2,3 millones de bloques de ~2,5 t; ~20 años; Keops h. 2560 a. C.; arena mojada = mitad de fuerza (Univ. de
   Ámsterdam, 2014; pintura de Djehutihotep); rama Ahramat del Nilo junto a 31 pirámides (estudio de mayo de 2024);
   granito de Asuán (~800 km); poblado y tumbas de obreros pagados en pan, cerveza y carne; caliza blanca pulida de Tura;
   el edificio más alto del mundo hasta ~1311 (más de 3.800 años).
-- Créditos 3D: avatar de Ready Player Me y animaciones de Mixamo (ejemplos de three.js).

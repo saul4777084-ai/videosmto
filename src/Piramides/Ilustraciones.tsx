@@ -370,9 +370,11 @@ const Fogonazo: React.FC<{ f: number; en: number; color?: string; max?: number }
 };
 
 // el avatar dentro de la escena: habla toda la escena y mira a cámara cuando no señala
-const Yo: React.FC<{ f: number; dur: number; cam: V3; camino: PasoAvatar[]; gestos?: EntradaGesto[] }> = ({ f, dur, cam, camino, gestos = [] }) => (
-  <Avatar3D f={f} mira={cam} camino={camino} gestos={gestos} hablando={[[0, dur]]} />
-);
+// El usuario canceló el avatar 3D dentro de la escena («sigue haciéndolo con mi avatar en la esquina de lado derecho»):
+// el avatar es el de siempre, abajo a la derecha (ReelBase). Se dejan los caminos y gestos por si se vuelve a usar.
+const AVATAR_3D = false;
+const Yo: React.FC<{ f: number; dur: number; cam: V3; camino: PasoAvatar[]; gestos?: EntradaGesto[] }> = ({ f, dur, cam, camino, gestos = [] }) =>
+  AVATAR_3D ? <Avatar3D f={f} mira={cam} camino={camino} gestos={gestos} hablando={[[0, dur]]} /> : null;
 
 const SOL = { elevacion: 32, azimut: 140 };
 const LEJOS: [number, number] = [160, 1500];
