@@ -52,6 +52,7 @@ REGIONES = {
     "napoles": (10, 550, 381, 5, 6),  # golfo de Nápoles: Vesubio, Pompeya, Herculano, Miseno
     "terranova": (6, 21, 21, 3, 4),  # Terranova y los Grandes Bancos (naufragio del Titanic)
     "chernobil": (10, 594, 337, 7, 10),  # Chernóbil, Pripiat y Kiev (zona de exclusión)
+    "berlin": (11, 1096, 667, 8, 10),  # Berlín: el muro alrededor del Berlín Occidental
 }
 
 
