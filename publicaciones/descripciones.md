@@ -1030,3 +1030,11 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   el piloto automático iba al cráter West, lleno de rocas; Armstrong pilotó a mano; ~25 s de combustible según la
   cifra de entonces (análisis posteriores dan ~45 s); el disyuntor roto del motor de ascenso, accionado por Aldrin con
   un rotulador; la bandera tumbada por el chorro al despegar.
+
+## reel-ricos.mp4 — «Los 4 países más ricos del mundo»
+> 💰 Los 4 países más ricos del mundo… y el número 1 casi no se ve en el mapa 🗺️ ¿En qué puesto crees que está tu país? 👇
+> #PaisesRicos #Economia #Mapas #Curiosidades #Luxemburgo #Singapur #Suiza #Irlanda
+- Voz de Gerardo (ElevenLabs). Mapa satélite realista con más brillo (1.2) y el mar más claro (`mar={0.6}`).
+  PIB por habitante (FMI, abril de 2025): Singapur ~93.000 $ (estrecho de Malaca, puerto), Suiza ~105.000 $
+  (bancos, relojes, farmacéuticas), Irlanda ~109.000 $ (impuesto del 12,5 %, Google, Meta y Microsoft en Dublín) y
+  Luxemburgo ~141.000 $ (casi la mitad de sus trabajadores vive en Francia, Bélgica o Alemania; transporte gratis).
