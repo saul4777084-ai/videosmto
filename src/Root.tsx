@@ -103,6 +103,8 @@ import { ReelChernobil } from "./Chernobil/Reel";
 import { DURACION_TOTAL as DURACION_CHERNOBIL } from "./Chernobil/escenas";
 import { ReelBerlin } from "./Berlin/Reel";
 import { DURACION_TOTAL as DURACION_BERLIN } from "./Berlin/escenas";
+import { ReelRicos } from "./Ricos/Reel";
+import { DURACION_TOTAL as DURACION_RICOS } from "./Ricos/escenas";
 import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { PREGUNTAS_FB } from "./ImagenesFB/Preguntas";
 import { DURACION_TOTAL as DURACION_PAPEL } from "./Papel/escenas";
@@ -269,6 +271,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelPompeya" component={ReelPompeya} durationInFrames={DURACION_POMPEYA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelChernobil" component={ReelChernobil} durationInFrames={DURACION_CHERNOBIL} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelBerlin" component={ReelBerlin} durationInFrames={DURACION_BERLIN} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelRicos" component={ReelRicos} durationInFrames={DURACION_RICOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon2" component={ReelInventosJapon2} durationInFrames={DURACION_INVENTOS2} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon3" component={ReelInventosJapon3} durationInFrames={DURACION_INVENTOS3} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon4" component={ReelInventosJapon4} durationInFrames={DURACION_INVENTOS4} fps={FPS} width={1080} height={1920} />

@@ -186,6 +186,7 @@ type Props = {
   fondo?: "espacio" | "ninguno";
   hielo?: number; // 0..1: cuánto hielo queda en Groenlandia y la Antártida (1 = todo, 0 = derretido)
   brillo?: number; // 1 = como está; 1.12 = un poco más claro (solo la imagen del mapa, no los rótulos)
+  mar?: number; // 0..1: aclara solo el mar (azul más claro); 0 = como está
   children?: (proy: ReturnType<typeof proyeccionDe>, trazo: ReturnType<typeof geoPath>) => React.ReactNode;
 };
 
@@ -200,6 +201,7 @@ export const Tierra: React.FC<Props> = ({
   fondo,
   hielo = 1,
   brillo = 1,
+  mar = 0,
   children,
 }) => {
   const lista = (fuentes.includes("mundo") ? fuentes : ["mundo", ...fuentes]) as NombreFuente[];
@@ -217,9 +219,9 @@ export const Tierra: React.FC<Props> = ({
     if (!datos || !lienzo.current) return;
     const ctx = lienzo.current.getContext("2d")!;
     const img = ctx.createImageData(W, H);
-    pintar(img.data, datos.fuentes, datos.nubes, { cx, cy, R, lon0: camara.lon, lat0: camara.lat, nivelMar, nubes, f, hielo, plana, estilo });
+    pintar(img.data, datos.fuentes, datos.nubes, { cx, cy, R, lon0: camara.lon, lat0: camara.lat, nivelMar, nubes, f, hielo, plana, estilo, mar });
     ctx.putImageData(img, 0, 0);
-  }, [datos, cx, cy, R, camara.lon, camara.lat, nivelMar, nubes, f, hielo, plana, estilo]);
+  }, [datos, cx, cy, R, camara.lon, camara.lat, nivelMar, nubes, f, hielo, plana, estilo, mar]);
 
   const verHalo = R < 4000;
   return (
@@ -269,6 +271,7 @@ type Params = {
   hielo: number;
   plana: boolean;
   estilo: EstiloTierra;
+  mar?: number;
 };
 
 const RAD = Math.PI / 180;
@@ -279,7 +282,7 @@ const LUZ = (() => {
 })();
 
 function pintar(out: Uint8ClampedArray, fuentes: Fuente[], nubesTex: Tex | null, p: Params) {
-  const { cx, cy, R, lon0, lat0, nivelMar, nubes, f, hielo, plana, estilo } = p;
+  const { cx, cy, R, lon0, lat0, nivelMar, nubes, f, hielo, plana, estilo, mar = 0 } = p;
   const AGUA = estilo === "mapa" ? INUNDA_MAPA : estilo === "dibujo" ? INUNDA_DIBUJO : AGUA_CLARA;
   const POLO_N = estilo === "mapa" ? [18, 44, 64] : [26, 78, 138];
   const Y0 = Math.log(Math.tan(Math.PI / 4 + (lat0 * RAD) / 2)); // Mercator del centro (modo plano)
@@ -387,6 +390,14 @@ function pintar(out: Uint8ClampedArray, fuentes: Fuente[], nubesTex: Tex | null,
           cg += (wg - cg) * moja + orilla * 255 * moja;
           cb += (wb - cb) * moja + orilla * 255 * moja;
         }
+      }
+
+      // mar más claro (lo pidió el usuario): solo donde no hay tierra, sin tocar la costa ni los rótulos
+      if (mar > 0 && tierra < 1) {
+        const l = mar * (1 - tierra);
+        cr = cr * (1 + 0.35 * l) + 18 * l;
+        cg = cg * (1 + 0.4 * l) + 40 * l;
+        cb = cb * (1 + 0.35 * l) + 55 * l;
       }
 
       // nubes con su sombra

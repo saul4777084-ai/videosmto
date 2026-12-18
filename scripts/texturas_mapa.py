@@ -53,6 +53,11 @@ REGIONES = {
     "terranova": (6, 21, 21, 3, 4),  # Terranova y los Grandes Bancos (naufragio del Titanic)
     "chernobil": (10, 594, 337, 7, 10),  # Chernóbil, Pripiat y Kiev (zona de exclusión)
     "berlin": (11, 1096, 667, 8, 10),  # Berlín: el muro alrededor del Berlín Occidental
+    "malaca": (7, 97, 61, 5, 4),  # estrecho de Malaca: Sumatra, Malasia y Singapur
+    "singapur": (11, 1612, 1014, 5, 5),  # isla de Singapur y su puerto
+    "suiza": (8, 131, 88, 5, 4),  # Suiza y los Alpes
+    "irlanda": (8, 120, 80, 5, 6),  # Irlanda y Dublín
+    "luxemburgo": (10, 525, 344, 9, 11),  # Luxemburgo y las ciudades fronterizas de Francia, Bélgica y Alemania
 }
 
 
