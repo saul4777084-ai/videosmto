@@ -1038,3 +1038,12 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   PIB por habitante (FMI, abril de 2025): Singapur ~93.000 $ (estrecho de Malaca, puerto), Suiza ~105.000 $
   (bancos, relojes, farmacéuticas), Irlanda ~109.000 $ (impuesto del 12,5 %, Google, Meta y Microsoft en Dublín) y
   Luxemburgo ~141.000 $ (casi la mitad de sus trabajadores vive en Francia, Bélgica o Alemania; transporte gratis).
+
+## reel-vasa.mp4 — «El Vasa: el barco de guerra que se hundió a los 20 minutos de zarpar»
+> ⚓ El orgullo de la marina sueca se hundió a los 20 minutos de zarpar… delante de toda la ciudad. Y 333 años después lo sacaron casi intacto 😱 ¿Lo conocías? Comenta A o B 👇
+> #Vasa #Historia #Barcos #Suecia #Estocolmo #Curiosidades #SabiasQue #Naufragio
+- Voz de Gerardo (ElevenLabs), 67 s, en 3D con el avatar abajo a la derecha.
+- Datos (Museo Vasa): zarpó el 10/8/1628 de Estocolmo; 64 cañones en dos baterías; prueba de estabilidad con 30
+  hombres corriendo por la cubierta, parada a la 3.ª carrera; navegó unos 1.300 m; una ráfaga lo escoró y entró el
+  agua por las troneras abiertas para el saludo; murieron entre 30 y 50 personas; reflotado el 24/4/1961 (333 años);
+  el Báltico, poco salado, no tiene broma (Teredo navalis); ~98 % original; museo más visitado de Escandinavia.
