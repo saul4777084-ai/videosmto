@@ -10,7 +10,7 @@ import { Anio, camino, clamp, enRuta, k, P, Vineta } from "../MarcoPolo/Piezas";
 // Los 4 países más ricos del mundo (PIB por habitante, FMI) sobre el mapa realista (satélite Sentinel-2).
 // El usuario pidió un poco más de brillo que en Chernóbil y Berlín (1.12 → 1.2) y pocos objetos: el mapa manda.
 const BRILLO = 1.2;
-const MAR = 0.6; // el usuario pidió el mar «más clarito»
+const MAR = 0.35; // el mar «más clarito», pero luego un poco más oscuro (lo pidió el usuario)
 const ORO = "242,194,48";
 const ROJO_CAJA = "#b71c1c";
 const miles = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
