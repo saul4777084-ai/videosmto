@@ -337,12 +337,11 @@ Composición `Estirar30Dias` (1080×1920, 30 fps) · **vídeo final con voz, mú
 `out/estirar-30-dias.mp4` · subtítulos aparte: `out/estirar-30-dias.srt` (también van grabados) · texto para
 publicar: `out/estirar-30-dias.txt` · guion con tiempos: `guiones/estirar-30-dias.md`.
 
-La voz es de Microsoft Edge (`es-ES-AlvaroNeural`): `public/estirar/voz_edge.mp3`. Para cambiarla por la de
-Rodrigo (ElevenLabs), genera `guiones/estirar-30-dias-elevenlabs.txt` con esa voz, guárdala como
-`public/estirar/voz_elevenlabs.mp3` y repite los tres comandos de abajo con ese archivo.
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/estirar/voz_elevenlabs.mp3`
+(la primera versión con la voz de Microsoft Edge sigue en `public/estirar/voz_edge.mp3`).
 
 ```bash
-python3 tools/voz_estirar.py public/estirar/voz_edge.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+python3 tools/voz_estirar.py public/estirar/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
 tools/render_estirar.sh                                    # imagen por tramos → out/estirar-30-dias.mp4
 python3 tools/sintetizar_estirar.py                        # música + efectos + voz → out/estirar-30-dias-final.mp4
 node tools/fotos_estirar.mjs carpeta 15 toma:lejos@2       # fotogramas de prueba
