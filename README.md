@@ -330,6 +330,52 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 21 · ¿Qué le pasa a tu cuerpo si estiras 10 minutos al día durante 30 días?
+
+Composición `Estirar30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/estirar-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/estirar-30-dias-efectos.mp4` · solo imagen:
+`out/estirar-30-dias.mp4` · subtítulos aparte: `out/estirar-30-dias.srt` (también van grabados) · texto para
+publicar: `out/estirar-30-dias.txt` · guion con tiempos: `guiones/estirar-30-dias.md`.
+
+La voz es de Microsoft Edge (`es-ES-AlvaroNeural`): `public/estirar/voz_edge.mp3`. Para cambiarla por la de
+Rodrigo (ElevenLabs), genera `guiones/estirar-30-dias-elevenlabs.txt` con esa voz, guárdala como
+`public/estirar/voz_elevenlabs.mp3` y repite los tres comandos de abajo con ese archivo.
+
+```bash
+python3 tools/voz_estirar.py public/estirar/voz_edge.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_estirar.sh                                    # imagen por tramos → out/estirar-30-dias.mp4
+python3 tools/sintetizar_estirar.py                        # música + efectos + voz → out/estirar-30-dias-final.mp4
+node tools/fotos_estirar.mjs carpeta 15 toma:lejos@2       # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma sobre su esterilla, y como mucho unas marcas de luz
+(hasta dónde llegan las manos, anillos en caderas y hombros, el anillo de 30 días).
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (de pie, estira los brazos y se vuelve
+holograma) · 1 día (se inclina a tocarse los pies y se encienden los músculos de detrás de las piernas; brazos
+arriba con respiración lenta) · 1 semana (marca gris del primer día y marca verde de hoy, más abajo; médula y nervios
+encendidos, con señales cada vez más tranquilas) · 2 semanas (zancada con los brazos arriba y anillos en caderas y
+hombros) · 1 mes (anillo de 30 días que se llena; las manos llegan a los pies, muy por debajo de la marca del día 1)
+· final (zancada quieta, consejos y «¿LLEGAS A TOCARTE LOS PIES?»).
+
+- Plazos orientativos. Fuentes: Medeiros y col., Physiother Theory Pract 2016 (revisión: el estiramiento estático
+  aumenta la flexibilidad de los isquiotibiales); Weppler y Magnusson, Phys Ther 2010 (en programas de 3-8 semanas
+  la mejora viene sobre todo de una mayor tolerancia al estiramiento). Aviso final: con una lesión, consultar antes.
+- Poses de estiramiento (flexión hacia delante y zancada): `src/videos/estirar/pose.ts`.
+- Música tranquila a 84 ppm; respiraciones, roces, músculo que se alarga y chispas de los nervios.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_estirar.py` (luego vuelve a generar la voz y `tools/voz_estirar.py`) |
+| Qué tomas tiene cada escena | `src/videos/estirar/plan.json` |
+| Cámaras, luces y animación | `src/videos/estirar/tomas.tsx` |
+| Poses | `src/videos/estirar/pose.ts` |
+| Marcas de luz y colores | `src/videos/estirar/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/estirar/hud.tsx` |
+| Música y efectos | `tools/sintetizar_estirar.py` |
+
+---
+
 # Vídeo 20 · ¿Qué le pasa a tu cuerpo si subes escaleras en vez de usar el ascensor durante 30 días?
 
 Composición `Escaleras30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:

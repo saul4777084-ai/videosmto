@@ -1,0 +1,682 @@
+{
+ "duracion": 66.57,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 10.25
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 10.25,
+   "fin": 20.67
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 20.67,
+   "fin": 32.09
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 32.09,
+   "fin": 41.44
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 41.44,
+   "fin": 53.03
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 53.03,
+   "fin": 66.57
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si estiras 10 minutos al día durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si estiras diez minutos al día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.27,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.7,
+    0.84,
+    1.06,
+    1.2,
+    1.28,
+    1.58,
+    1.78,
+    2.1,
+    2.36,
+    2.72,
+    2.98,
+    3.16,
+    3.42,
+    3.76
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Sin material, solo tu cuerpo. Vamos a verlo por dentro.",
+   "voz": "Sin material, solo tu cuerpo. Vamos a verlo por dentro.",
+   "inicio": 4.77,
+   "fin": 9.35,
+   "pausa": 0.0,
+   "palabras": [
+    4.8,
+    5.2,
+    6.08,
+    6.3,
+    6.5,
+    7.76,
+    8.24,
+    8.46,
+    8.7,
+    8.88
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Al estirar, los músculos de detrás de tus piernas se alargan poco a poco.",
+   "voz": "Un día. Al estirar, los músculos de detrás de tus piernas se alargan poco a poco.",
+   "inicio": 10.85,
+   "fin": 16.47,
+   "pausa": 0.3,
+   "palabras": [
+    10.88,
+    11.04,
+    12.32,
+    12.58,
+    13.34,
+    13.46,
+    13.86,
+    14.04,
+    14.36,
+    14.48,
+    14.64,
+    15.06,
+    15.26,
+    15.58,
+    15.84,
+    16.02
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Respiras más despacio y notas el cuerpo más suelto.",
+   "voz": "Respiras más despacio y notas el cuerpo más suelto.",
+   "inicio": 16.77,
+   "fin": 19.77,
+   "pausa": 0.0,
+   "palabras": [
+    16.8,
+    17.36,
+    17.58,
+    18.1,
+    18.26,
+    18.56,
+    18.7,
+    18.94,
+    19.22
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Ya llegas un poco más lejos.",
+   "voz": "Una semana. Ya llegas un poco más lejos.",
+   "inicio": 21.27,
+   "fin": 24.89,
+   "pausa": 0.3,
+   "palabras": [
+    21.3,
+    21.54,
+    22.92,
+    23.28,
+    23.68,
+    23.82,
+    24.04,
+    24.3
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Pero el músculo casi no ha cambiado: es tu sistema nervioso, que ahora tolera mejor el estiramiento.",
+   "voz": "Pero el músculo casi no ha cambiado: es tu sistema nervioso, que ahora tolera mejor el estiramiento.",
+   "inicio": 25.19,
+   "fin": 31.19,
+   "pausa": 0.0,
+   "palabras": [
+    25.22,
+    25.8,
+    25.94,
+    26.28,
+    26.56,
+    26.8,
+    26.92,
+    27.7,
+    27.88,
+    27.98,
+    28.38,
+    29.28,
+    29.38,
+    29.58,
+    29.92,
+    30.26,
+    30.4
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Tus caderas y tus hombros se mueven con más soltura.",
+   "voz": "Dos semanas. Tus caderas y tus hombros se mueven con más soltura.",
+   "inicio": 32.69,
+   "fin": 37.4,
+   "pausa": 0.3,
+   "palabras": [
+    32.72,
+    33.0,
+    34.64,
+    34.84,
+    35.22,
+    35.44,
+    35.58,
+    35.9,
+    36.12,
+    36.38,
+    36.58,
+    36.8
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Agacharte o alcanzar algo alto te cuesta menos.",
+   "voz": "Agacharte o alcanzar algo alto te cuesta menos.",
+   "inicio": 37.7,
+   "fin": 40.54,
+   "pausa": 0.0,
+   "palabras": [
+    37.73,
+    38.31,
+    38.47,
+    38.91,
+    39.11,
+    39.41,
+    39.69,
+    40.01
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. Los estudios lo confirman: estirar con regularidad durante varias semanas aumenta la flexibilidad.",
+   "voz": "Un mes. Los estudios lo confirman: estirar con regularidad durante varias semanas aumenta la flexibilidad.",
+   "inicio": 42.04,
+   "fin": 49.04,
+   "pausa": 0.3,
+   "palabras": [
+    42.07,
+    42.29,
+    43.69,
+    43.95,
+    44.41,
+    44.57,
+    45.37,
+    45.79,
+    45.95,
+    46.55,
+    46.77,
+    47.21,
+    47.55,
+    48.15,
+    48.27
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Tus manos llegan mucho más lejos que el primer día.",
+   "voz": "Tus manos llegan mucho más lejos que el primer día.",
+   "inicio": 49.34,
+   "fin": 52.13,
+   "pausa": 0.0,
+   "palabras": [
+    49.37,
+    49.61,
+    49.87,
+    50.33,
+    50.59,
+    50.81,
+    51.13,
+    51.33,
+    51.45,
+    51.65
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Estira sin rebotes y sin dolor, unos 30 segundos por postura.",
+   "voz": "Estira sin rebotes y sin dolor, unos treinta segundos por postura.",
+   "inicio": 53.63,
+   "fin": 57.79,
+   "pausa": 0.4,
+   "palabras": [
+    53.66,
+    54.38,
+    54.58,
+    55.0,
+    55.22,
+    55.4,
+    55.66,
+    56.1,
+    56.44,
+    56.86,
+    57.18
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Si tienes una lesión, consulta antes con un profesional.",
+   "voz": "Si tienes una lesión, consulta antes con un profesional.",
+   "inicio": 58.19,
+   "fin": 61.87,
+   "pausa": 0.4,
+   "palabras": [
+    58.22,
+    58.7,
+    59.0,
+    59.22,
+    60.02,
+    60.5,
+    60.74,
+    60.98,
+    61.1
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Llegas a tocarte los pies?",
+   "voz": "¿Llegas a tocarte los pies?",
+   "inicio": 62.27,
+   "fin": 63.97,
+   "pausa": 0.0,
+   "palabras": [
+    62.3,
+    62.88,
+    63.0,
+    63.36,
+    63.5
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.58,
+   "palabras": [
+    0.6,
+    0.7,
+    0.84,
+    1.06,
+    1.2,
+    1.28
+   ]
+  },
+  {
+   "texto": "si estiras 10 minutos",
+   "inicio": 1.58,
+   "fin": 2.72,
+   "palabras": [
+    1.58,
+    1.78,
+    2.1,
+    2.36
+   ]
+  },
+  {
+   "texto": "al día durante 30 días?",
+   "inicio": 2.72,
+   "fin": 4.27,
+   "palabras": [
+    2.72,
+    2.98,
+    3.16,
+    3.42,
+    3.76
+   ]
+  },
+  {
+   "texto": "Sin material, solo tu cuerpo.",
+   "inicio": 4.8,
+   "fin": 7.76,
+   "palabras": [
+    4.8,
+    5.2,
+    6.08,
+    6.3,
+    6.5
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 7.76,
+   "fin": 9.35,
+   "palabras": [
+    7.76,
+    8.24,
+    8.46,
+    8.7,
+    8.88
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 10.88,
+   "fin": 12.32,
+   "palabras": [
+    10.88,
+    11.04
+   ]
+  },
+  {
+   "texto": "Al estirar, los músculos de detrás de tus",
+   "inicio": 12.32,
+   "fin": 14.64,
+   "palabras": [
+    12.32,
+    12.58,
+    13.34,
+    13.46,
+    13.86,
+    14.04,
+    14.36,
+    14.48
+   ]
+  },
+  {
+   "texto": "piernas se alargan poco a poco.",
+   "inicio": 14.64,
+   "fin": 16.47,
+   "palabras": [
+    14.64,
+    15.06,
+    15.26,
+    15.58,
+    15.84,
+    16.02
+   ]
+  },
+  {
+   "texto": "Respiras más despacio y notas",
+   "inicio": 16.8,
+   "fin": 18.56,
+   "palabras": [
+    16.8,
+    17.36,
+    17.58,
+    18.1,
+    18.26
+   ]
+  },
+  {
+   "texto": "el cuerpo más suelto.",
+   "inicio": 18.56,
+   "fin": 19.77,
+   "palabras": [
+    18.56,
+    18.7,
+    18.94,
+    19.22
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 21.3,
+   "fin": 22.92,
+   "palabras": [
+    21.3,
+    21.54
+   ]
+  },
+  {
+   "texto": "Ya llegas un poco más lejos.",
+   "inicio": 22.92,
+   "fin": 24.89,
+   "palabras": [
+    22.92,
+    23.28,
+    23.68,
+    23.82,
+    24.04,
+    24.3
+   ]
+  },
+  {
+   "texto": "Pero el músculo casi no ha cambiado:",
+   "inicio": 25.22,
+   "fin": 27.7,
+   "palabras": [
+    25.22,
+    25.8,
+    25.94,
+    26.28,
+    26.56,
+    26.8,
+    26.92
+   ]
+  },
+  {
+   "texto": "es tu sistema nervioso,",
+   "inicio": 27.7,
+   "fin": 29.28,
+   "palabras": [
+    27.7,
+    27.88,
+    27.98,
+    28.38
+   ]
+  },
+  {
+   "texto": "que ahora tolera mejor el estiramiento.",
+   "inicio": 29.28,
+   "fin": 31.19,
+   "palabras": [
+    29.28,
+    29.38,
+    29.58,
+    29.92,
+    30.26,
+    30.4
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 32.72,
+   "fin": 34.64,
+   "palabras": [
+    32.72,
+    33.0
+   ]
+  },
+  {
+   "texto": "Tus caderas y tus hombros",
+   "inicio": 34.64,
+   "fin": 35.9,
+   "palabras": [
+    34.64,
+    34.84,
+    35.22,
+    35.44,
+    35.58
+   ]
+  },
+  {
+   "texto": "se mueven con más soltura.",
+   "inicio": 35.9,
+   "fin": 37.4,
+   "palabras": [
+    35.9,
+    36.12,
+    36.38,
+    36.58,
+    36.8
+   ]
+  },
+  {
+   "texto": "Agacharte o alcanzar algo",
+   "inicio": 37.73,
+   "fin": 39.11,
+   "palabras": [
+    37.73,
+    38.31,
+    38.47,
+    38.91
+   ]
+  },
+  {
+   "texto": "alto te cuesta menos.",
+   "inicio": 39.11,
+   "fin": 40.54,
+   "palabras": [
+    39.11,
+    39.41,
+    39.69,
+    40.01
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 42.07,
+   "fin": 43.69,
+   "palabras": [
+    42.07,
+    42.29
+   ]
+  },
+  {
+   "texto": "Los estudios lo confirman:",
+   "inicio": 43.69,
+   "fin": 45.37,
+   "palabras": [
+    43.69,
+    43.95,
+    44.41,
+    44.57
+   ]
+  },
+  {
+   "texto": "estirar con regularidad durante varias",
+   "inicio": 45.37,
+   "fin": 47.21,
+   "palabras": [
+    45.37,
+    45.79,
+    45.95,
+    46.55,
+    46.77
+   ]
+  },
+  {
+   "texto": "semanas aumenta la flexibilidad.",
+   "inicio": 47.21,
+   "fin": 49.04,
+   "palabras": [
+    47.21,
+    47.55,
+    48.15,
+    48.27
+   ]
+  },
+  {
+   "texto": "Tus manos llegan mucho",
+   "inicio": 49.37,
+   "fin": 50.59,
+   "palabras": [
+    49.37,
+    49.61,
+    49.87,
+    50.33
+   ]
+  },
+  {
+   "texto": "más lejos que el primer día.",
+   "inicio": 50.59,
+   "fin": 52.13,
+   "palabras": [
+    50.59,
+    50.81,
+    51.13,
+    51.33,
+    51.45,
+    51.65
+   ]
+  },
+  {
+   "texto": "Estira sin rebotes y sin dolor,",
+   "inicio": 53.66,
+   "fin": 55.66,
+   "palabras": [
+    53.66,
+    54.38,
+    54.58,
+    55.0,
+    55.22,
+    55.4
+   ]
+  },
+  {
+   "texto": "unos 30 segundos por postura.",
+   "inicio": 55.66,
+   "fin": 57.79,
+   "palabras": [
+    55.66,
+    56.1,
+    56.44,
+    56.86,
+    57.18
+   ]
+  },
+  {
+   "texto": "Si tienes una lesión,",
+   "inicio": 58.22,
+   "fin": 60.02,
+   "palabras": [
+    58.22,
+    58.7,
+    59.0,
+    59.22
+   ]
+  },
+  {
+   "texto": "consulta antes con un profesional.",
+   "inicio": 60.02,
+   "fin": 61.87,
+   "palabras": [
+    60.02,
+    60.5,
+    60.74,
+    60.98,
+    61.1
+   ]
+  },
+  {
+   "texto": "¿Llegas a tocarte los pies?",
+   "inicio": 62.3,
+   "fin": 63.97,
+   "palabras": [
+    62.3,
+    62.88,
+    63.0,
+    63.36,
+    63.5
+   ]
+  }
+ ]
+}

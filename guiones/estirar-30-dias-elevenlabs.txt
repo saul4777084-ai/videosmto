@@ -1,0 +1,11 @@
+¿Qué le pasa a tu cuerpo si estiras diez minutos al día durante treinta días? <break time="0.5s" /> Sin material, solo tu cuerpo. Vamos a verlo por dentro.
+<break time="1.5s" />
+Un día. Al estirar, los músculos de detrás de tus piernas se alargan poco a poco. <break time="0.3s" /> Respiras más despacio y notas el cuerpo más suelto.
+<break time="1.5s" />
+Una semana. Ya llegas un poco más lejos. <break time="0.3s" /> Pero el músculo casi no ha cambiado: es tu sistema nervioso, que ahora tolera mejor el estiramiento.
+<break time="1.5s" />
+Dos semanas. Tus caderas y tus hombros se mueven con más soltura. <break time="0.3s" /> Agacharte o alcanzar algo alto te cuesta menos.
+<break time="1.5s" />
+Un mes. Los estudios lo confirman: estirar con regularidad durante varias semanas aumenta la flexibilidad. <break time="0.3s" /> Tus manos llegan mucho más lejos que el primer día.
+<break time="1.5s" />
+Estira sin rebotes y sin dolor, unos treinta segundos por postura. <break time="0.4s" /> Si tienes una lesión, consulta antes con un profesional. <break time="0.4s" /> ¿Llegas a tocarte los pies?

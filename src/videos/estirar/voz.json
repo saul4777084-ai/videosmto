@@ -1,0 +1,254 @@
+{
+ "audio": "voz_edge.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si estiras 10 minutos al día durante 30 días?",
+   "a": 0.24,
+   "b": 3.91,
+   "dur": 3.67,
+   "palabras": [
+    0,
+    0.1,
+    0.24,
+    0.46,
+    0.6,
+    0.68,
+    0.98,
+    1.18,
+    1.5,
+    1.76,
+    2.12,
+    2.38,
+    2.56,
+    2.82,
+    3.16
+   ]
+  },
+  {
+   "texto": "Sin material, solo tu cuerpo. Vamos a verlo por dentro.",
+   "a": 4.79,
+   "b": 9.37,
+   "dur": 4.58,
+   "palabras": [
+    0.03,
+    0.43,
+    1.31,
+    1.53,
+    1.73,
+    2.99,
+    3.47,
+    3.69,
+    3.93,
+    4.11
+   ]
+  },
+  {
+   "texto": "1 día. Al estirar, los músculos de detrás de tus piernas se alargan poco a poco.",
+   "a": 10.37,
+   "b": 15.99,
+   "dur": 5.62,
+   "palabras": [
+    0.03,
+    0.19,
+    1.47,
+    1.73,
+    2.49,
+    2.61,
+    3.01,
+    3.19,
+    3.51,
+    3.63,
+    3.79,
+    4.21,
+    4.41,
+    4.73,
+    4.99,
+    5.17
+   ]
+  },
+  {
+   "texto": "Respiras más despacio y notas el cuerpo más suelto.",
+   "a": 16.91,
+   "b": 19.91,
+   "dur": 3.0,
+   "palabras": [
+    0.03,
+    0.59,
+    0.81,
+    1.33,
+    1.49,
+    1.79,
+    1.93,
+    2.17,
+    2.45
+   ]
+  },
+  {
+   "texto": "1 semana. Ya llegas un poco más lejos.",
+   "a": 20.87,
+   "b": 24.49,
+   "dur": 3.62,
+   "palabras": [
+    0.03,
+    0.27,
+    1.65,
+    2.01,
+    2.41,
+    2.55,
+    2.77,
+    3.03
+   ]
+  },
+  {
+   "texto": "Pero el músculo casi no ha cambiado: es tu sistema nervioso, que ahora tolera mejor el estiramiento.",
+   "a": 25.05,
+   "b": 31.05,
+   "dur": 6.0,
+   "palabras": [
+    0.03,
+    0.61,
+    0.75,
+    1.09,
+    1.37,
+    1.61,
+    1.73,
+    2.51,
+    2.69,
+    2.79,
+    3.19,
+    4.09,
+    4.19,
+    4.39,
+    4.73,
+    5.07,
+    5.21
+   ]
+  },
+  {
+   "texto": "2 semanas. Tus caderas y tus hombros se mueven con más soltura.",
+   "a": 32.01,
+   "b": 36.72,
+   "dur": 4.71,
+   "palabras": [
+    0.03,
+    0.31,
+    1.95,
+    2.15,
+    2.53,
+    2.75,
+    2.89,
+    3.21,
+    3.43,
+    3.69,
+    3.89,
+    4.11
+   ]
+  },
+  {
+   "texto": "Agacharte o alcanzar algo alto te cuesta menos.",
+   "a": 37.69,
+   "b": 40.53,
+   "dur": 2.84,
+   "palabras": [
+    0.03,
+    0.61,
+    0.77,
+    1.21,
+    1.41,
+    1.71,
+    1.99,
+    2.31
+   ]
+  },
+  {
+   "texto": "1 mes. Los estudios lo confirman: estirar con regularidad durante varias semanas aumenta la flexibilidad.",
+   "a": 41.49,
+   "b": 48.49,
+   "dur": 7.0,
+   "palabras": [
+    0.03,
+    0.25,
+    1.65,
+    1.91,
+    2.37,
+    2.53,
+    3.33,
+    3.75,
+    3.91,
+    4.51,
+    4.73,
+    5.17,
+    5.51,
+    6.11,
+    6.23
+   ]
+  },
+  {
+   "texto": "Tus manos llegan mucho más lejos que el primer día.",
+   "a": 49.39,
+   "b": 52.18,
+   "dur": 2.79,
+   "palabras": [
+    0.03,
+    0.27,
+    0.53,
+    0.99,
+    1.25,
+    1.47,
+    1.79,
+    1.99,
+    2.11,
+    2.31
+   ]
+  },
+  {
+   "texto": "Estira sin rebotes y sin dolor, unos 30 segundos por postura.",
+   "a": 52.87,
+   "b": 57.03,
+   "dur": 4.16,
+   "palabras": [
+    0.03,
+    0.75,
+    0.95,
+    1.37,
+    1.59,
+    1.77,
+    2.03,
+    2.47,
+    2.81,
+    3.23,
+    3.55
+   ]
+  },
+  {
+   "texto": "Si tienes una lesión, consulta antes con un profesional.",
+   "a": 57.73,
+   "b": 61.41,
+   "dur": 3.68,
+   "palabras": [
+    0.03,
+    0.51,
+    0.81,
+    1.03,
+    1.83,
+    2.31,
+    2.55,
+    2.79,
+    2.91
+   ]
+  },
+  {
+   "texto": "¿Llegas a tocarte los pies?",
+   "a": 62.21,
+   "b": 63.91,
+   "dur": 1.7,
+   "palabras": [
+    0.03,
+    0.61,
+    0.73,
+    1.09,
+    1.23
+   ]
+  }
+ ]
+}

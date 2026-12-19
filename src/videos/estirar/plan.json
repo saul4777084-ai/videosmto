@@ -1,0 +1,22 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "dia1": [
+      {"toma": "alarga"},
+      {"toma": "respira", "frase": "Respiras más despacio", "palabra": "Respiras", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "lejos"},
+      {"toma": "nervios", "frase": "Pero el músculo", "palabra": "Pero", "adelanto": 0.35}
+    ],
+    "sem2": [{"toma": "soltura"}],
+    "mes1": [
+      {"toma": "estudio"},
+      {"toma": "comparar", "frase": "Tus manos", "palabra": "Tus", "adelanto": 0.35}
+    ],
+    "final": [
+      {"toma": "consejos"},
+      {"toma": "final", "frase": "Si tienes", "palabra": "Si", "adelanto": 0.35}
+    ]
+  }
+}
