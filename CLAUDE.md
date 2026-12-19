@@ -9,6 +9,13 @@
   **Excepción: los videos de mapas (estilo Napoleón, Colón, vuelta al mundo…) van siempre SIN avatar**
   (`mostrarAvatar={false}`), lo pidió el usuario.
   Gestos disponibles: reposo, senalar, explicar, presentar, alarma, cruzar, negar, contar, saludar, leer.
+  **NO uses el avatar 3D dentro de la escena** (`src/comun/Avatar3D.tsx`): el usuario lo probó en las Pirámides y lo
+  canceló («sigue haciéndolo con mi avatar en la esquina de lado derecho»). Solo si lo vuelve a pedir.
+- **Nicho del usuario: el ESPACIO** (lo pidió: «mi nicho será todo lo que tenga que ver con el espacio i naves»).
+  Los videos nuevos que no especifique tema van de espacio, naves, astronautas y misiones, al estilo del Apolo 11
+  (`src/Apolo`): 3D realista, voz de Gerardo, datos reales comprobados y el avatar abajo a la derecha.
+  Piezas 3D reutilizables en `src/Apolo/Ilustraciones.tsx` (módulo lunar LM, Tierra, estrellas, superficie lunar,
+  sala de control de Houston, panel DSKY) y `src/Apolo13/Ilustraciones.tsx` (nave Apolo CSM, Luna, cápsula de reentrada).
 - **Plantilla:** cada video nuevo se hace con `src/comun/ReelBase.tsx` (escenas + subtítulos + avatar + sonidos)
   en su propia carpeta `src/<Video>/` (escenas.ts, Ilustraciones.tsx, efectos.ts, Reel.tsx) y se registra en `src/Root.tsx`.
 - **Formato:** vertical 1080×1920, 30 fps.
@@ -41,6 +48,7 @@
   Texturas: `scripts/texturas_mapa.py [region]` (añade regiones en REGIONES). **Mapas realistas:** en las regiones con
   zoom >= 6 el color de `estilo="satelite"`/`"mapa"` es satélite real Sentinel-2 sin nubes a 10 m (ESA WorldCover 2021,
   S3 público, necesita `pip install rasterio`); muestra en la composición `MuestrasRealistas`. Mundo y Asia: Blue Marble. Sin voz: `scripts/tiempos_sin_voz.py`.
+  **Render largo por tramos** (sobrevive a reinicios del contenedor): `--frames=A-B` de 400 en 400 y unir; el audio de cada tramo hace un fundido en sus bordes, así que hay que parchear las uniones con un render corto de audio alrededor de cada una con `scripts/render_tramos.sh`, `scripts/parche_audio_tramos.py` y `scripts/montar_tramos.sh` (ejemplo: Titanic y Pompeya). El usuario aprobó el satélite oscuro (`estilo="satelite"`) para los vídeos de mapas. Después pidió más brillo: `brillo={1.2}` en `<Tierra>` y el mar algo más claro con `mar={0.35}` (con 0.6 le pareció demasiado claro) (solo aclara el agua; ejemplo: `src/Ricos`).
   Fotogramas sueltos para revisar: `node scripts/fotos.mjs COMPOSICION CARPETA FRAME...`.
   **Render de mapas (Tierra) SIEMPRE con `--concurrency=1`:** con varias pestañas Chromium mete fotogramas rotos y
   rutas/etiquetas que parpadean. No renderices nada más en paralelo. Comprueba el MP4 con

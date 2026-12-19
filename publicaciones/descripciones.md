@@ -1009,3 +1009,73 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Inventos #Japon #Curiosidades #LifeHacks #Gadgets
 - Voz de Gerardo (ElevenLabs) y sonidos de escena reales (Mixkit). Clips: detector de venas, bolígrafos de papel
   planos y parches para aftas.
+## reel-titanic.mp4 — «Decían que era insumergible: el Titanic en el mapa»
+> 🚢 Decían que era insumergible… y se hundió en su primer viaje 🧊 Sigue su ruta desde Belfast hasta el iceberg. ¿Qué naufragio quieres ver en el mapa? 👇
+> #Titanic #Historia #Mapas #Naufragio #Iceberg #Curiosidades
+- Voz de Gerardo (ElevenLabs). Mapa satélite realista (Sentinel-2). Belfast (269 m), Southampton (10/4/1912, +2.200
+  personas), Cherburgo y Queenstown, los avisos de hielo, el vigía a las 23:40, el corte de 90 m, botes para la mitad,
+  se parte a las 2:20, agua a -2 °C, +1.500 muertos y el Carpathia con 705 supervivientes.
+
+## reel-pompeya.mp4 — «Pompeya: la ciudad que desapareció en un día»
+> 🌋 En un solo día, esta ciudad romana desapareció bajo las cenizas… y estuvo olvidada 1.600 años. ¿Qué volcán quieres ver en el mapa? 👇
+> #Pompeya #Vesubio #Historia #Mapas #Roma #Volcanes #Curiosidades
+- Voz de Gerardo (ElevenLabs). Mapa satélite realista del golfo de Nápoles (Sentinel-2, 10 m). Pompeya a 10 km del
+  Vesubio, 11.000 habitantes, el volcán con viñedos, la erupción del año 79, la columna de 30 km, la lluvia de pómez,
+  la nube ardiente, 6 m de ceniza (Herculano 20 m), Plinio el Joven, el redescubrimiento (1748) y los moldes de yeso.
+
+## reel-piramides.mp4 — «Así se construyeron de verdad las pirámides»
+> 🏜️ Ni esclavos ni extraterrestres: así se construyeron de verdad las pirámides 💧 El truco del agua y un río perdido descubierto en 2024. ¿A o B? Comenta 👇
+> #Piramides #Egipto #Historia #Curiosidades #SabiasQue #AntiguoEgipto #Keops
+- Voz de Gerardo (ElevenLabs), 73 s, en 3D con el avatar abajo a la derecha.
+- Datos: ~2,3 millones de bloques de ~2,5 t; ~20 años; Keops h. 2560 a. C.; arena mojada = mitad de fuerza (Univ. de
+  Ámsterdam, 2014; pintura de Djehutihotep); rama Ahramat del Nilo junto a 31 pirámides (estudio de mayo de 2024);
+  granito de Asuán (~800 km); poblado y tumbas de obreros pagados en pan, cerveza y carne; caliza blanca pulida de Tura;
+  el edificio más alto del mundo hasta ~1311 (más de 3.800 años).
+
+## reel-apolo.mp4 — «Apolo 11: los 4 fallos que casi arruinan la llegada a la Luna»
+> 🚀 La llegada a la Luna estuvo a punto de fracasar 4 veces en los últimos minutos… y uno se arregló con un rotulador 🖊️ ¿Cuál te parece más loco, A o B? Comenta 👇
+> #Apolo11 #Luna #NASA #Historia #Espacio #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 73 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA, Apollo 11 Flight Journal): 20/7/1969, módulo «Eagle» con Armstrong y Aldrin; alarmas 1202 y 1201 a
+  ~10 km de altura; ordenador con ~4 KB de memoria de trabajo (2.048 palabras); Steve Bales (26 años) dio el «go»;
+  el piloto automático iba al cráter West, lleno de rocas; Armstrong pilotó a mano; ~25 s de combustible según la
+  cifra de entonces (análisis posteriores dan ~45 s); el disyuntor roto del motor de ascenso, accionado por Aldrin con
+  un rotulador; la bandera tumbada por el chorro al despegar.
+
+## reel-ricos.mp4 — «Los 4 países más ricos del mundo»
+> 💰 Los 4 países más ricos del mundo… y el número 1 casi no se ve en el mapa 🗺️ ¿En qué puesto crees que está tu país? 👇
+> #PaisesRicos #Economia #Mapas #Curiosidades #Luxemburgo #Singapur #Suiza #Irlanda
+- Voz de Gerardo (ElevenLabs). Mapa satélite realista con más brillo (1.2) y el mar algo más claro (`mar={0.35}`).
+  PIB por habitante (FMI, abril de 2025): Singapur ~93.000 $ (estrecho de Malaca, puerto), Suiza ~105.000 $
+  (bancos, relojes, farmacéuticas), Irlanda ~109.000 $ (impuesto del 12,5 %, Google, Meta y Microsoft en Dublín) y
+  Luxemburgo ~141.000 $ (casi la mitad de sus trabajadores vive en Francia, Bélgica o Alemania; transporte gratis).
+
+## reel-vasa.mp4 — «El Vasa: el barco de guerra que se hundió a los 20 minutos de zarpar»
+> ⚓ El orgullo de la marina sueca se hundió a los 20 minutos de zarpar… delante de toda la ciudad. Y 333 años después lo sacaron casi intacto 😱 ¿Lo conocías? Comenta A o B 👇
+> #Vasa #Historia #Barcos #Suecia #Estocolmo #Curiosidades #SabiasQue #Naufragio
+- Voz de Gerardo (ElevenLabs), 67 s, en 3D con el avatar abajo a la derecha.
+- Datos (Museo Vasa): zarpó el 10/8/1628 de Estocolmo; 64 cañones en dos baterías; prueba de estabilidad con 30
+  hombres corriendo por la cubierta, parada a la 3.ª carrera; navegó unos 1.300 m; una ráfaga lo escoró y entró el
+  agua por las troneras abiertas para el saludo; murieron entre 30 y 50 personas; reflotado el 24/4/1961 (333 años);
+  el Báltico, poco salado, no tiene broma (Teredo navalis); ~98 % original; museo más visitado de Escandinavia.
+
+## reel-apolo13.mp4 — «Apolo 13: la nave que explotó camino de la Luna… y volvió»
+> 🚀💥 A más de 300.000 km de la Tierra explotó su nave… y volvieron vivos con cinta americana, bolsas y cartón. ¿Tú habrías aguantado? Comenta A o B 👇
+> #Apolo13 #NASA #Espacio #Astronautas #Luna #Historia #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 60 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA, Apollo 13 Mission Report): abril de 1970, Lovell, Swigert y Haise; estalló el tanque de oxígeno n.º 2
+  del módulo de servicio a unos 321.000 km; «Houston, we've had a problem» (Swigert); el LM Aquarius (previsto para 2
+  personas ~2 días) mantuvo a 3 casi 4 días; filtros de LiOH cuadrados (CM) contra redondos (LM): adaptador con cinta
+  americana, bolsas de plástico y cartón; cabina a ~3 °C; vuelta a la Luna; apagón de radio de ~6 min (lo normal, ~4);
+  amerizaje el 17 de abril de 1970 en el Pacífico.
+
+## reel-voyager.mp4 — «Voyager 1: la nave que lleva casi 50 años alejándose de la Tierra»
+> 🛰️ Lleva casi 50 años alejándose de la Tierra… y nunca va a volver. Su señal tarda casi un día en llegarnos y lleva un disco de oro por si alguien la encuentra 👽 ¿Te gustaría que la encontraran? Comenta A o B 👇
+> #Voyager1 #NASA #Espacio #Astronomia #Universo #Curiosidades #SabiasQue #PuntoAzulPalido
+- Voz de Gerardo (ElevenLabs), 67 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/JPL): lanzada el 5/9/1977 en un Titan IIIE-Centauro; ordenadores con unos 69 KB de memoria en total;
+  Júpiter (marzo de 1979) y Saturno (noviembre de 1980); «Un punto azul pálido» el 14/2/1990 a unos 6.000 millones
+  de km (la Tierra ocupa 0,12 píxeles); espacio interestelar el 25/8/2012; disco de oro con sonidos de la Tierra,
+  saludos en 55 idiomas y música; en 2026 está a unas 23 horas luz (casi 1 día luz, ~25.000 millones de km);
+  transmite con unos 23 W; generadores de plutonio (RTG) que pierden potencia y la NASA apaga instrumentos para
+  alargar la misión.

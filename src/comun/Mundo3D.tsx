@@ -84,8 +84,9 @@ export const Escenario3D: React.FC<{
   desenfoque?: number;
   luz?: number; // multiplica la luz del sol y del cielo (noche < 1)
   colorLuz?: string;
+  nieblaRango?: [number, number]; // distancias donde empieza y acaba la niebla (por defecto 30–170)
   children: React.ReactNode;
-}> = ({ luz = 1, colorLuz, camara, mira = [0, 1, 0], fov = 40, desplazar = 0.12, cielo, niebla, sol = {}, luzSol, enfoque, desenfoque = 0, children }) => {
+}> = ({ luz = 1, colorLuz, camara, mira = [0, 1, 0], fov = 40, desplazar = 0.12, cielo, niebla, sol = {}, luzSol, enfoque, desenfoque = 0, nieblaRango = [30, 170], children }) => {
   const { elevacion = 32, azimut = 150 } = sol;
   const dirLuz = luzSol ? new THREE.Vector3(...luzSol).normalize() : direccionSol(elevacion, azimut);
   const posLuz = dirLuz.clone().multiplyScalar(30).add(new THREE.Vector3(mira[0], 0, mira[2]));
@@ -106,7 +107,7 @@ export const Escenario3D: React.FC<{
       >
         <Camara pos={camara} mira={mira} fov={fov} desplazar={desplazar} />
         <Entorno cielo={cieloFinal} brillo={0.7 * Math.max(0.35, luz)} />
-        <fog attach="fog" args={[colorNiebla, 30, 170]} />
+        <fog attach="fog" args={[colorNiebla, nieblaRango[0], nieblaRango[1]]} />
         <hemisphereLight args={[cielo ? cielo[0] : "#cfe6ff", "#6b5a45", (cielo ? 0.6 : 0.45) * luz]} />
         <directionalLight
           position={[posLuz.x, posLuz.y, posLuz.z]}

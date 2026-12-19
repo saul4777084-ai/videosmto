@@ -6,8 +6,8 @@ import { crearIlustraciones } from "./Ilustraciones";
 
 const DIBUJOS = crearIlustraciones(ESCENARIOS);
 
-// El volcán Tambora y el año sin verano: mapa dibujado con el aspecto de Napoleón, voz de Gerardo, subtítulos clásicos (60).
-// Excepción a «mapas sin avatar»: el usuario pidió su avatar abajo a la derecha (por defecto en ReelBase).
+// El volcán Tambora y el año sin verano en 3D realista (Mundo3D), voz de Gerardo, subtítulos clásicos (60).
+// Avatar abajo a la derecha (por defecto en ReelBase).
 export const ReelTambora: React.FC = () => (
   <ReelBase
     escenas={ESCENAS}

@@ -1,3 +1,14 @@
+import { ReelVoyager } from "./Voyager/Reel";
+import { DURACION_TOTAL as DURACION_VOYAGER } from "./Voyager/escenas";
+import { ReelApolo13 } from "./Apolo13/Reel";
+import { DURACION_TOTAL as DURACION_APOLO13 } from "./Apolo13/escenas";
+import { ReelVasa } from "./Vasa/Reel";
+import { DURACION_TOTAL as DURACION_VASA } from "./Vasa/escenas";
+import { ReelApolo } from "./Apolo/Reel";
+import { DURACION_TOTAL as DURACION_APOLO } from "./Apolo/escenas";
+import { ReelPiramides } from "./Piramides/Reel";
+import { DURACION_TOTAL as DURACION_PIRAMIDES } from "./Piramides/escenas";
+import { AvatarDemo, DURACION_AVATAR_DEMO } from "./AvatarDemo/Demo";
 import { Composition, Folder, Still } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
@@ -92,6 +103,20 @@ import { ReelPanama } from "./Panama/Reel";
 import { DURACION_TOTAL as DURACION_PANAMA } from "./Panama/escenas";
 import { ReelImperioEspanol } from "./ImperioEspanol/Reel";
 import { DURACION_TOTAL as DURACION_IMPERIOESPANOL } from "./ImperioEspanol/escenas";
+import { ReelTitanic } from "./Titanic/Reel";
+import { DURACION_TOTAL as DURACION_TITANIC } from "./Titanic/escenas";
+import { ReelPompeya } from "./Pompeya/Reel";
+import { DURACION_TOTAL as DURACION_POMPEYA } from "./Pompeya/escenas";
+import { ReelChernobil } from "./Chernobil/Reel";
+import { DURACION_TOTAL as DURACION_CHERNOBIL } from "./Chernobil/escenas";
+import { ReelBerlin } from "./Berlin/Reel";
+import { DURACION_TOTAL as DURACION_BERLIN } from "./Berlin/escenas";
+import { ReelRicos } from "./Ricos/Reel";
+import { DURACION_TOTAL as DURACION_RICOS } from "./Ricos/escenas";
+import { ReelUrss } from "./Urss/Reel";
+import { DURACION_TOTAL as DURACION_URSS } from "./Urss/escenas";
+import { ReelGrandes } from "./Grandes/Reel";
+import { DURACION_TOTAL as DURACION_GRANDES } from "./Grandes/escenas";
 import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { PREGUNTAS_FB } from "./ImagenesFB/Preguntas";
 import { DURACION_TOTAL as DURACION_PAPEL } from "./Papel/escenas";
@@ -254,6 +279,13 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelBolivar" component={ReelBolivar} durationInFrames={DURACION_BOLIVAR} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelPanama" component={ReelPanama} durationInFrames={DURACION_PANAMA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelImperioEspanol" component={ReelImperioEspanol} durationInFrames={DURACION_IMPERIOESPANOL} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelTitanic" component={ReelTitanic} durationInFrames={DURACION_TITANIC} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelPompeya" component={ReelPompeya} durationInFrames={DURACION_POMPEYA} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelChernobil" component={ReelChernobil} durationInFrames={DURACION_CHERNOBIL} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelBerlin" component={ReelBerlin} durationInFrames={DURACION_BERLIN} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelRicos" component={ReelRicos} durationInFrames={DURACION_RICOS} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelUrss" component={ReelUrss} durationInFrames={DURACION_URSS} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelGrandes" component={ReelGrandes} durationInFrames={DURACION_GRANDES} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon2" component={ReelInventosJapon2} durationInFrames={DURACION_INVENTOS2} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon3" component={ReelInventosJapon3} durationInFrames={DURACION_INVENTOS3} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon4" component={ReelInventosJapon4} durationInFrames={DURACION_INVENTOS4} fps={FPS} width={1080} height={1920} />
@@ -320,6 +352,12 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition id="AvatarDemo" component={AvatarDemo} durationInFrames={DURACION_AVATAR_DEMO} fps={30} width={1080} height={1920} />
+      <Composition id="ReelPiramides" component={ReelPiramides} durationInFrames={DURACION_PIRAMIDES} fps={30} width={1080} height={1920} />
+      <Composition id="ReelApolo" component={ReelApolo} durationInFrames={DURACION_APOLO} fps={30} width={1080} height={1920} />
+      <Composition id="ReelVasa" component={ReelVasa} durationInFrames={DURACION_VASA} fps={30} width={1080} height={1920} />
+      <Composition id="ReelApolo13" component={ReelApolo13} durationInFrames={DURACION_APOLO13} fps={30} width={1080} height={1920} />
+      <Composition id="ReelVoyager" component={ReelVoyager} durationInFrames={DURACION_VOYAGER} fps={30} width={1080} height={1920} />
     </>
   );
 };
