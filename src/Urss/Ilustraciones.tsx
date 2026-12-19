@@ -6,6 +6,7 @@ import { aPantallaT, CamaraT, Tierra } from "../comun/Tierra";
 import { Caja, Ciudad, Creditos, Linea, Paises, Rotulo, Sello, Titular, Zona } from "../comun/PiezasNapoleon";
 import type { Escenario, Ilustracion } from "./escenas";
 import { Anio, camino, clamp, cw, k, P, Vineta } from "../MarcoPolo/Piezas";
+import { Bandera, Corona, Estanteria, Estrella, TrozoMuro } from "./Objetos";
 
 // La URSS con el aspecto de Napoleón: mapa dibujado (tierra verde, mar azul), la Unión Soviética en rojo con borde,
 // el Pacto de Varsovia en rosa. Repúblicas = los países actuales de world-atlas (nombres en inglés).
@@ -130,6 +131,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <Corona x={790} y={760} f={f} inicio={e.en("revolucion") - 4} cae={e.en("zar") - 2} s={0.9} />
+        </svg>
         <Anio f={f} inicio={e.en("1917,") - 2} texto="1917" y={1330} />
         <Caja f={f} inicio={e.en("zar") - 2} texto="Cae el zar" y={1460} fondo={ROJO_CAJA} tam={52} giro={-2} />
         <Caja f={f} inicio={bo + 4} texto="Los bolcheviques, al poder" y={1580} fondo="#1d4f91" tam={46} giro={2} />
@@ -162,6 +166,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <Estrella x={pt(cam, L.moscu)[0]} y={pt(cam, L.moscu)[1]} f={f} inicio={e.en("Sovietica:") - 4} r={46} />
+        </svg>
         <Anio f={f} inicio={e.en("1922") - 2} texto="1922" y={1360} />
         <Caja f={f} inicio={e.en("Sovietica:") - 4} texto="Nace la Unión Soviética" y={1490} fondo={ROJO_CAJA} tam={50} giro={-2} />
         <Creditos />
@@ -269,6 +276,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
         </Mapa>
         <AbsoluteFill style={{ backdropFilter: `grayscale(${gris * 0.8}) brightness(${1 - gris * 0.2})` }} />
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <Estanteria x={540} y={880} f={f} inicio={e.en("tiendas") - 6} vacia={k(f, e.en("faltaba") - 4, 26)} />
+        </svg>
         <Anio f={f} inicio={e.en("80") - 4} texto="AÑOS 80" y={1330} />
         <Caja f={f} inicio={e.en("hundio") - 2} texto="La economía se hunde" y={1460} fondo={ROJO_CAJA} tam={50} giro={-2} />
         <Caja f={f} inicio={e.en("faltaba") - 2} texto="Tiendas vacías" y={1580} fondo="#1d4f91" tam={50} giro={2} />
@@ -300,6 +310,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <TrozoMuro x={640} y={700} f={f} inicio={e.en("Muro") - 6} rompe={k(f, e.en("Berlin,") + 8, 26)} s={0.75 * (1 - k(f, ind - 12, 10))} />
+        </svg>
         <Anio f={f} inicio={e.en("1989") - 2} texto="1989" y={1330} />
         <Sello f={f} inicio={e.en("Muro") - 2} texto="Cae el Muro" x={540} y={1490} tam={70} giro={-6} color="#2e7d32" />
         <Creditos />
@@ -327,6 +340,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <Bandera x={pt(cam, L.vilna)[0] + 6} y={pt(cam, L.vilna)[1] - 10} f={f} inicio={li - 4} franjas={["#fdb913", "#006a44", "#c1272d"]} alto={260} />
+        </svg>
         <Anio f={f} inicio={e.en("1990.") - 4} texto="11 MARZO 1990" y={1360} />
         <Caja f={f} inicio={e.en("primera") - 2} texto="La primera en irse" y={1500} fondo="#2e7d32" tam={52} giro={-2} />
         <Creditos />
@@ -351,6 +367,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <Bandera x={pt(cam, L.moscu)[0] + 4} y={pt(cam, L.moscu)[1] - 8} f={f} inicio={8} franjas={["#c62828"]} estrella alto={300} baja={k(f, ex - 12, 26)} s={1 - k(f, ex + 18, 10)} />
+        </svg>
         <Anio f={f} inicio={e.en("25") - 2} texto="25 DICIEMBRE 1991" y={1300} />
         <Caja f={f} inicio={e.en("Gorbachov") - 2} texto="Dimite Gorbachov" y={1430} fondo="#1d4f91" tam={52} giro={-2} />
         <Sello f={f} inicio={ex - 6} texto="Fin de la URSS" x={540} y={1580} tam={70} giro={-6} />

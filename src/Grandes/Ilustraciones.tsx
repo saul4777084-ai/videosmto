@@ -6,6 +6,8 @@ import { aPantallaT, CamaraT, Tierra } from "../comun/Tierra";
 import { Caja, Ciudad, Creditos, Linea, Paises, Rotulo, SERIF, Titular, Zona } from "../comun/PiezasNapoleon";
 import type { Escenario, Ilustracion } from "./escenas";
 import { camino, clamp, cw, k, P, Vineta } from "../MarcoPolo/Piezas";
+import { Reloj } from "../Titanic/Objetos";
+import { Billetes, Selva } from "./Objetos";
 
 // Los 5 países más grandes del mundo con el mapa del último vídeo (Ricos): satélite realista con más brillo (1.2)
 // y el mar algo más claro (0.35). Pocos objetos: el mapa manda (solo Plutón, el sol y la luna, porque el guion los nombra).
@@ -204,6 +206,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <Selva x={pt(cam, [-62, -6])[0]} y={pt(cam, [-62, -6])[1] + 150} f={f} inicio={am - 6} s={0.8} />
+        </svg>
         <Caja f={f} inicio={e.en("mitad") - 2} texto="47 % de Sudamérica" y={1300} fondo="#1d4f91" tam={54} giro={-2} />
         <Caja f={f} inicio={am - 8} texto="La mayor parte del Amazonas" y={1430} fondo="#2e7d32" tam={46} giro={2} />
         <Creditos />
@@ -268,6 +273,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <Reloj x={540} y={1060} f={f} inicio={mi - 2} h={8} m={0} r={80} texto="Pekín" />
+        </svg>
         <Caja f={f} inicio={hu - 4} texto="5 husos horarios" y={1300} fondo="#1d4f91" tam={54} giro={-2} />
         <Caja f={f} inicio={mi} texto="Una sola hora: la de Pekín" y={1430} fondo={ROJO_CAJA} tam={50} giro={2} />
         <Creditos />
@@ -323,6 +331,9 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           )}
         </Mapa>
         <Vineta />
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+          <Billetes x={740} y={1020} f={f} inicio={e.en("7,2") - 4} texto="7,2 M $" s={1.15} />
+        </svg>
         <Caja f={f} inicio={e.en("pequeno") - 2} texto="Sin Alaska: más pequeño que China" y={1280} fondo="#1d4f91" tam={42} giro={-2} />
         <Titular f={f} inicio={e.en("1867") - 4} texto="1867" y={1380} tam={100} />
         <Caja f={f} inicio={e.en("7,2") - 2} texto="Por 7,2 millones de dólares" y={1530} fondo={ROJO_CAJA} tam={48} giro={2} />
