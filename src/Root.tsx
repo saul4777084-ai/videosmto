@@ -1,3 +1,5 @@
+import { ReelApolo13 } from "./Apolo13/Reel";
+import { DURACION_TOTAL as DURACION_APOLO13 } from "./Apolo13/escenas";
 import { ReelVasa } from "./Vasa/Reel";
 import { DURACION_TOTAL as DURACION_VASA } from "./Vasa/escenas";
 import { ReelApolo } from "./Apolo/Reel";
@@ -348,6 +350,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelPiramides" component={ReelPiramides} durationInFrames={DURACION_PIRAMIDES} fps={30} width={1080} height={1920} />
       <Composition id="ReelApolo" component={ReelApolo} durationInFrames={DURACION_APOLO} fps={30} width={1080} height={1920} />
       <Composition id="ReelVasa" component={ReelVasa} durationInFrames={DURACION_VASA} fps={30} width={1080} height={1920} />
+      <Composition id="ReelApolo13" component={ReelApolo13} durationInFrames={DURACION_APOLO13} fps={30} width={1080} height={1920} />
     </>
   );
 };

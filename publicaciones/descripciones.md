@@ -1048,16 +1048,12 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   agua por las troneras abiertas para el saludo; murieron entre 30 y 50 personas; reflotado el 24/4/1961 (333 años);
   el Báltico, poco salado, no tiene broma (Teredo navalis); ~98 % original; museo más visitado de Escandinavia.
 
-## reel-urss.mp4 — «La URSS: el país que se rompió en 15»
-> 🟥 Ocupaba casi una sexta parte de la Tierra… y desapareció en un solo día 🗺️ ¿Qué país quieres que te cuente en el mapa? 👇
-> #URSS #UnionSovietica #Historia #Mapas #GuerraFria #Rusia #Curiosidades
-- Voz de Gerardo (ElevenLabs). Mapa dibujado con el aspecto de Napoleón. 1917 (revolución), 1922 (nace la URSS),
-  Asia Central y los bálticos (1940), el Pacto de Varsovia, 15 repúblicas y 11 husos horarios, la crisis de los 80,
-  la caída del Muro (1989), Lituania (11/3/1990), la dimisión de Gorbachov (25/12/1991) y los 15 países que salieron.
-
-## reel-grandes.mp4 — «Los 5 países más grandes del mundo»
-> 🌍 Los 5 países más grandes del mundo… y el número 1 es más grande que Plutón 🪐 ¿Cuántas veces cabe tu país en Rusia? 👇
-> #PaisesMasGrandes #Mapas #Curiosidades #Rusia #Canada #China #Brasil #Geografia
-- Voz de Gerardo (ElevenLabs). Mapa satélite como el de «Los 4 países más ricos» (brillo 1.2, mar 0.35).
-  Brasil 8,5 M km² (Amazonas), China 9,6 M (una sola hora), EE. UU. 9,8 M (Alaska, comprada en 1867 por 7,2 M $),
-  Canadá ~10 M (costa más larga, más lagos que el resto del mundo) y Rusia 17,1 M (más que Plutón, 11 husos).
+## reel-apolo13.mp4 — «Apolo 13: la nave que explotó camino de la Luna… y volvió»
+> 🚀💥 A más de 300.000 km de la Tierra explotó su nave… y volvieron vivos con cinta americana, bolsas y cartón. ¿Tú habrías aguantado? Comenta A o B 👇
+> #Apolo13 #NASA #Espacio #Astronautas #Luna #Historia #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 60 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA, Apollo 13 Mission Report): abril de 1970, Lovell, Swigert y Haise; estalló el tanque de oxígeno n.º 2
+  del módulo de servicio a unos 321.000 km; «Houston, we've had a problem» (Swigert); el LM Aquarius (previsto para 2
+  personas ~2 días) mantuvo a 3 casi 4 días; filtros de LiOH cuadrados (CM) contra redondos (LM): adaptador con cinta
+  americana, bolsas de plástico y cartón; cabina a ~3 °C; vuelta a la Luna; apagón de radio de ~6 min (lo normal, ~4);
+  amerizaje el 17 de abril de 1970 en el Pacífico.

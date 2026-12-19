@@ -81,7 +81,7 @@ const texPaneles = () =>
     true,
   );
 // pantalla verde de consola (Houston)
-const texPantalla = (s: number) =>
+export const texPantalla = (s: number) =>
   lienzo(`pant${s}`, 128, 96, (g) => {
     g.fillStyle = "#03140a";
     g.fillRect(0, 0, 128, 96);
@@ -94,7 +94,7 @@ const texPantalla = (s: number) =>
     }
   });
 // gran pantalla del fondo de la sala: la trayectoria de descenso hacia la Luna
-const texMuro = () =>
+export const texMuro = () =>
   lienzo("muro", 512, 256, (g) => {
     g.fillStyle = "#061226";
     g.fillRect(0, 0, 512, 256);
@@ -143,7 +143,7 @@ const texBandera = () =>
   });
 
 // ---------- piezas ----------
-const Palo: React.FC<{ de: V3; a: V3; r?: number; color?: string; metal?: number }> = ({ de, a, r = 0.06, color = "#d8c79a", metal = 0.7 }) => {
+export const Palo: React.FC<{ de: V3; a: V3; r?: number; color?: string; metal?: number }> = ({ de, a, r = 0.06, color = "#d8c79a", metal = 0.7 }) => {
   const p0 = new THREE.Vector3(...de);
   const d = new THREE.Vector3(...a).sub(p0);
   const len = d.length();
@@ -158,7 +158,7 @@ const Palo: React.FC<{ de: V3; a: V3; r?: number; color?: string; metal?: number
 };
 
 // llama del motor (en el vacío casi no se ve: un cono pálido y un brillo)
-const Llama: React.FC<{ f: number; fuerza: number; y: number; r: number; largo: number }> = ({ f, fuerza, y, r, largo }) => {
+export const Llama: React.FC<{ f: number; fuerza: number; y: number; r: number; largo: number }> = ({ f, fuerza, y, r, largo }) => {
   if (fuerza <= 0) return null;
   const tiembla = 1 + Math.sin(f * 2.7) * 0.06 + Math.sin(f * 5.3) * 0.04;
   const l = largo * fuerza * tiembla;
@@ -179,7 +179,7 @@ const Llama: React.FC<{ f: number; fuerza: number; y: number; r: number; largo: 
 
 // Módulo lunar «Eagle»: etapa de descenso dorada con 4 patas y etapa de ascenso gris facetada.
 // Origen en el suelo (bajo los pies de las patas).
-const LM: React.FC<{ f: number; pos?: V3; rot?: V3; escala?: number; ascenso?: number; motor?: number; motorAsc?: number; sondas?: boolean }> = ({
+export const LM: React.FC<{ f: number; pos?: V3; rot?: V3; escala?: number; ascenso?: number; motor?: number; motorAsc?: number; sondas?: boolean }> = ({
   f,
   pos = [0, 0, 0],
   rot = [0, 0, 0],
@@ -330,14 +330,14 @@ const geoRoca = (s: number) => {
   cacheRoca.set(s, g);
   return g;
 };
-const Roca: React.FC<{ pos: V3; tam: number; s: number }> = ({ pos, tam, s }) => (
+export const Roca: React.FC<{ pos: V3; tam: number; s: number }> = ({ pos, tam, s }) => (
   <mesh geometry={geoRoca(s % 7)} position={[pos[0], pos[1] + tam * 0.25, pos[2]]} rotation={[azar(s) * 3, azar(s + 1) * 6, azar(s + 2) * 3]} scale={[tam * (0.8 + azar(s + 3) * 0.5), tam * 0.6, tam * (0.8 + azar(s + 4) * 0.5)]} castShadow receiveShadow>
     <meshStandardMaterial color={azar(s + 5) > 0.5 ? "#77736d" : "#6a6762"} roughness={1} flatShading />
   </mesh>
 );
 
 // cráter: borde levantado (torno) con el mismo regolito; con el sol bajo, su sombra hace el hueco
-const Crater: React.FC<{ pos: V3; r: number }> = ({ pos, r }) => {
+export const Crater: React.FC<{ pos: V3; r: number }> = ({ pos, r }) => {
   const { mapa, relieve } = texturaSuelo("arena", REGOLITO, Math.max(2, r / 5));
   const geo = useMemo(() => {
     const perfil = [
@@ -359,7 +359,7 @@ const Crater: React.FC<{ pos: V3; r: number }> = ({ pos, r }) => {
   );
 };
 
-const Estrellas: React.FC = () => {
+export const Estrellas: React.FC = () => {
   const geo = useMemo(() => {
     const g = new THREE.BufferGeometry();
     const p: number[] = [];
@@ -379,7 +379,7 @@ const Estrellas: React.FC = () => {
 };
 
 // la Tierra en el cielo negro (Blue Marble), iluminada por el mismo sol: sale en fase
-const TierraCielo: React.FC<{ pos: V3; r?: number }> = ({ pos, r = 34 }) => {
+export const TierraCielo: React.FC<{ pos: V3; r?: number }> = ({ pos, r = 34 }) => {
   const mapa = useLoader(THREE.TextureLoader, staticFile("tierra3d/tierra.jpg"));
   mapa.colorSpace = THREE.SRGBColorSpace;
   return (
@@ -542,7 +542,7 @@ const Reticula: React.FC<{ f: number; inicio: number; x: number; y: number; r: n
 };
 
 // fogonazo rojo de alarma en los bordes
-const AlarmaRoja: React.FC<{ f: number; desde: number }> = ({ f, desde }) => {
+export const AlarmaRoja: React.FC<{ f: number; desde: number }> = ({ f, desde }) => {
   if (f < desde) return null;
   const o = (Math.sin((f - desde) * 0.5) * 0.5 + 0.5) * 0.45;
   return <AbsoluteFill style={{ boxShadow: `inset 0 0 220px 60px rgba(255,20,20,${o})`, pointerEvents: "none" }} />;
@@ -555,7 +555,7 @@ const Cielo: React.FC<{ cam: V3; mira: V3; fov?: number; children: React.ReactNo
 );
 
 // ---------- Houston: sala de control ----------
-const Consola: React.FC<{ pos: V3; s: number }> = ({ pos, s }) => (
+export const Consola: React.FC<{ pos: V3; s: number }> = ({ pos, s }) => (
   <group position={pos}>
     <mesh position={[0, 0.5, 0]} castShadow receiveShadow>
       <boxGeometry args={[1.7, 1.0, 0.9]} />

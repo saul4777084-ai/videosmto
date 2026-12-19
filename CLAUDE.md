@@ -11,6 +11,11 @@
   Gestos disponibles: reposo, senalar, explicar, presentar, alarma, cruzar, negar, contar, saludar, leer.
   **NO uses el avatar 3D dentro de la escena** (`src/comun/Avatar3D.tsx`): el usuario lo probó en las Pirámides y lo
   canceló («sigue haciéndolo con mi avatar en la esquina de lado derecho»). Solo si lo vuelve a pedir.
+- **Nicho del usuario: el ESPACIO** (lo pidió: «mi nicho será todo lo que tenga que ver con el espacio i naves»).
+  Los videos nuevos que no especifique tema van de espacio, naves, astronautas y misiones, al estilo del Apolo 11
+  (`src/Apolo`): 3D realista, voz de Gerardo, datos reales comprobados y el avatar abajo a la derecha.
+  Piezas 3D reutilizables en `src/Apolo/Ilustraciones.tsx` (módulo lunar LM, Tierra, estrellas, superficie lunar,
+  sala de control de Houston, panel DSKY) y `src/Apolo13/Ilustraciones.tsx` (nave Apolo CSM, Luna, cápsula de reentrada).
 - **Plantilla:** cada video nuevo se hace con `src/comun/ReelBase.tsx` (escenas + subtítulos + avatar + sonidos)
   en su propia carpeta `src/<Video>/` (escenas.ts, Ilustraciones.tsx, efectos.ts, Reel.tsx) y se registra en `src/Root.tsx`.
 - **Formato:** vertical 1080×1920, 30 fps.
