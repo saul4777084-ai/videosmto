@@ -40,6 +40,8 @@ export const EFECTOS_DISPONIBLES = {
   hielo: ["cubitos", "hielo_crujido", "congelar", "cristal", "cristal_roto"],
   golpes: ["toc", "toc_toc", "madera", "metal", "golpe", "pasos", "latido", "reloj", "campana", "proyector"],
   fuego: ["fuego", "explosion"],
+  // sonidos reales de escena (descargados, ver public/sfx/CREDITOS.md)
+  escena: ["ducha", "chorro", "lapiz", "tierra", "mosquito", "tijeras", "escaner", "envoltorio"],
 } as const;
 
 export type Efecto = (typeof EFECTOS_DISPONIBLES)[keyof typeof EFECTOS_DISPONIBLES][number];

@@ -997,3 +997,15 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Inventos #Tecnologia #Japon #Futuro #Curiosidades
 - Voz de Gerardo (ElevenLabs). Clips: platos de papel en bloc, cama antiterremotos (es un concepto, el clip es
   animación) y la cola robótica creada en Japón para ayudar a mantener el equilibrio.
+
+## reel-inventos-japon-6.mp4 — «4 inventos que te van a volar la cabeza»
+> 🤯 4 inventos geniales… y el último es perfecto para el verano 🦟 ¿Cuál te comprarías? 👇
+> #Inventos #Japon #Curiosidades #Ingenioso #Gadgets
+- Voz de Gerardo (ElevenLabs) y sonidos de escena reales (Mixkit). Clips: botella de jabón, lápiz plantable con
+  semillas, portaminas de 8 colores y pegatinas antimosquitos.
+
+## reel-inventos-japon-7.mp4 — «3 inventos que te hacen la vida más fácil»
+> 💡 3 inventos que te hacen la vida más fácil… y el último lo vas a querer ya 🩹 ¿Cuál probarías? 👇
+> #Inventos #Japon #Curiosidades #LifeHacks #Gadgets
+- Voz de Gerardo (ElevenLabs) y sonidos de escena reales (Mixkit). Clips: detector de venas, bolígrafos de papel
+  planos y parches para aftas.

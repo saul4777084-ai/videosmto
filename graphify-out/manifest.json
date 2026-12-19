@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1797464948.206696,
-    "seen": 1797465021.3184464,
-    "ast_hash": "719ba75ade90e8b45c6512e8c007bd79",
+    "mtime": 1797653521.655951,
+    "seen": 1797653845.8460162,
+    "ast_hash": "a1f765c954260a22a357cfdbda2fc34f",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -1038,9 +1038,9 @@
     "semantic_hash": ""
   },
   "src/comun/tipos.ts": {
-    "mtime": 1797276848.2330673,
-    "seen": 1797465021.3186371,
-    "ast_hash": "4ad0a2e210b899e4ff2f2197677bddf3",
+    "mtime": 1797653521.6289504,
+    "seen": 1797653845.8462062,
+    "ast_hash": "ad0a6fb9a66a25293ae95e131c91d26e",
     "semantic_hash": ""
   },
   "src/index.ts": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1797465147.11229,
-    "seen": 1797465151.3625262,
-    "ast_hash": "bd852432e830a442d546b3fa481afb8f",
+    "mtime": 1797653832.1148233,
+    "seen": 1797653845.8467228,
+    "ast_hash": "e91f117144c889d1c4d5cf5a1e88dbf3",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -6357,6 +6357,132 @@
     "mtime": 1797465137.3842895,
     "seen": 1797465151.3629065,
     "ast_hash": "7b719687f7588a247bece8fe3a5eb396",
+    "semantic_hash": ""
+  },
+  "src/InventosJapon6/Reel.tsx": {
+    "mtime": 1797653521.630805,
+    "seen": 1797653845.8457012,
+    "ast_hash": "0c20dd526e398fdd57042ab9eab262de",
+    "semantic_hash": ""
+  },
+  "src/InventosJapon6/guion.json": {
+    "mtime": 1797653355.3686898,
+    "seen": 1797653845.845705,
+    "ast_hash": "9ab8ed073b0d855db0b81d3a01808b37",
+    "semantic_hash": ""
+  },
+  "src/InventosJapon6/montaje.ts": {
+    "mtime": 1797653521.6384382,
+    "seen": 1797653845.8457072,
+    "ast_hash": "c7153bf9b888964d35da141c64e28554",
+    "semantic_hash": ""
+  },
+  "src/InventosJapon6/tiempos.json": {
+    "mtime": 1797653440.2331586,
+    "seen": 1797653845.8457098,
+    "ast_hash": "872cbecc4eb858d808269b0d97aebbfe",
+    "semantic_hash": ""
+  },
+  "src/InventosJapon7/Reel.tsx": {
+    "mtime": 1797653521.6365285,
+    "seen": 1797653845.845712,
+    "ast_hash": "21bfeebe36ad8c415e47e3861b9a1ba0",
+    "semantic_hash": ""
+  },
+  "src/InventosJapon7/guion.json": {
+    "mtime": 1797653355.3705037,
+    "seen": 1797653845.845714,
+    "ast_hash": "5592fa4efdc518800b45d871bd88db6e",
+    "semantic_hash": ""
+  },
+  "src/InventosJapon7/montaje.ts": {
+    "mtime": 1797653521.6400313,
+    "seen": 1797653845.8457165,
+    "ast_hash": "100365a8dabb538ec4a53c91ca48dca0",
+    "semantic_hash": ""
+  },
+  "src/InventosJapon7/tiempos.json": {
+    "mtime": 1797653445.6380427,
+    "seen": 1797653845.8457189,
+    "ast_hash": "49fb137ffbc568240f51f672074621e6",
+    "semantic_hash": ""
+  },
+  "public/sfx/CREDITOS.md": {
+    "mtime": 1797653694.2447636,
+    "seen": 1797653845.8467195,
+    "ast_hash": "c7d896ee9815855ecfe485e22420c6e1",
+    "semantic_hash": ""
+  },
+  "public/clips/inventos_japon6.mp4": {
+    "mtime": 1797653412.8147986,
+    "seen": 1797653845.8471746,
+    "ast_hash": "17241892a9ecb3ad9f35a1b15906e592",
+    "semantic_hash": ""
+  },
+  "public/clips/inventos_japon7.mp4": {
+    "mtime": 1797653409.4547982,
+    "seen": 1797653845.8471773,
+    "ast_hash": "4fcd8d0e222f046426cc6e425549815e",
+    "semantic_hash": ""
+  },
+  "public/sfx/chorro.wav": {
+    "mtime": 1797653681.5868144,
+    "seen": 1797653845.847208,
+    "ast_hash": "e66936cf77c9ca655d160622f56d8b7d",
+    "semantic_hash": ""
+  },
+  "public/sfx/ducha.wav": {
+    "mtime": 1797653681.2508144,
+    "seen": 1797653845.8472242,
+    "ast_hash": "30249964fdf3aeef2f71f81785450a59",
+    "semantic_hash": ""
+  },
+  "public/sfx/envoltorio.wav": {
+    "mtime": 1797653683.8748145,
+    "seen": 1797653845.8472266,
+    "ast_hash": "b1f8c56148c7b55ab7bb508c7a2cf08d",
+    "semantic_hash": ""
+  },
+  "public/sfx/escaner.wav": {
+    "mtime": 1797653683.5628145,
+    "seen": 1797653845.8472311,
+    "ast_hash": "adaa899cbda8998df1ed542432d501f2",
+    "semantic_hash": ""
+  },
+  "public/sfx/lapiz.wav": {
+    "mtime": 1797653681.8708146,
+    "seen": 1797653845.8472486,
+    "ast_hash": "42893d02824b5c3998868a3d3f32d083",
+    "semantic_hash": ""
+  },
+  "public/sfx/mosquito.wav": {
+    "mtime": 1797653682.5708146,
+    "seen": 1797653845.8472645,
+    "ast_hash": "56e8dab9b64ed47961f04caa20eb942c",
+    "semantic_hash": ""
+  },
+  "public/sfx/tierra.wav": {
+    "mtime": 1797653682.1548145,
+    "seen": 1797653845.847312,
+    "ast_hash": "7dae2fd92beaa97d794e217ec85b2f01",
+    "semantic_hash": ""
+  },
+  "public/sfx/tijeras.wav": {
+    "mtime": 1797653682.9788146,
+    "seen": 1797653845.8473141,
+    "ast_hash": "98e4f3f83cb3edc72822dc01a5e3ff8e",
+    "semantic_hash": ""
+  },
+  "public/voz/inventos_japon6.mp3": {
+    "mtime": 1797653421.646799,
+    "seen": 1797653845.8473918,
+    "ast_hash": "114fcbd65c4c4cd3c4799cd5cd402ea6",
+    "semantic_hash": ""
+  },
+  "public/voz/inventos_japon7.mp3": {
+    "mtime": 1797653422.070799,
+    "seen": 1797653845.847394,
+    "ast_hash": "986002b9b3df75ec499143a0a4631485",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
