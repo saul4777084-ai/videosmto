@@ -1047,3 +1047,17 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   hombres corriendo por la cubierta, parada a la 3.ª carrera; navegó unos 1.300 m; una ráfaga lo escoró y entró el
   agua por las troneras abiertas para el saludo; murieron entre 30 y 50 personas; reflotado el 24/4/1961 (333 años);
   el Báltico, poco salado, no tiene broma (Teredo navalis); ~98 % original; museo más visitado de Escandinavia.
+
+## reel-urss.mp4 — «La URSS: el país que se rompió en 15»
+> 🟥 Ocupaba casi una sexta parte de la Tierra… y desapareció en un solo día 🗺️ ¿Qué país quieres que te cuente en el mapa? 👇
+> #URSS #UnionSovietica #Historia #Mapas #GuerraFria #Rusia #Curiosidades
+- Voz de Gerardo (ElevenLabs). Mapa dibujado con el aspecto de Napoleón. 1917 (revolución), 1922 (nace la URSS),
+  Asia Central y los bálticos (1940), el Pacto de Varsovia, 15 repúblicas y 11 husos horarios, la crisis de los 80,
+  la caída del Muro (1989), Lituania (11/3/1990), la dimisión de Gorbachov (25/12/1991) y los 15 países que salieron.
+
+## reel-grandes.mp4 — «Los 5 países más grandes del mundo»
+> 🌍 Los 5 países más grandes del mundo… y el número 1 es más grande que Plutón 🪐 ¿Cuántas veces cabe tu país en Rusia? 👇
+> #PaisesMasGrandes #Mapas #Curiosidades #Rusia #Canada #China #Brasil #Geografia
+- Voz de Gerardo (ElevenLabs). Mapa satélite como el de «Los 4 países más ricos» (brillo 1.2, mar 0.35).
+  Brasil 8,5 M km² (Amazonas), China 9,6 M (una sola hora), EE. UU. 9,8 M (Alaska, comprada en 1867 por 7,2 M $),
+  Canadá ~10 M (costa más larga, más lagos que el resto del mundo) y Rusia 17,1 M (más que Plutón, 11 husos).
