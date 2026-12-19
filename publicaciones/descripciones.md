@@ -1057,3 +1057,14 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   personas ~2 días) mantuvo a 3 casi 4 días; filtros de LiOH cuadrados (CM) contra redondos (LM): adaptador con cinta
   americana, bolsas de plástico y cartón; cabina a ~3 °C; vuelta a la Luna; apagón de radio de ~6 min (lo normal, ~4);
   amerizaje el 17 de abril de 1970 en el Pacífico.
+
+## reel-voyager.mp4 — «Voyager 1: la nave que lleva casi 50 años alejándose de la Tierra»
+> 🛰️ Lleva casi 50 años alejándose de la Tierra… y nunca va a volver. Su señal tarda casi un día en llegarnos y lleva un disco de oro por si alguien la encuentra 👽 ¿Te gustaría que la encontraran? Comenta A o B 👇
+> #Voyager1 #NASA #Espacio #Astronomia #Universo #Curiosidades #SabiasQue #PuntoAzulPalido
+- Voz de Gerardo (ElevenLabs), 67 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/JPL): lanzada el 5/9/1977 en un Titan IIIE-Centauro; ordenadores con unos 69 KB de memoria en total;
+  Júpiter (marzo de 1979) y Saturno (noviembre de 1980); «Un punto azul pálido» el 14/2/1990 a unos 6.000 millones
+  de km (la Tierra ocupa 0,12 píxeles); espacio interestelar el 25/8/2012; disco de oro con sonidos de la Tierra,
+  saludos en 55 idiomas y música; en 2026 está a unas 23 horas luz (casi 1 día luz, ~25.000 millones de km);
+  transmite con unos 23 W; generadores de plutonio (RTG) que pierden potencia y la NASA apaga instrumentos para
+  alargar la misión.

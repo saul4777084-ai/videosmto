@@ -127,7 +127,7 @@ const texParacaidas = () =>
   );
 
 // ---------- piezas del espacio ----------
-const EstrellasEsfera: React.FC = () => {
+export const EstrellasEsfera: React.FC = () => {
   const geo = useMemo(() => {
     const g = new THREE.BufferGeometry();
     const p: number[] = [];
@@ -145,13 +145,13 @@ const EstrellasEsfera: React.FC = () => {
     </points>
   );
 };
-const Luna3D: React.FC<{ pos: V3; r: number; giro?: number }> = ({ pos, r, giro = 0 }) => (
+export const Luna3D: React.FC<{ pos: V3; r: number; giro?: number }> = ({ pos, r, giro = 0 }) => (
   <mesh position={pos} rotation={[0.2, giro, 0]}>
     <sphereGeometry args={[r, 96, 64]} />
     <meshStandardMaterial map={texLuna()} bumpMap={texLuna()} bumpScale={2} roughness={1} fog={false} />
   </mesh>
 );
-const Espacio: React.FC<{ cam: V3; mira: V3; fov?: number; sol?: { elevacion: number; azimut: number }; luz?: number; children: React.ReactNode }> = ({ cam, mira, fov = 42, sol = SOL, luz = 1.2, children }) => (
+export const Espacio: React.FC<{ cam: V3; mira: V3; fov?: number; sol?: { elevacion: number; azimut: number }; luz?: number; children: React.ReactNode }> = ({ cam, mira, fov = 42, sol = SOL, luz = 1.2, children }) => (
   <Escenario3D cielo={["#000000", "#000000"]} niebla="#000000" nieblaRango={[3000, 6000]} camara={cam} mira={mira} fov={fov} sol={sol} luz={luz} colorLuz="#fff8ee">
     <EstrellasEsfera />
     {children}

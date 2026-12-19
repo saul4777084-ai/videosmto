@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1797651217.2286177,
-    "seen": 1797652197.7581162,
-    "ast_hash": "4d4a3f37d766dd0fb3722955ac4b089a",
+    "mtime": 1797653660.42861,
+    "seen": 1797653963.5628262,
+    "ast_hash": "eb2b64df8f9f36a477e2bbe5d5474784",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2256,8 +2256,8 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1797650916.9006925,
-    "seen": 1797652197.758398,
+    "mtime": 1797652200.0538912,
+    "seen": 1797653963.563176,
     "ast_hash": "cf6dce62e53be881d1cf4fec2017a981",
     "semantic_hash": ""
   },
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1797651374.4534414,
-    "seen": 1797652197.7584054,
-    "ast_hash": "5f77016ac22854114bc4dd59118efb28",
+    "mtime": 1797653958.4957755,
+    "seen": 1797653963.563184,
+    "ast_hash": "834dbacc6fcb3972182236c48f465a12",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -6642,8 +6642,8 @@
     "semantic_hash": ""
   },
   "src/Apolo/Ilustraciones.tsx": {
-    "mtime": 1797650957.036265,
-    "seen": 1797652197.757751,
+    "mtime": 1797652200.0882716,
+    "seen": 1797653963.5623484,
     "ast_hash": "d8ac1fc6178eac4d095a933d7d83fae1",
     "semantic_hash": ""
   },
@@ -7122,56 +7122,56 @@
     "semantic_hash": ""
   },
   "src/Apolo13/Ilustraciones.tsx": {
-    "mtime": 1797651331.6088464,
-    "seen": 1797652197.7577605,
-    "ast_hash": "f44417e2a28fed9fcc4228478d9fb3e0",
+    "mtime": 1797653399.9491367,
+    "seen": 1797653963.5623653,
+    "ast_hash": "a0b0471e599e75ad5c4d9b688d7b2926",
     "semantic_hash": ""
   },
   "src/Apolo13/Reel.tsx": {
-    "mtime": 1797650952.2838228,
-    "seen": 1797652197.7577627,
+    "mtime": 1797652200.0886614,
+    "seen": 1797653963.562368,
     "ast_hash": "26fe45108a7b9b05b29a44407c5c11b5",
     "semantic_hash": ""
   },
   "src/Apolo13/efectos.ts": {
-    "mtime": 1797650952.287063,
-    "seen": 1797652197.7577639,
+    "mtime": 1797652200.0886614,
+    "seen": 1797653963.5623705,
     "ast_hash": "5505043e1cfc9d3dcb933ddb8c801155",
     "semantic_hash": ""
   },
   "src/Apolo13/escenas.ts": {
-    "mtime": 1797650952.2835402,
-    "seen": 1797652197.7577648,
+    "mtime": 1797652200.0886614,
+    "seen": 1797653963.5623727,
     "ast_hash": "93cb32818be4f2f5a5862ea5b928c671",
     "semantic_hash": ""
   },
   "src/Apolo13/guion.json": {
-    "mtime": 1797650916.925386,
-    "seen": 1797652197.7577662,
+    "mtime": 1797652200.0886614,
+    "seen": 1797653963.5623746,
     "ast_hash": "c6f399c9b3cdd614ddb99804bae7d109",
     "semantic_hash": ""
   },
   "src/Apolo13/tiempos.json": {
-    "mtime": 1797650991.5828352,
-    "seen": 1797652197.7577674,
+    "mtime": 1797652200.0886614,
+    "seen": 1797653963.5623767,
     "ast_hash": "90aea7ab7fc72a873036439432aa0cd4",
     "semantic_hash": ""
   },
   "src/Apolo13/voz_texto.txt": {
-    "mtime": 1797650916.9254267,
-    "seen": 1797652197.7584095,
+    "mtime": 1797652200.0886614,
+    "seen": 1797653963.5631902,
     "ast_hash": "def8cc929f2a93ed103e6b3896dc3d3c",
     "semantic_hash": ""
   },
   "public/voz/apolo13.mp3": {
-    "mtime": 1797650971.7498472,
-    "seen": 1797652197.7587245,
+    "mtime": 1797652200.081891,
+    "seen": 1797653963.5635011,
     "ast_hash": "fc4ec6105e9dacab545d8ae3b1e00963",
     "semantic_hash": ""
   },
   "videos/reel-apolo13.mp4": {
-    "mtime": 1797652189.4938908,
-    "seen": 1797652197.7587748,
+    "mtime": 1797652200.1418912,
+    "seen": 1797653963.5635624,
     "ast_hash": "a9e08e0c6b289ffe8ab9e3c90bb7aae6",
     "semantic_hash": ""
   },
@@ -7179,6 +7179,150 @@
     "mtime": 1797650916.557845,
     "seen": 1797652197.7588174,
     "ast_hash": "13bbcb929d69344fac108048b8ac486a",
+    "semantic_hash": ""
+  },
+  "src/Grandes/Ilustraciones.tsx": {
+    "mtime": 1797652200.029891,
+    "seen": 1797653963.562542,
+    "ast_hash": "aacfe1d870d2eb8a9c9b624efeb41bd5",
+    "semantic_hash": ""
+  },
+  "src/Grandes/Reel.tsx": {
+    "mtime": 1797652200.0349867,
+    "seen": 1797653963.5625448,
+    "ast_hash": "3f33aeb42fe3d245c426647583bad74b",
+    "semantic_hash": ""
+  },
+  "src/Grandes/efectos.ts": {
+    "mtime": 1797652200.0349867,
+    "seen": 1797653963.562546,
+    "ast_hash": "096ebdeab474155e092894db95221b6b",
+    "semantic_hash": ""
+  },
+  "src/Grandes/escenas.ts": {
+    "mtime": 1797652200.0349867,
+    "seen": 1797653963.5625472,
+    "ast_hash": "86bb20512c3c9cca38ca016a5e38562b",
+    "semantic_hash": ""
+  },
+  "src/Grandes/guion.json": {
+    "mtime": 1797652200.0349867,
+    "seen": 1797653963.562548,
+    "ast_hash": "6d73808df534eb51e951b447b0dd6958",
+    "semantic_hash": ""
+  },
+  "src/Grandes/tiempos.json": {
+    "mtime": 1797652200.0349867,
+    "seen": 1797653963.5625494,
+    "ast_hash": "b13a15925021cee1b6c19c277215db18",
+    "semantic_hash": ""
+  },
+  "src/Urss/Ilustraciones.tsx": {
+    "mtime": 1797652200.0349867,
+    "seen": 1797653963.5628812,
+    "ast_hash": "94d9c146fdff418d534f0be75f63f785",
+    "semantic_hash": ""
+  },
+  "src/Urss/Reel.tsx": {
+    "mtime": 1797652200.0356643,
+    "seen": 1797653963.562883,
+    "ast_hash": "da45f27469695f02af6ba06b0302b3be",
+    "semantic_hash": ""
+  },
+  "src/Urss/efectos.ts": {
+    "mtime": 1797652200.0356643,
+    "seen": 1797653963.562884,
+    "ast_hash": "d96e95c95063bc7513e43950b1356c12",
+    "semantic_hash": ""
+  },
+  "src/Urss/escenas.ts": {
+    "mtime": 1797652200.0356643,
+    "seen": 1797653963.562885,
+    "ast_hash": "9cab0734336a76b5606d6c2da8d2ebbb",
+    "semantic_hash": ""
+  },
+  "src/Urss/guion.json": {
+    "mtime": 1797652200.0356643,
+    "seen": 1797653963.5628865,
+    "ast_hash": "1f53283bf822f365d78fa8216b055a0a",
+    "semantic_hash": ""
+  },
+  "src/Urss/tiempos.json": {
+    "mtime": 1797652200.0356643,
+    "seen": 1797653963.5628877,
+    "ast_hash": "b94739a9f0358c61e18f0077bc60ad23",
+    "semantic_hash": ""
+  },
+  "src/Voyager/Ilustraciones.tsx": {
+    "mtime": 1797653910.9219365,
+    "seen": 1797653963.5629106,
+    "ast_hash": "3213118bceb54e75b03cdff4ba1d1051",
+    "semantic_hash": ""
+  },
+  "src/Voyager/Reel.tsx": {
+    "mtime": 1797653399.943146,
+    "seen": 1797653963.5629115,
+    "ast_hash": "af70a95fd318eeb374ef4c2033f069f0",
+    "semantic_hash": ""
+  },
+  "src/Voyager/efectos.ts": {
+    "mtime": 1797653399.947062,
+    "seen": 1797653963.5629132,
+    "ast_hash": "bf7e36006fb6e81f88f434f0a547f86b",
+    "semantic_hash": ""
+  },
+  "src/Voyager/escenas.ts": {
+    "mtime": 1797653399.9429028,
+    "seen": 1797653963.5629146,
+    "ast_hash": "0d0ca12f974cd44bccc91ada213cd8b3",
+    "semantic_hash": ""
+  },
+  "src/Voyager/guion.json": {
+    "mtime": 1797653366.2979963,
+    "seen": 1797653963.5629153,
+    "ast_hash": "916de668a431d7db977fbd904f2800e6",
+    "semantic_hash": ""
+  },
+  "src/Voyager/tiempos.json": {
+    "mtime": 1797653417.006694,
+    "seen": 1797653963.562916,
+    "ast_hash": "2901c791ed92d45dac1fcb6fc8b9766b",
+    "semantic_hash": ""
+  },
+  "src/Grandes/voz_texto.txt": {
+    "mtime": 1797652200.0349867,
+    "seen": 1797653963.5632067,
+    "ast_hash": "c4726bac129bbcdc31280a8fa28327f0",
+    "semantic_hash": ""
+  },
+  "src/Urss/voz_texto.txt": {
+    "mtime": 1797652200.0356643,
+    "seen": 1797653963.56323,
+    "ast_hash": "b68f160603b125a110446405eb41e974",
+    "semantic_hash": ""
+  },
+  "src/Voyager/voz_texto.txt": {
+    "mtime": 1797653366.2980423,
+    "seen": 1797653963.5632336,
+    "ast_hash": "dd65984c04e53d4d63635fd1fb98c37e",
+    "semantic_hash": ""
+  },
+  "public/voz/grandes.mp3": {
+    "mtime": 1797652200.021891,
+    "seen": 1797653963.5635173,
+    "ast_hash": "66c8e74b44e36be508a1fef1c5b6d89e",
+    "semantic_hash": ""
+  },
+  "public/voz/urss.mp3": {
+    "mtime": 1797652200.029891,
+    "seen": 1797653963.5635476,
+    "ast_hash": "812c15d8311af1fc2fef8f6e095426df",
+    "semantic_hash": ""
+  },
+  "public/voz/voyager.mp3": {
+    "mtime": 1797653410.0072908,
+    "seen": 1797653963.5635507,
+    "ast_hash": "97315104851e3cd6fa134994d65ad836",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
