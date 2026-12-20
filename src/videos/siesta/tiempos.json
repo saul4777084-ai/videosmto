@@ -1,0 +1,701 @@
+{
+ "duracion": 61.92,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 9.91
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 9.91,
+   "fin": 20.63
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 20.63,
+   "fin": 29.1
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 29.1,
+   "fin": 39.05
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 39.05,
+   "fin": 50.69
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 50.69,
+   "fin": 61.92
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si duermes una siesta de 20 minutos al día durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si duermes una siesta de veinte minutos al día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 5.13,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.69,
+    0.79,
+    0.99,
+    1.15,
+    1.25,
+    1.59,
+    1.87,
+    2.19,
+    2.35,
+    2.75,
+    2.89,
+    3.15,
+    3.51,
+    3.73,
+    3.93,
+    4.23,
+    4.63
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Solo tú y una silla. Vamos a verlo por dentro.",
+   "voz": "Solo tú y una silla. Vamos a verlo por dentro.",
+   "inicio": 5.63,
+   "fin": 9.01,
+   "pausa": 0.0,
+   "palabras": [
+    5.66,
+    6.02,
+    6.28,
+    6.7,
+    6.86,
+    7.82,
+    8.0,
+    8.18,
+    8.42,
+    8.58
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Al cerrar los ojos, tu corazón late más despacio y tus músculos se relajan.",
+   "voz": "Un día. Al cerrar los ojos, tu corazón late más despacio y tus músculos se relajan.",
+   "inicio": 10.51,
+   "fin": 16.26,
+   "pausa": 0.3,
+   "palabras": [
+    10.54,
+    10.8,
+    11.8,
+    11.96,
+    12.26,
+    12.44,
+    13.12,
+    13.16,
+    13.46,
+    13.82,
+    14.08,
+    14.66,
+    14.94,
+    15.08,
+    15.52,
+    15.72
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Al despertar, estás más alerta y te concentras mejor.",
+   "voz": "Al despertar, estás más alerta y te concentras mejor.",
+   "inicio": 16.56,
+   "fin": 19.73,
+   "pausa": 0.0,
+   "palabras": [
+    16.6,
+    16.76,
+    17.26,
+    17.74,
+    18.08,
+    18.6,
+    18.68,
+    18.78,
+    19.28
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Tu cerebro aprovecha la siesta para ordenar lo que has aprendido.",
+   "voz": "Una semana. Tu cerebro aprovecha la siesta para ordenar lo que has aprendido.",
+   "inicio": 21.23,
+   "fin": 25.46,
+   "pausa": 0.3,
+   "palabras": [
+    21.26,
+    21.48,
+    22.36,
+    22.48,
+    22.84,
+    23.28,
+    23.4,
+    23.78,
+    24.0,
+    24.44,
+    24.58,
+    24.7,
+    24.86
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Recuerdas mejor lo que estudiaste por la mañana.",
+   "voz": "Recuerdas mejor lo que estudiaste por la mañana.",
+   "inicio": 25.76,
+   "fin": 28.2,
+   "pausa": 0.0,
+   "palabras": [
+    25.79,
+    26.29,
+    26.59,
+    26.79,
+    26.89,
+    27.35,
+    27.61,
+    27.71
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. El truco es no pasar de unos 20 minutos.",
+   "voz": "Dos semanas. El truco es no pasar de unos veinte minutos.",
+   "inicio": 29.7,
+   "fin": 33.9,
+   "pausa": 0.3,
+   "palabras": [
+    29.73,
+    30.29,
+    31.19,
+    31.49,
+    31.77,
+    31.99,
+    32.21,
+    32.53,
+    32.75,
+    32.95,
+    33.27
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Si duermes más, entras en sueño profundo y te despiertas aturdido.",
+   "voz": "Si duermes más, entras en sueño profundo y te despiertas aturdido.",
+   "inicio": 34.2,
+   "fin": 38.15,
+   "pausa": 0.0,
+   "palabras": [
+    34.23,
+    34.53,
+    34.85,
+    35.43,
+    35.63,
+    35.81,
+    36.07,
+    36.57,
+    36.87,
+    36.99,
+    37.51
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. En un estudio de la NASA, una siesta corta mejoró el rendimiento de los pilotos un 34 %.",
+   "voz": "Un mes. En un estudio de la NASA, una siesta corta mejoró el rendimiento de los pilotos un treinta y cuatro por ciento.",
+   "inicio": 39.65,
+   "fin": 46.01,
+   "pausa": 0.3,
+   "palabras": [
+    39.68,
+    40.24,
+    41.14,
+    41.3,
+    41.4,
+    41.66,
+    41.86,
+    41.96,
+    42.6,
+    42.72,
+    43.06,
+    43.44,
+    43.8,
+    43.9,
+    44.34,
+    44.56,
+    44.7,
+    45.24,
+    45.5,
+    45.755
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y llegas a la tarde con mucha más energía.",
+   "voz": "Y llegas a la tarde con mucha más energía.",
+   "inicio": 46.31,
+   "fin": 49.79,
+   "pausa": 0.0,
+   "palabras": [
+    46.36,
+    47.45,
+    47.75,
+    47.83,
+    47.91,
+    48.15,
+    48.49,
+    48.99,
+    49.17
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Hazla antes de las tres de la tarde y pon una alarma.",
+   "voz": "Hazla antes de las tres de la tarde y pon una alarma.",
+   "inicio": 51.29,
+   "fin": 54.53,
+   "pausa": 0.4,
+   "palabras": [
+    51.32,
+    51.88,
+    52.16,
+    52.32,
+    52.48,
+    52.66,
+    52.78,
+    52.88,
+    53.2,
+    53.58,
+    53.82,
+    54.06
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Si te cuesta dormir por la noche, mejor evítala.",
+   "voz": "Si te cuesta dormir por la noche, mejor evítala.",
+   "inicio": 54.93,
+   "fin": 57.62,
+   "pausa": 0.4,
+   "palabras": [
+    54.96,
+    55.1,
+    55.24,
+    55.48,
+    55.72,
+    55.98,
+    56.1,
+    56.76,
+    57.04
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Eres de siesta o no?",
+   "voz": "¿Eres de siesta o no?",
+   "inicio": 58.02,
+   "fin": 59.32,
+   "pausa": 0.0,
+   "palabras": [
+    58.06,
+    58.44,
+    58.6,
+    58.92,
+    59.1
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.59,
+   "palabras": [
+    0.6,
+    0.69,
+    0.79,
+    0.99,
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "texto": "si duermes una siesta de 20",
+   "inicio": 1.59,
+   "fin": 3.15,
+   "palabras": [
+    1.59,
+    1.87,
+    2.19,
+    2.35,
+    2.75,
+    2.89
+   ]
+  },
+  {
+   "texto": "minutos al día durante 30 días?",
+   "inicio": 3.15,
+   "fin": 5.13,
+   "palabras": [
+    3.15,
+    3.51,
+    3.73,
+    3.93,
+    4.23,
+    4.63
+   ]
+  },
+  {
+   "texto": "Solo tú y una silla.",
+   "inicio": 5.66,
+   "fin": 7.82,
+   "palabras": [
+    5.66,
+    6.02,
+    6.28,
+    6.7,
+    6.86
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 7.82,
+   "fin": 9.01,
+   "palabras": [
+    7.82,
+    8.0,
+    8.18,
+    8.42,
+    8.58
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 10.54,
+   "fin": 11.8,
+   "palabras": [
+    10.54,
+    10.8
+   ]
+  },
+  {
+   "texto": "Al cerrar los ojos,",
+   "inicio": 11.8,
+   "fin": 13.12,
+   "palabras": [
+    11.8,
+    11.96,
+    12.26,
+    12.44
+   ]
+  },
+  {
+   "texto": "tu corazón late más despacio",
+   "inicio": 13.12,
+   "fin": 14.66,
+   "palabras": [
+    13.12,
+    13.16,
+    13.46,
+    13.82,
+    14.08
+   ]
+  },
+  {
+   "texto": "y tus músculos se relajan.",
+   "inicio": 14.66,
+   "fin": 16.26,
+   "palabras": [
+    14.66,
+    14.94,
+    15.08,
+    15.52,
+    15.72
+   ]
+  },
+  {
+   "texto": "Al despertar,",
+   "inicio": 16.6,
+   "fin": 17.26,
+   "palabras": [
+    16.6,
+    16.76
+   ]
+  },
+  {
+   "texto": "estás más alerta y te concentras mejor.",
+   "inicio": 17.26,
+   "fin": 19.73,
+   "palabras": [
+    17.26,
+    17.74,
+    18.08,
+    18.6,
+    18.68,
+    18.78,
+    19.28
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 21.26,
+   "fin": 22.36,
+   "palabras": [
+    21.26,
+    21.48
+   ]
+  },
+  {
+   "texto": "Tu cerebro aprovecha la siesta",
+   "inicio": 22.36,
+   "fin": 23.78,
+   "palabras": [
+    22.36,
+    22.48,
+    22.84,
+    23.28,
+    23.4
+   ]
+  },
+  {
+   "texto": "para ordenar lo que has aprendido.",
+   "inicio": 23.78,
+   "fin": 25.46,
+   "palabras": [
+    23.78,
+    24.0,
+    24.44,
+    24.58,
+    24.7,
+    24.86
+   ]
+  },
+  {
+   "texto": "Recuerdas mejor lo que estudiaste por la mañana.",
+   "inicio": 25.79,
+   "fin": 28.2,
+   "palabras": [
+    25.79,
+    26.29,
+    26.59,
+    26.79,
+    26.89,
+    27.35,
+    27.61,
+    27.71
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 29.73,
+   "fin": 31.19,
+   "palabras": [
+    29.73,
+    30.29
+   ]
+  },
+  {
+   "texto": "El truco es no pasar",
+   "inicio": 31.19,
+   "fin": 32.53,
+   "palabras": [
+    31.19,
+    31.49,
+    31.77,
+    31.99,
+    32.21
+   ]
+  },
+  {
+   "texto": "de unos 20 minutos.",
+   "inicio": 32.53,
+   "fin": 33.9,
+   "palabras": [
+    32.53,
+    32.75,
+    32.95,
+    33.27
+   ]
+  },
+  {
+   "texto": "Si duermes más,",
+   "inicio": 34.23,
+   "fin": 35.43,
+   "palabras": [
+    34.23,
+    34.53,
+    34.85
+   ]
+  },
+  {
+   "texto": "entras en sueño profundo",
+   "inicio": 35.43,
+   "fin": 36.57,
+   "palabras": [
+    35.43,
+    35.63,
+    35.81,
+    36.07
+   ]
+  },
+  {
+   "texto": "y te despiertas aturdido.",
+   "inicio": 36.57,
+   "fin": 38.15,
+   "palabras": [
+    36.57,
+    36.87,
+    36.99,
+    37.51
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 39.68,
+   "fin": 41.14,
+   "palabras": [
+    39.68,
+    40.24
+   ]
+  },
+  {
+   "texto": "En un estudio de la NASA,",
+   "inicio": 41.14,
+   "fin": 42.6,
+   "palabras": [
+    41.14,
+    41.3,
+    41.4,
+    41.66,
+    41.86,
+    41.96
+   ]
+  },
+  {
+   "texto": "una siesta corta mejoró el rendimiento",
+   "inicio": 42.6,
+   "fin": 44.34,
+   "palabras": [
+    42.6,
+    42.72,
+    43.06,
+    43.44,
+    43.8,
+    43.9
+   ]
+  },
+  {
+   "texto": "de los pilotos un 34 %.",
+   "inicio": 44.34,
+   "fin": 46.01,
+   "palabras": [
+    44.34,
+    44.56,
+    44.7,
+    45.24,
+    45.5,
+    45.755
+   ]
+  },
+  {
+   "texto": "Y llegas a la tarde",
+   "inicio": 46.36,
+   "fin": 48.15,
+   "palabras": [
+    46.36,
+    47.45,
+    47.75,
+    47.83,
+    47.91
+   ]
+  },
+  {
+   "texto": "con mucha más energía.",
+   "inicio": 48.15,
+   "fin": 49.79,
+   "palabras": [
+    48.15,
+    48.49,
+    48.99,
+    49.17
+   ]
+  },
+  {
+   "texto": "Hazla antes de las tres",
+   "inicio": 51.32,
+   "fin": 52.66,
+   "palabras": [
+    51.32,
+    51.88,
+    52.16,
+    52.32,
+    52.48
+   ]
+  },
+  {
+   "texto": "de la tarde y pon una alarma.",
+   "inicio": 52.66,
+   "fin": 54.53,
+   "palabras": [
+    52.66,
+    52.78,
+    52.88,
+    53.2,
+    53.58,
+    53.82,
+    54.06
+   ]
+  },
+  {
+   "texto": "Si te cuesta dormir por la noche,",
+   "inicio": 54.96,
+   "fin": 56.76,
+   "palabras": [
+    54.96,
+    55.1,
+    55.24,
+    55.48,
+    55.72,
+    55.98,
+    56.1
+   ]
+  },
+  {
+   "texto": "mejor evítala.",
+   "inicio": 56.76,
+   "fin": 57.62,
+   "palabras": [
+    56.76,
+    57.04
+   ]
+  },
+  {
+   "texto": "¿Eres de siesta o no?",
+   "inicio": 58.06,
+   "fin": 59.32,
+   "palabras": [
+    58.06,
+    58.44,
+    58.6,
+    58.92,
+    59.1
+   ]
+  }
+ ]
+}

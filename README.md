@@ -330,6 +330,78 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 23 · ¿Qué le pasa a tu cuerpo si duermes una siesta de 20 minutos al día durante 30 días?
+
+Composición `Siesta30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/siesta-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/siesta-30-dias-efectos.mp4` · solo imagen:
+`out/siesta-30-dias.mp4` · subtítulos aparte: `out/siesta-30-dias.srt` (también van grabados) · texto para
+publicar: `out/siesta-30-dias.txt` · guion con tiempos: `guiones/siesta-30-dias.md`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/siesta/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_siesta.py public/siesta/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_siesta.sh                                    # imagen por tramos → out/siesta-30-dias.mp4
+python3 tools/sintetizar_siesta.py                        # música + efectos + voz → out/siesta-30-dias-final.mp4
+node tools/fotos_siesta.mjs carpeta 15 toma:clave@2       # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma y su silla (la del vídeo de estar sentado); solo anillos de luz (ideas que se ordenan sobre la cabeza, el reloj de 20 minutos, el de 30 días y la alarma).
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (se recuesta en la silla, se duerme y se vuelve holograma) · 1 día (se apaga la luz, el corazón late más despacio y los músculos se relajan; al despertar se levanta, se estira y se enciende el cerebro) · 1 semana (anillos que se apilan sobre la cabeza mientras duerme; de pie, recuerda con luz de mañana) · 2 semanas (reloj de 20 tramos que se llena; si duerme más, el reloj se pasa en rojo, penumbra y se levanta aturdida) · 1 mes (anillo de 30 días, de pie y con energía; camina con brío por la tarde) · final (dormida, suena la alarma, se levanta y «¿ERES DE SIESTA O NO?»).
+
+- Plazos orientativos. Fuentes: Rosekind y col., NASA 1995 (descanso planificado en cabina: siesta media de 26 min, +34 % de rendimiento y hasta +54 % de alerta); Brooks y Lack, Sleep 2006 (siestas de 10-20 min: más alerta sin aturdimiento); Mednick y col., Nat Neurosci 2003 (la siesta ayuda a consolidar lo aprendido). Aviso final: con problemas de sueño, consultar.
+- Poses (dormida en la silla, despertarse, levantarse y estirarse): `src/videos/siesta/pose.ts`.
+- Música tranquila a 66 ppm; latidos que se frenan, respiraciones, reloj, chispas, alarma y pasos.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_siesta.py` (luego vuelve a generar la voz y `tools/voz_siesta.py`) |
+| Qué tomas tiene cada escena | `src/videos/siesta/plan.json` |
+| Cámaras, luces y animación | `src/videos/siesta/tomas.tsx` |
+| Poses | `src/videos/siesta/pose.ts` |
+| Anillos de luz (alarma) y colores | `src/videos/siesta/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/siesta/hud.tsx` |
+| Música y efectos | `tools/sintetizar_siesta.py` |
+
+---
+
+# Vídeo 22 · ¿Qué le pasa a tu cuerpo si bailas 20 minutos al día durante 30 días?
+
+Composición `Bailar30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/bailar-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/bailar-30-dias-efectos.mp4` · solo imagen:
+`out/bailar-30-dias.mp4` · subtítulos aparte: `out/bailar-30-dias.srt` (también van grabados) · texto para
+publicar: `out/bailar-30-dias.txt` · guion con tiempos: `guiones/bailar-30-dias.md`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/bailar/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_bailar.py public/bailar/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_bailar.sh                                    # imagen por tramos → out/bailar-30-dias.mp4
+python3 tools/sintetizar_bailar.py                        # música + efectos + voz → out/bailar-30-dias-final.mp4
+node tools/fotos_bailar.mjs carpeta 15 toma:equilibrio@2       # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma bailando, sin decorado; solo anillos de luz (pisadas en el suelo, ondas de la música hacia la cabeza, la cintura en los giros y los anillos de 7 y 30 días).
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (empieza su canción, se pone a bailar y se vuelve holograma) · 1 día (el corazón late más rápido y la sangre corre hacia los músculos; al acabar se para con los brazos arriba y se enciende el cerebro) · 1 semana (pisadas de luz y cerebro y nervios trabajando; ondas de la música que entran por la cabeza y bajan como señales a las piernas) · 2 semanas (vuelta completa con anillo de equilibrio en la cintura; baile con brío) · 1 mes (anillo de 30 días; anillo de 7 días y la marca de la OMS) · final (baile suave, consejos y «¿QUÉ CANCIÓN PONDRÍAS?»).
+
+- Plazos orientativos. Fuentes: Noetel y col., BMJ 2024 (metaanálisis en red de 218 ensayos: el baile, entre los ejercicios con mayor reducción de los síntomas de depresión, con certeza baja); OMS 2020 (150-300 min semanales de actividad moderada). Aviso final: con problemas de corazón o de articulaciones, consultar antes.
+- Pasos de baile (rebote, rodillas arriba, tres estilos de brazos, vaivén y giros): `src/videos/bailar/pose.ts`. Los pasos caen a tiempo con la música (112 ppm, la misma rejilla en la imagen y en el audio).
+- Música bailable a 112 ppm con bombo, palmas y platillos; latidos que se aceleran, sangre, chispas de los nervios y giros.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_bailar.py` (luego vuelve a generar la voz y `tools/voz_bailar.py`) |
+| Qué tomas tiene cada escena | `src/videos/bailar/plan.json` |
+| Cámaras, luces y animación | `src/videos/bailar/tomas.tsx` |
+| Poses | `src/videos/bailar/pose.ts` |
+| Anillos de luz (pisadas, ondas) y colores | `src/videos/bailar/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/bailar/hud.tsx` |
+| Música y efectos | `tools/sintetizar_bailar.py` |
+
+---
+
 # Vídeo 21 · ¿Qué le pasa a tu cuerpo si estiras 10 minutos al día durante 30 días?
 
 Composición `Estirar30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:

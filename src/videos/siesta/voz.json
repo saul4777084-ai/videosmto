@@ -1,0 +1,260 @@
+{
+ "audio": "voz_elevenlabs.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si duermes una siesta de 20 minutos al día durante 30 días?",
+   "a": 0.07,
+   "b": 4.6,
+   "dur": 4.53,
+   "palabras": [
+    0,
+    0.09,
+    0.19,
+    0.39,
+    0.55,
+    0.65,
+    0.99,
+    1.27,
+    1.59,
+    1.75,
+    2.15,
+    2.29,
+    2.55,
+    2.91,
+    3.13,
+    3.33,
+    3.63,
+    4.03
+   ]
+  },
+  {
+   "texto": "Solo tú y una silla. Vamos a verlo por dentro.",
+   "a": 5.21,
+   "b": 8.59,
+   "dur": 3.38,
+   "palabras": [
+    0.03,
+    0.39,
+    0.65,
+    1.07,
+    1.23,
+    2.19,
+    2.37,
+    2.55,
+    2.79,
+    2.95
+   ]
+  },
+  {
+   "texto": "1 día. Al cerrar los ojos, tu corazón late más despacio y tus músculos se relajan.",
+   "a": 10.29,
+   "b": 16.04,
+   "dur": 5.75,
+   "palabras": [
+    0.03,
+    0.29,
+    1.29,
+    1.45,
+    1.75,
+    1.93,
+    2.61,
+    2.65,
+    2.95,
+    3.31,
+    3.57,
+    4.15,
+    4.43,
+    4.57,
+    5.01,
+    5.21
+   ]
+  },
+  {
+   "texto": "Al despertar, estás más alerta y te concentras mejor.",
+   "a": 16.52,
+   "b": 19.69,
+   "dur": 3.17,
+   "palabras": [
+    0.04,
+    0.2,
+    0.7,
+    1.18,
+    1.52,
+    2.04,
+    2.12,
+    2.22,
+    2.72
+   ]
+  },
+  {
+   "texto": "1 semana. Tu cerebro aprovecha la siesta para ordenar lo que has aprendido.",
+   "a": 21.39,
+   "b": 25.62,
+   "dur": 4.23,
+   "palabras": [
+    0.03,
+    0.25,
+    1.13,
+    1.25,
+    1.61,
+    2.05,
+    2.17,
+    2.55,
+    2.77,
+    3.21,
+    3.35,
+    3.47,
+    3.63
+   ]
+  },
+  {
+   "texto": "Recuerdas mejor lo que estudiaste por la mañana.",
+   "a": 26.03,
+   "b": 28.47,
+   "dur": 2.44,
+   "palabras": [
+    0.03,
+    0.53,
+    0.83,
+    1.03,
+    1.13,
+    1.59,
+    1.85,
+    1.95
+   ]
+  },
+  {
+   "texto": "2 semanas. El truco es no pasar de unos 20 minutos.",
+   "a": 30.03,
+   "b": 34.23,
+   "dur": 4.2,
+   "palabras": [
+    0.03,
+    0.59,
+    1.49,
+    1.79,
+    2.07,
+    2.29,
+    2.51,
+    2.83,
+    3.05,
+    3.25,
+    3.57
+   ]
+  },
+  {
+   "texto": "Si duermes más, entras en sueño profundo y te despiertas aturdido.",
+   "a": 34.61,
+   "b": 38.56,
+   "dur": 3.95,
+   "palabras": [
+    0.03,
+    0.33,
+    0.65,
+    1.23,
+    1.43,
+    1.61,
+    1.87,
+    2.37,
+    2.67,
+    2.79,
+    3.31
+   ]
+  },
+  {
+   "texto": "1 mes. En un estudio de la NASA, una siesta corta mejoró el rendimiento de los pilotos un 34 %.",
+   "a": 39.81,
+   "b": 46.17,
+   "dur": 6.36,
+   "palabras": [
+    0.03,
+    0.59,
+    1.49,
+    1.65,
+    1.75,
+    2.01,
+    2.21,
+    2.31,
+    2.95,
+    3.07,
+    3.41,
+    3.79,
+    4.15,
+    4.25,
+    4.69,
+    4.91,
+    5.05,
+    5.59,
+    5.85,
+    6.105
+   ]
+  },
+  {
+   "texto": "Y llegas a la tarde con mucha más energía.",
+   "a": 46.6,
+   "b": 50.08,
+   "dur": 3.48,
+   "palabras": [
+    0.05,
+    1.14,
+    1.44,
+    1.52,
+    1.6,
+    1.84,
+    2.18,
+    2.68,
+    2.86
+   ]
+  },
+  {
+   "texto": "Hazla antes de las tres de la tarde y pon una alarma.",
+   "a": 51.69,
+   "b": 54.93,
+   "dur": 3.24,
+   "palabras": [
+    0.03,
+    0.59,
+    0.87,
+    1.03,
+    1.19,
+    1.37,
+    1.49,
+    1.59,
+    1.91,
+    2.29,
+    2.53,
+    2.77
+   ]
+  },
+  {
+   "texto": "Si te cuesta dormir por la noche, mejor evítala.",
+   "a": 55.49,
+   "b": 58.18,
+   "dur": 2.69,
+   "palabras": [
+    0.03,
+    0.17,
+    0.31,
+    0.55,
+    0.79,
+    1.05,
+    1.17,
+    1.83,
+    2.11
+   ]
+  },
+  {
+   "texto": "¿Eres de siesta o no?",
+   "a": 58.7,
+   "b": 60.0,
+   "dur": 1.3,
+   "palabras": [
+    0.04,
+    0.42,
+    0.58,
+    0.9,
+    1.08
+   ]
+  }
+ ]
+}

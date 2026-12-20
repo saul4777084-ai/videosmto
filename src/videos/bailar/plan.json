@@ -1,0 +1,25 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "dia1": [
+      {"toma": "corazon"},
+      {"toma": "animo", "frase": "Al acabar", "palabra": "Al", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "pasos"},
+      {"toma": "conecta", "frase": "Tu cerebro", "palabra": "Tu", "adelanto": 0.35}
+    ],
+    "sem2": [
+      {"toma": "equilibrio"},
+      {"toma": "aguanta", "frase": "Y ya aguantas", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "estudio"},
+      {"toma": "oms", "frase": "Y sumas", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "final": [
+      {"toma": "consejos"},
+      {"toma": "final", "frase": "Si tienes", "palabra": "Si", "adelanto": 0.35}
+    ]
+  }
+}

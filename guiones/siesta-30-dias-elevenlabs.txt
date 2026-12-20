@@ -1,0 +1,11 @@
+¿Qué le pasa a tu cuerpo si duermes una siesta de veinte minutos al día durante treinta días? <break time="0.5s" /> Solo tú y una silla. Vamos a verlo por dentro.
+<break time="1.5s" />
+Un día. Al cerrar los ojos, tu corazón late más despacio y tus músculos se relajan. <break time="0.3s" /> Al despertar, estás más alerta y te concentras mejor.
+<break time="1.5s" />
+Una semana. Tu cerebro aprovecha la siesta para ordenar lo que has aprendido. <break time="0.3s" /> Recuerdas mejor lo que estudiaste por la mañana.
+<break time="1.5s" />
+Dos semanas. El truco es no pasar de unos veinte minutos. <break time="0.3s" /> Si duermes más, entras en sueño profundo y te despiertas aturdido.
+<break time="1.5s" />
+Un mes. En un estudio de la NASA, una siesta corta mejoró el rendimiento de los pilotos un treinta y cuatro por ciento. <break time="0.3s" /> Y llegas a la tarde con mucha más energía.
+<break time="1.5s" />
+Hazla antes de las tres de la tarde y pon una alarma. <break time="0.4s" /> Si te cuesta dormir por la noche, mejor evítala. <break time="0.4s" /> ¿Eres de siesta o no?

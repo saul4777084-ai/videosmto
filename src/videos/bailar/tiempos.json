@@ -1,0 +1,718 @@
+{
+ "duracion": 70.86,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 9.16
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 9.16,
+   "fin": 19.71
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 19.71,
+   "fin": 30.36
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 30.36,
+   "fin": 40.49
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 40.49,
+   "fin": 56.41
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 56.41,
+   "fin": 70.86
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si bailas 20 minutos al día durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si bailas veinte minutos al día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.71,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.71,
+    0.83,
+    1.07,
+    1.23,
+    1.35,
+    1.69,
+    2.01,
+    2.39,
+    2.61,
+    3.03,
+    3.29,
+    3.47,
+    3.75,
+    4.13
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Pon tu canción favorita. Vamos a verlo por dentro.",
+   "voz": "Pon tu canción favorita. Vamos a verlo por dentro.",
+   "inicio": 5.21,
+   "fin": 8.26,
+   "pausa": 0.0,
+   "palabras": [
+    5.24,
+    5.4,
+    5.56,
+    5.84,
+    6.98,
+    7.2,
+    7.4,
+    7.68,
+    7.86
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Tu corazón se acelera y la sangre llega con más fuerza a tus músculos.",
+   "voz": "Un día. Tu corazón se acelera y la sangre llega con más fuerza a tus músculos.",
+   "inicio": 9.76,
+   "fin": 14.9,
+   "pausa": 0.3,
+   "palabras": [
+    9.8,
+    9.98,
+    11.0,
+    11.04,
+    11.38,
+    11.62,
+    12.06,
+    12.36,
+    12.48,
+    12.8,
+    13.12,
+    13.36,
+    13.64,
+    13.92,
+    14.16,
+    14.26
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Al acabar, tu ánimo suele mejorar y el estrés baja.",
+   "voz": "Al acabar, tu ánimo suele mejorar y el estrés baja.",
+   "inicio": 15.2,
+   "fin": 18.81,
+   "pausa": 0.0,
+   "palabras": [
+    15.23,
+    15.43,
+    16.21,
+    16.29,
+    16.61,
+    16.97,
+    17.37,
+    17.97,
+    18.09,
+    18.37
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Aprender pasos nuevos pone a trabajar tu memoria y tu coordinación.",
+   "voz": "Una semana. Aprender pasos nuevos pone a trabajar tu memoria y tu coordinación.",
+   "inicio": 20.31,
+   "fin": 26.2,
+   "pausa": 0.3,
+   "palabras": [
+    20.34,
+    20.56,
+    22.02,
+    22.44,
+    22.84,
+    23.12,
+    23.62,
+    23.76,
+    24.06,
+    24.36,
+    24.8,
+    25.18,
+    25.32
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Tu cerebro conecta lo que oyes con cómo te mueves.",
+   "voz": "Tu cerebro conecta lo que oyes con cómo te mueves.",
+   "inicio": 26.5,
+   "fin": 29.46,
+   "pausa": 0.0,
+   "palabras": [
+    26.5,
+    26.59,
+    27.03,
+    27.59,
+    27.69,
+    27.83,
+    28.09,
+    28.39,
+    28.75,
+    28.95
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Ganas equilibrio: tus piernas y tu abdomen trabajan en cada giro.",
+   "voz": "Dos semanas. Ganas equilibrio: tus piernas y tu abdomen trabajan en cada giro.",
+   "inicio": 30.96,
+   "fin": 37.04,
+   "pausa": 0.3,
+   "palabras": [
+    30.99,
+    31.71,
+    32.63,
+    33.25,
+    34.31,
+    34.41,
+    34.89,
+    35.05,
+    35.17,
+    35.49,
+    36.19,
+    36.31,
+    36.49
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y ya aguantas más canciones sin parar.",
+   "voz": "Y ya aguantas más canciones sin parar.",
+   "inicio": 37.34,
+   "fin": 39.59,
+   "pausa": 0.0,
+   "palabras": [
+    37.34,
+    37.45,
+    37.65,
+    38.07,
+    38.35,
+    38.89,
+    39.15
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. Un gran análisis de estudios encontró que bailar está entre los ejercicios que más reducen los síntomas de depresión.",
+   "voz": "Un mes. Un gran análisis de estudios encontró que bailar está entre los ejercicios que más reducen los síntomas de depresión.",
+   "inicio": 41.09,
+   "fin": 48.56,
+   "pausa": 0.3,
+   "palabras": [
+    41.12,
+    41.62,
+    42.44,
+    42.62,
+    42.78,
+    43.28,
+    43.44,
+    43.86,
+    44.36,
+    44.5,
+    44.82,
+    45.1,
+    45.34,
+    45.52,
+    46.08,
+    46.34,
+    46.64,
+    47.1,
+    47.28,
+    47.68,
+    47.88
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y sumas 140 minutos de ejercicio a la semana: casi lo que recomienda la OMS.",
+   "voz": "Y sumas ciento cuarenta minutos de ejercicio a la semana: casi lo que recomienda la Organización Mundial de la Salud.",
+   "inicio": 48.86,
+   "fin": 55.51,
+   "pausa": 0.0,
+   "palabras": [
+    48.86,
+    48.96,
+    49.38,
+    49.94,
+    50.64,
+    50.9,
+    51.42,
+    51.54,
+    51.62,
+    52.0,
+    52.82,
+    53.02,
+    53.12,
+    53.72,
+    54.615
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Empieza poco a poco, bebe agua y usa calzado cómodo.",
+   "voz": "Empieza poco a poco, bebe agua y usa calzado cómodo.",
+   "inicio": 57.01,
+   "fin": 61.58,
+   "pausa": 0.4,
+   "palabras": [
+    57.04,
+    57.76,
+    58.12,
+    58.28,
+    59.04,
+    59.4,
+    59.66,
+    60.24,
+    60.46,
+    60.94
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Si tienes problemas de corazón o de articulaciones, consulta antes con tu médico.",
+   "voz": "Si tienes problemas de corazón o de articulaciones, consulta antes con tu médico.",
+   "inicio": 61.98,
+   "fin": 66.58,
+   "pausa": 0.4,
+   "palabras": [
+    62.03,
+    62.11,
+    62.35,
+    62.69,
+    62.93,
+    63.39,
+    63.79,
+    63.87,
+    64.97,
+    65.47,
+    65.71,
+    65.93,
+    66.05
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Qué canción pondrías tú?",
+   "voz": "¿Qué canción pondrías tú?",
+   "inicio": 66.98,
+   "fin": 68.26,
+   "pausa": 0.0,
+   "palabras": [
+    67.01,
+    67.11,
+    67.47,
+    67.97
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.69,
+   "palabras": [
+    0.6,
+    0.71,
+    0.83,
+    1.07,
+    1.23,
+    1.35
+   ]
+  },
+  {
+   "texto": "si bailas 20 minutos",
+   "inicio": 1.69,
+   "fin": 3.03,
+   "palabras": [
+    1.69,
+    2.01,
+    2.39,
+    2.61
+   ]
+  },
+  {
+   "texto": "al día durante 30 días?",
+   "inicio": 3.03,
+   "fin": 4.71,
+   "palabras": [
+    3.03,
+    3.29,
+    3.47,
+    3.75,
+    4.13
+   ]
+  },
+  {
+   "texto": "Pon tu canción favorita.",
+   "inicio": 5.24,
+   "fin": 6.98,
+   "palabras": [
+    5.24,
+    5.4,
+    5.56,
+    5.84
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 6.98,
+   "fin": 8.26,
+   "palabras": [
+    6.98,
+    7.2,
+    7.4,
+    7.68,
+    7.86
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 9.8,
+   "fin": 11.0,
+   "palabras": [
+    9.8,
+    9.98
+   ]
+  },
+  {
+   "texto": "Tu corazón se acelera",
+   "inicio": 11.0,
+   "fin": 12.06,
+   "palabras": [
+    11.0,
+    11.04,
+    11.38,
+    11.62
+   ]
+  },
+  {
+   "texto": "y la sangre llega",
+   "inicio": 12.06,
+   "fin": 13.12,
+   "palabras": [
+    12.06,
+    12.36,
+    12.48,
+    12.8
+   ]
+  },
+  {
+   "texto": "con más fuerza a tus músculos.",
+   "inicio": 13.12,
+   "fin": 14.9,
+   "palabras": [
+    13.12,
+    13.36,
+    13.64,
+    13.92,
+    14.16,
+    14.26
+   ]
+  },
+  {
+   "texto": "Al acabar, tu ánimo suele mejorar",
+   "inicio": 15.23,
+   "fin": 17.37,
+   "palabras": [
+    15.23,
+    15.43,
+    16.21,
+    16.29,
+    16.61,
+    16.97
+   ]
+  },
+  {
+   "texto": "y el estrés baja.",
+   "inicio": 17.37,
+   "fin": 18.81,
+   "palabras": [
+    17.37,
+    17.97,
+    18.09,
+    18.37
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 20.34,
+   "fin": 22.02,
+   "palabras": [
+    20.34,
+    20.56
+   ]
+  },
+  {
+   "texto": "Aprender pasos nuevos pone a trabajar",
+   "inicio": 22.02,
+   "fin": 24.06,
+   "palabras": [
+    22.02,
+    22.44,
+    22.84,
+    23.12,
+    23.62,
+    23.76
+   ]
+  },
+  {
+   "texto": "tu memoria y tu coordinación.",
+   "inicio": 24.06,
+   "fin": 26.2,
+   "palabras": [
+    24.06,
+    24.36,
+    24.8,
+    25.18,
+    25.32
+   ]
+  },
+  {
+   "texto": "Tu cerebro conecta",
+   "inicio": 26.5,
+   "fin": 27.59,
+   "palabras": [
+    26.5,
+    26.59,
+    27.03
+   ]
+  },
+  {
+   "texto": "lo que oyes con cómo te mueves.",
+   "inicio": 27.59,
+   "fin": 29.46,
+   "palabras": [
+    27.59,
+    27.69,
+    27.83,
+    28.09,
+    28.39,
+    28.75,
+    28.95
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 30.99,
+   "fin": 32.63,
+   "palabras": [
+    30.99,
+    31.71
+   ]
+  },
+  {
+   "texto": "Ganas equilibrio: tus piernas y tu abdomen",
+   "inicio": 32.63,
+   "fin": 35.49,
+   "palabras": [
+    32.63,
+    33.25,
+    34.31,
+    34.41,
+    34.89,
+    35.05,
+    35.17
+   ]
+  },
+  {
+   "texto": "trabajan en cada giro.",
+   "inicio": 35.49,
+   "fin": 37.04,
+   "palabras": [
+    35.49,
+    36.19,
+    36.31,
+    36.49
+   ]
+  },
+  {
+   "texto": "Y ya aguantas más canciones sin parar.",
+   "inicio": 37.34,
+   "fin": 39.59,
+   "palabras": [
+    37.34,
+    37.45,
+    37.65,
+    38.07,
+    38.35,
+    38.89,
+    39.15
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 41.12,
+   "fin": 42.44,
+   "palabras": [
+    41.12,
+    41.62
+   ]
+  },
+  {
+   "texto": "Un gran análisis de estudios encontró",
+   "inicio": 42.44,
+   "fin": 44.36,
+   "palabras": [
+    42.44,
+    42.62,
+    42.78,
+    43.28,
+    43.44,
+    43.86
+   ]
+  },
+  {
+   "texto": "que bailar está entre los ejercicios",
+   "inicio": 44.36,
+   "fin": 46.08,
+   "palabras": [
+    44.36,
+    44.5,
+    44.82,
+    45.1,
+    45.34,
+    45.52
+   ]
+  },
+  {
+   "texto": "que más reducen los síntomas de depresión.",
+   "inicio": 46.08,
+   "fin": 48.56,
+   "palabras": [
+    46.08,
+    46.34,
+    46.64,
+    47.1,
+    47.28,
+    47.68,
+    47.88
+   ]
+  },
+  {
+   "texto": "Y sumas 140 minutos",
+   "inicio": 48.86,
+   "fin": 50.64,
+   "palabras": [
+    48.86,
+    48.96,
+    49.38,
+    49.94
+   ]
+  },
+  {
+   "texto": "de ejercicio a la semana:",
+   "inicio": 50.64,
+   "fin": 52.0,
+   "palabras": [
+    50.64,
+    50.9,
+    51.42,
+    51.54,
+    51.62
+   ]
+  },
+  {
+   "texto": "casi lo que recomienda la OMS.",
+   "inicio": 52.0,
+   "fin": 55.51,
+   "palabras": [
+    52.0,
+    52.82,
+    53.02,
+    53.12,
+    53.72,
+    54.615
+   ]
+  },
+  {
+   "texto": "Empieza poco a poco,",
+   "inicio": 57.04,
+   "fin": 59.04,
+   "palabras": [
+    57.04,
+    57.76,
+    58.12,
+    58.28
+   ]
+  },
+  {
+   "texto": "bebe agua y usa calzado cómodo.",
+   "inicio": 59.04,
+   "fin": 61.58,
+   "palabras": [
+    59.04,
+    59.4,
+    59.66,
+    60.24,
+    60.46,
+    60.94
+   ]
+  },
+  {
+   "texto": "Si tienes problemas",
+   "inicio": 62.03,
+   "fin": 62.69,
+   "palabras": [
+    62.03,
+    62.11,
+    62.35
+   ]
+  },
+  {
+   "texto": "de corazón o de articulaciones,",
+   "inicio": 62.69,
+   "fin": 64.97,
+   "palabras": [
+    62.69,
+    62.93,
+    63.39,
+    63.79,
+    63.87
+   ]
+  },
+  {
+   "texto": "consulta antes con tu médico.",
+   "inicio": 64.97,
+   "fin": 66.58,
+   "palabras": [
+    64.97,
+    65.47,
+    65.71,
+    65.93,
+    66.05
+   ]
+  },
+  {
+   "texto": "¿Qué canción pondrías tú?",
+   "inicio": 67.01,
+   "fin": 68.26,
+   "palabras": [
+    67.01,
+    67.11,
+    67.47,
+    67.97
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "escenas": {
+    "intro": [{"toma": "intro"}],
+    "dia1": [
+      {"toma": "relaja"},
+      {"toma": "despierta", "frase": "Al despertar", "palabra": "Al", "adelanto": 0.35}
+    ],
+    "sem1": [
+      {"toma": "ordena"},
+      {"toma": "recuerda", "frase": "Recuerdas", "palabra": "Recuerdas", "adelanto": 0.35}
+    ],
+    "sem2": [
+      {"toma": "clave"},
+      {"toma": "profundo", "frase": "Si duermes", "palabra": "Si", "adelanto": 0.35}
+    ],
+    "mes1": [
+      {"toma": "nasa"},
+      {"toma": "tarde", "frase": "Y llegas", "palabra": "Y", "adelanto": 0.35}
+    ],
+    "final": [
+      {"toma": "consejos"},
+      {"toma": "final", "frase": "Si te cuesta", "palabra": "Si", "adelanto": 0.35}
+    ]
+  }
+}
