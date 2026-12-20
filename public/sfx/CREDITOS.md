@@ -13,3 +13,7 @@ sin atribución obligatoria). Recortados a ≤3 s, mono 44,1 kHz y normalizados.
 | tijeras.wav | Scissors cutting paper | 2378 |
 | escaner.wav | Shop scanner beeps | 1073 |
 | envoltorio.wav | Medical bandage package open | 3100 |
+| tren.wav | Distant train horn | 1654 |
+| robot.wav | Mechanical technology movements | 3117 |
+| gargaras.wav | Mouthwash in bathroom | 1888 |
+| grifo.wav | Water sink running | 1893 |

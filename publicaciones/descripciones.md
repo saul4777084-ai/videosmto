@@ -1079,3 +1079,17 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   saludos en 55 idiomas y música; en 2026 está a unas 23 horas luz (casi 1 día luz, ~25.000 millones de km);
   transmite con unos 23 W; generadores de plutonio (RTG) que pierden potencia y la NASA apaga instrumentos para
   alargar la misión.
+
+## reel-inventos-japon-8.mp4 — «5 cosas de Japón que nadie te había contado»
+> 🇯🇵 5 cosas de Japón que nadie te había contado… y la última está en el espacio 🛰️ ¿Cuál te sorprendió más? 👇
+> #Japon #Tecnologia #Curiosidades #Robots #Inventos
+- Voz de Gerardo (ElevenLabs), clip sin los subtítulos en inglés originales y sonidos de escena (Mixkit).
+  Botones en el aire, la lavadora de personas (Expo de Osaka 2025), el café de robots manejados desde casa
+  (Tokio), la estación de tren impresa en 3D (Hatsushima, 2025) y el satélite de madera LignoSat (Kioto, 2024).
+
+## reel-inventos-japon-9.mp4 — «5 costumbres japonesas que son geniales»
+> 🍚 5 costumbres japonesas que son geniales… y la última te va a salvar la camisa 👕 ¿Cuál copiarías? 👇
+> #Japon #Costumbres #Curiosidades #CulturaJaponesa #Habitos
+- Voz de Gerardo (ElevenLabs), clip sin los subtítulos en inglés originales y sonidos de escena (Mixkit).
+  Gárgaras al llegar a casa, reciclar cartones de leche en papel higiénico, el baño compartido, la mochila de
+  emergencia y levantar el bol hasta la boca.

@@ -24,6 +24,8 @@
 - **Voz:** si el usuario manda un audio, alinéalo con `python3 scripts/alinear_voz.py AUDIO guion.json tiempos.json`
   (modelo Parakeet en `~/.cache/becario-reels/`) y pasa `voz` y `tiempos` a la plantilla. Si pesa más de ~28 MB,
   recomprime el MP4 final con ffmpeg (crf 23 + loudnorm) para que se pueda descargar en el teléfono.
+- **Clips con subtítulos incrustados** (los vídeos que manda el usuario para editar): bórralos con
+  `python3 scripts/quitar_subtitulos.py ENTRADA SALIDA` (inpainting con OpenCV; ejemplo: `src/InventosJapon8`).
 - **Sonidos:** biblioteca en `public/sfx/` (lista en `EFECTOS_DISPONIBLES` de `src/comun/tipos.ts`;
   se regeneran con `scripts/sonidos_extra.py`). Muestrario: composición `MuestrarioSonidos`.
 - **Mundo 3D:** motor realista en `src/comun/Mundo3D.tsx` (three.js + @remotion/three, render con `--gl=swangle`),
