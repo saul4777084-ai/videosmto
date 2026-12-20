@@ -1079,3 +1079,30 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   saludos en 55 idiomas y música; en 2026 está a unas 23 horas luz (casi 1 día luz, ~25.000 millones de km);
   transmite con unos 23 W; generadores de plutonio (RTG) que pierden potencia y la NASA apaga instrumentos para
   alargar la misión.
+
+## reel-nemo.mp4 — «Punto Nemo: el cementerio de naves espaciales»
+> 🌊🛰️ El lugar más aislado del planeta está en mitad del Pacífico… y en su fondo descansan más de 260 naves espaciales. Y la Estación Espacial será la próxima 😱 ¿Te atreverías a bucear allí? Comenta 👇
+> #PuntoNemo #Espacio #NASA #EstacionEspacial #Mir #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 75 s, mapa realista (satélite, brillo 1.2, mar 0.35), sin avatar.
+- Datos: 48°52,6′ S 123°23,6′ O (calculado en 1992 por Hrvoje Lukatela); a 2.688 km de la isla Ducie (Pitcairn),
+  Motu Nui (isla de Pascua) y la isla Maher (Antártida); más de 260 naves hundidas en la zona desde 1971 (Salyut 1);
+  la Mir (~130 t) cayó el 23/3/2001 en el Pacífico Sur; ~4 km de profundidad; la ISS pasa a ~400 km y se
+  desorbitará hacia 2030-2031 (~420 t).
+
+## reel-skylab.mp4 — «Skylab: la estación espacial que cayó sobre Australia»
+> 🛰️🔥 En 1979 una estación espacial de 77 toneladas cayó del cielo… sobre un pueblo de Australia, que multó a la NASA por tirar basura 😂 ¿Te imaginas encontrar un trozo en tu jardín? Comenta 👇
+> #Skylab #NASA #Espacio #Australia #Historia #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 80 s, mapa realista (satélite, brillo 1.2, mar 0.35), sin avatar.
+- Datos: lanzada el 14/5/1973 desde el Centro Espacial Kennedy; 3 tripulaciones (1973-74); la actividad solar frenó su
+  órbita (inclinación 50°); reentrada el 11/7/1979 sobre el Índico; restos en Australia Occidental (Esperance,
+  Balladonia, Rawlinna); multa de 400 $ del condado de Esperance; el San Francisco Examiner ofreció 10.000 $ y los
+  ganó Stan Thornton (17 años); la multa la pagó en 2009 Scott Barley (Highway Radio, Barstow) con sus oyentes.
+
+## reel-meteorito.mp4 — «El meteorito de Cheliábinsk»
+> ☄️💥 En 2013 una roca de 12.000 toneladas explotó sobre Rusia con la fuerza de 30 bombas de Hiroshima… y nadie la vio venir 😱 ¿Qué habrías hecho tú? Comenta 👇
+> #Cheliabinsk #Meteorito #Asteroide #Espacio #Rusia #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 65 s, mapa realista (satélite, brillo 1.2, mar 0.35), sin avatar.
+- Datos (Popova et al., Science 2013; NASA): 15/2/2013; ~19-20 m, ~12.000-13.000 t, ~19 km/s (~69.000 km/h);
+  estalló a ~30 km de altura con ~440-500 kt (~30 Hiroshimas); más brillante que el Sol; ~7.200 edificios dañados y
+  ~1.500 heridos, casi todos por cristales; el mayor trozo (~570 kg) salió del lago Chebarkul el 16/10/2013; ese día
+  pasó el asteroide 2012 DA14 (~30 m) a 27.700 km, sin relación.
