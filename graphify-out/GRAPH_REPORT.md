@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8ea7e9cc`
+- Built from commit: `85e62cc8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -384,14 +384,14 @@
 ## Surprising Connections (you probably didn't know these)
 - `Reglas del proyecto (videos para redes)` --references--> `ReelBase()`  [INFERRED]
   CLAUDE.md → src/comun/ReelBase.tsx
-- `LAGO` --calls--> `aPantallaT()`  [EXTRACTED]
-  src/Cortes/Ilustraciones.tsx → src/comun/Tierra.tsx
+- `Thor()` --indirect_call--> `giro()`  [INFERRED]
+  src/ZeusThor/Ilustraciones.tsx → src/comun/Marioneta.tsx
 - `ciudad()` --calls--> `Ciudad()`  [EXTRACTED]
   src/Deshielo/Ilustraciones.tsx → src/comun/PiezasNapoleon.tsx
 - `CERDO` --calls--> `muelle()`  [EXTRACTED]
   src/Bugs/Ilustraciones.tsx → src/Frio/Piezas.tsx
-- `Thor()` --indirect_call--> `giro()`  [INFERRED]
-  src/ZeusThor/Ilustraciones.tsx → src/comun/Marioneta.tsx
+- `crearIlustraciones()` --indirect_call--> `sol()`  [INFERRED]
+  src/Papel/Ilustraciones.tsx → src/Deriva/Ilustraciones.tsx
 
 ## Import Cycles
 - None detected.
@@ -1725,14 +1725,14 @@ Nodes (5): scripts, build, dev, lint, upgrade
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Caja()` connect `Caja` to `Pizarro/Ilustraciones.tsx`, `Vasa/Ilustraciones.tsx`, `Titular`, `Cortes/Ilustraciones.tsx`, `crearIlustraciones`, `FlechaG`, `Caja`, `Urss/Ilustraciones.tsx`, `Vineta`, `Armada/Ilustraciones.tsx`, `Titular`, `Creditos`, `azar`, `Zona`, `tramo`, `k`, `lerp3`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Should `tarjetas.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.08037029244687566 - nodes in this community are weakly interconnected._
-- **Why does `Creditos()` connect `Creditos` to `Pizarro/Ilustraciones.tsx`, `Titular`, `Cortes/Ilustraciones.tsx`, `crearIlustraciones`, `FlechaG`, `Caja`, `Urss/Ilustraciones.tsx`, `Vineta`, `Armada/Ilustraciones.tsx`, `Titular`, `Zona`, `PiezasTierra.tsx`, `Caja`, `k`?**
-  _High betweenness centrality (0.019) - this node is a cross-community bridge._
+- **Why does `@remotion/layout-utils` connect `titular.tsx` to `plantilla/package.json`, `tarjetas.tsx`?**
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
   _Cohesion score 0.03333333333333333 - nodes in this community are weakly interconnected._
-- **Why does `Dibujo` connect `Deriva/Ilustraciones.tsx` to `tramo`, `Cortes/Ilustraciones.tsx`, `FlechaG`, `Caja`, `Colon/Ilustraciones.tsx`, `Zona`, `Mundo3D.tsx`, `azar`, `Caja`, `MillonHoyV2/Ilustraciones.tsx`, `Everest/Ilustraciones.tsx`, `lerp3`, `Bugs/Ilustraciones.tsx`, `Papel/Ilustraciones.tsx`, `comun/tipos.ts`, `muelle`, `Titular`, `Creditos`, `Sahara/Ilustraciones.tsx`, `k`, `Vasa/Ilustraciones.tsx`, `Titular`, `Zenitsu/Ilustraciones.tsx`, `Armada/Ilustraciones.tsx`, `VueltaMundo/escenas.ts`, `Pizarro/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `VueltaMundo/Ilustraciones.tsx`, `comun/tipos.ts`, `Urss/Ilustraciones.tsx`, `Napoleon/Ilustraciones.tsx`, `Vineta`, `tramo`, `Plano`?**
+- **Why does `Creditos()` connect `Creditos` to `Pizarro/Ilustraciones.tsx`, `Titular`, `Cortes/Ilustraciones.tsx`, `crearIlustraciones`, `FlechaG`, `Caja`, `Urss/Ilustraciones.tsx`, `Vineta`, `Armada/Ilustraciones.tsx`, `Titular`, `Zona`, `PiezasTierra.tsx`, `Caja`, `k`?**
   _High betweenness centrality (0.019) - this node is a cross-community bridge._
 - **Should `linea.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.04744069912609238 - nodes in this community are weakly interconnected._
