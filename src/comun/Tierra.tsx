@@ -340,9 +340,12 @@ function pintar(out: Uint8ClampedArray, fuentes: Fuente[], nubesTex: Tex | null,
       }
       lon = ((((lon + 180) % 360) + 360) % 360) - 180;
 
-      muestrear(base.fu, lon, lat, s, true);
+      // satélite: más allá de 84° se refleja la textura (84° -> 78°) para que el polo conserve el hielo con relieve
+      // en vez de un casquete liso (que en el globo se veía como un disco gris plano)
+      const latM = estilo === "satelite" && Math.abs(lat) > 84 ? Math.sign(lat) * (168 - Math.abs(lat)) : lat;
+      muestrear(base.fu, lon, latM, s, true);
       for (const r of regionales) {
-        const borde = muestrear(r.fu, lon, lat, t, false);
+        const borde = muestrear(r.fu, lon, latM, t, false);
         if (borde > 0) {
           const w = borde * r.peso;
           for (let k = 0; k < 5; k++) s[k] += (t[k] - s[k]) * w;
@@ -352,7 +355,7 @@ function pintar(out: Uint8ClampedArray, fuentes: Fuente[], nubesTex: Tex | null,
       let cg = s[1];
       let cb = s[2];
       // casquetes polares: la textura Mercator acaba en ±85°; se funde con un color liso para que no salgan rayas
-      const polo = Math.max(0, Math.min(1, (Math.abs(lat) - 82.5) / 2.5));
+      const polo = estilo === "satelite" ? 0 : Math.max(0, Math.min(1, (Math.abs(lat) - 82.5) / 2.5));
       if (polo > 0) {
         const [pr, pg, pb] = lat > 0 ? POLO_N : [236, 240, 246];
         cr += (pr - cr) * polo;

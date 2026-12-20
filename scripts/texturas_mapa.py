@@ -58,6 +58,8 @@ REGIONES = {
     "suiza": (8, 131, 88, 5, 4),  # Suiza y los Alpes
     "irlanda": (8, 120, 80, 5, 6),  # Irlanda y Dublín
     "luxemburgo": (10, 525, 344, 9, 11),  # Luxemburgo y las ciudades fronterizas de Francia, Bélgica y Alemania
+    "esperance": (7, 106, 74, 4, 4),  # Skylab: Esperance, Balladonia y Rawlinna (Australia Occidental)
+    "cheliabinsk": (8, 168, 75, 7, 11),  # meteorito de 2013: Cheliábinsk y el lago Chebarkul
 }
 
 
