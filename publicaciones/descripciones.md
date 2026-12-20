@@ -1119,3 +1119,14 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   estalló a ~30 km de altura con ~440-500 kt (~30 Hiroshimas); más brillante que el Sol; ~7.200 edificios dañados y
   ~1.500 heridos, casi todos por cristales; el mayor trozo (~570 kg) salió del lago Chebarkul el 16/10/2013; ese día
   pasó el asteroide 2012 DA14 (~30 m) a 27.700 km, sin relación.
+
+## reel-webb.mp4 — «James Webb: el telescopio de 10.000 millones que viajó plegado como un origami»
+> 🔭✨ Costó 10.000 millones de dólares y si fallaba UNA sola pieza se perdía todo. Viajó plegado como un origami y hoy ve galaxias de hace más de 13.000 millones de años 🌌 ¿Te gustaría ver el universo con sus ojos? Comenta A o B 👇
+> #JamesWebb #NASA #Espacio #Telescopio #Universo #Astronomia #Galaxias #Curiosidades
+- Voz de Gerardo (ElevenLabs), 65 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/ESA/STScI): ~10.000 millones de dólares; lanzado el 25/12/2021 en un Ariane 5 desde Kurú (Guayana
+  Francesa); viajó plegado y se desplegó en el espacio (344 puntos únicos de fallo); espejo de 6,5 m con 18 hexágonos
+  de berilio recubiertos de oro (~48 g); parasol de 5 capas del tamaño de una pista de tenis (~21 × 14 m); lado del
+  Sol ~85 °C, lado frío ~−233 °C; punto L2 a ~1,5 millones de km (casi 4 veces la distancia a la Luna); infrarrojo;
+  primera imagen 11/7/2022 (SMACS 0723): un trozo de cielo como un grano de arena con el brazo estirado; galaxias
+  cuya luz salió hace más de 13.000 millones de años. La nebulosa y el campo profundo del video son recreaciones.
