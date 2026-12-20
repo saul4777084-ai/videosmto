@@ -1,4 +1,4 @@
-// «¿Por qué no hay pingüinos en el Polo Norte?» — mapa estilo dibujo (Napoleón), sin avatar, voz «Damián» (ElevenLabs).
+// «¿Por qué no hay pingüinos en el Polo Norte?» — mapa estilo dibujo (Napoleón), sin avatar, voz de Gerardo (ElevenLabs).
 import { Enfasis, Escena, framesDe, Gesto } from "../comun/tipos";
 import alineado from "./tiempos.json";
 

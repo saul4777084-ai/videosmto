@@ -7,7 +7,7 @@ import { crearIlustraciones } from "./Ilustraciones";
 const DIBUJOS = crearIlustraciones(ESCENARIOS);
 
 // Vídeo de mapas: SIN avatar (lo pidió el usuario). Mapa estilo dibujo (Napoleón) + fotos realistas (recreación IA).
-// Voz «Damián – Deep, Rich and Resonant» de ElevenLabs; subtítulos clásicos (60).
+// Voz de Gerardo («Cool Latin American voice», ElevenLabs); subtítulos clásicos (60).
 export const ReelPinguinos: React.FC = () => (
   <ReelBase
     escenas={ESCENAS}

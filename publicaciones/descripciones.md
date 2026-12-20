@@ -1015,7 +1015,7 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 ## reel-pinguinos.mp4 — «¿Por qué no hay pingüinos en el Polo Norte?»
 > 🐧 En el Polo Norte no hay ni un solo pingüino… ¿sabes por qué? 🐻‍❄️ Te lo enseño en el mapa. ¿Qué animal buscamos ahora? 👇
 > #Pinguinos #Animales #Mapas #PoloNorte #Antartida #Curiosidades #Naturaleza
-- Voz «Damián – Deep, Rich and Resonant» (ElevenLabs). Sin avatar. Mapa estilo dibujo (Napoleón) + fotos realistas
+- Voz de Gerardo (ElevenLabs). Sin avatar. Mapa estilo dibujo (Napoleón) + fotos realistas
   recreadas con IA (emperador, fósil, Galápagos) y alca gigante y oso polar dibujados. 18 especies en el hemisferio sur,
   fósiles de +60 millones de años en Nueva Zelanda, corrientes frías (Humboldt hasta Galápagos), la barrera del agua
   tropical, el alca gigante (el primer «pingüino», extinguida en Eldey, Islandia, en 1844), depredadores del Ártico,
