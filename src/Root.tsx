@@ -118,6 +118,12 @@ import { DURACION_TOTAL as DURACION_RICOS } from "./Ricos/escenas";
 import { ReelUrss } from "./Urss/Reel";
 import { DURACION_TOTAL as DURACION_URSS } from "./Urss/escenas";
 import { ReelGrandes } from "./Grandes/Reel";
+import { ReelMeteorito } from "./Meteorito/Reel";
+import { DURACION_TOTAL as DURACION_METEORITO } from "./Meteorito/escenas";
+import { ReelSkylab } from "./Skylab/Reel";
+import { DURACION_TOTAL as DURACION_SKYLAB } from "./Skylab/escenas";
+import { ReelNemo } from "./Nemo/Reel";
+import { DURACION_TOTAL as DURACION_NEMO } from "./Nemo/escenas";
 import { DURACION_TOTAL as DURACION_GRANDES } from "./Grandes/escenas";
 import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { PREGUNTAS_FB } from "./ImagenesFB/Preguntas";
@@ -288,6 +294,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelRicos" component={ReelRicos} durationInFrames={DURACION_RICOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelUrss" component={ReelUrss} durationInFrames={DURACION_URSS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelGrandes" component={ReelGrandes} durationInFrames={DURACION_GRANDES} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelMeteorito" component={ReelMeteorito} durationInFrames={DURACION_METEORITO} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelSkylab" component={ReelSkylab} durationInFrames={DURACION_SKYLAB} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelNemo" component={ReelNemo} durationInFrames={DURACION_NEMO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon2" component={ReelInventosJapon2} durationInFrames={DURACION_INVENTOS2} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon3" component={ReelInventosJapon3} durationInFrames={DURACION_INVENTOS3} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon4" component={ReelInventosJapon4} durationInFrames={DURACION_INVENTOS4} fps={FPS} width={1080} height={1920} />
