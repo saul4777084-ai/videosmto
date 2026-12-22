@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1797902591.8989506,
-    "seen": 1797903645.1780937,
-    "ast_hash": "80941d91cc7885768d581fdf08ebaeb4",
+    "mtime": 1797907015.154591,
+    "seen": 1797907036.0407815,
+    "ast_hash": "810b69df83315b818a9d7d2925bd6029",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -7878,9 +7878,9 @@
     "semantic_hash": ""
   },
   "src/Chicxulub/Ilustraciones.tsx": {
-    "mtime": 1797903426.0731816,
-    "seen": 1797903645.1770656,
-    "ast_hash": "73d6993250feb38c25d608e7eed9a076",
+    "mtime": 1797906972.7089574,
+    "seen": 1797907036.0398934,
+    "ast_hash": "afd9185a37f35c60a8d694d0e19d3dc3",
     "semantic_hash": ""
   },
   "src/Chicxulub/Reel.tsx": {
@@ -7890,9 +7890,9 @@
     "semantic_hash": ""
   },
   "src/Chicxulub/efectos.ts": {
-    "mtime": 1797903094.7526438,
-    "seen": 1797903645.177069,
-    "ast_hash": "e888ed13c2bcb7ed49a05e038e1696ca",
+    "mtime": 1797906972.7125757,
+    "seen": 1797907036.039898,
+    "ast_hash": "18cc67f08919217bbc3ed0b81698732e",
     "semantic_hash": ""
   },
   "src/Chicxulub/escenas.ts": {
@@ -7908,9 +7908,9 @@
     "semantic_hash": ""
   },
   "src/Chicxulub/tiempos.json": {
-    "mtime": 1797902642.6091557,
-    "seen": 1797903645.1770744,
-    "ast_hash": "c961dbf458cff0e5c8f6746bf552d656",
+    "mtime": 1797906768.5345232,
+    "seen": 1797907036.039903,
+    "ast_hash": "e7cd6a7d83c018ec952092247ac52df9",
     "semantic_hash": ""
   },
   "src/Ecuador/Ilustraciones.tsx": {
@@ -7944,9 +7944,9 @@
     "semantic_hash": ""
   },
   "src/Ecuador/tiempos.json": {
-    "mtime": 1797902642.5069537,
-    "seen": 1797903645.1771731,
-    "ast_hash": "e252b39dc11e9357db0cfc1e27fc28f3",
+    "mtime": 1797906747.3773983,
+    "seen": 1797907036.0399797,
+    "ast_hash": "94df1ed043af4663909518200063a2f9",
     "semantic_hash": ""
   },
   "src/Gagarin/Ilustraciones.tsx": {
@@ -7980,9 +7980,9 @@
     "semantic_hash": ""
   },
   "src/Gagarin/tiempos.json": {
-    "mtime": 1797902642.3899386,
-    "seen": 1797903645.177208,
-    "ast_hash": "1177cfc4b25d58a5eccf5267de0f5c9c",
+    "mtime": 1797906741.518575,
+    "seen": 1797907036.0400164,
+    "ast_hash": "ee2b1488cec3063a43a71d177fe2b2b9",
     "semantic_hash": ""
   },
   "src/Chicxulub/voz_texto.txt": {
@@ -8073,6 +8073,24 @@
     "mtime": 1797902591.9829507,
     "seen": 1797903645.178758,
     "ast_hash": "eb3431a6cfdc77c178512a0f1439b2f1",
+    "semantic_hash": ""
+  },
+  "public/voz/chicxulub.mp3": {
+    "mtime": 1797906762.542576,
+    "seen": 1797907036.041236,
+    "ast_hash": "21d756fd7b80e9a61632fd668e72ddb8",
+    "semantic_hash": ""
+  },
+  "public/voz/ecuador.mp3": {
+    "mtime": 1797906714.4425733,
+    "seen": 1797907036.0412457,
+    "ast_hash": "5adf70e2570b4e26d573f9e8221b0059",
+    "semantic_hash": ""
+  },
+  "public/voz/gagarin.mp3": {
+    "mtime": 1797906713.8665733,
+    "seen": 1797907036.0412498,
+    "ast_hash": "d87c2a6f50a72a946af9ea7404608638",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

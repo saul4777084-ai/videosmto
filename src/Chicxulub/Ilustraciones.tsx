@@ -272,7 +272,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
         </Mapa>
         <Vineta />
         <Svg>
-          <TorrePetroleo x={300} y={1080} f={f} inicio={pe - 10} s={1.0} />
+          <TorrePetroleo x={300} y={1080} f={f} inicio={e.en("1978,") - 6} s={1.0} />
         </Svg>
         <Anio f={f} inicio={e.en("1978,") - 4} texto="1978" y={1380} />
         <Caja f={f} inicio={pe - 4} texto="Buscando petróleo" y={1510} fondo={ROJO_CAJA} tam={52} giro={-2} />

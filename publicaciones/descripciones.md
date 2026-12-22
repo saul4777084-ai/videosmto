@@ -1130,3 +1130,31 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   Sol ~85 °C, lado frío ~−233 °C; punto L2 a ~1,5 millones de km (casi 4 veces la distancia a la Luna); infrarrojo;
   primera imagen 11/7/2022 (SMACS 0723): un trozo de cielo como un grano de arena con el brazo estirado; galaxias
   cuya luz salió hace más de 13.000 millones de años. La nebulosa y el campo profundo del video son recreaciones.
+
+## reel-gagarin.mp4 — «Yuri Gagarin: la primera vuelta al mundo desde el espacio»
+> 🚀🌍 En 1961 un hombre de 27 años dio la vuelta a la Tierra en solo 108 minutos… y la URSS ocultó durante años cómo aterrizó de verdad 🤫 ¿Te habrías atrevido a ser el primero? Comenta 👇
+> #YuriGagarin #Vostok1 #Espacio #Astronautas #URSS #Mapas #Historia #Curiosidades
+- Voz de Gerardo (ElevenLabs), 61 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
+- Datos: 12/4/1961, Vostok 1 desde Baikonur (Kazajistán); Gagarin tenía 27 años; gritó «¡Poyejali!» («¡Vámonos!»);
+  apogeo ~327 km; ~27.400 km/h; órbita de 64,95° (traza calculada) sobre Siberia, el Pacífico y el sur de América;
+  frenado sobre África; se eyectó a ~7 km y bajó en paracaídas; aterrizó cerca de Engels (Sarátov), junto al Volga,
+  donde lo vieron Anna Tajtarova y su nieta Rita; 108 minutos; la FAI exigía aterrizar dentro de la nave y la URSS lo
+  ocultó hasta 1971.
+
+## reel-ecuador.mp4 — «¿Por qué los cohetes despegan cerca del ecuador?»
+> 🚀🌐 La Tierra gira a 1.670 km/h en el ecuador… y los cohetes aprovechan ese impulso GRATIS 😮 Por eso Europa lanza desde la selva y Rusia paga un alquiler millonario ¿Lo sabías? Comenta 👇
+> #Cohetes #Espacio #Ecuador #NASA #SpaceX #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 60 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
+- Datos: rotación ~1.670 km/h en el ecuador; lanzamientos hacia el este; Cabo Cañaveral (28,5° N) con el Atlántico al
+  este; Kurú, Guayana Francesa (5° N), base de la ESA; Baikonur (46° N, a ~5.100 km del ecuador) alquilado por Rusia a
+  Kazajistán por ~115 millones de dólares al año desde 1994; Wenchang, isla de Hainan (19,6° N), la base más moderna de
+  China (2016).
+
+## reel-chicxulub.mp4 — «Chicxulub: el asteroide que acabó con los dinosaurios»
+> ☄️🦖 Hace 66 millones de años una roca de 10 km cayó en México y abrió un cráter de 180 km… y se descubrió por casualidad buscando petróleo 😱 ¿Te imaginas un mundo con dinosaurios? Comenta 👇
+> #Chicxulub #Dinosaurios #Asteroide #Espacio #Mexico #Yucatan #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), 60 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
+- Datos: 66 millones de años; asteroide de ~10 km (Everest 8,8 km); cráter de ~180 km centrado cerca de Chicxulub
+  Puerto, mitad bajo tierra y mitad bajo el golfo; energía de miles de millones de bombas de Hiroshima; tsunamis de más
+  de 1 km cerca del impacto; polvo y azufre que oscurecieron el Sol durante años; se extinguió ~75 % de las especies;
+  descubierto por geofísicos de Pemex (Penfield y Camargo, 1978); anillo de cenotes sobre el borde del cráter.
