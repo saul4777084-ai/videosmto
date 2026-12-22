@@ -1,6 +1,6 @@
 import React, { useId } from "react";
 import { spring } from "remotion";
-import { geoInterpolate } from "d3-geo";
+import { geoDistance, geoInterpolate } from "d3-geo";
 import type { LonLat } from "./Globo";
 
 // Objetos dibujados para los vídeos de mapas del espacio (Punto Nemo, Skylab, meteorito de Cheliábinsk):
@@ -14,6 +14,48 @@ export const sombra = { filter: "drop-shadow(0 8px 14px rgba(0,0,0,0.6))" };
 export const denso = (a: LonLat, b: LonLat, n = 40): LonLat[] => {
   const i = geoInterpolate(a, b);
   return Array.from({ length: n + 1 }, (_, k) => i(k / n) as LonLat);
+};
+
+// punto y rumbo a lo largo de una ruta geográfica (t de 0 a 1), interpolando en la esfera y proyectando solo ese
+// punto: no salta al cruzar el corte de ±180° del mapa plano (enRuta interpola en pantalla y sí saltaría)
+export const enTraza = (
+  proyecta: (ll: LonLat) => [number, number] | null,
+  ruta: LonLat[],
+  t: number,
+): { x: number; y: number; ang: number; ll: LonLat } | null => {
+  const largos = ruta.slice(1).map((p, i) => geoDistance(ruta[i], p));
+  const total = largos.reduce((a, b) => a + b, 0);
+  const punto = (u: number): LonLat => {
+    let d = Math.max(0, Math.min(1, u)) * total;
+    for (let i = 0; i < largos.length; i++) {
+      if (d <= largos[i] || i === largos.length - 1) return geoInterpolate(ruta[i], ruta[i + 1])(largos[i] ? Math.min(1, d / largos[i]) : 0) as LonLat;
+      d -= largos[i];
+    }
+    return ruta[ruta.length - 1];
+  };
+  const ll = punto(t);
+  const a = proyecta(ll);
+  const b = proyecta(punto(Math.max(0, t - 0.004)));
+  if (!a) return null;
+  const ang = b && Math.hypot(a[0] - b[0], a[1] - b[1]) > 0.01 && Math.hypot(a[0] - b[0], a[1] - b[1]) < 300 ? (Math.atan2(a[1] - b[1], a[0] - b[0]) * 180) / Math.PI : 0;
+  return { x: a[0], y: a[1], ang, ll };
+};
+
+// tramo de una ruta hasta t (para dibujar solo lo recorrido, sin trucos de dasharray que fallan en el corte de ±180°)
+export const hasta = (ruta: LonLat[], t: number): LonLat[] => {
+  const largos = ruta.slice(1).map((p, i) => geoDistance(ruta[i], p));
+  const total = largos.reduce((a, b) => a + b, 0);
+  let d = Math.max(0, Math.min(1, t)) * total;
+  const out: LonLat[] = [ruta[0]];
+  for (let i = 0; i < largos.length; i++) {
+    if (d <= largos[i]) {
+      out.push(geoInterpolate(ruta[i], ruta[i + 1])(largos[i] ? d / largos[i] : 0) as LonLat);
+      return out;
+    }
+    out.push(ruta[i + 1]);
+    d -= largos[i];
+  }
+  return out;
 };
 
 // trazo que se dibuja de 0 a 1 (d = camino SVG de geoPath)
@@ -202,12 +244,12 @@ export const Avion: React.FC<{ x: number; y: number; ang: number; s?: number }> 
 );
 
 // cohete despegando (sube con «t» de 0 a 1 desde el suelo)
-export const Cohete: React.FC<{ x: number; y: number; f: number; t: number; s?: number }> = ({ x, y, f, t, s = 1 }) => {
+export const Cohete: React.FC<{ x: number; y: number; f: number; t: number; s?: number; rotulo?: string; giro?: number }> = ({ x, y, f, t, s = 1, rotulo = "USA", giro = 0 }) => {
   if (t <= 0) return null;
   const sube = t * t * 520;
   const llama = 1 + 0.2 * Math.sin(f * 2.3);
   return (
-    <g transform={`translate(${x} ${y - sube}) scale(${s})`} style={sombra}>
+    <g transform={`translate(${x + Math.sin((giro * Math.PI) / 180) * sube} ${y - Math.cos((giro * Math.PI) / 180) * sube}) rotate(${giro}) scale(${s})`} style={sombra}>
       <path d={`M -16 60 Q 0 ${60 + 90 * llama} 16 60 Z`} fill="#ffb02e" />
       <path d={`M -9 60 Q 0 ${60 + 50 * llama} 9 60 Z`} fill="#fff3b0" />
       <rect x={-16} y={-60} width={32} height={120} fill="#f4f4f4" stroke="#555" strokeWidth={3} />
@@ -215,7 +257,7 @@ export const Cohete: React.FC<{ x: number; y: number; f: number; t: number; s?: 
       <path d="M -16 30 L -34 64 L -16 56 Z M 16 30 L 34 64 L 16 56 Z" fill="#b71c1c" stroke="#555" strokeWidth={2} />
       <rect x={-16} y={-10} width={32} height={10} fill="#1a1a1a" />
       <text x={0} y={34} textAnchor="middle" fontFamily="system-ui" fontWeight={900} fontSize={14} fill="#1d4f91" transform="rotate(-90 0 30)">
-        USA
+        {rotulo}
       </text>
     </g>
   );
@@ -319,3 +361,120 @@ export const Sol: React.FC<{ x: number; y: number; f: number; r?: number; s?: nu
       <circle r={r} fill="#ffd54f" stroke="#ffb300" strokeWidth={6} />
     </g>
   );
+
+// cápsula Vostok: esfera con el módulo de servicio cónico (mira hacia la derecha; ang en grados)
+export const Vostok: React.FC<{ x: number; y: number; ang?: number; s?: number }> = ({ x, y, ang = 0, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) rotate(${ang}) scale(${s})`} style={sombra}>
+    <path d="M -30 -26 L -92 -40 L -92 40 L -30 26 Z" fill="#9aa3ad" stroke="#4a5563" strokeWidth={3} />
+    {[-60, -76].map((px) => (
+      <circle key={px} cx={px} cy={0} r={5} fill="#4a5563" />
+    ))}
+    <circle cx={8} cy={0} r={40} fill="#d9dde3" stroke="#4a5563" strokeWidth={3} />
+    <circle cx={20} cy={-12} r={9} fill="#26364f" stroke="#4a5563" strokeWidth={2} />
+    <path d="M -4 -38 L 4 -52 M 30 -26 L 46 -36" stroke="#4a5563" strokeWidth={3} />
+    <text x={4} y={22} textAnchor="middle" fontFamily="system-ui" fontWeight={900} fontSize={16} fill="#b71c1c">
+      CCCP
+    </text>
+  </g>
+);
+
+// astronauta bajando en paracaídas (con un leve vaivén)
+export const Paracaidista: React.FC<{ x: number; y: number; f: number; s?: number; abre?: number }> = ({ x, y, f, s = 1, abre = 1 }) => {
+  const vaiven = Math.sin(f / 9) * 6;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${vaiven}) scale(${s})`} style={sombra}>
+      <g transform={`translate(0 -150) scale(${0.2 + abre * 0.8} ${0.3 + abre * 0.7}) translate(0 150)`}>
+        <path d="M -120 -150 Q 0 -260 120 -150 Q 90 -168 60 -150 Q 30 -170 0 -150 Q -30 -170 -60 -150 Q -90 -168 -120 -150 Z" fill="#ff7043" stroke="#fff" strokeWidth={4} />
+        <path d="M -60 -150 Q 0 -230 60 -150" fill="#ffccbc" opacity={0.7} />
+      </g>
+      {[-110, -55, 55, 110].map((px) => (
+        <line key={px} x1={px * (0.2 + abre * 0.8)} y1={-150} x2={0} y2={-30} stroke="#eceff1" strokeWidth={2} />
+      ))}
+      <circle cx={0} cy={-20} r={16} fill="#f5f5f5" stroke="#90a4ae" strokeWidth={3} />
+      <rect x={-16} y={-6} width={32} height={46} rx={10} fill="#ff8a00" stroke="#b35f00" strokeWidth={3} />
+      <path d="M -12 40 L -16 72 M 12 40 L 16 72" stroke="#ff8a00" strokeWidth={10} strokeLinecap="round" />
+    </g>
+  );
+};
+
+// campesina y su nieta (siluetas sencillas que saludan)
+export const Campesinas: React.FC<{ x: number; y: number; f: number; inicio: number; s?: number }> = ({ x, y, f, inicio, s: e = 1 }) => {
+  const s = sale(f, inicio) * e;
+  if (s <= 0) return null;
+  const brazo = Math.sin(f / 5) * 18;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} style={sombra}>
+      {/* campesina con pañuelo */}
+      <g>
+        <path d="M -60 120 L -40 10 Q 0 -10 40 10 L 60 120 Z" fill="#6d4c41" stroke="#3e2723" strokeWidth={3} />
+        <rect x={-30} y={30} width={60} height={70} fill="#ef9a9a" opacity={0.6} />
+        <circle cx={0} cy={-20} r={26} fill="#f1c9a5" stroke="#3e2723" strokeWidth={2} />
+        <path d="M -30 -18 Q -28 -54 0 -54 Q 28 -54 30 -18 Q 20 -36 0 -38 Q -20 -36 -30 -18 Z" fill="#c62828" />
+        <line x1={36} y1={20} x2={70} y2={-20 + brazo} stroke="#6d4c41" strokeWidth={14} strokeLinecap="round" />
+      </g>
+      {/* nieta */}
+      <g transform="translate(110 40)">
+        <path d="M -32 80 L -22 10 Q 0 -2 22 10 L 32 80 Z" fill="#1e88e5" stroke="#0d47a1" strokeWidth={3} />
+        <circle cx={0} cy={-8} r={18} fill="#f1c9a5" stroke="#3e2723" strokeWidth={2} />
+        <path d="M -18 -10 Q -16 -32 0 -32 Q 16 -32 18 -10" fill="#8d6e63" />
+        <line x1={20} y1={20} x2={44} y2={-6 - brazo * 0.6} stroke="#1e88e5" strokeWidth={10} strokeLinecap="round" />
+      </g>
+    </g>
+  );
+};
+
+// satélite de comunicaciones (caja dorada con dos paneles)
+export const Satelite: React.FC<{ x: number; y: number; s?: number; giro?: number }> = ({ x, y, s = 1, giro = 0 }) => (
+  <g transform={`translate(${x} ${y}) rotate(${giro}) scale(${s})`} style={sombra}>
+    <rect x={-150} y={-24} width={100} height={48} fill="#1c3f8f" stroke="#cfd8e6" strokeWidth={3} />
+    <rect x={50} y={-24} width={100} height={48} fill="#1c3f8f" stroke="#cfd8e6" strokeWidth={3} />
+    {[-125, -100, -75, 75, 100, 125].map((px) => (
+      <line key={px} x1={px} y1={-24} x2={px} y2={24} stroke="#5c86d6" strokeWidth={2} />
+    ))}
+    <line x1={-50} y1={0} x2={-38} y2={0} stroke="#cfd8e6" strokeWidth={5} />
+    <line x1={38} y1={0} x2={50} y2={0} stroke="#cfd8e6" strokeWidth={5} />
+    <rect x={-38} y={-40} width={76} height={80} rx={6} fill="#d8a43a" stroke="#8a6a10" strokeWidth={3} />
+    <path d="M -18 -40 Q 0 -78 18 -40" fill="#eceff1" stroke="#8a929e" strokeWidth={3} />
+  </g>
+);
+
+// dinosaurio (tiranosaurio de perfil, mira a la derecha); «cae» de 0 a 1 lo tumba
+export const Dino: React.FC<{ x: number; y: number; s?: number; color?: string; cae?: number; f?: number }> = ({ x, y, s = 1, color = "#5d8a3a", cae = 0, f = 0 }) => {
+  const paso = cae > 0 ? 0 : Math.sin(f / 6) * 4;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${cae * 80}) scale(${s})`} style={sombra} opacity={1 - cae * 0.35}>
+      <path
+        d={`M -150 -40 Q -60 -70 -10 -90 Q 20 -150 70 -150 Q 120 -150 130 -120 L 132 -100 Q 100 -96 80 -100 L 78 -88 Q 96 -86 100 -74 Q 70 -70 50 -78 Q 40 -40 40 0 Q 30 40 10 50 L 16 ${100 + paso} L 40 ${110 + paso} L -6 ${112 + paso} L -16 56 Q -40 50 -50 40 L -60 ${100 - paso} L -36 ${110 - paso} L -80 ${112 - paso} L -76 20 Q -110 0 -150 -40 Z`}
+        fill={color}
+        stroke="#23361a"
+        strokeWidth={5}
+        strokeLinejoin="round"
+      />
+      <path d="M 44 -40 L 70 -28 L 66 -20" fill="none" stroke="#23361a" strokeWidth={6} strokeLinecap="round" />
+      <circle cx={92} cy={-128} r={7} fill={cae > 0.5 ? "none" : "#1a1a1a"} stroke="#1a1a1a" strokeWidth={3} />
+      {cae > 0.5 && <path d="M 86 -134 L 98 -122 M 98 -134 L 86 -122" stroke="#1a1a1a" strokeWidth={4} />}
+    </g>
+  );
+};
+
+// torre de perforación petrolera
+export const TorrePetroleo: React.FC<{ x: number; y: number; f: number; inicio: number; s?: number }> = ({ x, y, f, inicio, s: e = 1 }) => {
+  const s = sale(f, inicio) * e;
+  if (s <= 0) return null;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} style={sombra}>
+      <path d="M -70 120 L -14 -150 L 14 -150 L 70 120" fill="none" stroke="#37474f" strokeWidth={10} strokeLinejoin="round" />
+      {[-90, -30, 30, 90].map((py, i) => {
+        const w = 14 + ((py + 150) / 270) * 56;
+        return <line key={i} x1={-w} y1={py} x2={w} y2={py} stroke="#37474f" strokeWidth={6} />;
+      })}
+      <path d="M -50 60 L 30 -30 M 50 60 L -30 -30 M -38 0 L 22 -90 M 38 0 L -22 -90" stroke="#546e7a" strokeWidth={4} />
+      <rect x={-24} y={-176} width={48} height={28} fill="#f9a825" stroke="#37474f" strokeWidth={4} />
+      <rect x={-110} y={118} width={220} height={22} rx={6} fill="#455a64" />
+      <rect x={60} y={70} width={70} height={48} rx={6} fill="#c62828" stroke="#37474f" strokeWidth={3} />
+      <text x={95} y={102} textAnchor="middle" fontFamily="system-ui" fontWeight={900} fontSize={20} fill="#fff">
+        1978
+      </text>
+    </g>
+  );
+};

@@ -60,6 +60,8 @@ REGIONES = {
     "luxemburgo": (10, 525, 344, 9, 11),  # Luxemburgo y las ciudades fronterizas de Francia, Bélgica y Alemania
     "esperance": (7, 106, 74, 4, 4),  # Skylab: Esperance, Balladonia y Rawlinna (Australia Occidental)
     "cheliabinsk": (8, 168, 75, 7, 11),  # meteorito de 2013: Cheliábinsk y el lago Chebarkul
+    "yucatan": (8, 61, 109, 7, 7),  # cráter de Chicxulub, la península de Yucatán y el anillo de cenotes
+    "hainan": (8, 204, 111, 5, 6),  # isla de Hainan: base de lanzamiento de Wenchang
 }
 
 

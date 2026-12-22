@@ -120,6 +120,12 @@ import { DURACION_TOTAL as DURACION_RICOS } from "./Ricos/escenas";
 import { ReelUrss } from "./Urss/Reel";
 import { DURACION_TOTAL as DURACION_URSS } from "./Urss/escenas";
 import { ReelGrandes } from "./Grandes/Reel";
+import { ReelChicxulub } from "./Chicxulub/Reel";
+import { DURACION_TOTAL as DURACION_CHICXULUB } from "./Chicxulub/escenas";
+import { ReelEcuador } from "./Ecuador/Reel";
+import { DURACION_TOTAL as DURACION_ECUADOR } from "./Ecuador/escenas";
+import { ReelGagarin } from "./Gagarin/Reel";
+import { DURACION_TOTAL as DURACION_GAGARIN } from "./Gagarin/escenas";
 import { ReelMeteorito } from "./Meteorito/Reel";
 import { DURACION_TOTAL as DURACION_METEORITO } from "./Meteorito/escenas";
 import { ReelSkylab } from "./Skylab/Reel";
@@ -296,6 +302,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelRicos" component={ReelRicos} durationInFrames={DURACION_RICOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelUrss" component={ReelUrss} durationInFrames={DURACION_URSS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelGrandes" component={ReelGrandes} durationInFrames={DURACION_GRANDES} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelChicxulub" component={ReelChicxulub} durationInFrames={DURACION_CHICXULUB} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelEcuador" component={ReelEcuador} durationInFrames={DURACION_ECUADOR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelGagarin" component={ReelGagarin} durationInFrames={DURACION_GAGARIN} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMeteorito" component={ReelMeteorito} durationInFrames={DURACION_METEORITO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelSkylab" component={ReelSkylab} durationInFrames={DURACION_SKYLAB} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelNemo" component={ReelNemo} durationInFrames={DURACION_NEMO} fps={FPS} width={1080} height={1920} />
