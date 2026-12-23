@@ -330,6 +330,78 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 25 · ¿Qué le pasa a tu cerebro si lees 20 minutos al día durante 30 días?
+
+Composición `Leer30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/leer-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/leer-30-dias-efectos.mp4` · solo imagen:
+`out/leer-30-dias.mp4` · subtítulos aparte: `out/leer-30-dias.srt` (también van grabados) · texto para
+publicar: `out/leer-30-dias.txt` · guion con tiempos: `guiones/leer-30-dias.md`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/leer/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_leer.py public/leer/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_leer.sh                                    # imagen por tramos → out/leer-30-dias.mp4
+python3 tools/sintetizar_leer.py                        # música + efectos + voz → out/leer-30-dias-final.mp4
+node tools/fotos_leer.mjs carpeta 15                    # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma, su silla (la del vídeo de estar sentado) y su libro abierto; el móvil apartado en el suelo, letras de luz y anillos.
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (sentada leyendo, se vuelve holograma) · 1 día (letras de luz suben del libro al cerebro y se encienden tres anillos: sonidos, palabras e imágenes; el móvil boca abajo deja de avisar y la mente se calma en azul) · 1 semana (haz del libro a los ojos, atención y memoria; personajes, lugares y lo que pasó antes giran alrededor de la cabeza) · 2 semanas (el anillo de vocabulario se llena; hilo rosa entre corazón y cerebro) · 1 mes (anillo de 12 años y «+2 años»; 10 horas y dos libros terminados) · final (el móvil se aleja por el suelo y «¿QUÉ LIBRO ESTÁS LEYENDO?»).
+
+- Plazos orientativos. Fuente: Bavishi, Slade y Levy, Social Science & Medicine 2016 (12 años de seguimiento: quienes leían libros, ventaja de supervivencia de 23 meses; asociación, no causa).
+- Pose de lectura (sentada con el libro en las manos) y dónde va el libro: `src/videos/leer/pose.ts`.
+- Música tranquila a 72 ppm; hojas que pasan al ritmo de la animación, chispas de letras, avisos del móvil, latidos y relojes.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_leer.py` (luego vuelve a generar la voz y `tools/voz_leer.py`) |
+| Qué tomas tiene cada escena | `src/videos/leer/plan.json` |
+| Cámaras, luces y animación | `src/videos/leer/tomas.tsx` |
+| Poses | `src/videos/leer/pose.ts` |
+| Libro, letras de luz, hilos y colores | `src/videos/leer/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/leer/hud.tsx` |
+| Música y efectos | `tools/sintetizar_leer.py` |
+
+---
+
+# Vídeo 24 · ¿Qué le pasa a tu cuerpo si haces 1 minuto de plancha al día durante 30 días?
+
+Composición `Plancha30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/plancha-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/plancha-30-dias-efectos.mp4` · solo imagen:
+`out/plancha-30-dias.mp4` · subtítulos aparte: `out/plancha-30-dias.srt` (también van grabados) · texto para
+publicar: `out/plancha-30-dias.txt` · guion con tiempos: `guiones/plancha-30-dias.md`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/plancha/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_plancha.py public/plancha/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_plancha.sh                                    # imagen por tramos → out/plancha-30-dias.mp4
+python3 tools/sintetizar_plancha.py                        # música + efectos + voz → out/plancha-30-dias-final.mp4
+node tools/fotos_plancha.mjs carpeta 15                    # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma en plancha sobre su esterilla; solo los músculos del tronco que se encienden, una línea recta del cuerpo y anillos de luz (relojes de segundos y de 30 días, la faja del tronco y la zona lumbar).
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (en plancha, se vuelve holograma) · 1 día (se encienden abdomen, glúteos y hombros y aparece la línea recta; al rato, el cuerpo tiembla y el naranja pasa a rojo) · 1 semana (señales del cerebro a los músculos; el reloj de hoy llega más lejos que el del primer día) · 2 semanas (esqueleto y anillos alrededor de la cintura; la cadera hundida sube hasta la línea recta) · 1 mes (la zona lumbar pasa de rojo a verde; 30 marcas de un minuto) · final (la cadera sube y baja hasta alinearse, respiración con anillos y reloj de 60 segundos: «¿CUÁNTO AGUANTAS TÚ?»).
+
+- Plazos orientativos. Fuente: Saragiotto y col., Cochrane 2016 (29 ensayos, 2431 personas: el ejercicio de control motor del tronco mejora el dolor lumbar crónico frente a una intervención mínima); las primeras ganancias de fuerza son sobre todo nerviosas. Aviso final: con dolor de espalda u hombros, consultar.
+- Pose de plancha con manos y puntas de los pies fijas en el suelo y la cadera regulable (hundida, recta o alta) y temblor: `src/videos/plancha/pose.ts`. La persona admite ahora un ángulo de pie opcional (`pie` en `Pose`), que no cambia los vídeos anteriores.
+- Música a 96 ppm; tensión y temblor, latidos, chispas nerviosas, relojes, huesos y respiraciones.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_plancha.py` (luego vuelve a generar la voz y `tools/voz_plancha.py`) |
+| Qué tomas tiene cada escena | `src/videos/plancha/plan.json` |
+| Cámaras, luces y animación | `src/videos/plancha/tomas.tsx` |
+| Poses | `src/videos/plancha/pose.ts` |
+| Músculos del tronco, línea recta, esterilla y colores | `src/videos/plancha/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/plancha/hud.tsx` |
+| Música y efectos | `tools/sintetizar_plancha.py` |
+
+---
+
 # Vídeo 23 · ¿Qué le pasa a tu cuerpo si duermes una siesta de 20 minutos al día durante 30 días?
 
 Composición `Siesta30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
