@@ -113,7 +113,7 @@ const texParacaidas = () =>
   });
 
 // ---------- piezas ----------
-const Halo: React.FC<{ pos: V3; tam: number; color?: string; opacidad?: number }> = ({ pos, tam, color = "#ffffff", opacidad = 1 }) => (
+export const Halo: React.FC<{ pos: V3; tam: number; color?: string; opacidad?: number }> = ({ pos, tam, color = "#ffffff", opacidad = 1 }) => (
   <sprite position={pos} scale={[tam, tam, 1]}>
     <spriteMaterial map={texHalo()} color={color} transparent opacity={opacidad} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} fog={false} />
   </sprite>
@@ -352,7 +352,7 @@ const EnMarte: React.FC<{ cam: V3; mira: V3; fov?: number; sol?: { elevacion: nu
   </Escenario3D>
 );
 
-const Velocimetro: React.FC<{ f: number; inicio: number; fin: number; hasta: number; y: number; unidad: string }> = ({ f, inicio, fin, hasta, y, unidad }) => {
+export const Velocimetro: React.FC<{ f: number; inicio: number; fin: number; hasta: number; y: number; unidad: string }> = ({ f, inicio, fin, hasta, y, unidad }) => {
   if (f < inicio - 4) return null;
   const v = Math.round(interpolate(f, [inicio, fin], [0, hasta], clamp) / 100) * 100;
   return (
