@@ -62,6 +62,9 @@ REGIONES = {
     "cheliabinsk": (8, 168, 75, 7, 11),  # meteorito de 2013: Cheliábinsk y el lago Chebarkul
     "yucatan": (8, 61, 109, 7, 7),  # cráter de Chicxulub, la península de Yucatán y el anillo de cenotes
     "hainan": (8, 204, 111, 5, 6),  # isla de Hainan: base de lanzamiento de Wenchang
+    "eeuu": (6, 9, 21, 10, 7),  # Estados Unidos de California a Florida (reentrada del Columbia)
+    "texas": (8, 58, 102, 6, 5),  # este de Texas y Luisiana: restos del Columbia (Nacogdoches, Hemphill)
+    "tunguska": (8, 198, 71, 5, 5),  # río Podkamennaya Tunguska y Vanavara (explosión de 1908)
 }
 
 

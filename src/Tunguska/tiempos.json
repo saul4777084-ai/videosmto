@@ -1,0 +1,145 @@
+{
+  "duracion": 67.12,
+  "frases": [
+    {
+      "texto": "El 30 de junio de 1908, algo explotó sobre Siberia con la fuerza de mil bombas de Hiroshima.",
+      "palabras": [
+        0.0, 0.24, 0.56, 0.72, 1.12, 1.28, 2.72, 3.04, 3.68, 3.92, 4.48, 4.64,
+        4.8, 5.12, 5.28, 5.76, 6.08, 6.24
+      ],
+      "inicio": 0.0,
+      "segundos": 7.03,
+      "tiempos": [
+        0.0, 0.24, 0.56, 0.72, 1.12, 1.28, 2.72, 3.04, 3.68, 3.92, 4.48, 4.64,
+        4.8, 5.12, 5.28, 5.76, 6.08, 6.24
+      ]
+    },
+    {
+      "texto": "Fue aquí, junto al río Tunguska, en un bosque inmenso donde casi no vivía nadie.",
+      "palabras": [
+        7.28, 7.52, 8.0, 8.24, 8.32, 8.64, 9.6, 9.76, 9.84, 10.32, 10.88, 11.12,
+        11.44, 11.68, 12.16
+      ],
+      "inicio": 7.03,
+      "segundos": 5.44,
+      "tiempos": [
+        0.25, 0.49, 0.97, 1.21, 1.29, 1.61, 2.57, 2.73, 2.81, 3.29, 3.85, 4.09,
+        4.41, 4.65, 5.13
+      ]
+    },
+    {
+      "texto": "Una roca del espacio de unos 50 metros estalló a entre 5 y 10 kilómetros de altura, antes de tocar el suelo.",
+      "palabras": [
+        12.72, 13.04, 13.36, 13.6, 14.0, 14.16, 14.48, 15.12, 15.68, 16.32,
+        16.48, 16.8, 17.2, 17.36, 17.76, 18.32, 18.48, 19.04, 19.36, 19.52,
+        19.84, 20.0
+      ],
+      "inicio": 12.47,
+      "segundos": 7.84,
+      "tiempos": [
+        0.25, 0.57, 0.89, 1.13, 1.53, 1.69, 2.01, 2.65, 3.21, 3.85, 4.01, 4.33,
+        4.73, 4.89, 5.29, 5.85, 6.01, 6.57, 6.89, 7.05, 7.37, 7.53
+      ]
+    },
+    {
+      "texto": "La explosión tumbó 80 millones de árboles.",
+      "palabras": [20.56, 20.8, 21.36, 22.0, 22.56, 23.04, 23.2],
+      "inicio": 20.31,
+      "segundos": 3.36,
+      "tiempos": [0.25, 0.49, 1.05, 1.69, 2.25, 2.73, 2.89]
+    },
+    {
+      "texto": "Arrasó 2.150 kilómetros cuadrados: más que toda la Ciudad de México.",
+      "palabras": [
+        23.92, 24.64, 26.24, 26.88, 27.84, 28.08, 28.4, 28.64, 28.72, 29.12,
+        29.28
+      ],
+      "inicio": 23.67,
+      "segundos": 6.08,
+      "tiempos": [
+        0.25, 0.97, 2.57, 3.21, 4.17, 4.41, 4.73, 4.97, 5.05, 5.45, 5.61
+      ]
+    },
+    {
+      "texto": "A 65 kilómetros, en Vanavara, un hombre salió despedido de su silla y sintió que la camisa le ardía.",
+      "palabras": [
+        30.0, 30.24, 30.96, 31.6, 32.16, 32.72, 32.88, 33.12, 33.52, 34.08,
+        34.16, 34.4, 34.8, 34.96, 35.36, 35.52, 35.6, 36.08, 36.24
+      ],
+      "inicio": 29.75,
+      "segundos": 6.96,
+      "tiempos": [
+        0.25, 0.49, 1.21, 1.85, 2.41, 2.97, 3.13, 3.37, 3.77, 4.33, 4.41, 4.65,
+        5.05, 5.21, 5.61, 5.77, 5.85, 6.33, 6.49
+      ]
+    },
+    {
+      "texto": "La onda de choque se registró hasta en Inglaterra, a más de 5.000 kilómetros.",
+      "palabras": [
+        36.96, 37.2, 37.44, 37.6, 38.08, 38.24, 38.72, 38.96, 39.04, 39.84,
+        40.0, 40.16, 40.4, 41.12
+      ],
+      "inicio": 36.71,
+      "segundos": 4.96,
+      "tiempos": [
+        0.25, 0.49, 0.73, 0.89, 1.37, 1.53, 2.01, 2.25, 2.33, 3.13, 3.29, 3.45,
+        3.69, 4.41
+      ]
+    },
+    {
+      "texto": "Y durante varias noches, en Europa el cielo brilló tanto que se podía leer el periódico a medianoche.",
+      "palabras": [
+        41.92, 42.16, 42.48, 42.96, 43.52, 43.84, 44.24, 44.4, 44.8, 45.52,
+        45.84, 46.08, 46.24, 46.56, 46.88, 47.04, 47.6, 47.76
+      ],
+      "inicio": 41.67,
+      "segundos": 6.88,
+      "tiempos": [
+        0.25, 0.49, 0.81, 1.29, 1.85, 2.17, 2.57, 2.73, 3.13, 3.85, 4.17, 4.41,
+        4.57, 4.89, 5.21, 5.37, 5.93, 6.09
+      ]
+    },
+    {
+      "texto": "Pero la primera expedición científica no llegó hasta 19 años después.",
+      "palabras": [
+        48.8, 49.04, 49.2, 49.52, 50.16, 50.88, 51.04, 51.44, 51.76, 52.48, 52.8
+      ],
+      "inicio": 48.55,
+      "segundos": 4.64,
+      "tiempos": [
+        0.25, 0.49, 0.65, 0.97, 1.61, 2.33, 2.49, 2.89, 3.21, 3.93, 4.25
+      ]
+    },
+    {
+      "texto": "Y cuando llegaron... no había cráter. En el centro, los árboles seguían de pie, pero sin ramas.",
+      "palabras": [
+        53.44, 53.68, 53.92, 54.88, 55.2, 55.52, 56.24, 56.48, 56.72, 57.12,
+        57.28, 57.76, 58.24, 58.48, 58.88, 59.12, 59.36
+      ],
+      "inicio": 53.19,
+      "segundos": 6.56,
+      "tiempos": [
+        0.25, 0.49, 0.73, 1.69, 2.01, 2.33, 3.05, 3.29, 3.53, 3.93, 4.09, 4.57,
+        5.05, 5.29, 5.69, 5.93, 6.17
+      ]
+    },
+    {
+      "texto": "Si hubiera caído sobre una ciudad, la habría borrado del mapa.",
+      "palabras": [
+        60.0, 60.16, 60.64, 61.12, 61.36, 61.6, 62.24, 62.4, 62.88, 63.52, 63.76
+      ],
+      "inicio": 59.75,
+      "segundos": 4.24,
+      "tiempos": [
+        0.25, 0.41, 0.89, 1.37, 1.61, 1.85, 2.49, 2.65, 3.13, 3.77, 4.01
+      ]
+    },
+    {
+      "texto": "¿Crees que podría volver a pasar? Comenta.",
+      "palabras": [64.24, 64.72, 64.88, 65.28, 65.6, 65.76, 66.32],
+      "inicio": 63.99,
+      "segundos": 3.13,
+      "tiempos": [0.25, 0.73, 0.89, 1.29, 1.61, 1.77, 2.33]
+    }
+  ]
+}

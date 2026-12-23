@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1797902680.3821678,
-    "seen": 1797903645.1775784,
-    "ast_hash": "77ec73933b8fb10b008573cb305ea515",
+    "mtime": 1798043317.2195983,
+    "seen": 1798043807.5325818,
+    "ast_hash": "b6da2fb7e0c66ebb71c4a514a0eb0cba",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -4086,9 +4086,9 @@
     "semantic_hash": ""
   },
   "scripts/texturas_mapa.py": {
-    "mtime": 1797903013.1149757,
-    "seen": 1797903645.1768768,
-    "ast_hash": "46d7fc11cb4253e367ae8f96044815c3",
+    "mtime": 1798042988.423224,
+    "seen": 1798043807.5315297,
+    "ast_hash": "babb1acc93e271bcd4f8f35c1c8cfb38",
     "semantic_hash": ""
   },
   "src/MuestrasMapas/Muestras.tsx": {
@@ -4104,9 +4104,9 @@
     "semantic_hash": ""
   },
   "src/comun/tierra_fuentes.json": {
-    "mtime": 1797903075.7492146,
-    "seen": 1797903645.1778026,
-    "ast_hash": "4494346b96b121c58a59db0da37f4172",
+    "mtime": 1798043199.7059088,
+    "seen": 1798043807.5328565,
+    "ast_hash": "46fa87ff1190461a258cf58594eb2f1a",
     "semantic_hash": ""
   },
   "public/mapas/asia_alt.png": {
@@ -7656,9 +7656,9 @@
     "semantic_hash": ""
   },
   "src/comun/ObjetosEspacio.tsx": {
-    "mtime": 1797902817.2279396,
-    "seen": 1797903645.1777887,
-    "ast_hash": "b7868c85838e3af2dadec9cb09220840",
+    "mtime": 1798043745.493225,
+    "seen": 1798043807.532835,
+    "ast_hash": "9cf8313ea593df6c68c7a659fe2ce529",
     "semantic_hash": ""
   },
   "src/Meteorito/voz_texto.txt": {
@@ -8091,6 +8091,210 @@
     "mtime": 1797906713.8665733,
     "seen": 1797907036.0412498,
     "ast_hash": "d87c2a6f50a72a946af9ea7404608638",
+    "semantic_hash": ""
+  },
+  "src/Columbia/Ilustraciones.tsx": {
+    "mtime": 1798043745.329225,
+    "seen": 1798043807.5318196,
+    "ast_hash": "be317dc3786059ecc71c6bd2f5d5d782",
+    "semantic_hash": ""
+  },
+  "src/Columbia/Reel.tsx": {
+    "mtime": 1798043308.3964229,
+    "seen": 1798043807.531823,
+    "ast_hash": "d418bca51cebebb0508ac3b06876ce55",
+    "semantic_hash": ""
+  },
+  "src/Columbia/efectos.ts": {
+    "mtime": 1798043745.225225,
+    "seen": 1798043807.5318253,
+    "ast_hash": "9c3cca99cca50a3699392fc1e9f2ffce",
+    "semantic_hash": ""
+  },
+  "src/Columbia/escenas.ts": {
+    "mtime": 1798043745.241225,
+    "seen": 1798043807.5318274,
+    "ast_hash": "fcca93547f293a7f38c08ce40759d938",
+    "semantic_hash": ""
+  },
+  "src/Columbia/guion.json": {
+    "mtime": 1798043745.2492251,
+    "seen": 1798043807.5318305,
+    "ast_hash": "e515c0f9d0ac718fed73906792bc6f68",
+    "semantic_hash": ""
+  },
+  "src/Columbia/tiempos.json": {
+    "mtime": 1798043745.349225,
+    "seen": 1798043807.531833,
+    "ast_hash": "b25d86af1db441e4ebb18549306fab54",
+    "semantic_hash": ""
+  },
+  "src/Tunguska/Ilustraciones.tsx": {
+    "mtime": 1798043745.177225,
+    "seen": 1798043807.5326734,
+    "ast_hash": "53b91c50628cbbab7131a168312fb43a",
+    "semantic_hash": ""
+  },
+  "src/Tunguska/Reel.tsx": {
+    "mtime": 1798043308.4008574,
+    "seen": 1798043807.5326753,
+    "ast_hash": "5b525807592c0de63f22e2ff73459a34",
+    "semantic_hash": ""
+  },
+  "src/Tunguska/efectos.ts": {
+    "mtime": 1798043744.889225,
+    "seen": 1798043807.5326774,
+    "ast_hash": "f3660a3a184b046a5c435d0466831400",
+    "semantic_hash": ""
+  },
+  "src/Tunguska/escenas.ts": {
+    "mtime": 1798043744.945225,
+    "seen": 1798043807.53268,
+    "ast_hash": "718096a529f23e3ec908f6e9297b9760",
+    "semantic_hash": ""
+  },
+  "src/Tunguska/guion.json": {
+    "mtime": 1798043744.985225,
+    "seen": 1798043807.5326817,
+    "ast_hash": "68a4d8bb9872e2d29779916e8fd34bd1",
+    "semantic_hash": ""
+  },
+  "src/Tunguska/tiempos.json": {
+    "mtime": 1798043745.205225,
+    "seen": 1798043807.5326838,
+    "ast_hash": "709764bca9f4a9609a1757d394f444ce",
+    "semantic_hash": ""
+  },
+  "src/Columbia/voz_texto.txt": {
+    "mtime": 1798043032.686973,
+    "seen": 1798043807.5334637,
+    "ast_hash": "4c7e4fb4fd60888af9867043e451820e",
+    "semantic_hash": ""
+  },
+  "src/Tunguska/voz_texto.txt": {
+    "mtime": 1798043032.6891828,
+    "seen": 1798043807.533553,
+    "ast_hash": "25b2dcc88e946f81f8f1dad8355535f3",
+    "semantic_hash": ""
+  },
+  "public/mapas/eeuu_alt.png": {
+    "mtime": 1798043018.421182,
+    "seen": 1798043807.5337248,
+    "ast_hash": "c6695129dacf22180f6693ef1ac6ac8b",
+    "semantic_hash": ""
+  },
+  "public/mapas/eeuu_dibujo.jpg": {
+    "mtime": 1798043160.7371902,
+    "seen": 1798043807.533727,
+    "ast_hash": "9cc0a62a77e0108ea79f411a6a95921c",
+    "semantic_hash": ""
+  },
+  "public/mapas/eeuu_mapa.jpg": {
+    "mtime": 1798043159.8011901,
+    "seen": 1798043807.533729,
+    "ast_hash": "db759136eaf9d35c45bb0108da408277",
+    "semantic_hash": ""
+  },
+  "public/mapas/eeuu_relieve.jpg": {
+    "mtime": 1798043155.98519,
+    "seen": 1798043807.533765,
+    "ast_hash": "c55bed66713ebbcb19136382d6189da7",
+    "semantic_hash": ""
+  },
+  "public/mapas/eeuu_satelite.jpg": {
+    "mtime": 1798043154.73319,
+    "seen": 1798043807.533767,
+    "ast_hash": "38b0a46e9640b220c2a40c96d4a09d0d",
+    "semantic_hash": ""
+  },
+  "public/mapas/texas_alt.png": {
+    "mtime": 1798043172.337191,
+    "seen": 1798043807.533975,
+    "ast_hash": "05559a9d9842023e28dec5b4400b8a94",
+    "semantic_hash": ""
+  },
+  "public/mapas/texas_dibujo.jpg": {
+    "mtime": 1798043182.1691916,
+    "seen": 1798043807.5339766,
+    "ast_hash": "dc6f70b9cd4197b8e0d73850238c3fec",
+    "semantic_hash": ""
+  },
+  "public/mapas/texas_mapa.jpg": {
+    "mtime": 1798043181.8011916,
+    "seen": 1798043807.5339782,
+    "ast_hash": "0683a31739ee8e69084989d484d0c403",
+    "semantic_hash": ""
+  },
+  "public/mapas/texas_relieve.jpg": {
+    "mtime": 1798043180.6171916,
+    "seen": 1798043807.5339801,
+    "ast_hash": "0e2f623866bb1f73ba156f927d076cdc",
+    "semantic_hash": ""
+  },
+  "public/mapas/texas_satelite.jpg": {
+    "mtime": 1798043180.2051914,
+    "seen": 1798043807.5339823,
+    "ast_hash": "7cc17b16ffa7f4e2f007d5507df583cd",
+    "semantic_hash": ""
+  },
+  "public/mapas/tunguska_alt.png": {
+    "mtime": 1798043189.8691921,
+    "seen": 1798043807.5339837,
+    "ast_hash": "3ef33e60adfaede1ea96abf7b4797b04",
+    "semantic_hash": ""
+  },
+  "public/mapas/tunguska_dibujo.jpg": {
+    "mtime": 1798043199.693787,
+    "seen": 1798043807.5339859,
+    "ast_hash": "c094d21b3aa72b650d60651734d96238",
+    "semantic_hash": ""
+  },
+  "public/mapas/tunguska_mapa.jpg": {
+    "mtime": 1798043199.3211925,
+    "seen": 1798043807.5339878,
+    "ast_hash": "98b4c6c0ff6b4b20d22972cbc5fa6823",
+    "semantic_hash": ""
+  },
+  "public/mapas/tunguska_relieve.jpg": {
+    "mtime": 1798043198.1171925,
+    "seen": 1798043807.5339894,
+    "ast_hash": "7b4aa9bcba04b5cb26c98e5fcb5faf2f",
+    "semantic_hash": ""
+  },
+  "public/mapas/tunguska_satelite.jpg": {
+    "mtime": 1798043197.7171924,
+    "seen": 1798043807.533991,
+    "ast_hash": "7064eff4e55acdd4ab26f4bd05ea8717",
+    "semantic_hash": ""
+  },
+  "public/voz/columbia.mp3": {
+    "mtime": 1798043082.0891857,
+    "seen": 1798043807.534401,
+    "ast_hash": "c0d91d9bc13138d23805267f4fdf541f",
+    "semantic_hash": ""
+  },
+  "public/voz/tunguska.mp3": {
+    "mtime": 1798043082.5611856,
+    "seen": 1798043807.5345254,
+    "ast_hash": "d6021556fcbe1c0b05b906bfb87f6df3",
+    "semantic_hash": ""
+  },
+  "videos/reel-chicxulub.mp4": {
+    "mtime": 1797913247.1789615,
+    "seen": 1798043807.534584,
+    "ast_hash": "7af4854bfaa96d5391cbd9fa55bae229",
+    "semantic_hash": ""
+  },
+  "videos/reel-ecuador.mp4": {
+    "mtime": 1797913097.7149527,
+    "seen": 1798043807.5346196,
+    "ast_hash": "128e719bf82fcb337ea8a5c658ddfa6b",
+    "semantic_hash": ""
+  },
+  "videos/reel-gagarin.mp4": {
+    "mtime": 1797912967.506945,
+    "seen": 1798043807.5346267,
+    "ast_hash": "0faf14cd4cbc2aff69b2fa9cbbd88506",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
