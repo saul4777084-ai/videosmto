@@ -1,0 +1,11 @@
+¿Qué le pasa a tu cerebro si lees veinte minutos al día durante treinta días? <break time="0.5s" /> Solo tú, una silla y un libro. Vamos a verlo por dentro.
+<break time="1.5s" />
+Un día. Al leer, tu cerebro convierte letras en sonidos, palabras e imágenes. <break time="0.3s" /> Y mientras lees, dejas el móvil a un lado y tu mente se calma.
+<break time="1.5s" />
+Una semana. Seguir una historia entrena tu atención y tu memoria. <break time="0.3s" /> Recuerdas personajes, lugares y lo que pasó antes.
+<break time="1.5s" />
+Dos semanas. Aprendes palabras nuevas sin darte cuenta. <break time="0.3s" /> Y practicas ponerte en el lugar de otras personas.
+<break time="1.5s" />
+Un mes. Un estudio que siguió a miles de personas mayores durante doce años encontró que quienes leían libros vivían casi dos años más. <break time="0.3s" /> Y en un mes sumas diez horas de lectura: uno o dos libros.
+<break time="1.5s" />
+Busca un sitio tranquilo y deja el móvil lejos. <break time="0.4s" /> Lee lo que te guste: también cuenta. <break time="0.4s" /> ¿Qué libro estás leyendo?

@@ -208,7 +208,7 @@ export const Atleta: React.FC<EstadoAtleta> = ({
             <Flujo curva={curvaArteriaPierna()} mat={m.globulo} n={16} t={t} vel={velSangre} tam={0.0055} on={sangre} desfase={0.3} />
           </>
         )}
-        <group position={[0, -PIERNA, 0]} rotation={[pose.muslo[k] - pose.rodilla[k], 0, 0]}>
+        <group position={[0, -PIERNA, 0]} rotation={[pose.muslo[k] - pose.rodilla[k] + (pose.pie ?? 0), 0, 0]}>
           {piezas(geoPie())}
         </group>
       </group>

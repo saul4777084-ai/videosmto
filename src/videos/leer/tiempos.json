@@ -1,0 +1,686 @@
+{
+ "duracion": 66.05,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 10.62
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 10.62,
+   "fin": 22.6
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 22.6,
+   "fin": 32.71
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 32.71,
+   "fin": 40.81
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 40.81,
+   "fin": 55.64
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 55.64,
+   "fin": 66.05
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cerebro si lees 20 minutos al día durante 30 días?",
+   "voz": "¿Qué le pasa a tu cerebro si lees veinte minutos al día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.57,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.69,
+    0.79,
+    0.97,
+    1.13,
+    1.23,
+    1.61,
+    1.85,
+    2.11,
+    2.41,
+    2.85,
+    3.07,
+    3.25,
+    3.51,
+    3.95
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Solo tú, una silla y un libro. Vamos a verlo por dentro.",
+   "voz": "Solo tú, una silla y un libro. Vamos a verlo por dentro.",
+   "inicio": 5.07,
+   "fin": 9.72,
+   "pausa": 0.0,
+   "palabras": [
+    5.1,
+    5.48,
+    6.24,
+    6.4,
+    6.78,
+    7.32,
+    7.46,
+    8.34,
+    8.64,
+    8.86,
+    9.12,
+    9.3
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Al leer, tu cerebro convierte letras en sonidos, palabras e imágenes.",
+   "voz": "Un día. Al leer, tu cerebro convierte letras en sonidos, palabras e imágenes.",
+   "inicio": 11.22,
+   "fin": 17.64,
+   "pausa": 0.3,
+   "palabras": [
+    11.25,
+    11.37,
+    12.55,
+    12.79,
+    13.39,
+    13.41,
+    13.77,
+    14.21,
+    14.69,
+    14.91,
+    15.85,
+    16.13,
+    16.95
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Y mientras lees, dejas el móvil a un lado y tu mente se calma.",
+   "voz": "Y mientras lees, dejas el móvil a un lado y tu mente se calma.",
+   "inicio": 17.94,
+   "fin": 21.7,
+   "pausa": 0.0,
+   "palabras": [
+    17.97,
+    18.07,
+    18.33,
+    19.05,
+    19.37,
+    19.55,
+    19.81,
+    19.93,
+    20.03,
+    20.29,
+    20.61,
+    20.75,
+    21.01,
+    21.25
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Seguir una historia entrena tu atención y tu memoria.",
+   "voz": "Una semana. Seguir una historia entrena tu atención y tu memoria.",
+   "inicio": 23.2,
+   "fin": 27.73,
+   "pausa": 0.3,
+   "palabras": [
+    23.23,
+    23.45,
+    24.35,
+    24.67,
+    24.81,
+    25.21,
+    25.87,
+    26.01,
+    26.37,
+    26.93,
+    27.13
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Recuerdas personajes, lugares y lo que pasó antes.",
+   "voz": "Recuerdas personajes, lugares y lo que pasó antes.",
+   "inicio": 28.03,
+   "fin": 31.81,
+   "pausa": 0.0,
+   "palabras": [
+    28.06,
+    28.66,
+    29.86,
+    30.16,
+    30.78,
+    30.88,
+    31.0,
+    31.22
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Aprendes palabras nuevas sin darte cuenta.",
+   "voz": "Dos semanas. Aprendes palabras nuevas sin darte cuenta.",
+   "inicio": 33.31,
+   "fin": 36.85,
+   "pausa": 0.3,
+   "palabras": [
+    33.34,
+    33.6,
+    34.58,
+    35.08,
+    35.3,
+    35.78,
+    36.06,
+    36.32
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y practicas ponerte en el lugar de otras personas.",
+   "voz": "Y practicas ponerte en el lugar de otras personas.",
+   "inicio": 37.15,
+   "fin": 39.91,
+   "pausa": 0.0,
+   "palabras": [
+    37.19,
+    37.35,
+    37.75,
+    38.23,
+    38.43,
+    38.55,
+    38.77,
+    38.95,
+    39.17
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. Un estudio que siguió a miles de personas mayores durante 12 años encontró que quienes leían libros vivían casi 2 años más.",
+   "voz": "Un mes. Un estudio que siguió a miles de personas mayores durante doce años encontró que quienes leían libros vivían casi dos años más.",
+   "inicio": 41.41,
+   "fin": 50.27,
+   "pausa": 0.3,
+   "palabras": [
+    41.44,
+    41.66,
+    42.58,
+    42.78,
+    43.08,
+    43.38,
+    43.74,
+    43.82,
+    44.1,
+    44.32,
+    44.62,
+    45.12,
+    45.42,
+    45.88,
+    46.32,
+    47.0,
+    47.16,
+    47.44,
+    47.88,
+    48.4,
+    48.82,
+    49.24,
+    49.54,
+    49.82
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y en un mes sumas 10 horas de lectura: uno o dos libros.",
+   "voz": "Y en un mes sumas diez horas de lectura: uno o dos libros.",
+   "inicio": 50.57,
+   "fin": 54.74,
+   "pausa": 0.0,
+   "palabras": [
+    50.6,
+    50.84,
+    50.92,
+    51.06,
+    51.28,
+    51.82,
+    52.06,
+    52.3,
+    52.46,
+    53.3,
+    53.62,
+    54.02,
+    54.22
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Busca un sitio tranquilo y deja el móvil lejos.",
+   "voz": "Busca un sitio tranquilo y deja el móvil lejos.",
+   "inicio": 56.24,
+   "fin": 59.21,
+   "pausa": 0.4,
+   "palabras": [
+    56.27,
+    56.81,
+    56.97,
+    57.19,
+    57.83,
+    58.03,
+    58.29,
+    58.41,
+    58.67
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Lee lo que te guste: también cuenta.",
+   "voz": "Lee lo que te guste: también cuenta.",
+   "inicio": 59.61,
+   "fin": 61.91,
+   "pausa": 0.4,
+   "palabras": [
+    59.64,
+    59.98,
+    60.08,
+    60.2,
+    60.3,
+    61.0,
+    61.3
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Qué libro estás leyendo?",
+   "voz": "¿Qué libro estás leyendo?",
+   "inicio": 62.31,
+   "fin": 63.45,
+   "pausa": 0.0,
+   "palabras": [
+    62.34,
+    62.46,
+    62.68,
+    62.94
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cerebro",
+   "inicio": 0.6,
+   "fin": 1.61,
+   "palabras": [
+    0.6,
+    0.69,
+    0.79,
+    0.97,
+    1.13,
+    1.23
+   ]
+  },
+  {
+   "texto": "si lees 20 minutos",
+   "inicio": 1.61,
+   "fin": 2.85,
+   "palabras": [
+    1.61,
+    1.85,
+    2.11,
+    2.41
+   ]
+  },
+  {
+   "texto": "al día durante 30 días?",
+   "inicio": 2.85,
+   "fin": 4.57,
+   "palabras": [
+    2.85,
+    3.07,
+    3.25,
+    3.51,
+    3.95
+   ]
+  },
+  {
+   "texto": "Solo tú, una silla y un libro.",
+   "inicio": 5.1,
+   "fin": 8.34,
+   "palabras": [
+    5.1,
+    5.48,
+    6.24,
+    6.4,
+    6.78,
+    7.32,
+    7.46
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 8.34,
+   "fin": 9.72,
+   "palabras": [
+    8.34,
+    8.64,
+    8.86,
+    9.12,
+    9.3
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 11.25,
+   "fin": 12.55,
+   "palabras": [
+    11.25,
+    11.37
+   ]
+  },
+  {
+   "texto": "Al leer, tu cerebro convierte letras en sonidos,",
+   "inicio": 12.55,
+   "fin": 15.85,
+   "palabras": [
+    12.55,
+    12.79,
+    13.39,
+    13.41,
+    13.77,
+    14.21,
+    14.69,
+    14.91
+   ]
+  },
+  {
+   "texto": "palabras e imágenes.",
+   "inicio": 15.85,
+   "fin": 17.64,
+   "palabras": [
+    15.85,
+    16.13,
+    16.95
+   ]
+  },
+  {
+   "texto": "Y mientras lees,",
+   "inicio": 17.97,
+   "fin": 19.05,
+   "palabras": [
+    17.97,
+    18.07,
+    18.33
+   ]
+  },
+  {
+   "texto": "dejas el móvil a un lado",
+   "inicio": 19.05,
+   "fin": 20.29,
+   "palabras": [
+    19.05,
+    19.37,
+    19.55,
+    19.81,
+    19.93,
+    20.03
+   ]
+  },
+  {
+   "texto": "y tu mente se calma.",
+   "inicio": 20.29,
+   "fin": 21.7,
+   "palabras": [
+    20.29,
+    20.61,
+    20.75,
+    21.01,
+    21.25
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 23.23,
+   "fin": 24.35,
+   "palabras": [
+    23.23,
+    23.45
+   ]
+  },
+  {
+   "texto": "Seguir una historia entrena",
+   "inicio": 24.35,
+   "fin": 25.87,
+   "palabras": [
+    24.35,
+    24.67,
+    24.81,
+    25.21
+   ]
+  },
+  {
+   "texto": "tu atención y tu memoria.",
+   "inicio": 25.87,
+   "fin": 27.73,
+   "palabras": [
+    25.87,
+    26.01,
+    26.37,
+    26.93,
+    27.13
+   ]
+  },
+  {
+   "texto": "Recuerdas personajes, lugares y lo que pasó antes.",
+   "inicio": 28.06,
+   "fin": 31.81,
+   "palabras": [
+    28.06,
+    28.66,
+    29.86,
+    30.16,
+    30.78,
+    30.88,
+    31.0,
+    31.22
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 33.34,
+   "fin": 34.58,
+   "palabras": [
+    33.34,
+    33.6
+   ]
+  },
+  {
+   "texto": "Aprendes palabras nuevas sin darte cuenta.",
+   "inicio": 34.58,
+   "fin": 36.85,
+   "palabras": [
+    34.58,
+    35.08,
+    35.3,
+    35.78,
+    36.06,
+    36.32
+   ]
+  },
+  {
+   "texto": "Y practicas ponerte",
+   "inicio": 37.19,
+   "fin": 38.23,
+   "palabras": [
+    37.19,
+    37.35,
+    37.75
+   ]
+  },
+  {
+   "texto": "en el lugar de otras personas.",
+   "inicio": 38.23,
+   "fin": 39.91,
+   "palabras": [
+    38.23,
+    38.43,
+    38.55,
+    38.77,
+    38.95,
+    39.17
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 41.44,
+   "fin": 42.58,
+   "palabras": [
+    41.44,
+    41.66
+   ]
+  },
+  {
+   "texto": "Un estudio que siguió a miles",
+   "inicio": 42.58,
+   "fin": 44.1,
+   "palabras": [
+    42.58,
+    42.78,
+    43.08,
+    43.38,
+    43.74,
+    43.82
+   ]
+  },
+  {
+   "texto": "de personas mayores durante 12 años",
+   "inicio": 44.1,
+   "fin": 46.32,
+   "palabras": [
+    44.1,
+    44.32,
+    44.62,
+    45.12,
+    45.42,
+    45.88
+   ]
+  },
+  {
+   "texto": "encontró que quienes leían libros",
+   "inicio": 46.32,
+   "fin": 48.4,
+   "palabras": [
+    46.32,
+    47.0,
+    47.16,
+    47.44,
+    47.88
+   ]
+  },
+  {
+   "texto": "vivían casi 2 años más.",
+   "inicio": 48.4,
+   "fin": 50.27,
+   "palabras": [
+    48.4,
+    48.82,
+    49.24,
+    49.54,
+    49.82
+   ]
+  },
+  {
+   "texto": "Y en un mes sumas",
+   "inicio": 50.6,
+   "fin": 51.82,
+   "palabras": [
+    50.6,
+    50.84,
+    50.92,
+    51.06,
+    51.28
+   ]
+  },
+  {
+   "texto": "10 horas de lectura:",
+   "inicio": 51.82,
+   "fin": 53.3,
+   "palabras": [
+    51.82,
+    52.06,
+    52.3,
+    52.46
+   ]
+  },
+  {
+   "texto": "uno o dos libros.",
+   "inicio": 53.3,
+   "fin": 54.74,
+   "palabras": [
+    53.3,
+    53.62,
+    54.02,
+    54.22
+   ]
+  },
+  {
+   "texto": "Busca un sitio tranquilo",
+   "inicio": 56.27,
+   "fin": 57.83,
+   "palabras": [
+    56.27,
+    56.81,
+    56.97,
+    57.19
+   ]
+  },
+  {
+   "texto": "y deja el móvil lejos.",
+   "inicio": 57.83,
+   "fin": 59.21,
+   "palabras": [
+    57.83,
+    58.03,
+    58.29,
+    58.41,
+    58.67
+   ]
+  },
+  {
+   "texto": "Lee lo que te guste: también cuenta.",
+   "inicio": 59.64,
+   "fin": 61.91,
+   "palabras": [
+    59.64,
+    59.98,
+    60.08,
+    60.2,
+    60.3,
+    61.0,
+    61.3
+   ]
+  },
+  {
+   "texto": "¿Qué libro estás leyendo?",
+   "inicio": 62.34,
+   "fin": 63.45,
+   "palabras": [
+    62.34,
+    62.46,
+    62.68,
+    62.94
+   ]
+  }
+ ]
+}

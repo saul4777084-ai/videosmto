@@ -1,0 +1,691 @@
+{
+ "duracion": 62.84,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 9.66
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 9.66,
+   "fin": 19.89
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 19.89,
+   "fin": 28.81
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 28.81,
+   "fin": 38.06
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 38.06,
+   "fin": 49.99
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 49.99,
+   "fin": 62.84
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si haces 1 minuto de plancha al día durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si haces un minuto de plancha al día durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.68,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.7,
+    0.8,
+    1.0,
+    1.14,
+    1.24,
+    1.58,
+    1.84,
+    2.06,
+    2.22,
+    2.56,
+    2.66,
+    3.06,
+    3.22,
+    3.42,
+    3.72,
+    4.08
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Sin pesas y sin máquinas. Vamos a verlo por dentro.",
+   "voz": "Sin pesas y sin máquinas. Vamos a verlo por dentro.",
+   "inicio": 5.18,
+   "fin": 8.76,
+   "pausa": 0.0,
+   "palabras": [
+    5.21,
+    5.41,
+    5.97,
+    6.29,
+    6.47,
+    7.31,
+    7.71,
+    7.91,
+    8.17,
+    8.33
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Tu abdomen, tus glúteos y tus hombros trabajan a la vez para mantenerte recto.",
+   "voz": "Un día. Tu abdomen, tus glúteos y tus hombros trabajan a la vez para mantenerte recto.",
+   "inicio": 10.26,
+   "fin": 16.17,
+   "pausa": 0.3,
+   "palabras": [
+    10.29,
+    10.53,
+    11.41,
+    11.59,
+    12.35,
+    12.41,
+    12.99,
+    13.15,
+    13.31,
+    13.67,
+    14.29,
+    14.37,
+    14.43,
+    14.65,
+    14.89,
+    15.45
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Y al rato, tus músculos empiezan a temblar.",
+   "voz": "Y al rato, tus músculos empiezan a temblar.",
+   "inicio": 16.47,
+   "fin": 18.99,
+   "pausa": 0.0,
+   "palabras": [
+    16.47,
+    16.55,
+    16.67,
+    17.01,
+    17.43,
+    17.87,
+    18.41,
+    18.53
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Tu cerebro aprende a activar mejor esos músculos.",
+   "voz": "Una semana. Tu cerebro aprende a activar mejor esos músculos.",
+   "inicio": 20.49,
+   "fin": 24.47,
+   "pausa": 0.3,
+   "palabras": [
+    20.53,
+    20.77,
+    21.85,
+    21.99,
+    22.37,
+    22.85,
+    22.93,
+    23.35,
+    23.77,
+    23.93
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Por eso ya aguantas unos segundos más que el primer día.",
+   "voz": "Por eso ya aguantas unos segundos más que el primer día.",
+   "inicio": 24.77,
+   "fin": 27.91,
+   "pausa": 0.0,
+   "palabras": [
+    24.8,
+    25.0,
+    25.2,
+    25.4,
+    25.8,
+    26.18,
+    26.64,
+    26.92,
+    27.1,
+    27.24,
+    27.46
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Los músculos de tu tronco sujetan mejor la columna.",
+   "voz": "Dos semanas. Los músculos de tu tronco sujetan mejor la columna.",
+   "inicio": 29.41,
+   "fin": 33.99,
+   "pausa": 0.3,
+   "palabras": [
+    29.44,
+    30.08,
+    31.06,
+    31.32,
+    31.72,
+    31.92,
+    32.06,
+    32.4,
+    32.98,
+    33.3,
+    33.46
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y mantener la espalda recta te cuesta menos.",
+   "voz": "Y mantener la espalda recta te cuesta menos.",
+   "inicio": 34.29,
+   "fin": 37.16,
+   "pausa": 0.0,
+   "palabras": [
+    34.32,
+    34.76,
+    35.08,
+    35.3,
+    35.64,
+    36.1,
+    36.3,
+    36.64
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. En personas con dolor lumbar, los ejercicios de control del tronco ayudan a reducir el dolor.",
+   "voz": "Un mes. En personas con dolor lumbar, los ejercicios de control del tronco ayudan a reducir el dolor.",
+   "inicio": 38.66,
+   "fin": 45.27,
+   "pausa": 0.3,
+   "palabras": [
+    38.69,
+    39.15,
+    39.99,
+    40.21,
+    40.47,
+    40.79,
+    41.01,
+    41.81,
+    41.83,
+    42.37,
+    42.55,
+    42.91,
+    43.09,
+    43.53,
+    44.15,
+    44.23,
+    44.63,
+    44.79
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y lo has conseguido con solo 30 minutos en todo el mes.",
+   "voz": "Y lo has conseguido con solo treinta minutos en todo el mes.",
+   "inicio": 45.57,
+   "fin": 49.09,
+   "pausa": 0.0,
+   "palabras": [
+    45.57,
+    45.65,
+    45.79,
+    45.91,
+    46.45,
+    46.73,
+    46.97,
+    47.39,
+    47.89,
+    48.19,
+    48.51,
+    48.69
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Mantén la cadera alineada y no aguantes la respiración.",
+   "voz": "Mantén la cadera alineada y no aguantes la respiración.",
+   "inicio": 50.59,
+   "fin": 54.16,
+   "pausa": 0.4,
+   "palabras": [
+    50.62,
+    51.26,
+    51.44,
+    51.76,
+    52.32,
+    52.76,
+    52.88,
+    53.24,
+    53.46
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Si te duele la espalda o los hombros, consulta antes con un profesional.",
+   "voz": "Si te duele la espalda o los hombros, consulta antes con un profesional.",
+   "inicio": 54.56,
+   "fin": 58.76,
+   "pausa": 0.4,
+   "palabras": [
+    54.59,
+    54.87,
+    55.01,
+    55.29,
+    55.39,
+    55.95,
+    56.13,
+    56.27,
+    57.01,
+    57.57,
+    57.79,
+    58.03,
+    58.15
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Cuánto aguantas tú?",
+   "voz": "¿Cuánto aguantas tú?",
+   "inicio": 59.16,
+   "fin": 60.24,
+   "pausa": 0.0,
+   "palabras": [
+    59.19,
+    59.55,
+    59.89
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 1.58,
+   "palabras": [
+    0.6,
+    0.7,
+    0.8,
+    1.0,
+    1.14,
+    1.24
+   ]
+  },
+  {
+   "texto": "si haces 1 minuto de plancha",
+   "inicio": 1.58,
+   "fin": 3.06,
+   "palabras": [
+    1.58,
+    1.84,
+    2.06,
+    2.22,
+    2.56,
+    2.66
+   ]
+  },
+  {
+   "texto": "al día durante 30 días?",
+   "inicio": 3.06,
+   "fin": 4.68,
+   "palabras": [
+    3.06,
+    3.22,
+    3.42,
+    3.72,
+    4.08
+   ]
+  },
+  {
+   "texto": "Sin pesas y sin máquinas.",
+   "inicio": 5.21,
+   "fin": 7.31,
+   "palabras": [
+    5.21,
+    5.41,
+    5.97,
+    6.29,
+    6.47
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 7.31,
+   "fin": 8.76,
+   "palabras": [
+    7.31,
+    7.71,
+    7.91,
+    8.17,
+    8.33
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 10.29,
+   "fin": 11.41,
+   "palabras": [
+    10.29,
+    10.53
+   ]
+  },
+  {
+   "texto": "Tu abdomen, tus glúteos y tus hombros trabajan",
+   "inicio": 11.41,
+   "fin": 14.29,
+   "palabras": [
+    11.41,
+    11.59,
+    12.35,
+    12.41,
+    12.99,
+    13.15,
+    13.31,
+    13.67
+   ]
+  },
+  {
+   "texto": "a la vez para mantenerte recto.",
+   "inicio": 14.29,
+   "fin": 16.17,
+   "palabras": [
+    14.29,
+    14.37,
+    14.43,
+    14.65,
+    14.89,
+    15.45
+   ]
+  },
+  {
+   "texto": "Y al rato,",
+   "inicio": 16.47,
+   "fin": 17.01,
+   "palabras": [
+    16.47,
+    16.55,
+    16.67
+   ]
+  },
+  {
+   "texto": "tus músculos empiezan a temblar.",
+   "inicio": 17.01,
+   "fin": 18.99,
+   "palabras": [
+    17.01,
+    17.43,
+    17.87,
+    18.41,
+    18.53
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 20.53,
+   "fin": 21.85,
+   "palabras": [
+    20.53,
+    20.77
+   ]
+  },
+  {
+   "texto": "Tu cerebro aprende",
+   "inicio": 21.85,
+   "fin": 22.85,
+   "palabras": [
+    21.85,
+    21.99,
+    22.37
+   ]
+  },
+  {
+   "texto": "a activar mejor esos músculos.",
+   "inicio": 22.85,
+   "fin": 24.47,
+   "palabras": [
+    22.85,
+    22.93,
+    23.35,
+    23.77,
+    23.93
+   ]
+  },
+  {
+   "texto": "Por eso ya aguantas unos segundos",
+   "inicio": 24.8,
+   "fin": 26.64,
+   "palabras": [
+    24.8,
+    25.0,
+    25.2,
+    25.4,
+    25.8,
+    26.18
+   ]
+  },
+  {
+   "texto": "más que el primer día.",
+   "inicio": 26.64,
+   "fin": 27.91,
+   "palabras": [
+    26.64,
+    26.92,
+    27.1,
+    27.24,
+    27.46
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 29.44,
+   "fin": 31.06,
+   "palabras": [
+    29.44,
+    30.08
+   ]
+  },
+  {
+   "texto": "Los músculos de tu tronco",
+   "inicio": 31.06,
+   "fin": 32.4,
+   "palabras": [
+    31.06,
+    31.32,
+    31.72,
+    31.92,
+    32.06
+   ]
+  },
+  {
+   "texto": "sujetan mejor la columna.",
+   "inicio": 32.4,
+   "fin": 33.99,
+   "palabras": [
+    32.4,
+    32.98,
+    33.3,
+    33.46
+   ]
+  },
+  {
+   "texto": "Y mantener la espalda",
+   "inicio": 34.32,
+   "fin": 35.64,
+   "palabras": [
+    34.32,
+    34.76,
+    35.08,
+    35.3
+   ]
+  },
+  {
+   "texto": "recta te cuesta menos.",
+   "inicio": 35.64,
+   "fin": 37.16,
+   "palabras": [
+    35.64,
+    36.1,
+    36.3,
+    36.64
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 38.69,
+   "fin": 39.99,
+   "palabras": [
+    38.69,
+    39.15
+   ]
+  },
+  {
+   "texto": "En personas con dolor lumbar,",
+   "inicio": 39.99,
+   "fin": 41.81,
+   "palabras": [
+    39.99,
+    40.21,
+    40.47,
+    40.79,
+    41.01
+   ]
+  },
+  {
+   "texto": "los ejercicios de control del tronco",
+   "inicio": 41.81,
+   "fin": 43.53,
+   "palabras": [
+    41.81,
+    41.83,
+    42.37,
+    42.55,
+    42.91,
+    43.09
+   ]
+  },
+  {
+   "texto": "ayudan a reducir el dolor.",
+   "inicio": 43.53,
+   "fin": 45.27,
+   "palabras": [
+    43.53,
+    44.15,
+    44.23,
+    44.63,
+    44.79
+   ]
+  },
+  {
+   "texto": "Y lo has conseguido con solo",
+   "inicio": 45.57,
+   "fin": 46.97,
+   "palabras": [
+    45.57,
+    45.65,
+    45.79,
+    45.91,
+    46.45,
+    46.73
+   ]
+  },
+  {
+   "texto": "30 minutos en todo el mes.",
+   "inicio": 46.97,
+   "fin": 49.09,
+   "palabras": [
+    46.97,
+    47.39,
+    47.89,
+    48.19,
+    48.51,
+    48.69
+   ]
+  },
+  {
+   "texto": "Mantén la cadera alineada",
+   "inicio": 50.62,
+   "fin": 52.32,
+   "palabras": [
+    50.62,
+    51.26,
+    51.44,
+    51.76
+   ]
+  },
+  {
+   "texto": "y no aguantes la respiración.",
+   "inicio": 52.32,
+   "fin": 54.16,
+   "palabras": [
+    52.32,
+    52.76,
+    52.88,
+    53.24,
+    53.46
+   ]
+  },
+  {
+   "texto": "Si te duele",
+   "inicio": 54.59,
+   "fin": 55.29,
+   "palabras": [
+    54.59,
+    54.87,
+    55.01
+   ]
+  },
+  {
+   "texto": "la espalda o los hombros,",
+   "inicio": 55.29,
+   "fin": 57.01,
+   "palabras": [
+    55.29,
+    55.39,
+    55.95,
+    56.13,
+    56.27
+   ]
+  },
+  {
+   "texto": "consulta antes con un profesional.",
+   "inicio": 57.01,
+   "fin": 58.76,
+   "palabras": [
+    57.01,
+    57.57,
+    57.79,
+    58.03,
+    58.15
+   ]
+  },
+  {
+   "texto": "¿Cuánto aguantas tú?",
+   "inicio": 59.19,
+   "fin": 60.24,
+   "palabras": [
+    59.19,
+    59.55,
+    59.89
+   ]
+  }
+ ]
+}

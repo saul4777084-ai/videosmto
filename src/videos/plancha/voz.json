@@ -1,0 +1,255 @@
+{
+ "audio": "voz_elevenlabs.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si haces 1 minuto de plancha al día durante 30 días?",
+   "a": 0.06,
+   "b": 4.14,
+   "dur": 4.08,
+   "palabras": [
+    0,
+    0.1,
+    0.2,
+    0.4,
+    0.54,
+    0.64,
+    0.98,
+    1.24,
+    1.46,
+    1.62,
+    1.96,
+    2.06,
+    2.46,
+    2.62,
+    2.82,
+    3.12,
+    3.48
+   ]
+  },
+  {
+   "texto": "Sin pesas y sin máquinas. Vamos a verlo por dentro.",
+   "a": 4.73,
+   "b": 8.31,
+   "dur": 3.58,
+   "palabras": [
+    0.03,
+    0.23,
+    0.79,
+    1.11,
+    1.29,
+    2.13,
+    2.53,
+    2.73,
+    2.99,
+    3.15
+   ]
+  },
+  {
+   "texto": "1 día. Tu abdomen, tus glúteos y tus hombros trabajan a la vez para mantenerte recto.",
+   "a": 9.91,
+   "b": 15.82,
+   "dur": 5.91,
+   "palabras": [
+    0.03,
+    0.27,
+    1.15,
+    1.33,
+    2.09,
+    2.15,
+    2.73,
+    2.89,
+    3.05,
+    3.41,
+    4.03,
+    4.11,
+    4.17,
+    4.39,
+    4.63,
+    5.19
+   ]
+  },
+  {
+   "texto": "Y al rato, tus músculos empiezan a temblar.",
+   "a": 16.1,
+   "b": 18.62,
+   "dur": 2.52,
+   "palabras": [
+    0,
+    0.08,
+    0.2,
+    0.54,
+    0.96,
+    1.4,
+    1.94,
+    2.06
+   ]
+  },
+  {
+   "texto": "1 semana. Tu cerebro aprende a activar mejor esos músculos.",
+   "a": 20.36,
+   "b": 24.34,
+   "dur": 3.98,
+   "palabras": [
+    0.04,
+    0.28,
+    1.36,
+    1.5,
+    1.88,
+    2.36,
+    2.44,
+    2.86,
+    3.28,
+    3.44
+   ]
+  },
+  {
+   "texto": "Por eso ya aguantas unos segundos más que el primer día.",
+   "a": 24.85,
+   "b": 27.99,
+   "dur": 3.14,
+   "palabras": [
+    0.03,
+    0.23,
+    0.43,
+    0.63,
+    1.03,
+    1.41,
+    1.87,
+    2.15,
+    2.33,
+    2.47,
+    2.69
+   ]
+  },
+  {
+   "texto": "2 semanas. Los músculos de tu tronco sujetan mejor la columna.",
+   "a": 29.11,
+   "b": 33.69,
+   "dur": 4.58,
+   "palabras": [
+    0.03,
+    0.67,
+    1.65,
+    1.91,
+    2.31,
+    2.51,
+    2.65,
+    2.99,
+    3.57,
+    3.89,
+    4.05
+   ]
+  },
+  {
+   "texto": "Y mantener la espalda recta te cuesta menos.",
+   "a": 33.85,
+   "b": 36.72,
+   "dur": 2.87,
+   "palabras": [
+    0.03,
+    0.47,
+    0.79,
+    1.01,
+    1.35,
+    1.81,
+    2.01,
+    2.35
+   ]
+  },
+  {
+   "texto": "1 mes. En personas con dolor lumbar, los ejercicios de control del tronco ayudan a reducir el dolor.",
+   "a": 38.21,
+   "b": 44.82,
+   "dur": 6.61,
+   "palabras": [
+    0.03,
+    0.49,
+    1.33,
+    1.55,
+    1.81,
+    2.13,
+    2.35,
+    3.15,
+    3.17,
+    3.71,
+    3.89,
+    4.25,
+    4.43,
+    4.87,
+    5.49,
+    5.57,
+    5.97,
+    6.13
+   ]
+  },
+  {
+   "texto": "Y lo has conseguido con solo 30 minutos en todo el mes.",
+   "a": 45.3,
+   "b": 48.82,
+   "dur": 3.52,
+   "palabras": [
+    0,
+    0.08,
+    0.22,
+    0.34,
+    0.88,
+    1.16,
+    1.4,
+    1.82,
+    2.32,
+    2.62,
+    2.94,
+    3.12
+   ]
+  },
+  {
+   "texto": "Mantén la cadera alineada y no aguantes la respiración.",
+   "a": 50.17,
+   "b": 53.74,
+   "dur": 3.57,
+   "palabras": [
+    0.03,
+    0.67,
+    0.85,
+    1.17,
+    1.73,
+    2.17,
+    2.29,
+    2.65,
+    2.87
+   ]
+  },
+  {
+   "texto": "Si te duele la espalda o los hombros, consulta antes con un profesional.",
+   "a": 54.19,
+   "b": 58.39,
+   "dur": 4.2,
+   "palabras": [
+    0.03,
+    0.31,
+    0.45,
+    0.73,
+    0.83,
+    1.39,
+    1.57,
+    1.71,
+    2.45,
+    3.01,
+    3.23,
+    3.47,
+    3.59
+   ]
+  },
+  {
+   "texto": "¿Cuánto aguantas tú?",
+   "a": 59.17,
+   "b": 60.25,
+   "dur": 1.08,
+   "palabras": [
+    0.03,
+    0.39,
+    0.73
+   ]
+  }
+ ]
+}

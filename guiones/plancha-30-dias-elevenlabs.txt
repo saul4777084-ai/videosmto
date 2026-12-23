@@ -1,0 +1,11 @@
+¿Qué le pasa a tu cuerpo si haces un minuto de plancha al día durante treinta días? <break time="0.5s" /> Sin pesas y sin máquinas. Vamos a verlo por dentro.
+<break time="1.5s" />
+Un día. Tu abdomen, tus glúteos y tus hombros trabajan a la vez para mantenerte recto. <break time="0.3s" /> Y al rato, tus músculos empiezan a temblar.
+<break time="1.5s" />
+Una semana. Tu cerebro aprende a activar mejor esos músculos. <break time="0.3s" /> Por eso ya aguantas unos segundos más que el primer día.
+<break time="1.5s" />
+Dos semanas. Los músculos de tu tronco sujetan mejor la columna. <break time="0.3s" /> Y mantener la espalda recta te cuesta menos.
+<break time="1.5s" />
+Un mes. En personas con dolor lumbar, los ejercicios de control del tronco ayudan a reducir el dolor. <break time="0.3s" /> Y lo has conseguido con solo treinta minutos en todo el mes.
+<break time="1.5s" />
+Mantén la cadera alineada y no aguantes la respiración. <break time="0.4s" /> Si te duele la espalda o los hombros, consulta antes con un profesional. <break time="0.4s" /> ¿Cuánto aguantas tú?

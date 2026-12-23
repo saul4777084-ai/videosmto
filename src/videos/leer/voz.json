@@ -1,0 +1,256 @@
+{
+ "audio": "voz_elevenlabs.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cerebro si lees 20 minutos al día durante 30 días?",
+   "a": 0.07,
+   "b": 4.04,
+   "dur": 3.97,
+   "palabras": [
+    0,
+    0.09,
+    0.19,
+    0.37,
+    0.53,
+    0.63,
+    1.01,
+    1.25,
+    1.51,
+    1.81,
+    2.25,
+    2.47,
+    2.65,
+    2.91,
+    3.35
+   ]
+  },
+  {
+   "texto": "Solo tú, una silla y un libro. Vamos a verlo por dentro.",
+   "a": 4.65,
+   "b": 9.3,
+   "dur": 4.65,
+   "palabras": [
+    0.03,
+    0.41,
+    1.17,
+    1.33,
+    1.71,
+    2.25,
+    2.39,
+    3.27,
+    3.57,
+    3.79,
+    4.05,
+    4.23
+   ]
+  },
+  {
+   "texto": "1 día. Al leer, tu cerebro convierte letras en sonidos, palabras e imágenes.",
+   "a": 11.07,
+   "b": 17.49,
+   "dur": 6.42,
+   "palabras": [
+    0.03,
+    0.15,
+    1.33,
+    1.57,
+    2.17,
+    2.19,
+    2.55,
+    2.99,
+    3.47,
+    3.69,
+    4.63,
+    4.91,
+    5.73
+   ]
+  },
+  {
+   "texto": "Y mientras lees, dejas el móvil a un lado y tu mente se calma.",
+   "a": 18.01,
+   "b": 21.77,
+   "dur": 3.76,
+   "palabras": [
+    0.03,
+    0.13,
+    0.39,
+    1.11,
+    1.43,
+    1.61,
+    1.87,
+    1.99,
+    2.09,
+    2.35,
+    2.67,
+    2.81,
+    3.07,
+    3.31
+   ]
+  },
+  {
+   "texto": "1 semana. Seguir una historia entrena tu atención y tu memoria.",
+   "a": 23.61,
+   "b": 28.14,
+   "dur": 4.53,
+   "palabras": [
+    0.03,
+    0.25,
+    1.15,
+    1.47,
+    1.61,
+    2.01,
+    2.67,
+    2.81,
+    3.17,
+    3.73,
+    3.93
+   ]
+  },
+  {
+   "texto": "Recuerdas personajes, lugares y lo que pasó antes.",
+   "a": 28.57,
+   "b": 32.35,
+   "dur": 3.78,
+   "palabras": [
+    0.03,
+    0.63,
+    1.83,
+    2.13,
+    2.75,
+    2.85,
+    2.97,
+    3.19
+   ]
+  },
+  {
+   "texto": "2 semanas. Aprendes palabras nuevas sin darte cuenta.",
+   "a": 34.17,
+   "b": 37.71,
+   "dur": 3.54,
+   "palabras": [
+    0.03,
+    0.29,
+    1.27,
+    1.77,
+    1.99,
+    2.47,
+    2.75,
+    3.01
+   ]
+  },
+  {
+   "texto": "Y practicas ponerte en el lugar de otras personas.",
+   "a": 38.08,
+   "b": 40.84,
+   "dur": 2.76,
+   "palabras": [
+    0.04,
+    0.2,
+    0.6,
+    1.08,
+    1.28,
+    1.4,
+    1.62,
+    1.8,
+    2.02
+   ]
+  },
+  {
+   "texto": "1 mes. Un estudio que siguió a miles de personas mayores durante 12 años encontró que quienes leían libros vivían casi 2 años más.",
+   "a": 42.79,
+   "b": 51.65,
+   "dur": 8.86,
+   "palabras": [
+    0.03,
+    0.25,
+    1.17,
+    1.37,
+    1.67,
+    1.97,
+    2.33,
+    2.41,
+    2.69,
+    2.91,
+    3.21,
+    3.71,
+    4.01,
+    4.47,
+    4.91,
+    5.59,
+    5.75,
+    6.03,
+    6.47,
+    6.99,
+    7.41,
+    7.83,
+    8.13,
+    8.41
+   ]
+  },
+  {
+   "texto": "Y en un mes sumas 10 horas de lectura: uno o dos libros.",
+   "a": 52.05,
+   "b": 56.22,
+   "dur": 4.17,
+   "palabras": [
+    0.03,
+    0.27,
+    0.35,
+    0.49,
+    0.71,
+    1.25,
+    1.49,
+    1.73,
+    1.89,
+    2.73,
+    3.05,
+    3.45,
+    3.65
+   ]
+  },
+  {
+   "texto": "Busca un sitio tranquilo y deja el móvil lejos.",
+   "a": 57.69,
+   "b": 60.66,
+   "dur": 2.97,
+   "palabras": [
+    0.03,
+    0.57,
+    0.73,
+    0.95,
+    1.59,
+    1.79,
+    2.05,
+    2.17,
+    2.43
+   ]
+  },
+  {
+   "texto": "Lee lo que te guste: también cuenta.",
+   "a": 61.21,
+   "b": 63.51,
+   "dur": 2.3,
+   "palabras": [
+    0.03,
+    0.37,
+    0.47,
+    0.59,
+    0.69,
+    1.39,
+    1.69
+   ]
+  },
+  {
+   "texto": "¿Qué libro estás leyendo?",
+   "a": 64.25,
+   "b": 65.39,
+   "dur": 1.14,
+   "palabras": [
+    0.03,
+    0.15,
+    0.37,
+    0.63
+   ]
+  }
+ ]
+}

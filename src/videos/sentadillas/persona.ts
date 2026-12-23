@@ -231,6 +231,8 @@ export type Pose = {
   /** por pierna [izquierda, derecha]: muslo hacia delante (rad) y flexión de rodilla (rad) */
   muslo: [number, number];
   rodilla: [number, number];
+  /** ángulo del pie respecto al suelo (rad, + puntas hacia abajo); por defecto, plano */
+  pie?: number;
 };
 
 /**

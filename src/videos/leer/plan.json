@@ -1,0 +1,64 @@
+{
+  "escenas": {
+    "intro": [
+      {
+        "toma": "intro"
+      }
+    ],
+    "dia1": [
+      {
+        "toma": "letras"
+      },
+      {
+        "toma": "calma",
+        "frase": "Y mientras",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "sem1": [
+      {
+        "toma": "atencion"
+      },
+      {
+        "toma": "recuerda",
+        "frase": "Recuerdas",
+        "palabra": "Recuerdas",
+        "adelanto": 0.35
+      }
+    ],
+    "sem2": [
+      {
+        "toma": "palabras"
+      },
+      {
+        "toma": "lugar",
+        "frase": "Y practicas",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "mes1": [
+      {
+        "toma": "estudio"
+      },
+      {
+        "toma": "horas",
+        "frase": "Y en un mes",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "final": [
+      {
+        "toma": "consejos"
+      },
+      {
+        "toma": "final",
+        "frase": "Lee lo que",
+        "palabra": "Lee",
+        "adelanto": 0.35
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "escenas": {
+    "intro": [
+      {
+        "toma": "intro"
+      }
+    ],
+    "dia1": [
+      {
+        "toma": "trabaja"
+      },
+      {
+        "toma": "tiembla",
+        "frase": "Y al rato",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "sem1": [
+      {
+        "toma": "activa"
+      },
+      {
+        "toma": "aguanta",
+        "frase": "Por eso",
+        "palabra": "Por",
+        "adelanto": 0.35
+      }
+    ],
+    "sem2": [
+      {
+        "toma": "columna"
+      },
+      {
+        "toma": "espalda",
+        "frase": "Y mantener",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "mes1": [
+      {
+        "toma": "estudio"
+      },
+      {
+        "toma": "treinta",
+        "frase": "Y lo has",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "final": [
+      {
+        "toma": "consejos"
+      },
+      {
+        "toma": "final",
+        "frase": "Si te duele",
+        "palabra": "Si",
+        "adelanto": 0.35
+      }
+    ]
+  }
+}
