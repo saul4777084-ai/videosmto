@@ -1159,23 +1159,20 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   de 1 km cerca del impacto; polvo y azufre que oscurecieron el Sol durante años; se extinguió ~75 % de las especies;
   descubierto por geofísicos de Pemex (Penfield y Camargo, 1978); anillo de cenotes sobre el borde del cráter.
 
-## reel-columbia.mp4 — «Columbia: el transbordador que se desintegró a 16 minutos de casa»
-> 🚀💔 Un trozo de espuma de menos de un kilo condenó al transbordador Columbia… y se desintegró sobre Texas a solo 16 minutos de aterrizar. Entre los restos, unos gusanos seguían vivos 🪱 ¿Conocías esta historia? Comenta 👇
-> #Columbia #NASA #Transbordador #Espacio #Astronautas #Mapas #Historia #Curiosidades
-- Voz de Gerardo (ElevenLabs), 69 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
-- Datos (informe CAIB): STS-107, despegue 16/1/2003 desde el Centro Espacial Kennedy; a los 81,7 s un trozo de espuma
-  del tanque externo golpeó el borde del ala izquierda; los ingenieros lo vieron en vídeo pero la dirección lo
-  consideró sin riesgo; reentrada el 1/2/2003 sobre el Pacífico (~27.000 km/h); desprendimientos vistos sobre
-  California; trayectoria por Nevada, Utah, Arizona, Nuevo México y Texas; pérdida de señal a ~61 km de altura; 7
-  astronautas; aterrizaje previsto en Florida 16 minutos después; +25.000 personas en la búsqueda y +84.000 piezas en
-  Texas y Luisiana; los gusanos C. elegans de un experimento sobrevivieron. La trayectoria del mapa es aproximada.
+## reel-marte7.mp4 — «Los 7 minutos de terror: el aterrizaje del Perseverance en Marte»
+> 🔴🚀 Durante 7 minutos la NASA no pudo hacer NADA… y un robot de más de 1.000 kg caía sobre Marte a casi 20.000 km/h. Paracaídas con un mensaje secreto, grúa voladora y un helicóptero escondido 🚁 ¿Te habrías atrevido? Comenta A o B 👇
+> #Marte #Perseverance #NASA #Espacio #Ingenuity #Astronomia #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 79 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/JPL, Mars 2020): 18/2/2021, cráter Jezero; ~1.025 kg; entrada a ~19.500 km/h; señal de ~11 min;
+  escudo a ~1.300 °C; paracaídas de 21,5 m a ~1.500 km/h con «Dare Mighty Things» en binario; navegación por imagen
+  del terreno; grúa voladora con cables de ~6,4 m que luego se estrelló lejos; Ingenuity voló el 19/4/2021.
+  El patrón del paracaídas del vídeo es una recreación.
 
-## reel-tunguska.mp4 — «Tunguska: la explosión que tumbó 80 millones de árboles»
-> ☄️🌲 En 1908 algo explotó sobre Siberia con la fuerza de 1.000 bombas de Hiroshima: arrasó más terreno que toda la Ciudad de México… y no dejó cráter 😱 ¿Crees que podría volver a pasar? Comenta 👇
-> #Tunguska #Meteorito #Asteroide #Siberia #Espacio #Mapas #Historia #Curiosidades
-- Voz de Gerardo (ElevenLabs), 67 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
-- Datos: 30/6/1908; epicentro 60,886° N 101,894° E junto al río Podkamennaya Tunguska; objeto de ~50-60 m que estalló
-  a 5-10 km de altura; 10-15 megatones (~1.000 Hiroshimas); ~80 millones de árboles en ~2.150 km² (CDMX ~1.485 km²);
-  en Vanavara (~65 km) S. Semiónov salió despedido de su silla y sintió que la camisa le ardía; la onda de presión se
-  registró en Gran Bretaña (~5.700 km); noches brillantes en Europa; primera expedición científica de Leonid Kulik en
-  1927; sin cráter y con árboles en pie sin ramas en el centro. La forma de la zona y el río del mapa son aproximados.
+## reel-estacion.mp4 — «La Estación Espacial Internacional: la casa que da vueltas a la Tierra»
+> 🛰️ Ahora mismo, a 400 km sobre tu cabeza, hay gente viviendo a 28.000 km/h. Ven 16 amaneceres al día, beben su propio sudor reciclado… y en 2030 la harán caer al océano 🌊 ¿Te irías a vivir allí 6 meses? Comenta A o B 👇
+> #EstacionEspacial #ISS #NASA #Espacio #Astronautas #Universo #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 75 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/ESA): ~400 km; ~28.000 km/h; una vuelta cada ~90 min (16 amaneceres al día); 109 m, casi como un campo
+  de fútbol; ~420 t; más de 40 vuelos de montaje; ocupada sin interrupción desde el 2/11/2000; recicla ~98 % del
+  agua (sudor, vapor y orina); sacos de dormir atados a la pared; ~2 h de ejercicio al día; más de 100.000 millones
+  de dólares (el objeto más caro construido); la NASA prevé hacerla caer hacia 2030 en el Pacífico Sur (Punto Nemo).
