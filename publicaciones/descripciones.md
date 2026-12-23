@@ -1158,3 +1158,24 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   Puerto, mitad bajo tierra y mitad bajo el golfo; energía de miles de millones de bombas de Hiroshima; tsunamis de más
   de 1 km cerca del impacto; polvo y azufre que oscurecieron el Sol durante años; se extinguió ~75 % de las especies;
   descubierto por geofísicos de Pemex (Penfield y Camargo, 1978); anillo de cenotes sobre el borde del cráter.
+
+## reel-columbia.mp4 — «Columbia: el transbordador que se desintegró a 16 minutos de casa»
+> 🚀💔 Un trozo de espuma de menos de un kilo condenó al transbordador Columbia… y se desintegró sobre Texas a solo 16 minutos de aterrizar. Entre los restos, unos gusanos seguían vivos 🪱 ¿Conocías esta historia? Comenta 👇
+> #Columbia #NASA #Transbordador #Espacio #Astronautas #Mapas #Historia #Curiosidades
+- Voz de Gerardo (ElevenLabs), 69 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
+- Datos (informe CAIB): STS-107, despegue 16/1/2003 desde el Centro Espacial Kennedy; a los 81,7 s un trozo de espuma
+  del tanque externo golpeó el borde del ala izquierda; los ingenieros lo vieron en vídeo pero la dirección lo
+  consideró sin riesgo; reentrada el 1/2/2003 sobre el Pacífico (~27.000 km/h); desprendimientos vistos sobre
+  California; trayectoria por Nevada, Utah, Arizona, Nuevo México y Texas; pérdida de señal a ~61 km de altura; 7
+  astronautas; aterrizaje previsto en Florida 16 minutos después; +25.000 personas en la búsqueda y +84.000 piezas en
+  Texas y Luisiana; los gusanos C. elegans de un experimento sobrevivieron. La trayectoria del mapa es aproximada.
+
+## reel-tunguska.mp4 — «Tunguska: la explosión que tumbó 80 millones de árboles»
+> ☄️🌲 En 1908 algo explotó sobre Siberia con la fuerza de 1.000 bombas de Hiroshima: arrasó más terreno que toda la Ciudad de México… y no dejó cráter 😱 ¿Crees que podría volver a pasar? Comenta 👇
+> #Tunguska #Meteorito #Asteroide #Siberia #Espacio #Mapas #Historia #Curiosidades
+- Voz de Gerardo (ElevenLabs), 67 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
+- Datos: 30/6/1908; epicentro 60,886° N 101,894° E junto al río Podkamennaya Tunguska; objeto de ~50-60 m que estalló
+  a 5-10 km de altura; 10-15 megatones (~1.000 Hiroshimas); ~80 millones de árboles en ~2.150 km² (CDMX ~1.485 km²);
+  en Vanavara (~65 km) S. Semiónov salió despedido de su silla y sintió que la camisa le ardía; la onda de presión se
+  registró en Gran Bretaña (~5.700 km); noches brillantes en Europa; primera expedición científica de Leonid Kulik en
+  1927; sin cráter y con árboles en pie sin ramas en el centro. La forma de la zona y el río del mapa son aproximados.
