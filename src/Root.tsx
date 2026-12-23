@@ -1,3 +1,5 @@
+import { ReelMarte7 } from "./Marte7/Reel";
+import { DURACION_TOTAL as DURACION_MARTE7 } from "./Marte7/escenas";
 import { ReelWebb } from "./Webb/Reel";
 import { DURACION_TOTAL as DURACION_WEBB } from "./Webb/escenas";
 import { ReelVoyager } from "./Voyager/Reel";
@@ -383,6 +385,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelApolo13" component={ReelApolo13} durationInFrames={DURACION_APOLO13} fps={30} width={1080} height={1920} />
       <Composition id="ReelVoyager" component={ReelVoyager} durationInFrames={DURACION_VOYAGER} fps={30} width={1080} height={1920} />
       <Composition id="ReelWebb" component={ReelWebb} durationInFrames={DURACION_WEBB} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMarte7" component={ReelMarte7} durationInFrames={DURACION_MARTE7} fps={30} width={1080} height={1920} />
     </>
   );
 };
