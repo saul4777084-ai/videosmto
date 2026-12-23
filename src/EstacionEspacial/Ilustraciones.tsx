@@ -286,7 +286,7 @@ const Ejercicio: React.FC<{ f: number; dos: number; huesos: number; musculos: nu
           <div style={{ color: "#fff", fontWeight: 900, fontSize: 34 }}>{txt}</div>
         </div>
       ))}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 640, textAlign: "center", fontSize: 90, transform: `rotate(${Math.sin(f * 0.3) * 6}deg)` }}>🏃</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 560, textAlign: "center", fontSize: 80, transform: `rotate(${Math.sin(f * 0.3) * 6}deg)` }}>🏃</div>
     </AbsoluteFill>
   );
 };
@@ -348,13 +348,13 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
   tamano: ({ f }) => {
     const e = esc.tamano;
     const t = tramo(f, 0, e.dur);
-    const campo = interpolate(f, [e.en("futbol") - 10, e.en("futbol")], [0, 0.7], clamp);
+    const campo = interpolate(f, [e.en("futbol") - 10, e.en("futbol")], [0, 0.85], clamp);
     return (
       <AbsoluteFill>
-        <Espacio cam={lerp3([20, 150, 60], [30, 140, 50], t)} mira={[0, 0, 0]} fov={46} sol={{ elevacion: 60, azimut: 40 }}>
+        <Espacio cam={lerp3([10, 230, 70], [16, 215, 60], t)} mira={[0, -10, 0]} fov={46} sol={{ elevacion: 60, azimut: 40 }}>
           <Estacion rot={[0, Math.PI / 2, 0]} />
           {campo > 0 && (
-            <mesh position={[0, 6, 0]} rotation={[-Math.PI / 2, 0, Math.PI / 2]}>
+            <mesh position={[0, -14, 0]} rotation={[-Math.PI / 2, 0, Math.PI / 2]}>
               <planeGeometry args={[105, 68]} />
               <meshBasicMaterial map={texCampo()} transparent opacity={campo} depthWrite={false} side={THREE.DoubleSide} />
             </mesh>
@@ -471,7 +471,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
     return (
       <AbsoluteFill>
         <Ejercicio f={f} dos={e.en("dos")} huesos={e.en("huesos")} musculos={e.en("musculos")} />
-        <Caja f={f} inicio={e.en("ejercicio") - 4} texto="Sin gravedad se debilitan" y={500} tam={44} fondo="#5a1414" />
+        <Caja f={f} inicio={e.en("ejercicio") - 4} texto="Sin gravedad se debilitan" y={470} tam={44} fondo="#5a1414" />
       </AbsoluteFill>
     );
   },
