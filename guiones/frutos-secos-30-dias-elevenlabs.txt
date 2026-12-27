@@ -1,0 +1,11 @@
+¿Qué le pasa a tu cuerpo si comes un puñado de frutos secos al día durante treinta días? <break time="0.5s" /> Solo un puñado, unos treinta gramos. Vamos a verlo por dentro.
+<break time="1.5s" />
+Un día. Grasas buenas, fibra y proteína llegan a tu estómago. <break time="0.3s" /> Se digieren despacio, así que te sientes lleno durante más tiempo.
+<break time="1.5s" />
+Una semana. La fibra llega a tu intestino y alimenta a tus bacterias buenas. <break time="0.3s" /> Y el magnesio ayuda a tus músculos y a tus nervios.
+<break time="1.5s" />
+Dos semanas. Aunque tienen muchas calorías, un puñado al día no suele hacerte engordar. <break time="0.3s" /> En parte, porque te sacian y comes menos de otras cosas.
+<break time="1.5s" />
+Un mes. Un análisis de sesenta y un ensayos encontró que un puñado al día baja el colesterol malo. <break time="0.3s" /> Y con menos colesterol en la sangre, tu corazón sale ganando.
+<break time="1.5s" />
+Elígelos naturales o tostados, sin sal ni azúcar. <break time="0.4s" /> Si tienes alergia a alguno, no los comas. <break time="0.4s" /> ¿Cuál es tu favorito?
