@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1798346108.7836802,
-    "seen": 1798346168.9123538,
-    "ast_hash": "af5619ec745f964919c38f08f9ef4224",
+    "mtime": 1798397772.9516506,
+    "seen": 1798397981.1783354,
+    "ast_hash": "ba6d12e2061beb6a7265fdbf96cc5fb7",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1797805471.2653506,
-    "seen": 1798346168.912738,
-    "ast_hash": "d0db020086582ec061f9d80fda31cb79",
+    "mtime": 1798397961.9352138,
+    "seen": 1798397981.1791708,
+    "ast_hash": "59499caa0e3a5ef67782c2532dbf9fef",
     "semantic_hash": ""
   },
   "README.md": {
@@ -8691,6 +8691,24 @@
     "mtime": 1798346109.1190066,
     "seen": 1798346168.9133074,
     "ast_hash": "5ba17e2ecb620f0fc2cb918fb5ae7e18",
+    "semantic_hash": ""
+  },
+  "src/comun/MotionGraficos.tsx": {
+    "mtime": 1798397772.9248471,
+    "seen": 1798397981.178652,
+    "ast_hash": "09a7670eb53c1b377b6f41805804b8a9",
+    "semantic_hash": ""
+  },
+  "src/comun/MuestrarioMotion.tsx": {
+    "mtime": 1798397772.928847,
+    "seen": 1798397981.1786559,
+    "ast_hash": "62c54a8cc51a16ca6d6347a11136b7ca",
+    "semantic_hash": ""
+  },
+  "videos/muestrario-motion-graphics.mp4": {
+    "mtime": 1798397961.6914792,
+    "seen": 1798397981.1804345,
+    "ast_hash": "32b362f4935ddb6d08bfba5cb71bfa74",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

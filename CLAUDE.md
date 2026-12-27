@@ -26,6 +26,12 @@
   recomprime el MP4 final con ffmpeg (crf 23 + loudnorm) para que se pueda descargar en el teléfono.
 - **Clips con subtítulos incrustados** (los vídeos que manda el usuario para editar): bórralos con
   `python3 scripts/quitar_subtitulos.py ENTRADA SALIDA` (inpainting con OpenCV; ejemplo: `src/InventosJapon8`).
+- **Motion graphics (lo pidió el usuario: «para la próxima edición agrega motion graphics»):** todas las ediciones
+  nuevas de clips llevan las piezas de `src/comun/MotionGraficos.tsx`: `TransicionNumero` (barras + «#N» gigante en
+  cada cambio de puesto), `CirculoMarcador` y `FlechaDibujada` sobre el producto, `Etiqueta` (punto + línea + cartel
+  que se escribe), `Estallido` detrás de emojis y títulos, `BarraRanking` arriba y `Flash` en cortes fuertes. Con
+  sonido a juego (whoosh, golpe, lapiz, pop, brillo, camara) y sin saturar: 1–2 piezas por producto. Muestrario:
+  composición `MuestrarioMotion`.
 - **Sonidos:** biblioteca en `public/sfx/` (lista en `EFECTOS_DISPONIBLES` de `src/comun/tipos.ts`;
   se regeneran con `scripts/sonidos_extra.py`). Muestrario: composición `MuestrarioSonidos`.
 - **Mundo 3D:** motor realista en `src/comun/Mundo3D.tsx` (three.js + @remotion/three, render con `--gl=swangle`),
