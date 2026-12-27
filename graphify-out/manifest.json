@@ -1026,15 +1026,15 @@
     "semantic_hash": ""
   },
   "src/comun/ReelBase.tsx": {
-    "mtime": 1797472637.4340277,
-    "seen": 1797704610.1333716,
-    "ast_hash": "e54b77e7b57d2128232cd6c068822e14",
+    "mtime": 1798346798.4871933,
+    "seen": 1798348754.096726,
+    "ast_hash": "b065dc16e47826b638878a6975cbe2b1",
     "semantic_hash": ""
   },
   "src/comun/Subtitulos.tsx": {
-    "mtime": 1797472637.4340277,
-    "seen": 1797704610.1333733,
-    "ast_hash": "86dd124e3bc7532854dfc530b6ac1721",
+    "mtime": 1798346839.2373521,
+    "seen": 1798348754.0967278,
+    "ast_hash": "ea3d66d3ab76898ca26f5a7ba8e15040",
     "semantic_hash": ""
   },
   "src/comun/tipos.ts": {
@@ -6636,21 +6636,21 @@
     "semantic_hash": ""
   },
   "scripts/render_vibora.sh": {
-    "mtime": 1798346512.2747042,
-    "seen": 1798346767.5433567,
-    "ast_hash": "d00d9d05831b14de79e2ad7bd611136c",
+    "mtime": 1798347823.8668342,
+    "seen": 1798348754.0959682,
+    "ast_hash": "c763b4be4869c8df811f7b5f06cf424c",
     "semantic_hash": ""
   },
   "src/Vibora/Ilustraciones.tsx": {
-    "mtime": 1798346748.5968037,
-    "seen": 1798346767.5439441,
-    "ast_hash": "159fc0543a689d5f596f26efcd82a28e",
+    "mtime": 1798346839.2395546,
+    "seen": 1798348754.0966578,
+    "ast_hash": "f13ba4f8151c9593b886b3099d2b3e04",
     "semantic_hash": ""
   },
   "src/Vibora/Reel.tsx": {
-    "mtime": 1798346748.596178,
-    "seen": 1798346767.5439458,
-    "ast_hash": "40d6b6c15b9e72e5c98e57e18ffd43c5",
+    "mtime": 1798346798.4874256,
+    "seen": 1798348754.0966597,
+    "ast_hash": "4dc5d681c3b606b4a38234beba3b1e97",
     "semantic_hash": ""
   },
   "src/Vibora/Vibora3D.tsx": {
@@ -6693,6 +6693,12 @@
     "mtime": 1797804512.9133534,
     "seen": 1798346767.5447412,
     "ast_hash": "bb83f00c069e7e8b63d3f90719ed59a0",
+    "semantic_hash": ""
+  },
+  "videos/reel-vibora.mp4": {
+    "mtime": 1798348690.0123281,
+    "seen": 1798348754.09761,
+    "ast_hash": "ba55b5cac81c015abbc2bfa073779e33",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

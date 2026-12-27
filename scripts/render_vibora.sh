@@ -8,7 +8,7 @@ while [ $A -lt $N ]; do
   B=$((A+399)); [ $B -ge $N ] && B=$((N-1))
   F=out/tramos_$NOM/$(printf %05d $A).mp4
   if [ ! -f $F ]; then
-    npx remotion render $ID $F.tmp.mp4 --frames=$A-$B --gl=swangle --browser-executable=/opt/pw-browsers/chromium --concurrency=2 --muted > out/$NOM.log 2>&1 && mv $F.tmp.mp4 $F
+    npx remotion render $ID $F.tmp.mp4 --frames=$A-$B --gl=swangle --browser-executable=/opt/pw-browsers/chromium --concurrency=1 --muted > out/$NOM.log 2>&1 && mv $F.tmp.mp4 $F
   fi
   A=$((B+1))
 done
