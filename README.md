@@ -330,6 +330,40 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 26 · ¿Qué le pasa a tu cuerpo si comes un puñado de frutos secos al día durante 30 días?
+
+Composición `FrutosSecos30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/frutos-secos-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/frutos-secos-30-dias-efectos.mp4` · solo imagen:
+`out/frutos-secos-30-dias.mp4` · subtítulos aparte: `out/frutos-secos-30-dias.srt` (también van grabados) · texto para
+publicar: `out/frutos-secos-30-dias.txt` · guion con tiempos: `guiones/frutos-secos-30-dias.md`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/frutos/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_frutos.py public/frutos/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_frutos.sh                                      # imagen por tramos → out/frutos-secos-30-dias.mp4
+python3 tools/sintetizar_frutos.py                          # música + efectos + voz → out/frutos-secos-30-dias-final.mp4
+node tools/fotos_frutos.mjs carpeta 15                      # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma sentada en su silla con un cuenco de frutos secos (nueces, almendras, avellanas y anacardos) que vuelan a la boca bocado a bocado; dentro, estómago e intestino.
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (sentada comiendo, se vuelve holograma) · 1 día (grasas, fibra y proteína bajan al estómago; se digieren despacio y la saciedad se llena) · 1 semana (la fibra alimenta a las bacterias buenas del intestino; el magnesio viaja a músculos y nervios) · 2 semanas (anillo en la cintura: unas 180 kcal, peso sin cambios; la galleta de al lado se desvanece porque te sacian) · 1 mes (contador de 61 ensayos y el colesterol malo se apaga en la sangre; el corazón late más tranquilo) · final (naturales o tostados, sin sal ni azúcar; aviso de alergia y «¿CUÁL ES TU FAVORITO?»).
+
+- Plazos orientativos. Fuentes: Del Gobbo y otros, AJCN 2015 (61 ensayos: −4,8 mg/dl de LDL por ración diaria); Fernández-Rodríguez y otros, Obesity Reviews 2021 (sin aumento de peso en los ensayos).
+- Pose de comer (sentada con el cuenco, sube la mano en cada bocado) y dónde están boca, estómago e intestino: `src/videos/frutos/pose.ts`.
+- Música tranquila a 88 ppm; crujidos sincronizados con cada bocado, latidos y efectos para cada dato.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_frutos.py` (luego vuelve a generar la voz y `tools/voz_frutos.py`) |
+| Qué tomas tiene cada escena | `src/videos/frutos/plan.json` |
+| Cámaras, luces y animación | `src/videos/frutos/tomas.tsx` |
+| Poses | `src/videos/frutos/pose.ts` |
+| Frutos secos, cuenco, órganos, partículas y colores | `src/videos/frutos/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/frutos/hud.tsx` |
+| Música y efectos | `tools/sintetizar_frutos.py` |
+
 # Vídeo 25 · ¿Qué le pasa a tu cerebro si lees 20 minutos al día durante 30 días?
 
 Composición `Leer30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
