@@ -1186,3 +1186,24 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   unas tres veces el de reposo; la nave no tenía forma de volver; la URSS dijo que vivió varios días; en 2002 se
   reveló que murió a las pocas horas por el calor; el Sputnik 2 se desintegró al reentrar el 14/4/1958 tras unas
   2.570 vueltas; monumento en Moscú desde 2008. El periódico del vídeo es una recreación.
+
+## reel-kosmos.mp4 — «Kosmos 954: el satélite nuclear que cayó sobre Canadá»
+> ☢️🛰️ En 1978 un satélite espía soviético con un REACTOR NUCLEAR se estrelló contra Canadá. Sus restos radiactivos cubrieron un área más grande que toda Cuba… y la mayor parte del uranio nunca apareció 😳 ¿Lo sabías? Comenta 👇
+> #Kosmos954 #Espacio #Satelites #GuerraFria #Canada #Historia #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 79 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: satélite RORSAT (radar de vigilancia naval) con reactor BES-5 de unos 50 kg de uranio enriquecido; lanzado
+  el 18/9/1977 desde Baikonur; perdió el control y reentró el 24/1/1978 sobre los Territorios del Noroeste; restos en
+  unos 124.000 km² desde el Gran Lago del Esclavo hasta el lago Baker (Cuba: ~110.000 km²); Operación Morning Light
+  (Canadá + EE. UU.); algunos trozos, letales en horas; la mayor parte del combustible no se recuperó; Canadá reclamó
+  6 millones de dólares canadienses y la URSS pagó 3 millones en 1981. La franja del mapa es aproximada.
+
+## reel-baikonur.mp4 — «Baikonur: la base espacial que Rusia tiene alquilada»
+> 🚀🇰🇿 Rusia lanza sus cohetes desde un país que NO es suyo… y paga 115 millones de dólares al año por hacerlo. Desde aquí despegaron el Sputnik y Gagarin, y hasta su nombre era falso para engañar a los espías 🕵️ ¿Lo sabías? Comenta 👇
+> #Baikonur #Espacio #Rusia #Kazajistan #Sputnik #Gagarin #Cohetes #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 80 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: construido desde 1955 junto a la estación de Tiuratam (Kazajistán); recibió el nombre de Baikonur, un pueblo
+  minero a unos 300 km, para despistar; Sputnik (4/10/1957) y Gagarin (12/4/1961) despegaron de allí; tras 1991 quedó
+  en Kazajistán y Rusia lo alquila por unos 115 millones de dólares al año hasta 2050; la ciudad de Baikonur (antes
+  Leninsk) la administra Rusia y usa el rublo; las etapas caen en zonas de la estepa (combustible tóxico, heptilo);
+  de 2011 a 2020 todas las tripulaciones a la ISS salieron de allí en Soyuz, que aterrizan en la estepa kazaja;
+  Rusia construyó Vostochni (región de Amur, primer lanzamiento en 2016). Las zonas de caída del mapa son aproximadas.
