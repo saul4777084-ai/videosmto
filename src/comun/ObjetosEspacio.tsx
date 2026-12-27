@@ -363,6 +363,7 @@ export const Papel: React.FC<{
   s?: number;
   sello?: string;
   selloEn?: number;
+  cabecera?: string; // texto de la franja roja de la multa (por defecto «MULTA»)
 }> = ({
   x,
   y,
@@ -374,6 +375,7 @@ export const Papel: React.FC<{
   s: e = 1,
   sello,
   selloEn,
+  cabecera = "MULTA",
 }) => {
   const s = sale(f, inicio) * e;
   if (s <= 0) return null;
@@ -461,7 +463,7 @@ export const Papel: React.FC<{
             fill="#fff"
             letterSpacing={4}
           >
-            MULTA
+            {cabecera}
           </text>
           {lineas.map((l, i) => (
             <text

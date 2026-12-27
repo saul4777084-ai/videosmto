@@ -65,6 +65,9 @@ REGIONES = {
     "eeuu": (6, 9, 21, 10, 7),  # Estados Unidos de California a Florida (reentrada del Columbia)
     "texas": (8, 58, 102, 6, 5),  # este de Texas y Luisiana: restos del Columbia (Nacogdoches, Hemphill)
     "tunguska": (8, 198, 71, 5, 5),  # río Podkamennaya Tunguska y Vanavara (explosión de 1908)
+    "canada_norte": (6, 9, 11, 7, 12),  # Kosmos 954: del Gran Lago del Esclavo al lago Baker (Territorios del Noroeste)
+    "kazajistan": (6, 40, 19, 10, 6),  # Baikonur: el mar de Aral, el Sir Daria y la estepa hasta Zhezkazgan
+    "baikonur": (10, 689, 362, 8, 7),  # cosmódromo de Baikonur y la ciudad (antes Leninsk), junto al Sir Daria
 }
 
 
