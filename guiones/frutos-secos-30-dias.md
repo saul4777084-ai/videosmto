@@ -1,6 +1,6 @@
 # ¿Qué le pasa a tu cuerpo si comes un puñado de frutos secos al día durante 30 días?
 
-Narración (voz masculina grave, natural y expresiva). Duración del vídeo: 66.4 s.
+Narración (voz masculina grave, natural y expresiva). Duración del vídeo: 65.7 s.
 
 El minuto:segundo indica cuándo empieza cada frase en el vídeo.
 
@@ -8,36 +8,36 @@ El minuto:segundo indica cuándo empieza cada frase en el vídeo.
 > Fuentes: Del Gobbo y col., Am J Clin Nutr 2015 (61 ensayos: cada ración diaria de 28 g baja el colesterol LDL unos 4,8 mg/dl);
 > Fernández-Rodríguez y col., Obesity Reviews 2021 (en ensayos aleatorizados, comer frutos secos no aumentó el peso).
 
-## INTRODUCCIÓN  ·  0:00.0 – 0:11.1
+## INTRODUCCIÓN  ·  0:00.0 – 0:11.3
 
 - **0:00.6** — ¿Qué le pasa a tu cuerpo si comes un puñado de frutos secos al día durante treinta días?
-- **0:06.2** — Solo un puñado, unos treinta gramos. Vamos a verlo por dentro.
+- **0:06.0** — Solo un puñado, unos treinta gramos. Vamos a verlo por dentro.
 
-## 1 DÍA  ·  0:11.1 – 0:21.1
+## 1 DÍA  ·  0:11.3 – 0:21.8
 
-- **0:11.7** — Un día. Grasas buenas, fibra y proteína llegan a tu estómago.
-- **0:16.1** — Se digieren despacio, así que te sientes lleno durante más tiempo.
+- **0:11.9** — Un día. Grasas buenas, fibra y proteína llegan a tu estómago.
+- **0:16.9** — Se digieren despacio, así que te sientes lleno durante más tiempo.
 
-## 1 SEMANA  ·  0:21.1 – 0:31.4
+## 1 SEMANA  ·  0:21.8 – 0:32.0
 
-- **0:21.7** — Una semana. La fibra llega a tu intestino y alimenta a tus bacterias buenas.
-- **0:27.2** — Y el magnesio ayuda a tus músculos y a tus nervios.
+- **0:22.4** — Una semana. La fibra llega a tu intestino y alimenta a tus bacterias buenas.
+- **0:27.5** — Y el magnesio ayuda a tus músculos y a tus nervios.
 
-## 2 SEMANAS  ·  0:31.4 – 0:42.2
+## 2 SEMANAS  ·  0:32.0 – 0:42.8
 
-- **0:32.0** — Dos semanas. Aunque tienen muchas calorías, un puñado al día no suele hacerte engordar.
-- **0:37.7** — En parte, porque te sacian y comes menos de otras cosas.
+- **0:32.6** — Dos semanas. Aunque tienen muchas calorías, un puñado al día no suele hacerte engordar.
+- **0:38.6** — En parte, porque te sacian y comes menos de otras cosas.
 
-## 1 MES  ·  0:42.2 – 0:54.5
+## 1 MES  ·  0:42.8 – 0:54.5
 
-- **0:42.8** — Un mes. Un análisis de sesenta y un ensayos encontró que un puñado al día baja el colesterol malo.
-- **0:49.5** — Y con menos colesterol en la sangre, tu corazón sale ganando.
+- **0:43.4** — Un mes. Un análisis de sesenta y un ensayos encontró que un puñado al día baja el colesterol malo.
+- **0:50.1** — Y con menos colesterol en la sangre, tu corazón sale ganando.
 
-## FINAL  ·  0:54.5 – 1:06.4
+## FINAL  ·  0:54.5 – 1:05.7
 
 - **0:55.1** — Elígelos naturales o tostados, sin sal ni azúcar.
-- **0:59.1** — Si tienes alergia a alguno, no los comas.
-- **1:02.4** — ¿Cuál es tu favorito?
+- **0:59.0** — Si tienes alergia a alguno, no los comas.
+- **1:02.0** — ¿Cuál es tu favorito?
 
 ## Texto completo (para copiar y pegar)
 

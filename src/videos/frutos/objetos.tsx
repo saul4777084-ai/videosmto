@@ -260,7 +260,7 @@ export const Galleta: React.FC<{ p: V3; o?: number; t: number }> = ({ p, o = 1, 
   m.masa.opacity = o;
   m.choco.opacity = o;
   return (
-    <group position={p} rotation={[0.3, t * 0.4, 0]} scale={0.6 + o * 0.4} visible={o > 0.01}>
+    <group position={p} rotation={[0.3, t * 0.4, 0]} scale={(0.6 + o * 0.4) * 1.8} visible={o > 0.01}>
       <mesh material={m.masa}>
         <cylinderGeometry args={[0.05, 0.05, 0.014, 28]} />
       </mesh>

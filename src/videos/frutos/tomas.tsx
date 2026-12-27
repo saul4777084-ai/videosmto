@@ -139,8 +139,8 @@ export const TomaNutrientes: React.FC<
   PropsToma & { marcas: { grasas: number; fibra: number; proteina: number; estomago: number } }
 > = ({ t, d, marcas }) => {
   const c = ruta(t, [
-    { t: 0, pos: [1.7, 1.4, 2.3], mira: [0, 1.0, 0.1], fov: 36 },
-    { t: d, pos: [1.25, 1.25, 1.9], mira: [0.02, 0.95, 0.1], fov: 36 },
+    { t: 0, pos: [2.3, 1.5, 3.1], mira: [0, 1.0, 0.1], fov: 36 },
+    { t: d, pos: [1.9, 1.35, 2.7], mira: [0.02, 0.95, 0.1], fov: 36 },
   ]);
   const ks = [
     entre(t, marcas.grasas - 0.4, marcas.grasas + 0.4),
@@ -193,8 +193,8 @@ export const TomaLleno: React.FC<PropsToma & { marcas: { despacio: number; lleno
 /** La fibra llega al intestino y alimenta a las bacterias buenas (bacilos verdes que se multiplican). */
 export const TomaFibra: React.FC<PropsToma & { marcas: { fibra: number; intestino: number; bacterias: number } }> = ({ t, d, marcas }) => {
   const c = ruta(t, [
-    { t: 0, pos: [-1.6, 1.25, 2.2], mira: [0, 0.85, 0.15], fov: 36 },
-    { t: d, pos: [-1.2, 1.1, 1.85], mira: [0, 0.82, 0.15], fov: 36 },
+    { t: 0, pos: [-2.3, 1.35, 3.0], mira: [0, 0.85, 0.15], fov: 36 },
+    { t: d, pos: [-1.9, 1.2, 2.6], mira: [0, 0.82, 0.15], fov: 36 },
   ]);
   const fi = entre(t, marcas.fibra - 0.4, marcas.fibra + 0.4);
   const it = entre(t, marcas.intestino - 0.5, marcas.intestino + 0.6);
@@ -283,7 +283,7 @@ export const TomaSacian: React.FC<PropsToma & { marcas: { sacian: number; menos:
       <Comensal t={t} digestivo={1} intestino={false} luzCerebro={0.2 + sa * 0.5} cada={5} />
       <Hilo a={ESTOMAGO} b={CABEZA} o={sa} color={C_SACIA} />
       <Galleta p={GAL} o={1 - se_va} t={t} />
-      <Anillo p={GAL} r={0.08} o={(1 - se_va) * sa * 0.9} color={C_NO} rot={[0, -0.6, 0]} />
+      <Anillo p={GAL} r={0.13} o={(1 - se_va) * sa * 0.9} color={C_NO} rot={[0, -0.6, 0]} />
       <pointLight position={suma(GAL, [0, 0.1, 0.2])} intensity={(1 - se_va) * 0.5} distance={0.8} color="#ffc890" />
       <Ambiente t={t} color="#d8f0ff" />
     </LienzoCola>
@@ -316,8 +316,8 @@ export const TomaEstudio: React.FC<
 /** Con menos colesterol en la sangre, el corazón sale ganando: late en verde. */
 export const TomaCorazon: React.FC<PropsToma & { marcas: { colesterol: number; sangre: number; corazon: number } }> = ({ t, d, marcas }) => {
   const c = ruta(t, [
-    { t: 0, pos: [1.3, 1.55, 2.0], mira: [0.02, 1.2, 0.1], fov: 36 },
-    { t: d, pos: [0.9, 1.45, 1.6], mira: [0.02, 1.2, 0.1], fov: 36 },
+    { t: 0, pos: [1.9, 1.65, 2.8], mira: [0.02, 1.15, 0.1], fov: 36 },
+    { t: d, pos: [1.5, 1.5, 2.4], mira: [0.02, 1.15, 0.1], fov: 36 },
   ]);
   const sa = entre(t, marcas.sangre - 0.5, marcas.sangre + 0.6);
   const co = entre(t, marcas.corazon - 0.4, marcas.corazon + 0.5);
@@ -345,8 +345,8 @@ export const TomaConsejos: React.FC<
   PropsToma & { marcas: { naturales: number; tostados: number; sal: number; azucar: number } }
 > = ({ t, d, marcas }) => {
   const c = ruta(t, [
-    { t: 0, pos: [1.6, 1.4, 2.1], mira: [0, 0.85, 0.35], fov: 36 },
-    { t: d, pos: [1.2, 1.3, 1.8], mira: [0, 0.85, 0.35], fov: 36 },
+    { t: 0, pos: [2.4, 1.6, 3.0], mira: [0, 0.85, 0.25], fov: 36 },
+    { t: d, pos: [2.0, 1.45, 2.6], mira: [0, 0.85, 0.25], fov: 36 },
   ]);
   const na = entre(t, marcas.naturales - 0.4, marcas.naturales + 0.4);
   const to = entre(t, marcas.tostados - 0.4, marcas.tostados + 0.4);
