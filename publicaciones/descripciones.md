@@ -1212,3 +1212,29 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   Leninsk) la administra Rusia y usa el rublo; las etapas caen en zonas de la estepa (combustible tóxico, heptilo);
   de 2011 a 2020 todas las tripulaciones a la ISS salieron de allí en Soyuz, que aterrizan en la estepa kazaja;
   Rusia construyó Vostochni (región de Amur, primer lanzamiento en 2016). Las zonas de caída del mapa son aproximadas.
+
+## reel-roswell.mp4 — «Roswell y el Área 51: el platillo volante que el ejército anunció… y negó»
+> 🛸👽 En 1947 el ejército de Estados Unidos anunció que había capturado un PLATILLO VOLANTE… y horas después dijo que era un globo. 47 años más tarde confesó la verdad, y el Área 51 siguió sin existir oficialmente hasta 2013 😳 ¿Globo espía o algo más? Comenta 👇
+> #Roswell #Area51 #OVNI #Ovnis #Aliens #Conspiracion #Espacio #Historia #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), 91 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: a principios de julio de 1947 el ganadero Mac Brazel halló restos en el rancho Foster (cerca de Corona, al
+  noroeste de Roswell); el 8/7/1947 la base aérea de Roswell (509.º Grupo, la única unidad con bombas atómicas)
+  anunció que había recuperado un «disco volador»; esa tarde el general Roger Ramey, en Fort Worth (Texas), dijo que
+  era un globo meteorológico; en 1978 el comandante Jesse Marcel reavivó el caso; en 1994 la Fuerza Aérea lo atribuyó
+  al Proyecto Mogul (trenes de globos con micrófonos para detectar pruebas nucleares soviéticas; el vuelo 4 salió de
+  Alamogordo el 4/6/1947); la CIA reconoció el Área 51 (Groom Lake, Nevada) en 2013, donde probaba el avión espía U-2;
+  «Storm Area 51» (20/9/2019): más de 2 millones de apuntados en Facebook y unas 150 personas en la puerta.
+  La portada del periódico del vídeo es una recreación.
+
+## reel-paperclip.mp4 — «Operación Paperclip: el oficial de las SS que llevó al hombre a la Luna»
+> 🚀🌕 El cohete que llevó al hombre a la Luna lo diseñó un antiguo oficial de las SS. Sus cohetes V-2 bombardearon Londres, los fabricaron prisioneros de un campo de concentración… y después Estados Unidos se lo llevó en secreto junto a más de 1.600 científicos alemanes 😳 ¿Héroe o criminal? Comenta 👇
+> #OperacionPaperclip #VonBraun #V2 #Apolo11 #CarreraEspacial #SegundaGuerraMundial #Historia #Espacio #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), 82 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: Wernher von Braun (partido nazi desde 1937, SS desde 1940, Sturmbannführer en 1943) dirigía el V-2 en
+  Peenemünde; el 20/6/1944 el V-2 MW 18014 alcanzó unos 176 km, primer objeto humano en el espacio; se lanzaron más de
+  3.000 V-2 (Londres, Amberes, Lieja, París…) que mataron a unas 9.000 personas, mientras unos 12.000 prisioneros
+  murieron fabricándolos en los túneles de Mittelwerk (monte Kohnstein, Nordhausen; campo de Mittelbau-Dora); el
+  2/5/1945 se entregó al ejército de EE. UU. en el Tirol (Reutte, Austria); la Operación Paperclip llevó a EE. UU. a
+  más de 1.600 científicos alemanes con los expedientes «limpiados»; la URSS se llevó a más de 2.000 especialistas
+  en la noche del 22/10/1946 (Operación Osoaviajim); en Huntsville (Alabama) su equipo diseñó el Saturno V, que lanzó
+  el Apolo 11 desde Florida el 16/7/1969. El expediente del vídeo es una recreación.

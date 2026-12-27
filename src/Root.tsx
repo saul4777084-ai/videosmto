@@ -137,6 +137,10 @@ import { ReelKosmos } from "./Kosmos/Reel";
 import { DURACION_TOTAL as DURACION_KOSMOS } from "./Kosmos/escenas";
 import { ReelBaikonur } from "./Baikonur/Reel";
 import { DURACION_TOTAL as DURACION_BAIKONUR } from "./Baikonur/escenas";
+import { ReelRoswell } from "./Roswell/Reel";
+import { DURACION_TOTAL as DURACION_ROSWELL } from "./Roswell/escenas";
+import { ReelPaperclip } from "./Paperclip/Reel";
+import { DURACION_TOTAL as DURACION_PAPERCLIP } from "./Paperclip/escenas";
 import { DURACION_TOTAL as DURACION_CHICXULUB } from "./Chicxulub/escenas";
 import { ReelEcuador } from "./Ecuador/Reel";
 import { DURACION_TOTAL as DURACION_ECUADOR } from "./Ecuador/escenas";
@@ -323,6 +327,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelTunguska" component={ReelTunguska} durationInFrames={DURACION_TUNGUSKA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelKosmos" component={ReelKosmos} durationInFrames={DURACION_KOSMOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelBaikonur" component={ReelBaikonur} durationInFrames={DURACION_BAIKONUR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelRoswell" component={ReelRoswell} durationInFrames={DURACION_ROSWELL} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelPaperclip" component={ReelPaperclip} durationInFrames={DURACION_PAPERCLIP} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelEcuador" component={ReelEcuador} durationInFrames={DURACION_ECUADOR} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelGagarin" component={ReelGagarin} durationInFrames={DURACION_GAGARIN} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMeteorito" component={ReelMeteorito} durationInFrames={DURACION_METEORITO} fps={FPS} width={1080} height={1920} />

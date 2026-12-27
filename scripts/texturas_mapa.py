@@ -68,6 +68,9 @@ REGIONES = {
     "canada_norte": (6, 9, 11, 7, 12),  # Kosmos 954: del Gran Lago del Esclavo al lago Baker (Territorios del Noroeste)
     "kazajistan": (6, 40, 19, 10, 6),  # Baikonur: el mar de Aral, el Sir Daria y la estepa hasta Zhezkazgan
     "baikonur": (10, 689, 362, 8, 7),  # cosmódromo de Baikonur y la ciudad (antes Leninsk), junto al Sir Daria
+    "nuevo_mexico": (8, 51, 101, 6, 4),  # Roswell: el rancho Foster (Corona), Alamogordo, White Sands y El Paso
+    "area51": (9, 90, 198, 4, 4),  # Área 51: Groom Lake, Rachel y Las Vegas (Nevada)
+    "alemania": (8, 134, 81, 5, 5),  # Paperclip: Peenemünde (Usedom), Nordhausen (Mittelwerk) y Berlín
 }
 
 
