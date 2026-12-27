@@ -6654,9 +6654,9 @@
     "semantic_hash": ""
   },
   "src/Vibora/Vibora3D.tsx": {
-    "mtime": 1798398057.536358,
-    "seen": 1798398671.983994,
-    "ast_hash": "a9148c39ab95c0b45737ca678eb0e732",
+    "mtime": 1798400052.1935594,
+    "seen": 1798401345.7658198,
+    "ast_hash": "105db90d58a46fc69159c6e91a083ecc",
     "semantic_hash": ""
   },
   "src/Vibora/efectos.ts": {
@@ -6708,14 +6708,14 @@
     "semantic_hash": ""
   },
   "src/Arana/Arana3D.tsx": {
-    "mtime": 1798398541.7586176,
-    "seen": 1798398671.9834683,
-    "ast_hash": "7e6e660864f6c6499fcc30e2aa2b3666",
+    "mtime": 1798400171.3096516,
+    "seen": 1798401345.7650132,
+    "ast_hash": "f70b88120197fba0ffb426a04a6a00ff",
     "semantic_hash": ""
   },
   "src/Arana/Ilustraciones.tsx": {
-    "mtime": 1798398651.1501598,
-    "seen": 1798398671.98347,
+    "mtime": 1798400151.325975,
+    "seen": 1798401345.7650182,
     "ast_hash": "4051b55d1f8e45c26502353f0c78a7d7",
     "semantic_hash": ""
   },
@@ -6753,6 +6753,12 @@
     "mtime": 1798397857.0736465,
     "seen": 1798398671.9847152,
     "ast_hash": "fa6783e64d069199992a0ff8ffde4cbc",
+    "semantic_hash": ""
+  },
+  "videos/reel-arana.mp4": {
+    "mtime": 1798401167.5738435,
+    "seen": 1798401345.767335,
+    "ast_hash": "d36374728271526c740f4a3c3f2d3d24",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

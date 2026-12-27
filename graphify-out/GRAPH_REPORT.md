@@ -1,17 +1,17 @@
 # Graph Report - videosmto  (2026-12-27)
 
 ## Corpus Check
-- 711 files · ~661,156 words
+- 711 files · ~661,153 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 34 file(s) not represented in the graph (top: .woff2 20, .glb 7, .geojson 4)
 
 ## Summary
-- 6180 nodes · 17576 edges · 346 communities (329 shown, 17 thin omitted)
+- 6180 nodes · 17575 edges · 347 communities (330 shown, 17 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 483 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8cb52c52`
+- Built from commit: `87df1477`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -361,6 +361,7 @@
 - scripts
 - Video matting
 - render_3d.sh
+- Rejilla
 
 ## God Nodes (most connected - your core abstractions)
 1. `Creditos()` - 230 edges
@@ -377,19 +378,19 @@
 ## Surprising Connections (you probably didn't know these)
 - `Reglas del proyecto (videos para redes)` --references--> `ReelBase()`  [INFERRED]
   CLAUDE.md → src/comun/ReelBase.tsx
-- `PortadaCheck()` --calls--> `Portada()`  [EXTRACTED]
-  .agents/skills/becario-reels/assets/plantilla/src/Root.tsx → .agents/skills/becario-reels/assets/plantilla/src/Portada.tsx
+- `en()` --calls--> `lerp()`  [EXTRACTED]
+  src/Arana/Arana3D.tsx → src/comun/Mundo3D.tsx
+- `mat()` --calls--> `lerp()`  [EXTRACTED]
+  src/Arana/Arana3D.tsx → src/comun/Mundo3D.tsx
 - `ciudad()` --calls--> `Ciudad()`  [EXTRACTED]
   src/Deshielo/Ilustraciones.tsx → src/comun/PiezasNapoleon.tsx
 - `Thor()` --indirect_call--> `giro()`  [INFERRED]
   src/ZeusThor/Ilustraciones.tsx → src/comun/Marioneta.tsx
-- `CERDO` --calls--> `muelle()`  [EXTRACTED]
-  src/Bugs/Ilustraciones.tsx → src/Frio/Piezas.tsx
 
 ## Import Cycles
 - None detected.
 
-## Communities (346 total, 17 thin omitted)
+## Communities (347 total, 17 thin omitted)
 
 ### Community 0 - "Colon/Ilustraciones.tsx"
 Cohesion: 0.13
@@ -441,7 +442,7 @@ Nodes (22): Efecto, CAMBIOS, CLAVE, CLIP, CORTES, CORTES_SRC, enVideo(), FINAL (
 
 ### Community 12 - "Vibora3D.tsx"
 Cohesion: 0.07
-Nodes (56): ARRIBA, C34, Cam, clamp, LADO, pantalla(), alto(), ancho() (+48 more)
+Nodes (57): lerp(), ARRIBA, C34, Cam, clamp, LADO, pantalla(), alto() (+49 more)
 
 ### Community 13 - "skills/remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx"
 Cohesion: 0.09
@@ -640,8 +641,8 @@ Cohesion: 0.10
 Nodes (16): alturas(), blue_marble_en(), hacer_region(), lat_de_fila(), lon_de_columna(), main(), mascara_tierra(), mosaico() (+8 more)
 
 ### Community 62 - "Arana3D.tsx"
-Cohesion: 0.05
-Nodes (81): ABDOMEN, abdomen(), ALCANCE, aMundo(), ANGULOS, Arana(), ARRIBA_Y, BASES (+73 more)
+Cohesion: 0.06
+Nodes (67): ABDOMEN, abdomen(), ALCANCE, aMundo(), ANGULOS, Arana(), ARRIBA_Y, BASES (+59 more)
 
 ### Community 63 - "Escribir el guion"
 Cohesion: 0.15
@@ -1707,21 +1708,25 @@ Nodes (5): scripts, build, dev, lint, upgrade
 Cohesion: 0.50
 Nodes (3): Compose the result, Generate the layers, Video matting
 
+### Community 346 - "Rejilla"
+Cohesion: 0.16
+Nodes (13): Hilo(), puntaHilera(), crearIlustraciones(), Escena3D(), Barrido(), crearIlustraciones(), Destello(), Escena3D() (+5 more)
+
 ## Knowledge Gaps
 - **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Caja()` connect `Creditos` to `Escenarios3D.tsx`, `Pizarro/Ilustraciones.tsx`, `Mongoles/Ilustraciones.tsx`, `Cortes/Ilustraciones.tsx`, `Rotulo`, `Tierra.tsx`, `Deshielo/Ilustraciones.tsx`, `Creditos`, `Vibora3D.tsx`, `Armada/Ilustraciones.tsx`, `Titular`, `Anibal/Ilustraciones.tsx`, `FlechaG`, `Arana3D.tsx`, `Titanic/Ilustraciones.tsx`?**
+- **Why does `Caja()` connect `Creditos` to `Escenarios3D.tsx`, `Pizarro/Ilustraciones.tsx`, `Mongoles/Ilustraciones.tsx`, `Cortes/Ilustraciones.tsx`, `Rotulo`, `Tierra.tsx`, `Deshielo/Ilustraciones.tsx`, `Creditos`, `Vibora3D.tsx`, `Armada/Ilustraciones.tsx`, `Titular`, `Anibal/Ilustraciones.tsx`, `FlechaG`, `Rejilla`, `Arana3D.tsx`, `Titanic/Ilustraciones.tsx`?**
   _High betweenness centrality (0.012) - this node is a cross-community bridge._
 - **Should `Colon/Ilustraciones.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.13265993265993267 - nodes in this community are weakly interconnected._
 - **Why does `Dibujo` connect `Cine` to `Colon/Ilustraciones.tsx`, `Mongoles/Ilustraciones.tsx`, `Cortes/Ilustraciones.tsx`, `Tierra.tsx`, `Deshielo/Ilustraciones.tsx`, `Vibora3D.tsx`, `Papel/Ilustraciones.tsx`, `Deriva/Ilustraciones.tsx`, `MillonHoyV2/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `Bugs/Ilustraciones.tsx`, `Titanic/Ilustraciones.tsx`, `Rotulo`, `Sahara/Ilustraciones.tsx`, `muelle`, `Titular`, `Anibal/Ilustraciones.tsx`, `Arana3D.tsx`, `Escenarios3D.tsx`, `Millon/Ilustraciones.tsx`, `comun/tipos.ts`, `Inventos/Ilustraciones.tsx`, `Zenitsu/Ilustraciones.tsx`, `Armada/Ilustraciones.tsx`, `Pizarro/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `VueltaMundo/Ilustraciones.tsx`, `ReelBase.tsx`, `Creditos`, `Napoleon/Ilustraciones.tsx`, `tramo`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+  _High betweenness centrality (0.012) - this node is a cross-community bridge._
 - **Should `tarjetas.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.13696715583508037 - nodes in this community are weakly interconnected._
-- **Why does `@remotion/layout-utils` connect `titular.tsx` to `titular.tsx`, `plantilla/package.json`, `tarjetas.tsx`?**
+- **Why does `Creditos()` connect `FlechaG` to `Pizarro/Ilustraciones.tsx`, `PiezasTierra.tsx`, `Mongoles/Ilustraciones.tsx`, `Cortes/Ilustraciones.tsx`, `Rotulo`, `Tierra.tsx`, `Deshielo/Ilustraciones.tsx`, `Creditos`, `Creditos`, `Armada/Ilustraciones.tsx`, `Titular`, `Anibal/Ilustraciones.tsx`, `Titanic/Ilustraciones.tsx`?**
   _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
   _Cohesion score 0.038461538461538464 - nodes in this community are weakly interconnected._

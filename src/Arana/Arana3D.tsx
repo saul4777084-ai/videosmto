@@ -158,8 +158,6 @@ const Pata: React.FC<{ i: number; s: 1 | -1; punta: V3; piel: number }> = ({ i, 
     <meshStandardMaterial
       color={new THREE.Color(claro ? "#7a5a38" : "#3e2a1a").lerp(new THREE.Color("#1d5a7a"), xr)}
       roughness={0.7}
-      bumpMap={pelo()}
-      bumpScale={0.8}
       emissive="#5fd4ff"
       emissiveIntensity={xr * 0.25}
       transparent={piel < 1}
@@ -464,10 +462,10 @@ export const Arana: React.FC<{ f: number; pos?: V3; giro?: number; cabeceo?: num
         {([1, -1] as const).map((s) => (
           <group key={"p" + s}>
             <Segmento a={[1.7, -0.05, 0.3 * s]} b={[2.15, 0.12, 0.42 * s]} r={0.06}>
-              <meshStandardMaterial color="#4a3220" bumpMap={pelo()} transparent opacity={lerp(0.35, 1, piel)} />
+              <meshStandardMaterial color="#4a3220" transparent opacity={lerp(0.35, 1, piel)} />
             </Segmento>
             <Segmento a={[2.15, 0.12, 0.42 * s]} b={[2.45, -0.3, 0.36 * s]} r={0.05} conico>
-              <meshStandardMaterial color="#4a3220" bumpMap={pelo()} transparent opacity={lerp(0.35, 1, piel)} />
+              <meshStandardMaterial color="#4a3220" transparent opacity={lerp(0.35, 1, piel)} />
             </Segmento>
           </group>
         ))}

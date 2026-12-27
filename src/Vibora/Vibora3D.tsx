@@ -37,7 +37,7 @@ export const crearRayos = (color: string, potencia = 2.2) =>
     uniforms: { color: { value: new THREE.Color(color) }, fuerza: { value: 1 } },
     vertexShader:
       "varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix*vec4(position,1.0); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }",
-    fragmentShader: `uniform vec3 color; uniform float fuerza; varying vec3 vN; varying vec3 vV; void main(){ float fr = pow(1.0 - abs(dot(normalize(vN), normalize(vV))), ${potencia.toFixed(2)}); float a = (0.035 + fr*0.9)*fuerza; gl_FragColor = vec4(color*(0.25+fr*1.6), a);\n#include <colorspace_fragment>\n}`,
+    fragmentShader: `uniform vec3 color; uniform float fuerza; varying vec3 vN; varying vec3 vV; void main(){ float fr = pow(max(0.0, 1.0 - abs(dot(normalize(vN), normalize(vV)))), ${potencia.toFixed(2)}); float a = (0.035 + fr*0.9)*fuerza; gl_FragColor = vec4(color*(0.25+fr*1.6), a);\n#include <colorspace_fragment>\n}`,
     transparent: true,
     depthWrite: false,
     blending: THREE.AdditiveBlending,
