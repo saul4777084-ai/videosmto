@@ -1176,3 +1176,13 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   de fútbol; ~420 t; más de 40 vuelos de montaje; ocupada sin interrupción desde el 2/11/2000; recicla ~98 % del
   agua (sudor, vapor y orina); sacos de dormir atados a la pared; ~2 h de ejercicio al día; más de 100.000 millones
   de dólares (el objeto más caro construido); la NASA prevé hacerla caer hacia 2030 en el Pacífico Sur (Punto Nemo).
+
+## reel-laika.mp4 — «Laika, la perrita que viajó al espacio sin billete de vuelta»
+> 🐕🚀 En 1957 una perrita callejera de Moscú fue el primer ser vivo en dar la vuelta a la Tierra… pero su nave no estaba hecha para volver. Durante años contaron que vivió varios días allí arriba. La verdad se supo en 2002 💔 ¿Heroína o víctima? Comenta A o B 👇
+> #Laika #Sputnik #Espacio #CarreraEspacial #Historia #Perros #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 76 s, en 3D con el avatar abajo a la derecha.
+- Datos: perra callejera de Moscú de ~6 kg; elegían callejeras por su resistencia al hambre y al frío; entrenamiento
+  en jaulas cada vez más pequeñas y centrifugadoras; Sputnik 2 lanzado el 3/11/1957 (cohete R-7); el pulso llegó a
+  unas tres veces el de reposo; la nave no tenía forma de volver; la URSS dijo que vivió varios días; en 2002 se
+  reveló que murió a las pocas horas por el calor; el Sputnik 2 se desintegró al reentrar el 14/4/1958 tras unas
+  2.570 vueltas; monumento en Moscú desde 2008. El periódico del vídeo es una recreación.
