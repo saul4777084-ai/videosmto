@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1797704404.3396502,
-    "seen": 1797704610.1332507,
-    "ast_hash": "85128db3da480bfe4e8a8fd3ce3193f7",
+    "mtime": 1798346115.7144089,
+    "seen": 1798346767.5438838,
+    "ast_hash": "d419bee7a84ace910d09ac956ce725bf",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1797704567.2720265,
-    "seen": 1797704610.1336818,
-    "ast_hash": "7bc5724bfb347f9df3ef249debb89560",
+    "mtime": 1798346760.6802135,
+    "seen": 1798346767.5443137,
+    "ast_hash": "f4e1e6e60cf7fd172fc2748d418cb74a",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -6570,9 +6570,9 @@
     "semantic_hash": ""
   },
   "src/Pinguinos/Reel.tsx": {
-    "mtime": 1797704270.836009,
-    "seen": 1797704610.133212,
-    "ast_hash": "f26b28193c115ffc41895844501d77ab",
+    "mtime": 1797803176.3219595,
+    "seen": 1798346767.5438375,
+    "ast_hash": "ae84a4c5d11e4e9af1801c29f16f7ecb",
     "semantic_hash": ""
   },
   "src/Pinguinos/efectos.ts": {
@@ -6582,9 +6582,9 @@
     "semantic_hash": ""
   },
   "src/Pinguinos/escenas.ts": {
-    "mtime": 1797704257.3527048,
-    "seen": 1797704610.133215,
-    "ast_hash": "11f51ad4a27220a22c8fcbd92ab9427c",
+    "mtime": 1797803176.324747,
+    "seen": 1798346767.543842,
+    "ast_hash": "5b1401f6128f6613ae2a4ba33adabc47",
     "semantic_hash": ""
   },
   "src/Pinguinos/guion.json": {
@@ -6594,9 +6594,9 @@
     "semantic_hash": ""
   },
   "src/Pinguinos/tiempos.json": {
-    "mtime": 1797702777.7777305,
-    "seen": 1797704610.1332176,
-    "ast_hash": "57f834653ee75384f0fd7c3cd4e5e961",
+    "mtime": 1797803146.76164,
+    "seen": 1798346767.543847,
+    "ast_hash": "3ccddce9a9a2aaf14ca625813803a6a7",
     "semantic_hash": ""
   },
   "public/pinguinos/emperador.jpg": {
@@ -6618,9 +6618,9 @@
     "semantic_hash": ""
   },
   "public/voz/pinguinos.mp3": {
-    "mtime": 1797702694.9335458,
-    "seen": 1797704610.134056,
-    "ast_hash": "902e07280f7f9b3567d0108b807096d6",
+    "mtime": 1797803124.977304,
+    "seen": 1798346767.54467,
+    "ast_hash": "83e7fc3d5a3526b5d09cbe64152244c3",
     "semantic_hash": ""
   },
   "videos/reel-pompeya.mp4": {
@@ -6633,6 +6633,66 @@
     "mtime": 1797472641.5540278,
     "seen": 1797704610.1341665,
     "ast_hash": "d54d78752cf753f78ff0143993a0ca6a",
+    "semantic_hash": ""
+  },
+  "scripts/render_vibora.sh": {
+    "mtime": 1798346512.2747042,
+    "seen": 1798346767.5433567,
+    "ast_hash": "d00d9d05831b14de79e2ad7bd611136c",
+    "semantic_hash": ""
+  },
+  "src/Vibora/Ilustraciones.tsx": {
+    "mtime": 1798346748.5968037,
+    "seen": 1798346767.5439441,
+    "ast_hash": "159fc0543a689d5f596f26efcd82a28e",
+    "semantic_hash": ""
+  },
+  "src/Vibora/Reel.tsx": {
+    "mtime": 1798346748.596178,
+    "seen": 1798346767.5439458,
+    "ast_hash": "40d6b6c15b9e72e5c98e57e18ffd43c5",
+    "semantic_hash": ""
+  },
+  "src/Vibora/Vibora3D.tsx": {
+    "mtime": 1798346451.250269,
+    "seen": 1798346767.543947,
+    "ast_hash": "f7b315c6c5fa37c48bde175dd3244da1",
+    "semantic_hash": ""
+  },
+  "src/Vibora/efectos.ts": {
+    "mtime": 1798346115.6921751,
+    "seen": 1798346767.5439482,
+    "ast_hash": "ef3fea0ec01f443543573cef6abefff0",
+    "semantic_hash": ""
+  },
+  "src/Vibora/escenas.ts": {
+    "mtime": 1798345730.2528741,
+    "seen": 1798346767.54395,
+    "ast_hash": "61581727f9056c3f63cca5ee472169b6",
+    "semantic_hash": ""
+  },
+  "src/Vibora/guion.json": {
+    "mtime": 1798345703.4823606,
+    "seen": 1798346767.5439515,
+    "ast_hash": "245c6a7c38a0189c11452cba75ba774a",
+    "semantic_hash": ""
+  },
+  "src/Vibora/tiempos.json": {
+    "mtime": 1798345719.7441516,
+    "seen": 1798346767.5439527,
+    "ast_hash": "05547995a55068c123c38a8d0215f4ce",
+    "semantic_hash": ""
+  },
+  "public/voz/vibora.mp3": {
+    "mtime": 1798345703.4761508,
+    "seen": 1798346767.5446815,
+    "ast_hash": "a25c493a834863bfe1a5954f54913b99",
+    "semantic_hash": ""
+  },
+  "videos/reel-pinguinos.mp4": {
+    "mtime": 1797804512.9133534,
+    "seen": 1798346767.5447412,
+    "ast_hash": "bb83f00c069e7e8b63d3f90719ed59a0",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

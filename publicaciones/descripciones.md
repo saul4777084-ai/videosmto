@@ -1020,3 +1020,11 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   fósiles de +60 millones de años en Nueva Zelanda, corrientes frías (Humboldt hasta Galápagos), la barrera del agua
   tropical, el alca gigante (el primer «pingüino», extinguida en Eldey, Islandia, en 1844), depredadores del Ártico,
   los 9 pingüinos rey soltados en Noruega en 1936 y los polos opuestos.
+
+## reel-vibora.mp4 — «Así fabrica su veneno una víbora (visto por dentro)»
+> 🐍 Así fabrica su veneno una víbora… visto por dentro 🔬 De la glándula al colmillo en menos de 0,1 segundos. ¿Qué animal quieres ver por dentro? 👇
+> #Serpientes #Vibora #Veneno #Animales #3D #Ciencia #Curiosidades #PorDentro
+- Voz de Gerardo (ElevenLabs). Sin avatar. 3D estilo animación médica (piel en rayos X): glándulas de veneno detrás de
+  los ojos (cabeza triangular), glándulas de saliva modificadas con células que fabrican proteínas tóxicas, colmillos
+  plegados que giran al abrir la boca, colmillo hueco como una jeringa, músculo compresor y conducto, ataque en menos de
+  0,1 s, glóbulos rojos rotos dentro de la presa, mordida seca, días o semanas para rellenar y colmillos de repuesto.
