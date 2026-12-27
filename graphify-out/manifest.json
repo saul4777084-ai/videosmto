@@ -9107,6 +9107,18 @@
     "ast_hash": "3be293c1ec927ccdb70ff9a219c1d304",
     "semantic_hash": ""
   },
+  "scripts/instalar.sh": {
+    "mtime": 1798410857.8716884,
+    "seen": 1798411017.1744015,
+    "ast_hash": "779fa197162df9b52a6c2d46365d990b",
+    "semantic_hash": ""
+  },
+  "INSTALAR.md": {
+    "mtime": 1798410857.872224,
+    "seen": 1798411017.175564,
+    "ast_hash": "c30a60c9de66d0869afcf34af71d8aeb",
+    "semantic_hash": ""
+  },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
     "mtime": 1798342341.844073,
     "seen": 1798410392.1163995,
@@ -9114,8 +9126,8 @@
     "semantic_hash": ""
   },
   "package-lock.json": {
-    "mtime": 1798342426.1155138,
-    "seen": 1798410392.1164014,
+    "mtime": 1798410859.2988122,
+    "seen": 1798411017.1765568,
     "ast_hash": "2c9071ba057cf1c8e387d7f252d2d662",
     "semantic_hash": ""
   }
