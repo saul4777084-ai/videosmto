@@ -9,7 +9,7 @@ type Props = {
   frameLocal: number;
   duracion: number;
   tiempos?: number[]; // frame (local) en que se dice cada palabra, si hay voz alineada
-  estilo?: "clasico" | "fino" | "mapa"; // fino: letra pequeña, clave en recuadro azul · mapa: mayúsculas Montserrat, clave amarilla con brillo
+  estilo?: "clasico" | "fino" | "mapa" | "azul"; // azul: como el clásico, en azul y la palabra que se dice en amarillo · fino: letra pequeña, clave en recuadro azul · mapa: mayúsculas Montserrat, clave amarilla con brillo
 };
 
 // Subtítulos palabra por palabra: la palabra actual brilla, las siguientes están apagadas.
@@ -164,11 +164,23 @@ export const Subtitulos: React.FC<Props> = ({ texto, clave = [], frameLocal, dur
             style={{
               display: "inline-block",
               margin: `0 ${Math.round(tam * 0.16)}px`,
-              color: dicha ? (esClave ? "#ffd93b" : "#ffffff") : "rgba(255,255,255,0.45)",
+              color:
+                estilo === "azul"
+                  ? esActual
+                    ? "#ffd93b"
+                    : dicha
+                      ? "#4fb8ff"
+                      : "rgba(150,210,255,0.6)"
+                  : dicha
+                    ? esClave
+                      ? "#ffd93b"
+                      : "#ffffff"
+                    : "rgba(255,255,255,0.45)",
               opacity: opacidad,
               transform: `scale(${esActual ? 1 + 0.12 * pop : 1})`,
-              padding: esActual && esClave ? "0 14px" : undefined,
-              border: esActual && esClave ? "4px solid #ffd93b" : undefined,
+              padding: esActual && esClave && estilo !== "azul" ? "0 14px" : undefined,
+              border: esActual && esClave && estilo !== "azul" ? "4px solid #ffd93b" : undefined,
+              textShadow: estilo === "azul" && esActual ? "0 0 18px rgba(255,217,59,0.6), 0 4px 18px rgba(0,0,0,0.85)" : undefined,
               borderRadius: 12,
             }}
           >

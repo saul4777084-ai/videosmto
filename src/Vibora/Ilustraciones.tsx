@@ -290,7 +290,7 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
           pos={pos}
           cabeceo={cabeceo}
           estado={{ piel: 0, boca, colmillo, apretar, flujo, chorro, resaltar: { musculo: f >= mu ? 1 : 0, conducto: f >= co ? 1 : 0 } }}
-          extra={<Raton f={f} pos={[2.55, -1.22, 0.1]} giro={Math.PI - 0.5} rayos={0.5} veneno={interpolate(f, [cl, cl + 30], [0, 1], clamp)} temblor={chorro} />}
+          extra={<Raton f={f} pos={[2.55, -1.22, 0.1]} giro={Math.PI - 0.5} rayos={0.3} veneno={interpolate(f, [cl, cl + 30], [0, 1], clamp)} temblor={chorro} />}
         />
         <Rejilla />
         <Etiqueta cam={cam} punto={pg} texto="Músculo" f={f} inicio={mu} dx={-80} dy={-300} color={ROJO} />
