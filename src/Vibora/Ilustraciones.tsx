@@ -15,10 +15,10 @@ const ROJO = "#ff5a6a";
 const DESPLAZAR = 0.06;
 void BISAGRA;
 
-type Cam = { pos: V3; mira: V3; fov: number };
+export type Cam = { pos: V3; mira: V3; fov: number };
 
 // escenario «médico»: fondo azul noche, luces de color en los bordes
-const Medico: React.FC<{ cam: Cam; children: React.ReactNode; cielo?: [string, string]; luz?: number }> = ({ cam, children, cielo = ["#061a33", "#01040a"], luz = 0.75 }) => (
+export const Medico: React.FC<{ cam: Cam; children: React.ReactNode; cielo?: [string, string]; luz?: number }> = ({ cam, children, cielo = ["#061a33", "#01040a"], luz = 0.75 }) => (
   <Escenario3D camara={cam.pos} mira={cam.mira} fov={cam.fov} cielo={cielo} niebla={cielo[1]} sol={{ elevacion: 55, azimut: 120 }} luz={luz} colorLuz="#e6f2ff" desplazar={DESPLAZAR}>
     <pointLight position={[4, 3, 5]} intensity={25} distance={25} color="#7fd8ff" />
     <pointLight position={[-5, 2, -4]} intensity={18} distance={25} color="#ff7ad0" />
@@ -27,7 +27,7 @@ const Medico: React.FC<{ cam: Cam; children: React.ReactNode; cielo?: [string, s
 );
 
 // rejilla tenue de fondo (pantalla de laboratorio)
-const Rejilla: React.FC<{ o?: number }> = ({ o = 0.08 }) => (
+export const Rejilla: React.FC<{ o?: number }> = ({ o = 0.08 }) => (
   <AbsoluteFill
     style={{
       backgroundImage: "linear-gradient(rgba(95,212,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(95,212,255,1) 1px, transparent 1px)",
@@ -38,10 +38,10 @@ const Rejilla: React.FC<{ o?: number }> = ({ o = 0.08 }) => (
   />
 );
 
-const pantalla = (cam: Cam, p: V3) => proyectar(cam.pos, cam.mira, cam.fov, DESPLAZAR, p);
+export const pantalla = (cam: Cam, p: V3) => proyectar(cam.pos, cam.mira, cam.fov, DESPLAZAR, p);
 
 // rótulo con línea, como en las animaciones médicas
-const Etiqueta: React.FC<{ cam: Cam; punto: V3; texto: string; f: number; inicio: number; dx?: number; dy?: number; color?: string; salida?: number }> = ({
+export const Etiqueta: React.FC<{ cam: Cam; punto: V3; texto: string; f: number; inicio: number; dx?: number; dy?: number; color?: string; salida?: number }> = ({
   cam,
   punto,
   texto,
@@ -97,7 +97,7 @@ const Etiqueta: React.FC<{ cam: Cam; punto: V3; texto: string; f: number; inicio
 };
 
 // barrido de escáner (cuando la piel se vuelve rayos X)
-const Barrido: React.FC<{ f: number; inicio: number; dur?: number }> = ({ f, inicio, dur = 20 }) => {
+export const Barrido: React.FC<{ f: number; inicio: number; dur?: number }> = ({ f, inicio, dur = 20 }) => {
   if (f < inicio || f > inicio + dur) return null;
   const x = interpolate(f, [inicio, inicio + dur], [-200, 1280]);
   return (
@@ -107,17 +107,17 @@ const Barrido: React.FC<{ f: number; inicio: number; dur?: number }> = ({ f, ini
   );
 };
 
-const Destello: React.FC<{ f: number; en: number; color?: string }> = ({ f, en, color = "#fff" }) => {
+export const Destello: React.FC<{ f: number; en: number; color?: string }> = ({ f, en, color = "#fff" }) => {
   const o = interpolate(f, [en - 3, en, en + 10], [0, 0.85, 0], clamp);
   return o > 0 ? <AbsoluteFill style={{ background: color, opacity: o }} /> : null;
 };
 
 // ---------- cámaras ----------
-const orbita = (a: number, d: number, y: number, mira: V3 = [0, 0, 0]): V3 => [mira[0] + Math.sin(a) * d, y, mira[2] + Math.cos(a) * d];
+export const orbita = (a: number, d: number, y: number, mira: V3 = [0, 0, 0]): V3 => [mira[0] + Math.sin(a) * d, y, mira[2] + Math.cos(a) * d];
 const C34: Cam = { pos: orbita(0.95, 8.6, 2.0, [0.1, -0.1, 0]), mira: [0.1, -0.15, 0], fov: 40 };
 const ARRIBA: Cam = { pos: [0.9, 9.6, 3.6], mira: [0.1, 0, 0], fov: 40 };
 const LADO: Cam = { pos: [1.1, -0.3, 7.6], mira: [0.5, -0.3, 0.3], fov: 40 };
-const mezclar = (a: Cam, b: Cam, t: number): Cam => ({ pos: lerp3(a.pos, b.pos, t), mira: lerp3(a.mira, b.mira, t), fov: lerp(a.fov, b.fov, t) });
+export const mezclar = (a: Cam, b: Cam, t: number): Cam => ({ pos: lerp3(a.pos, b.pos, t), mira: lerp3(a.mira, b.mira, t), fov: lerp(a.fov, b.fov, t) });
 
 // la víbora en una escena estándar
 const Escena3D: React.FC<{ cam: Cam; f: number; estado: EstadoVibora; pos?: V3; giro?: number; cabeceo?: number; extra?: React.ReactNode }> = ({ cam, f, estado, pos, giro, cabeceo, extra }) => (

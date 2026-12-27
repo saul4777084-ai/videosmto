@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1798346115.7144089,
-    "seen": 1798346767.5438838,
-    "ast_hash": "d419bee7a84ace910d09ac956ce725bf",
+    "mtime": 1798398360.2634354,
+    "seen": 1798398671.9839313,
+    "ast_hash": "ad16e6f162c985fc996b1275a921d5dc",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -1026,15 +1026,15 @@
     "semantic_hash": ""
   },
   "src/comun/ReelBase.tsx": {
-    "mtime": 1798346798.4871933,
-    "seen": 1798348754.096726,
-    "ast_hash": "b065dc16e47826b638878a6975cbe2b1",
+    "mtime": 1798398360.2555356,
+    "seen": 1798398671.9840586,
+    "ast_hash": "6618e0059d80636ea8720f876fb4ab55",
     "semantic_hash": ""
   },
   "src/comun/Subtitulos.tsx": {
-    "mtime": 1798346839.2373521,
-    "seen": 1798348754.0967278,
-    "ast_hash": "ea3d66d3ab76898ca26f5a7ba8e15040",
+    "mtime": 1798398360.254061,
+    "seen": 1798398671.9840605,
+    "ast_hash": "54fcb4f29f4c6a3ac9939b139352cacf",
     "semantic_hash": ""
   },
   "src/comun/tipos.ts": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1798346760.6802135,
-    "seen": 1798346767.5443137,
-    "ast_hash": "f4e1e6e60cf7fd172fc2748d418cb74a",
+    "mtime": 1798398663.2616944,
+    "seen": 1798398671.9843862,
+    "ast_hash": "17a81e83c54b9ec57556e7b71d99166c",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -6642,9 +6642,9 @@
     "semantic_hash": ""
   },
   "src/Vibora/Ilustraciones.tsx": {
-    "mtime": 1798346839.2395546,
-    "seen": 1798348754.0966578,
-    "ast_hash": "f13ba4f8151c9593b886b3099d2b3e04",
+    "mtime": 1798398258.7656705,
+    "seen": 1798398671.9839914,
+    "ast_hash": "fea18f301a5a30a46e651090e4f8c064",
     "semantic_hash": ""
   },
   "src/Vibora/Reel.tsx": {
@@ -6654,9 +6654,9 @@
     "semantic_hash": ""
   },
   "src/Vibora/Vibora3D.tsx": {
-    "mtime": 1798346451.250269,
-    "seen": 1798346767.543947,
-    "ast_hash": "f7b315c6c5fa37c48bde175dd3244da1",
+    "mtime": 1798398057.536358,
+    "seen": 1798398671.983994,
+    "ast_hash": "a9148c39ab95c0b45737ca678eb0e732",
     "semantic_hash": ""
   },
   "src/Vibora/efectos.ts": {
@@ -6699,6 +6699,60 @@
     "mtime": 1798348690.0123281,
     "seen": 1798348754.09761,
     "ast_hash": "ba55b5cac81c015abbc2bfa073779e33",
+    "semantic_hash": ""
+  },
+  "scripts/render_3d.sh": {
+    "mtime": 1798398651.153694,
+    "seen": 1798398671.9834237,
+    "ast_hash": "17f8fbacd6dac82d1dfe44c744c77962",
+    "semantic_hash": ""
+  },
+  "src/Arana/Arana3D.tsx": {
+    "mtime": 1798398541.7586176,
+    "seen": 1798398671.9834683,
+    "ast_hash": "7e6e660864f6c6499fcc30e2aa2b3666",
+    "semantic_hash": ""
+  },
+  "src/Arana/Ilustraciones.tsx": {
+    "mtime": 1798398651.1501598,
+    "seen": 1798398671.98347,
+    "ast_hash": "4051b55d1f8e45c26502353f0c78a7d7",
+    "semantic_hash": ""
+  },
+  "src/Arana/Reel.tsx": {
+    "mtime": 1798398360.235572,
+    "seen": 1798398671.9834716,
+    "ast_hash": "7065b51e6c5f115ca90a0e7c1ae5b259",
+    "semantic_hash": ""
+  },
+  "src/Arana/efectos.ts": {
+    "mtime": 1798398360.2337844,
+    "seen": 1798398671.9834728,
+    "ast_hash": "e0cd80d86bf645ae863b20796c5119e7",
+    "semantic_hash": ""
+  },
+  "src/Arana/escenas.ts": {
+    "mtime": 1798398269.2140172,
+    "seen": 1798398671.9834743,
+    "ast_hash": "5a5a79af841ce9a4f57fbb8d4d967e1c",
+    "semantic_hash": ""
+  },
+  "src/Arana/guion.json": {
+    "mtime": 1798397830.2793674,
+    "seen": 1798398671.9834757,
+    "ast_hash": "51f6689d4536db77e06c88cbaa2c3d49",
+    "semantic_hash": ""
+  },
+  "src/Arana/tiempos.json": {
+    "mtime": 1798397877.7531176,
+    "seen": 1798398671.9834769,
+    "ast_hash": "588538e6cc42f008e8d783686f33e114",
+    "semantic_hash": ""
+  },
+  "public/voz/arana.mp3": {
+    "mtime": 1798397857.0736465,
+    "seen": 1798398671.9847152,
+    "ast_hash": "fa6783e64d069199992a0ff8ffde4cbc",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

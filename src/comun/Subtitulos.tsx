@@ -9,7 +9,7 @@ type Props = {
   frameLocal: number;
   duracion: number;
   tiempos?: number[]; // frame (local) en que se dice cada palabra, si hay voz alineada
-  estilo?: "clasico" | "fino" | "mapa" | "azul"; // azul: como el clásico, en azul y la palabra que se dice en amarillo · fino: letra pequeña, clave en recuadro azul · mapa: mayúsculas Montserrat, clave amarilla con brillo
+  estilo?: "clasico" | "fino" | "mapa" | "azul" | "blanco"; // blanco: blancos con la palabra que se dice en azul · azul: como el clásico, en azul y la palabra que se dice en amarillo · fino: letra pequeña, clave en recuadro azul · mapa: mayúsculas Montserrat, clave amarilla con brillo
 };
 
 // Subtítulos palabra por palabra: la palabra actual brilla, las siguientes están apagadas.
@@ -165,7 +165,13 @@ export const Subtitulos: React.FC<Props> = ({ texto, clave = [], frameLocal, dur
               display: "inline-block",
               margin: `0 ${Math.round(tam * 0.16)}px`,
               color:
-                estilo === "azul"
+                estilo === "blanco"
+                  ? esActual
+                    ? "#4fb8ff"
+                    : dicha
+                      ? "#ffffff"
+                      : "rgba(255,255,255,0.45)"
+                  : estilo === "azul"
                   ? esActual
                     ? "#ffd93b"
                     : dicha
@@ -178,9 +184,14 @@ export const Subtitulos: React.FC<Props> = ({ texto, clave = [], frameLocal, dur
                     : "rgba(255,255,255,0.45)",
               opacity: opacidad,
               transform: `scale(${esActual ? 1 + 0.12 * pop : 1})`,
-              padding: esActual && esClave && estilo !== "azul" ? "0 14px" : undefined,
-              border: esActual && esClave && estilo !== "azul" ? "4px solid #ffd93b" : undefined,
-              textShadow: estilo === "azul" && esActual ? "0 0 18px rgba(255,217,59,0.6), 0 4px 18px rgba(0,0,0,0.85)" : undefined,
+              padding: esActual && esClave && estilo !== "azul" && estilo !== "blanco" ? "0 14px" : undefined,
+              border: esActual && esClave && estilo !== "azul" && estilo !== "blanco" ? "4px solid #ffd93b" : undefined,
+              textShadow:
+                estilo === "azul" && esActual
+                  ? "0 0 18px rgba(255,217,59,0.6), 0 4px 18px rgba(0,0,0,0.85)"
+                  : estilo === "blanco" && esActual
+                    ? "0 0 18px rgba(79,184,255,0.7), 0 4px 18px rgba(0,0,0,0.85)"
+                    : undefined,
               borderRadius: 12,
             }}
           >

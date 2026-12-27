@@ -32,7 +32,7 @@ export const enMundo = (local: V3, pos: V3 = [0, 0, 0], giro = 0, cabeceo = 0): 
 // ---------- materiales ----------
 
 // rayos X: brillo en los bordes (fresnel), aditivo, sin escribir profundidad
-const crearRayos = (color: string, potencia = 2.2) =>
+export const crearRayos = (color: string, potencia = 2.2) =>
   new THREE.ShaderMaterial({
     uniforms: { color: { value: new THREE.Color(color) }, fuerza: { value: 1 } },
     vertexShader:
@@ -43,7 +43,7 @@ const crearRayos = (color: string, potencia = 2.2) =>
     blending: THREE.AdditiveBlending,
   });
 
-const Rayos: React.FC<{ geo: THREE.BufferGeometry; color: string; fuerza: number; potencia?: number; orden?: number }> = ({ geo, color, fuerza, potencia = 2.2, orden = 20 }) => {
+export const Rayos: React.FC<{ geo: THREE.BufferGeometry; color: string; fuerza: number; potencia?: number; orden?: number }> = ({ geo, color, fuerza, potencia = 2.2, orden = 20 }) => {
   const mat = useMemo(() => crearRayos(color, potencia), [color, potencia]);
   mat.uniforms.fuerza.value = fuerza;
   if (fuerza <= 0.001) return null;
@@ -52,7 +52,7 @@ const Rayos: React.FC<{ geo: THREE.BufferGeometry; color: string; fuerza: number
 
 // escamas: relieve hexagonal (canvas) repetible
 let texEscamas: THREE.CanvasTexture | null = null;
-const escamas = () => {
+export const escamas = () => {
   if (texEscamas) return texEscamas;
   const n = 256;
   const c = document.createElement("canvas");

@@ -21,7 +21,7 @@ type Props<I extends string> = {
   tamSubtitulos?: number; // tamaño de letra de los subtítulos (74 por defecto)
   zoomSuave?: boolean; // acercamiento leve en todas las escenas (false = solo en las que tienen "enfasis")
   ladoAvatar?: "izquierda" | "derecha"; // esquina inferior del avatar (derecha por defecto: lo pidió el usuario)
-  estiloSubtitulos?: "clasico" | "fino" | "mapa" | "azul";
+  estiloSubtitulos?: "clasico" | "fino" | "mapa" | "azul" | "blanco";
   oscurecerArriba?: boolean; // degradado oscuro arriba para leer los subtítulos
 };
 

@@ -1028,3 +1028,11 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   los ojos (cabeza triangular), glándulas de saliva modificadas con células que fabrican proteínas tóxicas, colmillos
   plegados que giran al abrir la boca, colmillo hueco como una jeringa, músculo compresor y conducto, ataque en menos de
   0,1 s, glóbulos rojos rotos dentro de la presa, mordida seca, días o semanas para rellenar y colmillos de repuesto.
+
+## reel-arana.mp4 — «Así fabrica su seda una araña (vista por dentro)»
+> 🕷️ Así fabrica su seda una araña… vista por dentro 🔬 De líquido a hilo más resistente que el acero. ¿Qué animal quieres ver por dentro? 👇
+> #Arañas #Araña #Seda #Animales #3D #Ciencia #Curiosidades #PorDentro
+- Voz de Gerardo (ElevenLabs). Sin avatar. Subtítulos blancos con la palabra que se dice en azul. 3D estilo animación
+  médica: siete tipos de glándulas de seda, la seda como líquido de proteínas, el conducto en embudo donde pierde agua y
+  las proteínas se ordenan, las hileras con decenas de boquillas, el hilo que se endurece al tirar, comparación con un
+  pelo humano y con el acero, los usos de cada seda y la tela que se come para reciclarla.
