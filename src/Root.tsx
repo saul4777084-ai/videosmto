@@ -1,3 +1,11 @@
+import { ReelLaika } from "./Laika/Reel";
+import { DURACION_TOTAL as DURACION_LAIKA } from "./Laika/escenas";
+import { ReelEstacion } from "./EstacionEspacial/Reel";
+import { DURACION_TOTAL as DURACION_ESTACION } from "./EstacionEspacial/escenas";
+import { ReelMarte7 } from "./Marte7/Reel";
+import { DURACION_TOTAL as DURACION_MARTE7 } from "./Marte7/escenas";
+import { ReelWebb } from "./Webb/Reel";
+import { DURACION_TOTAL as DURACION_WEBB } from "./Webb/escenas";
 import { ReelVoyager } from "./Voyager/Reel";
 import { DURACION_TOTAL as DURACION_VOYAGER } from "./Voyager/escenas";
 import { ReelApolo13 } from "./Apolo13/Reel";
@@ -119,6 +127,20 @@ import { DURACION_TOTAL as DURACION_RICOS } from "./Ricos/escenas";
 import { ReelUrss } from "./Urss/Reel";
 import { DURACION_TOTAL as DURACION_URSS } from "./Urss/escenas";
 import { ReelGrandes } from "./Grandes/Reel";
+import { ReelChicxulub } from "./Chicxulub/Reel";
+import { ReelColumbia } from "./Columbia/Reel";
+import { DURACION_TOTAL as DURACION_COLUMBIA } from "./Columbia/escenas";
+import { ReelTunguska } from "./Tunguska/Reel";
+import { DURACION_TOTAL as DURACION_TUNGUSKA } from "./Tunguska/escenas";
+import { ReelKosmos } from "./Kosmos/Reel";
+import { DURACION_TOTAL as DURACION_KOSMOS } from "./Kosmos/escenas";
+import { ReelBaikonur } from "./Baikonur/Reel";
+import { DURACION_TOTAL as DURACION_BAIKONUR } from "./Baikonur/escenas";
+import { DURACION_TOTAL as DURACION_CHICXULUB } from "./Chicxulub/escenas";
+import { ReelEcuador } from "./Ecuador/Reel";
+import { DURACION_TOTAL as DURACION_ECUADOR } from "./Ecuador/escenas";
+import { ReelGagarin } from "./Gagarin/Reel";
+import { DURACION_TOTAL as DURACION_GAGARIN } from "./Gagarin/escenas";
 import { ReelMeteorito } from "./Meteorito/Reel";
 import { DURACION_TOTAL as DURACION_METEORITO } from "./Meteorito/escenas";
 import { ReelSkylab } from "./Skylab/Reel";
@@ -295,6 +317,13 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelRicos" component={ReelRicos} durationInFrames={DURACION_RICOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelUrss" component={ReelUrss} durationInFrames={DURACION_URSS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelGrandes" component={ReelGrandes} durationInFrames={DURACION_GRANDES} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelChicxulub" component={ReelChicxulub} durationInFrames={DURACION_CHICXULUB} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelColumbia" component={ReelColumbia} durationInFrames={DURACION_COLUMBIA} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelTunguska" component={ReelTunguska} durationInFrames={DURACION_TUNGUSKA} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelKosmos" component={ReelKosmos} durationInFrames={DURACION_KOSMOS} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelBaikonur" component={ReelBaikonur} durationInFrames={DURACION_BAIKONUR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelEcuador" component={ReelEcuador} durationInFrames={DURACION_ECUADOR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelGagarin" component={ReelGagarin} durationInFrames={DURACION_GAGARIN} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMeteorito" component={ReelMeteorito} durationInFrames={DURACION_METEORITO} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelSkylab" component={ReelSkylab} durationInFrames={DURACION_SKYLAB} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelNemo" component={ReelNemo} durationInFrames={DURACION_NEMO} fps={FPS} width={1080} height={1920} />
@@ -373,6 +402,10 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelVasa" component={ReelVasa} durationInFrames={DURACION_VASA} fps={30} width={1080} height={1920} />
       <Composition id="ReelApolo13" component={ReelApolo13} durationInFrames={DURACION_APOLO13} fps={30} width={1080} height={1920} />
       <Composition id="ReelVoyager" component={ReelVoyager} durationInFrames={DURACION_VOYAGER} fps={30} width={1080} height={1920} />
+      <Composition id="ReelWebb" component={ReelWebb} durationInFrames={DURACION_WEBB} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMarte7" component={ReelMarte7} durationInFrames={DURACION_MARTE7} fps={30} width={1080} height={1920} />
+      <Composition id="ReelEstacion" component={ReelEstacion} durationInFrames={DURACION_ESTACION} fps={30} width={1080} height={1920} />
+      <Composition id="ReelLaika" component={ReelLaika} durationInFrames={DURACION_LAIKA} fps={30} width={1080} height={1920} />
     </>
   );
 };

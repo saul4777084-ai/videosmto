@@ -1125,3 +1125,90 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Japon #Inventos #Gadgets #Curiosidades #CosasDeJapon
 - Voz de Gerardo (ElevenLabs), clip subido de 720p a 1080p y sonidos de escena (Mixkit). Boli con tijera,
   cortaúñas con lupa, pilas recargables por USB-C, jabón iceberg con foca, bloc de notas 3D y almohada a medida.
+## reel-webb.mp4 — «James Webb: el telescopio de 10.000 millones que viajó plegado como un origami»
+> 🔭✨ Costó 10.000 millones de dólares y si fallaba UNA sola pieza se perdía todo. Viajó plegado como un origami y hoy ve galaxias de hace más de 13.000 millones de años 🌌 ¿Te gustaría ver el universo con sus ojos? Comenta A o B 👇
+> #JamesWebb #NASA #Espacio #Telescopio #Universo #Astronomia #Galaxias #Curiosidades
+- Voz de Gerardo (ElevenLabs), 65 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/ESA/STScI): ~10.000 millones de dólares; lanzado el 25/12/2021 en un Ariane 5 desde Kurú (Guayana
+  Francesa); viajó plegado y se desplegó en el espacio (344 puntos únicos de fallo); espejo de 6,5 m con 18 hexágonos
+  de berilio recubiertos de oro (~48 g); parasol de 5 capas del tamaño de una pista de tenis (~21 × 14 m); lado del
+  Sol ~85 °C, lado frío ~−233 °C; punto L2 a ~1,5 millones de km (casi 4 veces la distancia a la Luna); infrarrojo;
+  primera imagen 11/7/2022 (SMACS 0723): un trozo de cielo como un grano de arena con el brazo estirado; galaxias
+  cuya luz salió hace más de 13.000 millones de años. La nebulosa y el campo profundo del video son recreaciones.
+
+## reel-gagarin.mp4 — «Yuri Gagarin: la primera vuelta al mundo desde el espacio»
+> 🚀🌍 En 1961 un hombre de 27 años dio la vuelta a la Tierra en solo 108 minutos… y la URSS ocultó durante años cómo aterrizó de verdad 🤫 ¿Te habrías atrevido a ser el primero? Comenta 👇
+> #YuriGagarin #Vostok1 #Espacio #Astronautas #URSS #Mapas #Historia #Curiosidades
+- Voz de Gerardo (ElevenLabs), 61 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
+- Datos: 12/4/1961, Vostok 1 desde Baikonur (Kazajistán); Gagarin tenía 27 años; gritó «¡Poyejali!» («¡Vámonos!»);
+  apogeo ~327 km; ~27.400 km/h; órbita de 64,95° (traza calculada) sobre Siberia, el Pacífico y el sur de América;
+  frenado sobre África; se eyectó a ~7 km y bajó en paracaídas; aterrizó cerca de Engels (Sarátov), junto al Volga,
+  donde lo vieron Anna Tajtarova y su nieta Rita; 108 minutos; la FAI exigía aterrizar dentro de la nave y la URSS lo
+  ocultó hasta 1971.
+
+## reel-ecuador.mp4 — «¿Por qué los cohetes despegan cerca del ecuador?»
+> 🚀🌐 La Tierra gira a 1.670 km/h en el ecuador… y los cohetes aprovechan ese impulso GRATIS 😮 Por eso Europa lanza desde la selva y Rusia paga un alquiler millonario ¿Lo sabías? Comenta 👇
+> #Cohetes #Espacio #Ecuador #NASA #SpaceX #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 60 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
+- Datos: rotación ~1.670 km/h en el ecuador; lanzamientos hacia el este; Cabo Cañaveral (28,5° N) con el Atlántico al
+  este; Kurú, Guayana Francesa (5° N), base de la ESA; Baikonur (46° N, a ~5.100 km del ecuador) alquilado por Rusia a
+  Kazajistán por ~115 millones de dólares al año desde 1994; Wenchang, isla de Hainan (19,6° N), la base más moderna de
+  China (2016).
+
+## reel-chicxulub.mp4 — «Chicxulub: el asteroide que acabó con los dinosaurios»
+> ☄️🦖 Hace 66 millones de años una roca de 10 km cayó en México y abrió un cráter de 180 km… y se descubrió por casualidad buscando petróleo 😱 ¿Te imaginas un mundo con dinosaurios? Comenta 👇
+> #Chicxulub #Dinosaurios #Asteroide #Espacio #Mexico #Yucatan #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), 60 s, mapa de Napoleón (estilo dibujo, plano), sin avatar.
+- Datos: 66 millones de años; asteroide de ~10 km (Everest 8,8 km); cráter de ~180 km centrado cerca de Chicxulub
+  Puerto, mitad bajo tierra y mitad bajo el golfo; energía de miles de millones de bombas de Hiroshima; tsunamis de más
+  de 1 km cerca del impacto; polvo y azufre que oscurecieron el Sol durante años; se extinguió ~75 % de las especies;
+  descubierto por geofísicos de Pemex (Penfield y Camargo, 1978); anillo de cenotes sobre el borde del cráter.
+
+## reel-marte7.mp4 — «Los 7 minutos de terror: el aterrizaje del Perseverance en Marte»
+> 🔴🚀 Durante 7 minutos la NASA no pudo hacer NADA… y un robot de más de 1.000 kg caía sobre Marte a casi 20.000 km/h. Paracaídas con un mensaje secreto, grúa voladora y un helicóptero escondido 🚁 ¿Te habrías atrevido? Comenta A o B 👇
+> #Marte #Perseverance #NASA #Espacio #Ingenuity #Astronomia #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 79 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/JPL, Mars 2020): 18/2/2021, cráter Jezero; ~1.025 kg; entrada a ~19.500 km/h; señal de ~11 min;
+  escudo a ~1.300 °C; paracaídas de 21,5 m a ~1.500 km/h con «Dare Mighty Things» en binario; navegación por imagen
+  del terreno; grúa voladora con cables de ~6,4 m que luego se estrelló lejos; Ingenuity voló el 19/4/2021.
+  El patrón del paracaídas del vídeo es una recreación.
+
+## reel-estacion.mp4 — «La Estación Espacial Internacional: la casa que da vueltas a la Tierra»
+> 🛰️ Ahora mismo, a 400 km sobre tu cabeza, hay gente viviendo a 28.000 km/h. Ven 16 amaneceres al día, beben su propio sudor reciclado… y en 2030 la harán caer al océano 🌊 ¿Te irías a vivir allí 6 meses? Comenta A o B 👇
+> #EstacionEspacial #ISS #NASA #Espacio #Astronautas #Universo #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 75 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/ESA): ~400 km; ~28.000 km/h; una vuelta cada ~90 min (16 amaneceres al día); 109 m, casi como un campo
+  de fútbol; ~420 t; más de 40 vuelos de montaje; ocupada sin interrupción desde el 2/11/2000; recicla ~98 % del
+  agua (sudor, vapor y orina); sacos de dormir atados a la pared; ~2 h de ejercicio al día; más de 100.000 millones
+  de dólares (el objeto más caro construido); la NASA prevé hacerla caer hacia 2030 en el Pacífico Sur (Punto Nemo).
+
+## reel-laika.mp4 — «Laika, la perrita que viajó al espacio sin billete de vuelta»
+> 🐕🚀 En 1957 una perrita callejera de Moscú fue el primer ser vivo en dar la vuelta a la Tierra… pero su nave no estaba hecha para volver. Durante años contaron que vivió varios días allí arriba. La verdad se supo en 2002 💔 ¿Heroína o víctima? Comenta A o B 👇
+> #Laika #Sputnik #Espacio #CarreraEspacial #Historia #Perros #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 76 s, en 3D con el avatar abajo a la derecha.
+- Datos: perra callejera de Moscú de ~6 kg; elegían callejeras por su resistencia al hambre y al frío; entrenamiento
+  en jaulas cada vez más pequeñas y centrifugadoras; Sputnik 2 lanzado el 3/11/1957 (cohete R-7); el pulso llegó a
+  unas tres veces el de reposo; la nave no tenía forma de volver; la URSS dijo que vivió varios días; en 2002 se
+  reveló que murió a las pocas horas por el calor; el Sputnik 2 se desintegró al reentrar el 14/4/1958 tras unas
+  2.570 vueltas; monumento en Moscú desde 2008. El periódico del vídeo es una recreación.
+
+## reel-kosmos.mp4 — «Kosmos 954: el satélite nuclear que cayó sobre Canadá»
+> ☢️🛰️ En 1978 un satélite espía soviético con un REACTOR NUCLEAR se estrelló contra Canadá. Sus restos radiactivos cubrieron un área más grande que toda Cuba… y la mayor parte del uranio nunca apareció 😳 ¿Lo sabías? Comenta 👇
+> #Kosmos954 #Espacio #Satelites #GuerraFria #Canada #Historia #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 79 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: satélite RORSAT (radar de vigilancia naval) con reactor BES-5 de unos 50 kg de uranio enriquecido; lanzado
+  el 18/9/1977 desde Baikonur; perdió el control y reentró el 24/1/1978 sobre los Territorios del Noroeste; restos en
+  unos 124.000 km² desde el Gran Lago del Esclavo hasta el lago Baker (Cuba: ~110.000 km²); Operación Morning Light
+  (Canadá + EE. UU.); algunos trozos, letales en horas; la mayor parte del combustible no se recuperó; Canadá reclamó
+  6 millones de dólares canadienses y la URSS pagó 3 millones en 1981. La franja del mapa es aproximada.
+
+## reel-baikonur.mp4 — «Baikonur: la base espacial que Rusia tiene alquilada»
+> 🚀🇰🇿 Rusia lanza sus cohetes desde un país que NO es suyo… y paga 115 millones de dólares al año por hacerlo. Desde aquí despegaron el Sputnik y Gagarin, y hasta su nombre era falso para engañar a los espías 🕵️ ¿Lo sabías? Comenta 👇
+> #Baikonur #Espacio #Rusia #Kazajistan #Sputnik #Gagarin #Cohetes #Mapas #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 80 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: construido desde 1955 junto a la estación de Tiuratam (Kazajistán); recibió el nombre de Baikonur, un pueblo
+  minero a unos 300 km, para despistar; Sputnik (4/10/1957) y Gagarin (12/4/1961) despegaron de allí; tras 1991 quedó
+  en Kazajistán y Rusia lo alquila por unos 115 millones de dólares al año hasta 2050; la ciudad de Baikonur (antes
+  Leninsk) la administra Rusia y usa el rublo; las etapas caen en zonas de la estepa (combustible tóxico, heptilo);
+  de 2011 a 2020 todas las tripulaciones a la ISS salieron de allí en Soyuz, que aterrizan en la estepa kazaja;
+  Rusia construyó Vostochni (región de Amur, primer lanzamiento en 2016). Las zonas de caída del mapa son aproximadas.

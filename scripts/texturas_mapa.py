@@ -60,6 +60,14 @@ REGIONES = {
     "luxemburgo": (10, 525, 344, 9, 11),  # Luxemburgo y las ciudades fronterizas de Francia, Bélgica y Alemania
     "esperance": (7, 106, 74, 4, 4),  # Skylab: Esperance, Balladonia y Rawlinna (Australia Occidental)
     "cheliabinsk": (8, 168, 75, 7, 11),  # meteorito de 2013: Cheliábinsk y el lago Chebarkul
+    "yucatan": (8, 61, 109, 7, 7),  # cráter de Chicxulub, la península de Yucatán y el anillo de cenotes
+    "hainan": (8, 204, 111, 5, 6),  # isla de Hainan: base de lanzamiento de Wenchang
+    "eeuu": (6, 9, 21, 10, 7),  # Estados Unidos de California a Florida (reentrada del Columbia)
+    "texas": (8, 58, 102, 6, 5),  # este de Texas y Luisiana: restos del Columbia (Nacogdoches, Hemphill)
+    "tunguska": (8, 198, 71, 5, 5),  # río Podkamennaya Tunguska y Vanavara (explosión de 1908)
+    "canada_norte": (6, 9, 11, 7, 12),  # Kosmos 954: del Gran Lago del Esclavo al lago Baker (Territorios del Noroeste)
+    "kazajistan": (6, 40, 19, 10, 6),  # Baikonur: el mar de Aral, el Sir Daria y la estepa hasta Zhezkazgan
+    "baikonur": (10, 689, 362, 8, 7),  # cosmódromo de Baikonur y la ciudad (antes Leninsk), junto al Sir Daria
 }
 
 

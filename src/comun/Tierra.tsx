@@ -452,7 +452,8 @@ function muestrear(fu: Fuente, lon: number, lat: number, o: number[], envolver: 
   if (!envolver) {
     if (X < 0 || Y < 0 || X > ancho - 2 || Y > alto - 2) return 0;
     const m = Math.min(X, Y, ancho - 2 - X, alto - 2 - Y);
-    borde = Math.min(1, m / 60);
+    // fundido ancho (un 20 % del lado menor) para que no se vea el rectángulo de la región sobre el mundo
+    borde = Math.min(1, m / Math.max(60, Math.min(ancho, alto) * 0.2));
   } else {
     X = ((X % ancho) + ancho) % ancho;
   }
