@@ -17,3 +17,5 @@ sin atribución obligatoria). Recortados a ≤3 s, mono 44,1 kHz y normalizados.
 | robot.wav | Mechanical technology movements | 3117 |
 | gargaras.wav | Mouthwash in bathroom | 1888 |
 | grifo.wav | Water sink running | 1893 |
+| relleno.wav | Paper debris pour in office | 2388 |
+| ronquido.wav | Sleep soft snore | 1911 |

@@ -1119,3 +1119,9 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   estalló a ~30 km de altura con ~440-500 kt (~30 Hiroshimas); más brillante que el Sol; ~7.200 edificios dañados y
   ~1.500 heridos, casi todos por cristales; el mayor trozo (~570 kg) salió del lago Chebarkul el 16/10/2013; ese día
   pasó el asteroide 2012 DA14 (~30 m) a 27.700 km, sin relación.
+
+## reel-inventos-japon-10.mp4 — «6 cositas geniales que encuentras en Japón» (1080p)
+> 🇯🇵 6 cositas geniales que encuentras en Japón… y la última te hace dormir como un bebé 😴 ¿Cuál te llevarías? 👇
+> #Japon #Inventos #Gadgets #Curiosidades #CosasDeJapon
+- Voz de Gerardo (ElevenLabs), clip subido de 720p a 1080p y sonidos de escena (Mixkit). Boli con tijera,
+  cortaúñas con lupa, pilas recargables por USB-C, jabón iceberg con foca, bloc de notas 3D y almohada a medida.
