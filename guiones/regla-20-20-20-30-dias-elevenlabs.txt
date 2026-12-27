@@ -1,0 +1,11 @@
+¿Qué le pasa a tus ojos si sigues la regla veinte, veinte, veinte durante treinta días? <break time="0.5s" /> Cada veinte minutos de pantalla, mira algo a seis metros durante veinte segundos.
+<break time="1.5s" />
+Un día. Frente a una pantalla, parpadeas la mitad de veces. <break time="0.3s" /> Y el músculo que enfoca de cerca no descansa ni un momento.
+<break time="1.5s" />
+Una semana. Cada vez que miras lejos, ese músculo se relaja. <break time="0.3s" /> Y vuelves a parpadear, así que tus ojos se secan menos.
+<break time="1.5s" />
+Dos semanas. En un estudio, tras dos semanas siguiendo la regla, bajaron el cansancio y la sequedad de los ojos. <break time="0.3s" /> Y al final del día, tu vista se nota más descansada.
+<break time="1.5s" />
+Un mes. Pero ojo: cuando dejaron la regla, las molestias volvieron en una semana. <break time="0.3s" /> Por eso solo funciona si la conviertes en hábito.
+<break time="1.5s" />
+Pon un aviso cada veinte minutos y aleja la pantalla un brazo. <break time="0.4s" /> Si las molestias siguen, ve al oculista. <break time="0.4s" /> ¿Cuántas horas pasas frente a una pantalla?

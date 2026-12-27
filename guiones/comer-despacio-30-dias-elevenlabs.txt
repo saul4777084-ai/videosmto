@@ -1,0 +1,11 @@
+¿Qué le pasa a tu cuerpo si comes despacio durante treinta días? <break time="0.5s" /> Solo masticar más y comer sin prisa. Vamos a verlo por dentro.
+<break time="1.5s" />
+Un día. Al masticar más, la saliva empieza a digerir la comida en tu boca. <break time="0.3s" /> Y llega a tu estómago en trozos pequeños, más fáciles de digerir.
+<break time="1.5s" />
+Una semana. Al comer, tu intestino avisa a tu cerebro de que ya estás lleno. <break time="0.3s" /> Ese aviso tarda unos minutos. Si comes despacio, llega a tiempo.
+<break time="1.5s" />
+Dos semanas. Un análisis de veintidós estudios encontró que, comiendo despacio, comes menos. <break time="0.3s" /> Y no te quedas con más hambre después.
+<break time="1.5s" />
+Un mes. En un estudio con casi sesenta mil personas, quienes comían despacio tenían la mitad de obesidad. <break time="0.3s" /> Y como tragas menos aire, te sientes menos hinchado.
+<break time="1.5s" />
+Deja el tenedor entre bocados y come sin pantallas. <break time="0.4s" /> Intenta que cada comida dure unos veinte minutos. <break time="0.4s" /> ¿Tú comes rápido o despacio?

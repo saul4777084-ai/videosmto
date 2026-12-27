@@ -1,0 +1,64 @@
+{
+  "escenas": {
+    "intro": [
+      {
+        "toma": "intro"
+      }
+    ],
+    "dia1": [
+      {
+        "toma": "parpadeo"
+      },
+      {
+        "toma": "enfoque",
+        "frase": "Y el músculo",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "sem1": [
+      {
+        "toma": "relaja"
+      },
+      {
+        "toma": "lagrima",
+        "frase": "Y vuelves",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "sem2": [
+      {
+        "toma": "estudio"
+      },
+      {
+        "toma": "descanso",
+        "frase": "Y al final",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "mes1": [
+      {
+        "toma": "vuelven"
+      },
+      {
+        "toma": "habito",
+        "frase": "Por eso",
+        "palabra": "Por",
+        "adelanto": 0.35
+      }
+    ],
+    "final": [
+      {
+        "toma": "consejos"
+      },
+      {
+        "toma": "final",
+        "frase": "Si las molestias",
+        "palabra": "Si",
+        "adelanto": 0.35
+      }
+    ]
+  }
+}

@@ -43,6 +43,8 @@ import {ComposicionesSiesta} from './RootSiesta';
 import {ComposicionesPlancha} from './RootPlancha';
 import {ComposicionesLeer} from './RootLeer';
 import {ComposicionesFrutos} from './RootFrutos';
+import {ComposicionesOjos} from './RootOjos';
+import {ComposicionesDespacio} from './RootDespacio';
 import {ComposicionesFermentados} from './RootFermentados';
 import {ComposicionesHilo} from './RootHilo';
 import {calcularMetadatosResumen, FPS_RESUMEN, ResumenPelicula} from './videos/resumen/ResumenPelicula';
@@ -150,6 +152,8 @@ export const RemotionRoot: React.FC = () => {
       <ComposicionesPlancha />
       <ComposicionesLeer />
       <ComposicionesFrutos />
+      <ComposicionesOjos />
+      <ComposicionesDespacio />
       <ComposicionesFermentados />
       <ComposicionesHilo />
       {/* ¿Qué sucede dentro de tu cuerpo si pasas 7 días sin comer? (3D médico) */}

@@ -1,0 +1,64 @@
+{
+  "escenas": {
+    "intro": [
+      {
+        "toma": "intro"
+      }
+    ],
+    "dia1": [
+      {
+        "toma": "saliva"
+      },
+      {
+        "toma": "trozos",
+        "frase": "Y llega",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "sem1": [
+      {
+        "toma": "aviso"
+      },
+      {
+        "toma": "atiempo",
+        "frase": "Ese aviso",
+        "palabra": "Ese",
+        "adelanto": 0.35
+      }
+    ],
+    "sem2": [
+      {
+        "toma": "estudio"
+      },
+      {
+        "toma": "hambre",
+        "frase": "Y no te",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "mes1": [
+      {
+        "toma": "obesidad"
+      },
+      {
+        "toma": "aire",
+        "frase": "Y como",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "final": [
+      {
+        "toma": "consejos"
+      },
+      {
+        "toma": "final",
+        "frase": "Intenta",
+        "palabra": "Intenta",
+        "adelanto": 0.35
+      }
+    ]
+  }
+}

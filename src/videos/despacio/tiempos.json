@@ -1,0 +1,691 @@
+{
+ "duracion": 66.553,
+ "escenas": [
+  {
+   "id": "intro",
+   "titulo": "INTRODUCCIÓN",
+   "inicio": 0.0,
+   "fin": 9.443
+  },
+  {
+   "id": "dia1",
+   "titulo": "1 DÍA",
+   "inicio": 9.443,
+   "fin": 20.733
+  },
+  {
+   "id": "sem1",
+   "titulo": "1 SEMANA",
+   "inicio": 20.733,
+   "fin": 32.38
+  },
+  {
+   "id": "sem2",
+   "titulo": "2 SEMANAS",
+   "inicio": 32.38,
+   "fin": 42.241
+  },
+  {
+   "id": "mes1",
+   "titulo": "1 MES",
+   "inicio": 42.241,
+   "fin": 53.889
+  },
+  {
+   "id": "final",
+   "titulo": "FINAL",
+   "inicio": 53.889,
+   "fin": 66.553
+  }
+ ],
+ "frases": [
+  {
+   "escena": "intro",
+   "texto": "¿Qué le pasa a tu cuerpo si comes despacio durante 30 días?",
+   "voz": "¿Qué le pasa a tu cuerpo si comes despacio durante treinta días?",
+   "inicio": 0.6,
+   "fin": 4.321,
+   "pausa": 0.5,
+   "palabras": [
+    0.6,
+    0.915,
+    1.105,
+    1.42,
+    1.546,
+    1.735,
+    2.177,
+    2.366,
+    2.745,
+    3.312,
+    3.817,
+    4.006
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "Solo masticar más y comer sin prisa. Vamos a verlo por dentro.",
+   "voz": "Solo masticar más y comer sin prisa. Vamos a verlo por dentro.",
+   "inicio": 4.821,
+   "fin": 8.543,
+   "pausa": 0.0,
+   "palabras": [
+    4.821,
+    5.122,
+    5.662,
+    5.902,
+    6.022,
+    6.382,
+    6.622,
+    7.042,
+    7.402,
+    7.522,
+    7.883,
+    8.123
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "1 día. Al masticar más, la saliva empieza a digerir la comida en tu boca.",
+   "voz": "Un día. Al masticar más, la saliva empieza a digerir la comida en tu boca.",
+   "inicio": 10.043,
+   "fin": 15.056,
+   "pausa": 0.3,
+   "palabras": [
+    10.043,
+    10.18,
+    10.524,
+    10.73,
+    11.348,
+    11.691,
+    11.897,
+    12.378,
+    12.927,
+    13.064,
+    13.614,
+    13.82,
+    14.3,
+    14.506,
+    14.712
+   ]
+  },
+  {
+   "escena": "dia1",
+   "texto": "Y llega a tu estómago en trozos pequeños, más fáciles de digerir.",
+   "voz": "Y llega a tu estómago en trozos pequeños, más fáciles de digerir.",
+   "inicio": 15.356,
+   "fin": 19.833,
+   "pausa": 0.0,
+   "palabras": [
+    15.356,
+    15.493,
+    15.907,
+    16.045,
+    16.251,
+    16.871,
+    17.078,
+    17.56,
+    18.249,
+    18.524,
+    19.075,
+    19.282
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "1 semana. Al comer, tu intestino avisa a tu cerebro de que ya estás lleno.",
+   "voz": "Una semana. Al comer, tu intestino avisa a tu cerebro de que ya estás lleno.",
+   "inicio": 21.333,
+   "fin": 26.703,
+   "pausa": 0.3,
+   "palabras": [
+    21.333,
+    21.478,
+    22.059,
+    22.276,
+    22.784,
+    23.002,
+    23.728,
+    24.163,
+    24.308,
+    24.526,
+    25.106,
+    25.324,
+    25.614,
+    25.832,
+    26.267
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Ese aviso tarda unos minutos. Si comes despacio, llega a tiempo.",
+   "voz": "Ese aviso tarda unos minutos. Si comes despacio, llega a tiempo.",
+   "inicio": 27.003,
+   "fin": 31.48,
+   "pausa": 0.0,
+   "palabras": [
+    27.003,
+    27.283,
+    27.702,
+    28.122,
+    28.472,
+    29.102,
+    29.311,
+    29.731,
+    30.431,
+    30.85,
+    30.99
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "2 semanas. Un análisis de 22 estudios encontró que, comiendo despacio, comes menos.",
+   "voz": "Dos semanas. Un análisis de veintidós estudios encontró que, comiendo despacio, comes menos.",
+   "inicio": 32.98,
+   "fin": 38.927,
+   "pausa": 0.3,
+   "palabras": [
+    32.98,
+    33.123,
+    33.768,
+    33.983,
+    34.628,
+    34.843,
+    35.058,
+    35.703,
+    36.348,
+    36.706,
+    37.351,
+    38.067,
+    38.497
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y no te quedas con más hambre después.",
+   "voz": "Y no te quedas con más hambre después.",
+   "inicio": 39.227,
+   "fin": 41.341,
+   "pausa": 0.0,
+   "palabras": [
+    39.227,
+    39.338,
+    39.505,
+    39.672,
+    40.062,
+    40.284,
+    40.507,
+    40.896
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "1 mes. En un estudio con casi 60.000 personas, quienes comían despacio tenían la mitad de obesidad.",
+   "voz": "Un mes. En un estudio con casi sesenta mil personas, quienes comían despacio tenían la mitad de obesidad.",
+   "inicio": 42.841,
+   "fin": 49.283,
+   "pausa": 0.3,
+   "palabras": [
+    42.841,
+    42.972,
+    43.297,
+    43.492,
+    43.687,
+    44.208,
+    44.468,
+    44.793,
+    45.249,
+    45.899,
+    46.42,
+    46.875,
+    47.461,
+    47.916,
+    48.112,
+    48.502,
+    48.697
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Y como tragas menos aire, te sientes menos hinchado.",
+   "voz": "Y como tragas menos aire, te sientes menos hinchado.",
+   "inicio": 49.583,
+   "fin": 52.989,
+   "pausa": 0.0,
+   "palabras": [
+    49.583,
+    49.714,
+    50.041,
+    50.5,
+    50.893,
+    51.286,
+    51.482,
+    52.006,
+    52.399
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Deja el tenedor entre bocados y come sin pantallas.",
+   "voz": "Deja el tenedor entre bocados y come sin pantallas.",
+   "inicio": 54.489,
+   "fin": 57.853,
+   "pausa": 0.4,
+   "palabras": [
+    54.489,
+    54.818,
+    55.016,
+    55.544,
+    55.94,
+    56.468,
+    56.599,
+    56.929,
+    57.193
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Intenta que cada comida dure unos 20 minutos.",
+   "voz": "Intenta que cada comida dure unos veinte minutos.",
+   "inicio": 58.253,
+   "fin": 61.617,
+   "pausa": 0.4,
+   "palabras": [
+    58.253,
+    58.851,
+    59.15,
+    59.524,
+    60.047,
+    60.421,
+    60.795,
+    61.019
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "¿Tú comes rápido o despacio?",
+   "voz": "¿Tú comes rápido o despacio?",
+   "inicio": 62.017,
+   "fin": 63.953,
+   "pausa": 0.0,
+   "palabras": [
+    62.017,
+    62.294,
+    62.708,
+    63.192,
+    63.331
+   ]
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo",
+   "inicio": 0.6,
+   "fin": 2.177,
+   "palabras": [
+    0.6,
+    0.915,
+    1.105,
+    1.42,
+    1.546,
+    1.735
+   ]
+  },
+  {
+   "texto": "si comes despacio durante 30 días?",
+   "inicio": 2.177,
+   "fin": 4.321,
+   "palabras": [
+    2.177,
+    2.366,
+    2.745,
+    3.312,
+    3.817,
+    4.006
+   ]
+  },
+  {
+   "texto": "Solo masticar más y comer sin prisa.",
+   "inicio": 4.821,
+   "fin": 7.042,
+   "palabras": [
+    4.821,
+    5.122,
+    5.662,
+    5.902,
+    6.022,
+    6.382,
+    6.622
+   ]
+  },
+  {
+   "texto": "Vamos a verlo por dentro.",
+   "inicio": 7.042,
+   "fin": 8.543,
+   "palabras": [
+    7.042,
+    7.402,
+    7.522,
+    7.883,
+    8.123
+   ]
+  },
+  {
+   "texto": "1 día.",
+   "inicio": 10.043,
+   "fin": 10.524,
+   "palabras": [
+    10.043,
+    10.18
+   ]
+  },
+  {
+   "texto": "Al masticar más,",
+   "inicio": 10.524,
+   "fin": 11.691,
+   "palabras": [
+    10.524,
+    10.73,
+    11.348
+   ]
+  },
+  {
+   "texto": "la saliva empieza a digerir",
+   "inicio": 11.691,
+   "fin": 13.614,
+   "palabras": [
+    11.691,
+    11.897,
+    12.378,
+    12.927,
+    13.064
+   ]
+  },
+  {
+   "texto": "la comida en tu boca.",
+   "inicio": 13.614,
+   "fin": 15.056,
+   "palabras": [
+    13.614,
+    13.82,
+    14.3,
+    14.506,
+    14.712
+   ]
+  },
+  {
+   "texto": "Y llega a tu estómago en trozos pequeños,",
+   "inicio": 15.356,
+   "fin": 18.249,
+   "palabras": [
+    15.356,
+    15.493,
+    15.907,
+    16.045,
+    16.251,
+    16.871,
+    17.078,
+    17.56
+   ]
+  },
+  {
+   "texto": "más fáciles de digerir.",
+   "inicio": 18.249,
+   "fin": 19.833,
+   "palabras": [
+    18.249,
+    18.524,
+    19.075,
+    19.282
+   ]
+  },
+  {
+   "texto": "1 semana.",
+   "inicio": 21.333,
+   "fin": 22.059,
+   "palabras": [
+    21.333,
+    21.478
+   ]
+  },
+  {
+   "texto": "Al comer, tu intestino avisa a tu cerebro",
+   "inicio": 22.059,
+   "fin": 25.106,
+   "palabras": [
+    22.059,
+    22.276,
+    22.784,
+    23.002,
+    23.728,
+    24.163,
+    24.308,
+    24.526
+   ]
+  },
+  {
+   "texto": "de que ya estás lleno.",
+   "inicio": 25.106,
+   "fin": 26.703,
+   "palabras": [
+    25.106,
+    25.324,
+    25.614,
+    25.832,
+    26.267
+   ]
+  },
+  {
+   "texto": "Ese aviso tarda unos minutos.",
+   "inicio": 27.003,
+   "fin": 29.102,
+   "palabras": [
+    27.003,
+    27.283,
+    27.702,
+    28.122,
+    28.472
+   ]
+  },
+  {
+   "texto": "Si comes despacio,",
+   "inicio": 29.102,
+   "fin": 30.431,
+   "palabras": [
+    29.102,
+    29.311,
+    29.731
+   ]
+  },
+  {
+   "texto": "llega a tiempo.",
+   "inicio": 30.431,
+   "fin": 31.48,
+   "palabras": [
+    30.431,
+    30.85,
+    30.99
+   ]
+  },
+  {
+   "texto": "2 semanas.",
+   "inicio": 32.98,
+   "fin": 33.768,
+   "palabras": [
+    32.98,
+    33.123
+   ]
+  },
+  {
+   "texto": "Un análisis de 22 estudios encontró que,",
+   "inicio": 33.768,
+   "fin": 36.706,
+   "palabras": [
+    33.768,
+    33.983,
+    34.628,
+    34.843,
+    35.058,
+    35.703,
+    36.348
+   ]
+  },
+  {
+   "texto": "comiendo despacio, comes menos.",
+   "inicio": 36.706,
+   "fin": 38.927,
+   "palabras": [
+    36.706,
+    37.351,
+    38.067,
+    38.497
+   ]
+  },
+  {
+   "texto": "Y no te quedas",
+   "inicio": 39.227,
+   "fin": 40.062,
+   "palabras": [
+    39.227,
+    39.338,
+    39.505,
+    39.672
+   ]
+  },
+  {
+   "texto": "con más hambre después.",
+   "inicio": 40.062,
+   "fin": 41.341,
+   "palabras": [
+    40.062,
+    40.284,
+    40.507,
+    40.896
+   ]
+  },
+  {
+   "texto": "1 mes.",
+   "inicio": 42.841,
+   "fin": 43.297,
+   "palabras": [
+    42.841,
+    42.972
+   ]
+  },
+  {
+   "texto": "En un estudio con casi 60.000 personas,",
+   "inicio": 43.297,
+   "fin": 45.899,
+   "palabras": [
+    43.297,
+    43.492,
+    43.687,
+    44.208,
+    44.468,
+    44.793,
+    45.249
+   ]
+  },
+  {
+   "texto": "quienes comían despacio tenían",
+   "inicio": 45.899,
+   "fin": 47.916,
+   "palabras": [
+    45.899,
+    46.42,
+    46.875,
+    47.461
+   ]
+  },
+  {
+   "texto": "la mitad de obesidad.",
+   "inicio": 47.916,
+   "fin": 49.283,
+   "palabras": [
+    47.916,
+    48.112,
+    48.502,
+    48.697
+   ]
+  },
+  {
+   "texto": "Y como tragas menos aire,",
+   "inicio": 49.583,
+   "fin": 51.286,
+   "palabras": [
+    49.583,
+    49.714,
+    50.041,
+    50.5,
+    50.893
+   ]
+  },
+  {
+   "texto": "te sientes menos hinchado.",
+   "inicio": 51.286,
+   "fin": 52.989,
+   "palabras": [
+    51.286,
+    51.482,
+    52.006,
+    52.399
+   ]
+  },
+  {
+   "texto": "Deja el tenedor entre bocados",
+   "inicio": 54.489,
+   "fin": 56.468,
+   "palabras": [
+    54.489,
+    54.818,
+    55.016,
+    55.544,
+    55.94
+   ]
+  },
+  {
+   "texto": "y come sin pantallas.",
+   "inicio": 56.468,
+   "fin": 57.853,
+   "palabras": [
+    56.468,
+    56.599,
+    56.929,
+    57.193
+   ]
+  },
+  {
+   "texto": "Intenta que cada comida",
+   "inicio": 58.253,
+   "fin": 60.047,
+   "palabras": [
+    58.253,
+    58.851,
+    59.15,
+    59.524
+   ]
+  },
+  {
+   "texto": "dure unos 20 minutos.",
+   "inicio": 60.047,
+   "fin": 61.617,
+   "palabras": [
+    60.047,
+    60.421,
+    60.795,
+    61.019
+   ]
+  },
+  {
+   "texto": "¿Tú comes rápido o despacio?",
+   "inicio": 62.017,
+   "fin": 63.953,
+   "palabras": [
+    62.017,
+    62.294,
+    62.708,
+    63.192,
+    63.331
+   ]
+  }
+ ]
+}
