@@ -111,6 +111,8 @@ import { DURACION_INVENTOS7, ReelInventosJapon7 } from "./InventosJapon7/Reel";
 import { DURACION_INVENTOS8, ReelInventosJapon8 } from "./InventosJapon8/Reel";
 import { DURACION_INVENTOS9, ReelInventosJapon9 } from "./InventosJapon9/Reel";
 import { DURACION_INVENTOS10, ReelInventosJapon10 } from "./InventosJapon10/Reel";
+import { DURACION_INVENTOS11, ReelInventosJapon11 } from "./InventosJapon11/Reel";
+import { DURACION_INVENTOS12, ReelInventosJapon12 } from "./InventosJapon12/Reel";
 import { DURACION_MUESTRARIO_MOTION, MuestrarioMotion } from "./comun/MuestrarioMotion";
 import { DURACION_TOTAL as DURACION_OTOMANOS } from "./Otomanos/escenas";
 import { ReelBolivar } from "./Bolivar/Reel";
@@ -350,6 +352,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelInventosJapon8" component={ReelInventosJapon8} durationInFrames={DURACION_INVENTOS8} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon9" component={ReelInventosJapon9} durationInFrames={DURACION_INVENTOS9} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon10" component={ReelInventosJapon10} durationInFrames={DURACION_INVENTOS10} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelInventosJapon11" component={ReelInventosJapon11} durationInFrames={DURACION_INVENTOS11} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelInventosJapon12" component={ReelInventosJapon12} durationInFrames={DURACION_INVENTOS12} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrarioMotion" component={MuestrarioMotion} durationInFrames={DURACION_MUESTRARIO_MOTION} fps={FPS} width={1080} height={1920} />
       {Object.entries({ ...IMAGENES_FB, ...PREGUNTAS_FB }).map(([id, C]) => (
         <Still key={id} id={id} component={C} width={ANCHO_FB} height={ALTO_FB} />

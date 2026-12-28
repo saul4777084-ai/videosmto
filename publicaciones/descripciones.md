@@ -1271,3 +1271,15 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   en la fuente original. La sandía (~1.100 N) sale de ensayos de compresión de fruta entera; los límites de los demás objetos
   (lata, nuez, calabaza, coco, ladrillo, meteorito) son aproximados, para la simulación.
 - Cabezas generadas con ElevenLabs (plan gratis: revisar su licencia antes de monetizar); objetos dibujados por código.
+
+## reel-inventos-japon-11.mp4 — «6 cosas que solo vas a ver en Japón»
+> 🇯🇵😱 Una impresora de uñas, chocolate para dormir, arena GRATIS contra el hielo, ramen con piedra ardiendo, un bento que se calienta solo en el tren bala… y la comida de Super Nintendo World 🍄⭐ ¿Cuál probarías primero? 👇
+> #Japon #CosasDeJapon #SoloEnJapon #Inventos #SuperNintendoWorld #Ramen #Bento #Curiosidades #Viral
+- Voz de Gerardo (ElevenLabs), 64 s, clip subido a 1080p, con motion graphics (transiciones de número, barra de ranking, círculos, flechas y etiquetas). Sin avatar.
+- Fuera del montaje: la estación de drones (la bolsa es de Meituan, empresa china), la tarjeta multiherramienta y el pastillero.
+
+## reel-inventos-japon-12.mp4 — «6 inventos japoneses que te solucionan la vida»
+> 🇯🇵🤯 Monedero que ordena las monedas, palomitas que se inflan en su bandeja, una toalla del tamaño de una pastilla, un boli que borra manchas, un candado con huella… y la máquina de vacío del hotel para que todo quepa en la maleta 🧳 ¿Cuál te llevarías? 👇
+> #Japon #InventosJaponeses #Inventos #Gadgets #LifeHacks #Viajes #Maleta #Curiosidades #Viral
+- Voz de Gerardo (ElevenLabs), 59 s, clip subido a 1080p, con motion graphics. Sin avatar.
+- Fuera del montaje: la bebida de gelatina, el «churro» de Oreo y el cortaúñas panda.
