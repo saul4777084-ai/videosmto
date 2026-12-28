@@ -1242,7 +1242,7 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 ## reel-cuba-eeuu.mp4 — «¿Qué pasaría si Estados Unidos y Cuba se enfrentaran?»
 > 🇺🇸🇨🇺 Cuba está a solo 150 km de Estados Unidos… y ya estuvieron a punto dos veces: Bahía de Cochinos y la crisis de los misiles 😳 Hoy la diferencia es gigantesca, pero una guerra así costaría miles de vidas a los dos lados del estrecho. ¿Tú qué crees que pasaría? Comenta 👇
 > #Cuba #EstadosUnidos #QuePasariaSi #CrisisDeLosMisiles #BahiaDeCochinos #Guantanamo #Historia #Geopolitica #Mapas #Curiosidades
-- Voz de Gerardo (ElevenLabs), ~88 s, mapa realista (satélite Sentinel-2), sin avatar. Escenario hipotético, tono neutral.
+- Voz de Gerardo (ElevenLabs), 95 s, mapa realista (satélite Sentinel-2), sin avatar. Escenario hipotético, tono neutral.
 - Datos: Cayo Hueso está a unos 145-150 km (90 millas) de la costa cubana; Bahía de Cochinos (17-19/4/1961): unos
   1.400 exiliados de la Brigada 2506, entrenados por la CIA, derrotados en 3 días; crisis de los misiles (16-28/10/1962,
   «13 días»): misiles soviéticos R-12 en San Cristóbal (Pinar del Río), ~2.000 km de alcance, y cuarentena naval de EE. UU.;
