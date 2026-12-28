@@ -1271,3 +1271,15 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   en la fuente original. La sandía (~1.100 N) sale de ensayos de compresión de fruta entera; los límites de los demás objetos
   (lata, nuez, calabaza, coco, ladrillo, meteorito) son aproximados, para la simulación.
 - Cabezas generadas con ElevenLabs (plan gratis: revisar su licencia antes de monetizar); objetos dibujados por código.
+
+## reel-mordida-2.mp4 — «¿Puede un megalodón romperlo todo?» (6 animales)
+> 🦈💥 Lobo, león, hipopótamo, cocodrilo, T. rex y MEGALODÓN: 6 mordidas contra un coche, un bloque de hormigón… y un METEORITO ☄️ ¿Quién crees que podrá romperlo? Comenta 👇
+> #Megalodon #TRex #Cocodrilo #Leon #Hipopotamo #FuerzaDeMordida #Dinosaurios #Meteorito #Simulacion #Curiosidades
+- Sin voz y sin avatar, 30,6 s. Es una SIMULACIÓN (lo pone en pantalla).
+- Datos: lobo 593 N y león 1.768 N (estimación en los colmillos, Christiansen y Wroe 2007); hipopótamo ~8.100 N (cifra divulgada,
+  sin comprobar en la fuente original); cocodrilo marino 16.414 N (medido, récord Guinness; ejemplar de 4,59 m); T. rex 35.000–57.000 N
+  (Bates y Falkingham 2012; se usa el máximo); megalodón 108.514–182.201 N (cifra del Natural History Museum; se usa el máximo).
+  No todas se miden en el mismo punto de la boca (colmillos o muelas), así que la comparación es orientativa.
+  Los límites de los objetos son aproximados, para la simulación.
+- Lobo, león e hipopótamo: imágenes de ElevenLabs (plan gratis: revisar licencia antes de monetizar). Cocodrilo, T. rex, megalodón
+  y objetos: modelados por código.

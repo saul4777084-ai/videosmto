@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1798488766.5968745,
-    "seen": 1798488982.9336386,
-    "ast_hash": "8ff98e508ae44cbdda2c5ee9116347f8",
+    "mtime": 1798490004.48847,
+    "seen": 1798490161.7251217,
+    "ast_hash": "fc18d17532ffa7a210d81490fc55c33e",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798489409.5439193,
-    "seen": 1798489587.7669785,
-    "ast_hash": "42d776a56bf927405102f1666b6e0012",
+    "mtime": 1798490158.2905006,
+    "seen": 1798490161.725493,
+    "ast_hash": "aa96e236413037ddafd504cbdcdb5eb5",
     "semantic_hash": ""
   },
   "README.md": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1798489409.5452719,
-    "seen": 1798489587.7669945,
-    "ast_hash": "3346e5356ef29761bca4071199ca691b",
+    "mtime": 1798490158.2725496,
+    "seen": 1798490161.7255037,
+    "ast_hash": "fffc968ebb7bd93a8ff3abc9f47b13a7",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -9192,21 +9192,21 @@
     "semantic_hash": ""
   },
   "scripts/audio_mordida.py": {
-    "mtime": 1798488824.3677356,
-    "seen": 1798488982.932889,
-    "ast_hash": "177290b57e482c94804e4be821896fd6",
+    "mtime": 1798490004.488685,
+    "seen": 1798490161.7244616,
+    "ast_hash": "afc92acb254c257d8017b909ecae1c48",
     "semantic_hash": ""
   },
   "scripts/mandibula.py": {
-    "mtime": 1798488888.1617935,
-    "seen": 1798488982.9329011,
-    "ast_hash": "a07c778012f733c7eb2aa4b37c59afa4",
+    "mtime": 1798489906.5116189,
+    "seen": 1798490161.7244759,
+    "ast_hash": "4fe8f8783d3f92cb601f53f2a6381087",
     "semantic_hash": ""
   },
   "scripts/objetos_mordida.mjs": {
-    "mtime": 1798488451.3710787,
-    "seen": 1798488982.93291,
-    "ast_hash": "28e764963554b04e18bf57c175990cd1",
+    "mtime": 1798489906.5109875,
+    "seen": 1798490161.7244837,
+    "ast_hash": "310cfcdc046184f812f303c1ad493ac8",
     "semantic_hash": ""
   },
   "src/Hubble/Ilustraciones.tsx": {
@@ -9246,27 +9246,27 @@
     "semantic_hash": ""
   },
   "src/Mordida/Piezas.tsx": {
-    "mtime": 1798489150.3178341,
-    "seen": 1798489333.212842,
-    "ast_hash": "0c411ada52f1eeee981c483dc9aa4012",
+    "mtime": 1798490092.088314,
+    "seen": 1798490161.7249846,
+    "ast_hash": "e303e5ae31d9a50f04afc3ef1a58e7d6",
     "semantic_hash": ""
   },
   "src/Mordida/Reel.tsx": {
-    "mtime": 1798489409.5432618,
-    "seen": 1798489587.7662096,
-    "ast_hash": "0d16084f050967d80d6ebd6eb26431c5",
+    "mtime": 1798490092.0886118,
+    "seen": 1798490161.7249856,
+    "ast_hash": "3c3fedb9c6d9fd1523ed3e50acbbdd74",
     "semantic_hash": ""
   },
   "src/Mordida/episodio1.json": {
-    "mtime": 1798488656.5252643,
-    "seen": 1798488982.9334924,
-    "ast_hash": "974d3eddd352521e01cd62aafd43214a",
+    "mtime": 1798490004.4859798,
+    "seen": 1798490161.7249866,
+    "ast_hash": "7c478dd9655ff59d3a02995081adf387",
     "semantic_hash": ""
   },
   "src/Mordida/tiempo.ts": {
-    "mtime": 1798488656.5273592,
-    "seen": 1798488982.9334931,
-    "ast_hash": "97df0e324a153be1df56185c9d99356f",
+    "mtime": 1798490004.4865468,
+    "seen": 1798490161.724989,
+    "ast_hash": "674056f1603080cf655421dae66cef56",
     "semantic_hash": ""
   },
   "public/mordida/hipo/0.webp": {
@@ -10446,8 +10446,8 @@
     "semantic_hash": ""
   },
   "public/mordida/audio1.wav": {
-    "mtime": 1798488826.180502,
-    "seen": 1798488982.9347243,
+    "mtime": 1798490006.224544,
+    "seen": 1798490161.7262032,
     "ast_hash": "4b16408c63584d10c2c8e88de790bfd8",
     "semantic_hash": ""
   },
@@ -10473,6 +10473,1200 @@
     "mtime": 1798489568.2148526,
     "seen": 1798489587.7682214,
     "ast_hash": "3e7bd96d36d449880076a011651141a0",
+    "semantic_hash": ""
+  },
+  "scripts/cabezas_mordida.mjs": {
+    "mtime": 1798489906.502884,
+    "seen": 1798490161.7244642,
+    "ast_hash": "dd0cf9a9c6078c017ab389eac1fad966",
+    "semantic_hash": ""
+  },
+  "src/Mordida/episodio2.json": {
+    "mtime": 1798490092.088814,
+    "seen": 1798490161.7249877,
+    "ast_hash": "3ab21c8c0063d3fafd2441d321858d65",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/0.webp": {
+    "mtime": 1798489948.3641024,
+    "seen": 1798490161.7258024,
+    "ast_hash": "eb54e4a889cb763383ab07d50ae463df",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/1.webp": {
+    "mtime": 1798489948.6933086,
+    "seen": 1798490161.725804,
+    "ast_hash": "0d65e596110a847cf3faa63acba18a70",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/10.webp": {
+    "mtime": 1798489951.2986438,
+    "seen": 1798490161.725805,
+    "ast_hash": "32c0222cdf83c16a8bfc563616f15ed6",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/11.webp": {
+    "mtime": 1798489951.5781333,
+    "seen": 1798490161.725806,
+    "ast_hash": "568250180f0137bf4487dde684d831c1",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/12.webp": {
+    "mtime": 1798489951.8636754,
+    "seen": 1798490161.7258065,
+    "ast_hash": "70b55c1182acab7b6ed8ed7bc21e96d1",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/13.webp": {
+    "mtime": 1798489952.278393,
+    "seen": 1798490161.7258074,
+    "ast_hash": "2aad617a901b7af835defd68ef7a524b",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/14.webp": {
+    "mtime": 1798489952.8646533,
+    "seen": 1798490161.7258081,
+    "ast_hash": "9536f2ddf616d3bd94a35ce3c68d4d9d",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/15.webp": {
+    "mtime": 1798489953.436228,
+    "seen": 1798490161.7258089,
+    "ast_hash": "50035a2d1acc1449ad174bea5d2a6e33",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/16.webp": {
+    "mtime": 1798489954.0406735,
+    "seen": 1798490161.7258096,
+    "ast_hash": "6f96e721bee4997acd5df26416f9d716",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/17.webp": {
+    "mtime": 1798489954.6496043,
+    "seen": 1798490161.7258103,
+    "ast_hash": "1c89e31ffb685db0f0d14d126c9d7b16",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/18.webp": {
+    "mtime": 1798489955.271295,
+    "seen": 1798490161.7258112,
+    "ast_hash": "ddef9e6da253173cd064beb19bfd8022",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/19.webp": {
+    "mtime": 1798489955.8276808,
+    "seen": 1798490161.7258122,
+    "ast_hash": "82e26b5d104cf3171138eee77884b82a",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/2.webp": {
+    "mtime": 1798489949.0043404,
+    "seen": 1798490161.7258132,
+    "ast_hash": "b5356d8fdf55de3794697ff38a3b2628",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/20.webp": {
+    "mtime": 1798489956.3300261,
+    "seen": 1798490161.725814,
+    "ast_hash": "777cee935f9d5f090aae400a1caaa335",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/21.webp": {
+    "mtime": 1798489956.8246655,
+    "seen": 1798490161.7258148,
+    "ast_hash": "884169836513ff19569d10d732b5a859",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/22.webp": {
+    "mtime": 1798489957.402687,
+    "seen": 1798490161.7258155,
+    "ast_hash": "d1fa3e7014bf0743de7326daaaec6a97",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/23.webp": {
+    "mtime": 1798489958.0186584,
+    "seen": 1798490161.7258162,
+    "ast_hash": "09c18541373f17a0bcab37b3be4c1b89",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/24.webp": {
+    "mtime": 1798489958.599419,
+    "seen": 1798490161.7258167,
+    "ast_hash": "a4d225fa84596ab03db45bd14be45d06",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/25.webp": {
+    "mtime": 1798489959.162145,
+    "seen": 1798490161.7258177,
+    "ast_hash": "501790131e3540bd3101c1628863a1ca",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/26.webp": {
+    "mtime": 1798489959.6617138,
+    "seen": 1798490161.7258186,
+    "ast_hash": "8ce1d51874556b830fe98c58622b8ff9",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/27.webp": {
+    "mtime": 1798489960.2436655,
+    "seen": 1798490161.7258193,
+    "ast_hash": "e93c4e049652fc47f1b16fd14c62722c",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/28.webp": {
+    "mtime": 1798489960.8058243,
+    "seen": 1798490161.7258198,
+    "ast_hash": "66bc795b3491bdd837876c2d4d3d0f4a",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/29.webp": {
+    "mtime": 1798489961.4271262,
+    "seen": 1798490161.725821,
+    "ast_hash": "4a0d666f3c71e74ff743c9e538861a6e",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/3.webp": {
+    "mtime": 1798489949.2781303,
+    "seen": 1798490161.7258217,
+    "ast_hash": "f1e38692bc8536c464345b82d9cda3c0",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/30.webp": {
+    "mtime": 1798489962.0596006,
+    "seen": 1798490161.7258224,
+    "ast_hash": "41cfd73cfcbd5dda55f28dcc47ab21b4",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/4.webp": {
+    "mtime": 1798489949.5813432,
+    "seen": 1798490161.7258232,
+    "ast_hash": "0c9abb96be5a4d924cd23db7be34ad6f",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/5.webp": {
+    "mtime": 1798489949.8645422,
+    "seen": 1798490161.725824,
+    "ast_hash": "0e218c12f07b0ffb16b33051abd6a9fb",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/6.webp": {
+    "mtime": 1798489950.1575181,
+    "seen": 1798490161.7258246,
+    "ast_hash": "4c8f0d074b9cc5039704f6d6a4a88fca",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/7.webp": {
+    "mtime": 1798489950.4304528,
+    "seen": 1798490161.7258253,
+    "ast_hash": "f2655dcdf561c287a8882a341525b75c",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/8.webp": {
+    "mtime": 1798489950.7125936,
+    "seen": 1798490161.725826,
+    "ast_hash": "67635e2b082f4c5721d5761ab5d6f0de",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/9.webp": {
+    "mtime": 1798489951.0114923,
+    "seen": 1798490161.7258267,
+    "ast_hash": "c30efe9e31757de2cd2d8d11ad19af51",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d0.webp": {
+    "mtime": 1798489948.5197504,
+    "seen": 1798490161.7258277,
+    "ast_hash": "8bac98c3a16a95d0ba391c33c83db97e",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d1.webp": {
+    "mtime": 1798489948.8520072,
+    "seen": 1798490161.7258284,
+    "ast_hash": "3f4a187010142b44d71b3069a3231f14",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d10.webp": {
+    "mtime": 1798489951.4345653,
+    "seen": 1798490161.7258291,
+    "ast_hash": "28b69f0e4f033e2ae6bef6966c221943",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d11.webp": {
+    "mtime": 1798489951.7225254,
+    "seen": 1798490161.7258298,
+    "ast_hash": "50197830c65886a428bb3a8c078f048c",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d12.webp": {
+    "mtime": 1798489952.021049,
+    "seen": 1798490161.7258303,
+    "ast_hash": "a359c603272b7ec06b751cc0f8a3f01d",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d13.webp": {
+    "mtime": 1798489952.5632205,
+    "seen": 1798490161.7258313,
+    "ast_hash": "e260e12c028b1b9bbaac74105b1f192f",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d14.webp": {
+    "mtime": 1798489953.1465015,
+    "seen": 1798490161.725832,
+    "ast_hash": "09483a357dd801492d70be93d355af88",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d15.webp": {
+    "mtime": 1798489953.7223175,
+    "seen": 1798490161.7258325,
+    "ast_hash": "52ef947f7523aa0c66f5f619e2fe3119",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d16.webp": {
+    "mtime": 1798489954.3437486,
+    "seen": 1798490161.7258332,
+    "ast_hash": "495764d2b8a042e409632c626fd96839",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d17.webp": {
+    "mtime": 1798489954.9574208,
+    "seen": 1798490161.725834,
+    "ast_hash": "9f687527748be611920302ce9fd3f800",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d18.webp": {
+    "mtime": 1798489955.5628211,
+    "seen": 1798490161.7258346,
+    "ast_hash": "4d2ba51c39820f48317b5ea0a5c2757f",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d19.webp": {
+    "mtime": 1798489956.0653594,
+    "seen": 1798490161.7258353,
+    "ast_hash": "6630789a5b9a6ea00b5cd8b80b64371b",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d2.webp": {
+    "mtime": 1798489949.1437304,
+    "seen": 1798490161.7258363,
+    "ast_hash": "7760602cb1b95f8b7c14b763d0c8c064",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d20.webp": {
+    "mtime": 1798489956.578496,
+    "seen": 1798490161.725837,
+    "ast_hash": "fa66d0ae8a208234d735b3d52bdef607",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d21.webp": {
+    "mtime": 1798489957.087808,
+    "seen": 1798490161.7258375,
+    "ast_hash": "273a30c28fecd590c7e460a543316726",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d22.webp": {
+    "mtime": 1798489957.7121747,
+    "seen": 1798490161.7258387,
+    "ast_hash": "d43203bba3e98fbf9d76e82cba65cf4b",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d23.webp": {
+    "mtime": 1798489958.2931712,
+    "seen": 1798490161.7258394,
+    "ast_hash": "94f439e3118558a57825bbe11a173428",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d24.webp": {
+    "mtime": 1798489958.9136074,
+    "seen": 1798490161.7258399,
+    "ast_hash": "c9b2fdd526ba7f12b5fb635a61dac2e6",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d25.webp": {
+    "mtime": 1798489959.3970306,
+    "seen": 1798490161.7258408,
+    "ast_hash": "a04ba85b08cedbbd8be4a6142d4a99e0",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d26.webp": {
+    "mtime": 1798489959.9280732,
+    "seen": 1798490161.725842,
+    "ast_hash": "41a0f1f52c658500318725dd31848526",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d27.webp": {
+    "mtime": 1798489960.5273736,
+    "seen": 1798490161.7258427,
+    "ast_hash": "993cd9375b542cce95e06ad69370c267",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d28.webp": {
+    "mtime": 1798489961.1166153,
+    "seen": 1798490161.7258434,
+    "ast_hash": "dd8f705580fb7c03319cbc366b7f0c7d",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d29.webp": {
+    "mtime": 1798489961.730563,
+    "seen": 1798490161.7258444,
+    "ast_hash": "9e5772e2cc21b6ed4f0d2b252698b5af",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d3.webp": {
+    "mtime": 1798489949.4325657,
+    "seen": 1798490161.7258456,
+    "ast_hash": "cc0f9f8b599bb9a93c1bbaae204ce9b9",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d30.webp": {
+    "mtime": 1798489962.3926697,
+    "seen": 1798490161.7258463,
+    "ast_hash": "019eb8b053978502d2f866f800a74bab",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d4.webp": {
+    "mtime": 1798489949.7243166,
+    "seen": 1798490161.725847,
+    "ast_hash": "0d1035ad085122784d4dc295979c5cad",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d5.webp": {
+    "mtime": 1798489950.013204,
+    "seen": 1798490161.7258477,
+    "ast_hash": "4f57324e49243ce2c967df74e625fc1d",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d6.webp": {
+    "mtime": 1798489950.2967155,
+    "seen": 1798490161.7258487,
+    "ast_hash": "f159273eb04c7f41925a8a2c34be3551",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d7.webp": {
+    "mtime": 1798489950.5680828,
+    "seen": 1798490161.7258496,
+    "ast_hash": "a5674ac587e1013e2a30dbdb81c63c4b",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d8.webp": {
+    "mtime": 1798489950.8621647,
+    "seen": 1798490161.7258506,
+    "ast_hash": "9d9405b2a8a1344ae254fd33387f2572",
+    "semantic_hash": ""
+  },
+  "public/mordida/cocodrilo/d9.webp": {
+    "mtime": 1798489951.1489098,
+    "seen": 1798490161.7258513,
+    "ast_hash": "5a335a1476f9b3478cbd6e0f091e3c31",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/0.webp": {
+    "mtime": 1798489948.4471924,
+    "seen": 1798490161.726033,
+    "ast_hash": "ab92b79c23b9ea18407916a565725278",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/1.webp": {
+    "mtime": 1798489948.7180028,
+    "seen": 1798490161.726034,
+    "ast_hash": "d5ce38aae4d830aef03ccf9dc5643b52",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/10.webp": {
+    "mtime": 1798489952.0557508,
+    "seen": 1798490161.7260346,
+    "ast_hash": "becdd102ccd8c9834dce99ebed1e4d1d",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/11.webp": {
+    "mtime": 1798489952.4112434,
+    "seen": 1798490161.7260354,
+    "ast_hash": "86ee32124112cefb49da0f7556bfb770",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/12.webp": {
+    "mtime": 1798489952.789415,
+    "seen": 1798490161.7260363,
+    "ast_hash": "d0315420f6e464ec87fa66860663a56d",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/13.webp": {
+    "mtime": 1798489953.2899387,
+    "seen": 1798490161.726037,
+    "ast_hash": "cf7e1ca754696ede76f86651908cc513",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/14.webp": {
+    "mtime": 1798489953.7887924,
+    "seen": 1798490161.7260377,
+    "ast_hash": "56aa24ce25bbb362258cb31ba0142bd2",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/15.webp": {
+    "mtime": 1798489954.2610688,
+    "seen": 1798490161.7260385,
+    "ast_hash": "5a59687788a97c948735d9f99af259dc",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/16.webp": {
+    "mtime": 1798489954.7362635,
+    "seen": 1798490161.7260396,
+    "ast_hash": "481d81d0667f97d04f9d2bd72ae88679",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/17.webp": {
+    "mtime": 1798489955.2176762,
+    "seen": 1798490161.7260404,
+    "ast_hash": "c0e372291f18cd27eedafb97d3845db8",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/18.webp": {
+    "mtime": 1798489955.7277415,
+    "seen": 1798490161.726041,
+    "ast_hash": "4167c5ad3683723136caf73ceef2322b",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/19.webp": {
+    "mtime": 1798489956.356172,
+    "seen": 1798490161.7260418,
+    "ast_hash": "ae940445a7c65703ce038f40cb67a6cb",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/2.webp": {
+    "mtime": 1798489949.0810015,
+    "seen": 1798490161.7260425,
+    "ast_hash": "74ea0ef063e236f76fc0524462864a6a",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/20.webp": {
+    "mtime": 1798489956.9320564,
+    "seen": 1798490161.7260437,
+    "ast_hash": "d90a76bb1420560c48147d8863c6cb0c",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/21.webp": {
+    "mtime": 1798489957.437499,
+    "seen": 1798490161.7260444,
+    "ast_hash": "361e3259773b4e0d07873039cab2288e",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/22.webp": {
+    "mtime": 1798489957.9618514,
+    "seen": 1798490161.7260451,
+    "ast_hash": "66090522869624efaba770d100293fc2",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/23.webp": {
+    "mtime": 1798489958.5570004,
+    "seen": 1798490161.7260463,
+    "ast_hash": "7c0e90ec4ab5cd01a7cfd2085afbd773",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/24.webp": {
+    "mtime": 1798489959.152361,
+    "seen": 1798490161.7260468,
+    "ast_hash": "700e72f60a588c81e83c8cf4779d8690",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/25.webp": {
+    "mtime": 1798489959.6445425,
+    "seen": 1798490161.7260478,
+    "ast_hash": "d916fb543374b5c446a50fae94cef8e5",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/26.webp": {
+    "mtime": 1798489960.1522522,
+    "seen": 1798490161.7260487,
+    "ast_hash": "5325e37e8df7c1b0099e00fe4fbe43dc",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/27.webp": {
+    "mtime": 1798489960.6531656,
+    "seen": 1798490161.7260494,
+    "ast_hash": "e587c33ed96d46a109a5c939b08a4f95",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/28.webp": {
+    "mtime": 1798489961.2116337,
+    "seen": 1798490161.7260504,
+    "ast_hash": "1b203377ea1a73a93b6af447048ac550",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/29.webp": {
+    "mtime": 1798489961.7341683,
+    "seen": 1798490161.7260513,
+    "ast_hash": "27f83f533337af1e15a9a8c44569c6ea",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/3.webp": {
+    "mtime": 1798489949.463746,
+    "seen": 1798490161.726052,
+    "ast_hash": "ee4cb232a799bd9a81d6bdc8f1daf800",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/30.webp": {
+    "mtime": 1798489962.3842924,
+    "seen": 1798490161.7260528,
+    "ast_hash": "42f33a532dae28e9a12c5c83839d2762",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/4.webp": {
+    "mtime": 1798489949.835536,
+    "seen": 1798490161.726054,
+    "ast_hash": "8c00a75879984ef1f64677efac384e13",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/5.webp": {
+    "mtime": 1798489950.2037737,
+    "seen": 1798490161.7260547,
+    "ast_hash": "5f46cbf317d3f01a0da084c921d59926",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/6.webp": {
+    "mtime": 1798489950.5745306,
+    "seen": 1798490161.7260554,
+    "ast_hash": "59b11c1d81f9d0b332e0313da1c89e25",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/7.webp": {
+    "mtime": 1798489950.943295,
+    "seen": 1798490161.726056,
+    "ast_hash": "6d4312df47a8cde9b58156b3eaf086cd",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/8.webp": {
+    "mtime": 1798489951.3106017,
+    "seen": 1798490161.7260568,
+    "ast_hash": "444e7d458b61715ac2200d36dc06f3de",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/9.webp": {
+    "mtime": 1798489951.682271,
+    "seen": 1798490161.7260575,
+    "ast_hash": "6395017e3412442be1c54a3fc24b5f2c",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d0.webp": {
+    "mtime": 1798489948.580542,
+    "seen": 1798490161.726058,
+    "ast_hash": "4dbda81118791cbcae7302bae7367bfc",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d1.webp": {
+    "mtime": 1798489948.8945684,
+    "seen": 1798490161.7260587,
+    "ast_hash": "93f839aa4fb4bfd2bbdfd259859405b4",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d10.webp": {
+    "mtime": 1798489952.2573886,
+    "seen": 1798490161.72606,
+    "ast_hash": "56015dec30e8884c25f2bd425ecdb0d4",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d11.webp": {
+    "mtime": 1798489952.6004112,
+    "seen": 1798490161.7260609,
+    "ast_hash": "473ac9037b876f5ebdc38f88099f0647",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d12.webp": {
+    "mtime": 1798489952.997899,
+    "seen": 1798490161.7260616,
+    "ast_hash": "532ca9e2254a932509be3a29a02167ba",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d13.webp": {
+    "mtime": 1798489953.541102,
+    "seen": 1798490161.7260625,
+    "ast_hash": "da0fdbebd64f81e2ae2cffcd3aad5f11",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d14.webp": {
+    "mtime": 1798489954.0366764,
+    "seen": 1798490161.7260633,
+    "ast_hash": "c41be5e1ca4228c9e8e0c7b16613908e",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d15.webp": {
+    "mtime": 1798489954.4930918,
+    "seen": 1798490161.7260642,
+    "ast_hash": "7d45b5488aa2936a7fd46235b6e5b55e",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d16.webp": {
+    "mtime": 1798489954.9812238,
+    "seen": 1798490161.726065,
+    "ast_hash": "c0baf7f18fa142e34d247a77d586dd45",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d17.webp": {
+    "mtime": 1798489955.4595594,
+    "seen": 1798490161.7260656,
+    "ast_hash": "1eec9dea9b5a5e735ec886ee44236e29",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d18.webp": {
+    "mtime": 1798489956.057032,
+    "seen": 1798490161.7260664,
+    "ast_hash": "71075cbcf8bc2ad7e79bffad6c28b4b4",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d19.webp": {
+    "mtime": 1798489956.5972903,
+    "seen": 1798490161.7260673,
+    "ast_hash": "8f1098e844c6b4d8f811f728c17ebfb6",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d2.webp": {
+    "mtime": 1798489949.262046,
+    "seen": 1798490161.726068,
+    "ast_hash": "3e423458e2e6ab8253aa4660cab7e65e",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d20.webp": {
+    "mtime": 1798489957.1966758,
+    "seen": 1798490161.7260687,
+    "ast_hash": "9f07512cd23aaec006a8a135014e0021",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d21.webp": {
+    "mtime": 1798489957.6872766,
+    "seen": 1798490161.7260692,
+    "ast_hash": "d5b726a0c9bd2c4c4e2d8aa89ef1ba86",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d22.webp": {
+    "mtime": 1798489958.267192,
+    "seen": 1798490161.7260702,
+    "ast_hash": "f694d8789dd5df4349f76fe5900d99f0",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d23.webp": {
+    "mtime": 1798489958.8678052,
+    "seen": 1798490161.7260711,
+    "ast_hash": "9b630af52c8074d1dc26502be909bffe",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d24.webp": {
+    "mtime": 1798489959.3980503,
+    "seen": 1798490161.7260718,
+    "ast_hash": "83952a80ee513d88b4a30b4aacee3ac5",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d25.webp": {
+    "mtime": 1798489959.8964326,
+    "seen": 1798490161.7260723,
+    "ast_hash": "34adae2395ba2a0df5a5d5a105dacc84",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d26.webp": {
+    "mtime": 1798489960.3992796,
+    "seen": 1798490161.726073,
+    "ast_hash": "794e1bbdc5d964462d62092d07c1c350",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d27.webp": {
+    "mtime": 1798489960.9265933,
+    "seen": 1798490161.7260737,
+    "ast_hash": "0df37db841aeb84e01c2d18cb0471b57",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d28.webp": {
+    "mtime": 1798489961.4607825,
+    "seen": 1798490161.7260747,
+    "ast_hash": "4df18703843742265e8b1dacf6db5d2e",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d29.webp": {
+    "mtime": 1798489962.0643344,
+    "seen": 1798490161.7260752,
+    "ast_hash": "60e7c09a536443cdf6ac33f651569139",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d3.webp": {
+    "mtime": 1798489949.6453125,
+    "seen": 1798490161.726076,
+    "ast_hash": "5dfbbf393d3ca724c647846ae51aa8de",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d30.webp": {
+    "mtime": 1798489962.672294,
+    "seen": 1798490161.7260766,
+    "ast_hash": "a06b4a4b7a385820c35c25da170c2288",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d4.webp": {
+    "mtime": 1798489950.013551,
+    "seen": 1798490161.7260778,
+    "ast_hash": "da45a787dfc9a93ecc2cd967e31f01d7",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d5.webp": {
+    "mtime": 1798489950.3834517,
+    "seen": 1798490161.7260785,
+    "ast_hash": "8590a7dba6a5e0a8f3ccffde020e9cf7",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d6.webp": {
+    "mtime": 1798489950.748542,
+    "seen": 1798490161.7260792,
+    "ast_hash": "a0ed3d3bd04ea8bda4c0159ee54424a6",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d7.webp": {
+    "mtime": 1798489951.116542,
+    "seen": 1798490161.72608,
+    "ast_hash": "d603ff798553a5d7a93a71015b09162a",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d8.webp": {
+    "mtime": 1798489951.4884267,
+    "seen": 1798490161.7260807,
+    "ast_hash": "b2e6fb8656f6bc62f3939e691f8017a3",
+    "semantic_hash": ""
+  },
+  "public/mordida/megalodon/d9.webp": {
+    "mtime": 1798489951.8645422,
+    "seen": 1798490161.7260818,
+    "ast_hash": "3dadb8dec19dfe41774c81160ddb2e2e",
+    "semantic_hash": ""
+  },
+  "public/mordida/obj-bolos.png": {
+    "mtime": 1798489913.2005408,
+    "seen": 1798490161.7260826,
+    "ast_hash": "e3e27b4593988d4b37e6144667d3abc1",
+    "semantic_hash": ""
+  },
+  "public/mordida/obj-coche.png": {
+    "mtime": 1798489912.5885408,
+    "seen": 1798490161.7260847,
+    "ast_hash": "0eaee5064001ba71fc653506eeecec63",
+    "semantic_hash": ""
+  },
+  "public/mordida/obj-hormigon.png": {
+    "mtime": 1798489920.048541,
+    "seen": 1798490161.7260864,
+    "ast_hash": "94065bfde70b6b5379e58ab73bfa77b5",
+    "semantic_hash": ""
+  },
+  "public/mordida/obj-huevo.png": {
+    "mtime": 1798489917.352541,
+    "seen": 1798490161.7260873,
+    "ast_hash": "f9ac209c3439d2fc03fa5e9bc7626884",
+    "semantic_hash": ""
+  },
+  "public/mordida/originales/cocodrilo-dientes.webp": {
+    "mtime": 1798489947.00108,
+    "seen": 1798490161.7260935,
+    "ast_hash": "09106b2c411c8cd0645a17f4e320a949",
+    "semantic_hash": ""
+  },
+  "public/mordida/originales/cocodrilo.webp": {
+    "mtime": 1798489946.8247945,
+    "seen": 1798490161.7260942,
+    "ast_hash": "0008ba520060b4e077640b8cb8cc07ce",
+    "semantic_hash": ""
+  },
+  "public/mordida/originales/megalodon-dientes.webp": {
+    "mtime": 1798489947.8735456,
+    "seen": 1798490161.7260985,
+    "ast_hash": "78a00a081fcc56e48fb45a3dcfebbfbe",
+    "semantic_hash": ""
+  },
+  "public/mordida/originales/megalodon.webp": {
+    "mtime": 1798489947.689319,
+    "seen": 1798490161.7260993,
+    "ast_hash": "9cbbb84c11ba2a516e482ba6b1694a6f",
+    "semantic_hash": ""
+  },
+  "public/mordida/originales/trex-dientes.webp": {
+    "mtime": 1798489947.4140677,
+    "seen": 1798490161.7261,
+    "ast_hash": "bf5f7c7a90403afc60cb221554d6a60f",
+    "semantic_hash": ""
+  },
+  "public/mordida/originales/trex.webp": {
+    "mtime": 1798489947.235574,
+    "seen": 1798490161.7261007,
+    "ast_hash": "83c3a28a8403067f97578c20a92b8af5",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/0.webp": {
+    "mtime": 1798489948.3758342,
+    "seen": 1798490161.7261019,
+    "ast_hash": "a021f2d4ba2ca558b392bd14534c075c",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/1.webp": {
+    "mtime": 1798489948.6571221,
+    "seen": 1798490161.7261026,
+    "ast_hash": "e774d4e7c6693349c829cff1f0c386fb",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/10.webp": {
+    "mtime": 1798489951.973546,
+    "seen": 1798490161.726103,
+    "ast_hash": "84b47071f242daf8f5896071ca225911",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/11.webp": {
+    "mtime": 1798489952.349656,
+    "seen": 1798490161.7261038,
+    "ast_hash": "074cfe086bc589b597ca17f97da9030a",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/12.webp": {
+    "mtime": 1798489952.633945,
+    "seen": 1798490161.7261045,
+    "ast_hash": "715ad48f9e3571f6fb4b25559e321b8a",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/13.webp": {
+    "mtime": 1798489953.0570853,
+    "seen": 1798490161.7261055,
+    "ast_hash": "8d085ce146185b2a6c732f1c7f7eb1f8",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/14.webp": {
+    "mtime": 1798489953.6671832,
+    "seen": 1798490161.7261062,
+    "ast_hash": "6c499119f594b745dc6c44d6b589ad6e",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/15.webp": {
+    "mtime": 1798489954.2563143,
+    "seen": 1798490161.726107,
+    "ast_hash": "291e0b808747c2cdf985c54a29ae2fbc",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/16.webp": {
+    "mtime": 1798489954.858654,
+    "seen": 1798490161.7261076,
+    "ast_hash": "89d91d678de30526ee0a875aca61c3a9",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/17.webp": {
+    "mtime": 1798489955.4455683,
+    "seen": 1798490161.7261083,
+    "ast_hash": "68b0ce42cd954757d9c9c5100f3d0bbf",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/18.webp": {
+    "mtime": 1798489956.0669005,
+    "seen": 1798490161.7261093,
+    "ast_hash": "62b69ff33ecc8ea01d0486630424a1b8",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/19.webp": {
+    "mtime": 1798489956.665597,
+    "seen": 1798490161.72611,
+    "ast_hash": "a79a84e0c056f0edbf0baffd231f1d5e",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/2.webp": {
+    "mtime": 1798489949.00821,
+    "seen": 1798490161.7261107,
+    "ast_hash": "61398fc8f3747d23734babf636deff4e",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/20.webp": {
+    "mtime": 1798489957.2144141,
+    "seen": 1798490161.7261114,
+    "ast_hash": "4c8ea04c4eb9b8e2cc8ee7e16cc34979",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/21.webp": {
+    "mtime": 1798489957.8353968,
+    "seen": 1798490161.7261124,
+    "ast_hash": "7cd1d79b9b8698c0a3b6101fac909ac3",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/22.webp": {
+    "mtime": 1798489958.3935115,
+    "seen": 1798490161.7261133,
+    "ast_hash": "f3e1f81745791a03e4c694642fceda13",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/23.webp": {
+    "mtime": 1798489958.9232612,
+    "seen": 1798490161.7261138,
+    "ast_hash": "c3691af3860228e261f5ed3c9ff2f3ef",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/24.webp": {
+    "mtime": 1798489959.429527,
+    "seen": 1798490161.726115,
+    "ast_hash": "bf66e11bfe4433af3230e063f663b21b",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/25.webp": {
+    "mtime": 1798489959.9367495,
+    "seen": 1798490161.726116,
+    "ast_hash": "3fcf86e313ce958c48fc154def6081db",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/26.webp": {
+    "mtime": 1798489960.5885425,
+    "seen": 1798490161.7261167,
+    "ast_hash": "540a73d6843408fdfda49680d75721b6",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/27.webp": {
+    "mtime": 1798489961.2014985,
+    "seen": 1798490161.7261174,
+    "ast_hash": "7a75807cf7c171f2af1c8cbeea169535",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/28.webp": {
+    "mtime": 1798489961.8415637,
+    "seen": 1798490161.726118,
+    "ast_hash": "757161757060d8f59e74e4f4178f5f16",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/29.webp": {
+    "mtime": 1798489962.4632454,
+    "seen": 1798490161.7261193,
+    "ast_hash": "682efee06ff7c93372ec6220d1bcdc41",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/3.webp": {
+    "mtime": 1798489949.3655903,
+    "seen": 1798490161.72612,
+    "ast_hash": "6488bf13438309c88e58746235719534",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/30.webp": {
+    "mtime": 1798489962.9601026,
+    "seen": 1798490161.7261205,
+    "ast_hash": "d3e6438619434dbbc3dfae16fce822a9",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/4.webp": {
+    "mtime": 1798489949.744209,
+    "seen": 1798490161.7261214,
+    "ast_hash": "14aea25ffe801d33dda8c21cf6c67f7a",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/5.webp": {
+    "mtime": 1798489950.1163304,
+    "seen": 1798490161.7261221,
+    "ast_hash": "d5e673f8f0f0960b13dab240bf2ba4ba",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/6.webp": {
+    "mtime": 1798489950.4833622,
+    "seen": 1798490161.726123,
+    "ast_hash": "aae56d997be86637561b9a8589d21bda",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/7.webp": {
+    "mtime": 1798489950.8525422,
+    "seen": 1798490161.7261238,
+    "ast_hash": "6201bd7ab725c232974a9a86fd46ded8",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/8.webp": {
+    "mtime": 1798489951.2222416,
+    "seen": 1798490161.7261248,
+    "ast_hash": "4b1046570974a5716815754639779202",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/9.webp": {
+    "mtime": 1798489951.590404,
+    "seen": 1798490161.7261255,
+    "ast_hash": "37570e2865ab5421477676143c4b8ecc",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d0.webp": {
+    "mtime": 1798489948.5261652,
+    "seen": 1798490161.7261262,
+    "ast_hash": "bf0325feb7547086e63f9d03715e4b4a",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d1.webp": {
+    "mtime": 1798489948.8197958,
+    "seen": 1798490161.726127,
+    "ast_hash": "d988b34a8525028f63dd20847324e660",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d10.webp": {
+    "mtime": 1798489952.1606133,
+    "seen": 1798490161.7261276,
+    "ast_hash": "2b67c13f3f5783116cf4d686d6f912b4",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d11.webp": {
+    "mtime": 1798489952.4885423,
+    "seen": 1798490161.7261286,
+    "ast_hash": "15c1059a9893bea98da604359d3a8424",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d12.webp": {
+    "mtime": 1798489952.7888882,
+    "seen": 1798490161.7261293,
+    "ast_hash": "9d5b0ab59c03b78fd8689bc895054702",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d13.webp": {
+    "mtime": 1798489953.3588357,
+    "seen": 1798490161.7261305,
+    "ast_hash": "b5350221f8875defe475e5d7a9ac10da",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d14.webp": {
+    "mtime": 1798489953.967255,
+    "seen": 1798490161.7261312,
+    "ast_hash": "a9c27a94a09da202ed5cbd6faf331cab",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d15.webp": {
+    "mtime": 1798489954.5416384,
+    "seen": 1798490161.726132,
+    "ast_hash": "66ace693a50ef4a2c09f18f16d26bb65",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d16.webp": {
+    "mtime": 1798489955.1469429,
+    "seen": 1798490161.7261326,
+    "ast_hash": "65180722bd49d9ad5ed49df3d46a4bbf",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d17.webp": {
+    "mtime": 1798489955.722119,
+    "seen": 1798490161.7261333,
+    "ast_hash": "0f1b1924fcebcc8c4ec9b05bb5f946b1",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d18.webp": {
+    "mtime": 1798489956.3580394,
+    "seen": 1798490161.726134,
+    "ast_hash": "854beecec6bd792cf1ee371ee2e0ad63",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d19.webp": {
+    "mtime": 1798489956.9243925,
+    "seen": 1798490161.7261348,
+    "ast_hash": "c8489434fff8272f1c39c3380b86c86e",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d2.webp": {
+    "mtime": 1798489949.180032,
+    "seen": 1798490161.7261355,
+    "ast_hash": "ce28608d28fbfab7a171b059fef4cf53",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d20.webp": {
+    "mtime": 1798489957.519749,
+    "seen": 1798490161.726136,
+    "ast_hash": "7b0189b7c3398b0c149f773102c21eff",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d21.webp": {
+    "mtime": 1798489958.1282086,
+    "seen": 1798490161.726137,
+    "ast_hash": "5f3ac5ac1f7cf39b89b9c30442c10096",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d22.webp": {
+    "mtime": 1798489958.6571455,
+    "seen": 1798490161.7261376,
+    "ast_hash": "ffc085ba34aecd9b0dbf6b9beab93af4",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d23.webp": {
+    "mtime": 1798489959.1909773,
+    "seen": 1798490161.7261384,
+    "ast_hash": "56e9a0a08334a43601f64cc4e94b93ee",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d24.webp": {
+    "mtime": 1798489959.6692803,
+    "seen": 1798490161.726139,
+    "ast_hash": "d488114342104ef99720b389d1e91179",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d25.webp": {
+    "mtime": 1798489960.2371655,
+    "seen": 1798490161.72614,
+    "ast_hash": "6321116de029934d5330985f9c657bbd",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d26.webp": {
+    "mtime": 1798489960.876383,
+    "seen": 1798490161.7261407,
+    "ast_hash": "ff1968b833ecbeaec6d393f69585021b",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d27.webp": {
+    "mtime": 1798489961.509436,
+    "seen": 1798490161.7261412,
+    "ast_hash": "f9ca34235b47f4561cd9e4798732a14b",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d28.webp": {
+    "mtime": 1798489962.1712658,
+    "seen": 1798490161.726142,
+    "ast_hash": "15edc6b0aa3d3f63dc15dd65e88a407c",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d29.webp": {
+    "mtime": 1798489962.70315,
+    "seen": 1798490161.7261426,
+    "ast_hash": "81b3cce94307e41cf78764f69179c522",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d3.webp": {
+    "mtime": 1798489949.5521324,
+    "seen": 1798490161.7261436,
+    "ast_hash": "380eb68652f053a3fd6807ae2d0b7e73",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d30.webp": {
+    "mtime": 1798489963.2050567,
+    "seen": 1798490161.726144,
+    "ast_hash": "0b03dbcb6225bfcf3df80b4ca641f406",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d4.webp": {
+    "mtime": 1798489949.9227998,
+    "seen": 1798490161.7261448,
+    "ast_hash": "ed548b0b5c418e6ff2391031808eb85a",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d5.webp": {
+    "mtime": 1798489950.2948925,
+    "seen": 1798490161.7261455,
+    "ast_hash": "e7f1ae464465fe51d305121e6966bb51",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d6.webp": {
+    "mtime": 1798489950.6617584,
+    "seen": 1798490161.7261462,
+    "ast_hash": "5743772a48675558a3cba77e958f05aa",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d7.webp": {
+    "mtime": 1798489951.0285423,
+    "seen": 1798490161.7261472,
+    "ast_hash": "9b95e8e8f1ecb989f493d21975b15461",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d8.webp": {
+    "mtime": 1798489951.3995817,
+    "seen": 1798490161.726148,
+    "ast_hash": "9f925a5c026ee5294e305291118e46bd",
+    "semantic_hash": ""
+  },
+  "public/mordida/trex/d9.webp": {
+    "mtime": 1798489951.7806845,
+    "seen": 1798490161.7261484,
+    "ast_hash": "38cea7baf8d60a6ff79d4df088cece4a",
+    "semantic_hash": ""
+  },
+  "public/mordida/audio2.wav": {
+    "mtime": 1798490006.4685442,
+    "seen": 1798490161.7262042,
+    "ast_hash": "2d88325677eeb969109c9676520bca65",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

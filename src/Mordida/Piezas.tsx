@@ -1,6 +1,6 @@
 import React from "react";
 import { Img, interpolate, random, staticFile } from "remotion";
-import { Animal, Objeto, ORDEN } from "./tiempo";
+import { Animal, Objeto } from "./tiempo";
 
 export const NARANJA = "#ff8a1f";
 export const MARINO = "#0f1a36";
@@ -15,18 +15,21 @@ const c = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 // Los fotogramas salen de scripts/mandibula.py: 0 = boca abierta 18° más que en el dibujo, 12 = dibujo, 30 = cerrada.
 const X0 = 90; // recorte izquierdo de los fotogramas
 export const CERRADA = 30;
-const CABEZAS: Record<Animal, { boca: number; arriba: [number, number]; abajo: [number, number]; bisagra: [number, number] }> = {
+const CABEZAS: Record<Animal, { boca: number; arriba: [number, number]; abajo: [number, number]; bisagra: [number, number]; escala?: number }> = {
   lobo: { boca: 785, arriba: [806, 536], abajo: [760, 610], bisagra: [545, 450] },
   leon: { boca: 748, arriba: [733, 455], abajo: [720, 540], bisagra: [530, 380] },
+  cocodrilo: { boca: 668, arriba: [664, 408], abajo: [612, 530], bisagra: [410, 372], escala: 1.14 },
+  trex: { boca: 660, arriba: [657, 487], abajo: [613, 570], bisagra: [430, 430], escala: 1.28 },
+  megalodon: { boca: 765, arriba: [756, 486], abajo: [691, 558], bisagra: [520, 420], escala: 1.24 },
   hipo: { boca: 735, arriba: [753, 286], abajo: [697, 474], bisagra: [400, 370] },
 };
 
 const huecoEn = (a: Animal, k: number) => {
-  const { abajo, arriba, bisagra } = CABEZAS[a];
+  const { abajo, arriba, bisagra, escala = 1 } = CABEZAS[a];
   const g = (-(k - 12) * 1.5 * Math.PI) / 180;
   const dx = abajo[0] - bisagra[0];
   const dy = abajo[1] - bisagra[1];
-  return bisagra[1] + dx * Math.sin(g) + dy * Math.cos(g) - arriba[1];
+  return (bisagra[1] + dx * Math.sin(g) + dy * Math.cos(g) - arriba[1]) * escala;
 };
 // fotograma en el que los colmillos tocan un objeto de altura h (clavados `pen` píxeles por lado)
 export const contacto = (a: Animal, h: number, pen: number) => {
@@ -35,19 +38,19 @@ export const contacto = (a: Animal, h: number, pen: number) => {
 };
 
 // altura de la cabeza para que los colmillos muerdan el objeto por igual arriba y abajo
-export const alturaCabeza = (a: Animal, alto: number, pen: number) => P.y - (CABEZAS[a].arriba[1] + alto / 2 - pen);
+export const alturaCabeza = (a: Animal, alto: number, pen: number) => P.y - (CABEZAS[a].arriba[1] * (CABEZAS[a].escala ?? 1) + alto / 2 - pen);
 
 export const Cabeza: React.FC<{ animal: Animal; k: number; x: number; y: number; giro: number; children?: React.ReactNode }> = ({ animal, k, x, y, giro, children }) => {
-  const { boca, bisagra } = CABEZAS[animal];
+  const { boca, bisagra, escala = 1 } = CABEZAS[animal];
   const kk = Math.max(0, Math.min(CERRADA, Math.round(k)));
   const caja: React.CSSProperties = {
     position: "absolute",
-    left: P.x - boca + X0 + x,
+    left: P.x - (boca - X0) * escala + x,
     top: y,
-    width: 1040 - X0,
-    height: 832,
+    width: (1040 - X0) * escala,
+    height: 832 * escala,
     transform: `rotate(${giro}deg)`,
-    transformOrigin: `${bisagra[0] - X0}px ${bisagra[1]}px`,
+    transformOrigin: `${(bisagra[0] - X0) * escala}px ${bisagra[1] * escala}px`,
   };
   const borde = "linear-gradient(to bottom, #000 0, #000 795px, transparent 830px)";
   const difumina: React.CSSProperties = animal === "leon" ? { maskImage: borde, WebkitMaskImage: borde } : {};
@@ -73,6 +76,10 @@ export const FICHA: Record<Objeto, { lado: number; alto: number; dentro: string[
   calabaza: { lado: 280, alto: 185, dentro: ["#ffb347", "#ff9a2b", "#ffd27a"], gotas: ["#ff9d2e", "#ffe2a0"], dureza: 0.65 },
   coco: { lado: 260, alto: 215, dentro: ["#fffdf6", "#f1ece0"], gotas: ["#f4fbff", "#dff1fa"], dureza: 0.85 },
   ladrillo: { lado: 300, alto: 175, dentro: ["#e2653f", "#c44a2b"], gotas: ["#c9583a", "#a94328"], dureza: 1 },
+  huevo: { lado: 250, alto: 175, dentro: ["#fff3cf", "#ffc21f", "#ffb000"], gotas: ["#ffc933", "#fff6dc", "#ffb71a"], dureza: 0.9 },
+  bolos: { lado: 255, alto: 190, dentro: ["#2a3a8f", "#15205c"], gotas: ["#5fa0ff", "#1c2c86"], dureza: 1 },
+  coche: { lado: 400, alto: 165, dentro: ["#3a3f4a", "#c9ced6", "#1f232b"], gotas: ["#bfe6ff", "#e8f6ff", "#2a2a2a"], dureza: 0.2 },
+  hormigon: { lado: 280, alto: 215, dentro: ["#a9a9a6", "#8b8c8c"], gotas: ["#c9c9c5", "#9c9c99"], dureza: 1 },
   meteorito: { lado: 330, alto: 235, dentro: ["#8b8f9b"], gotas: ["#ffd76a"], dureza: 1 },
 };
 
@@ -303,10 +310,10 @@ const alturaLiquido = (r: number, limites: number[]) => {
   return Y_ARRIBA;
 };
 
-export const Tubo: React.FC<{ frame: number; record: number; rotos: number; activo: Objeto; limites: number[]; formato: (n: number) => string; pulso: number }> = ({ frame, record, rotos, activo, limites, formato, pulso }) => {
+export const Tubo: React.FC<{ frame: number; record: number; rotos: number; activo: Objeto; orden: Objeto[]; limites: number[]; formato: (n: number) => string; pulso: number }> = ({ frame, record, rotos, activo, orden, limites, formato, pulso }) => {
   const y = alturaLiquido(record, limites);
   const ola = (d: number) => Array.from({ length: 13 }, (_, i) => `${TX - 48 + i * 8},${(y + Math.sin(i * 0.8 + frame * 0.22 + d) * 5).toFixed(1)}`).join(" L");
-  const ultimo = ORDEN[ORDEN.length - 1];
+  const ultimo = orden[orden.length - 1];
   const lateral = Math.min(y, 1330);
   return (
     <>
@@ -332,7 +339,7 @@ export const Tubo: React.FC<{ frame: number; record: number; rotos: number; acti
           <rect x={TX - 36} y={Y_ARRIBA - 20} width={13} height={Y_ABAJO - Y_ARRIBA} rx={7} fill="#fff" opacity={0.5} />
         </g>
         <rect x={TX - 48} y={Y_ARRIBA - 40} width={96} height={Y_ABAJO - Y_ARRIBA + 40} rx={48} fill="none" stroke={MARINO} strokeWidth={8} />
-        {ORDEN.slice(0, -1).map((o, i) => {
+        {orden.slice(0, -1).map((o, i) => {
           const hecho = i < rotos;
           const cy = Y_NIVEL(i);
           return (
@@ -351,7 +358,7 @@ export const Tubo: React.FC<{ frame: number; record: number; rotos: number; acti
         })}
         <path d={`M${TX + 52} ${lateral} l20 -14 v28 Z`} fill={MARINO} />
       </svg>
-      {ORDEN.slice(0, -1).map((o, i) =>
+      {orden.slice(0, -1).map((o, i) =>
         i < rotos ? null : <Img key={o} src={img(o)} style={{ position: "absolute", width: o === activo ? 66 : 56, left: TX - (o === activo ? 33 : 28), top: Y_NIVEL(i) - (o === activo ? 33 : 28) }} />,
       )}
       <Img src={img(ultimo)} style={{ position: "absolute", width: 132, left: TX - 66, top: 354, transform: `scale(${activo === ultimo ? 1.08 + pulso * 0.05 : 1})` }} />
@@ -361,7 +368,7 @@ export const Tubo: React.FC<{ frame: number; record: number; rotos: number; acti
       </div>
       <div style={{ position: "absolute", left: TX + 70, top: lateral - 48, width: 150, height: 96, borderRadius: 14, background: MARINO, color: "#fff", fontFamily: FUENTE, padding: "8px 0 0 14px", boxSizing: "border-box", lineHeight: 1.15 }}>
         <div style={{ fontSize: 24, color: NARANJA }}>RÉCORD</div>
-        <div style={{ fontSize: 38, whiteSpace: "nowrap" }}>{formato(record)} N</div>
+        <div style={{ fontSize: record >= 100000 ? 32 : 38, lineHeight: "44px", whiteSpace: "nowrap" }}>{formato(record)} N</div>
       </div>
     </>
   );
