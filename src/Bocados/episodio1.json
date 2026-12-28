@@ -1,0 +1,25 @@
+{
+  "marca": "MORDISCOS ESPACIALES",
+  "personajes": { "astronauta": "ASTRONAUTA", "chimpance": "CHIMPANCÉ", "marciano": "MARCIANO", "robot": "ROBOT", "tiburon": "TIBURÓN CÓSMICO", "agujero": "AGUJERO NEGRO" },
+  "objetos": { "malvavisco": "MALVAVISCO", "galleta": "GALLETA", "casco": "CASCO", "satelite": "SATÉLITE", "meteorito": "METEORITO", "cohete": "COHETE", "luna": "LA LUNA", "saturno": "SATURNO" },
+  "pruebas": [
+    { "quien": "astronauta", "objeto": "malvavisco", "ok": true, "entra": 16, "aprieta": 18, "fin": 26 },
+    { "quien": "astronauta", "objeto": "galleta", "ok": true, "entra": 20, "aprieta": 20, "fin": 26 },
+    { "quien": "astronauta", "objeto": "casco", "ok": false, "entra": 20, "aprieta": 50, "fin": 46 },
+    { "quien": "chimpance", "objeto": "galleta", "ok": true, "entra": 24, "aprieta": 16, "fin": 24 },
+    { "quien": "chimpance", "objeto": "casco", "ok": true, "entra": 20, "aprieta": 24, "fin": 26 },
+    { "quien": "chimpance", "objeto": "satelite", "ok": false, "entra": 20, "aprieta": 50, "fin": 46 },
+    { "quien": "marciano", "objeto": "malvavisco", "ok": true, "entra": 24, "aprieta": 12, "fin": 22 },
+    { "quien": "marciano", "objeto": "satelite", "ok": true, "entra": 20, "aprieta": 24, "fin": 26 },
+    { "quien": "marciano", "objeto": "meteorito", "ok": false, "entra": 20, "aprieta": 52, "fin": 46 },
+    { "quien": "robot", "objeto": "casco", "ok": true, "entra": 24, "aprieta": 14, "fin": 22 },
+    { "quien": "robot", "objeto": "meteorito", "ok": true, "entra": 20, "aprieta": 26, "fin": 26 },
+    { "quien": "robot", "objeto": "cohete", "ok": false, "entra": 20, "aprieta": 54, "fin": 46 },
+    { "quien": "tiburon", "objeto": "galleta", "ok": true, "entra": 24, "aprieta": 10, "fin": 22 },
+    { "quien": "tiburon", "objeto": "cohete", "ok": true, "entra": 20, "aprieta": 26, "fin": 26 },
+    { "quien": "tiburon", "objeto": "luna", "ok": false, "entra": 20, "aprieta": 60, "fin": 48 },
+    { "quien": "agujero", "objeto": "luna", "ok": true, "entra": 30, "aprieta": 26, "fin": 26 },
+    { "quien": "agujero", "objeto": "saturno", "ok": true, "entra": 22, "aprieta": 34, "fin": 34 }
+  ],
+  "final": 150
+}

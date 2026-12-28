@@ -12,6 +12,9 @@ X0 = 90  # se recorta el cuello que queda fuera de pantalla
 CONF = {  # bisagra (px en 1040×832), divisor boca, fin mandíbula rígida, fin del cuello, cierre máximo
     "lobo": dict(b=(545, 450), div=27, a2=70, a3=135, cierre=27, pliegue=(2, 58), r=(70, 125)),
     "leon": dict(b=(530, 380), div=31, a2=72, a3=125, cierre=27, pliegue=(-5, 62), r=(95, 175)),
+    "cocodrilo": dict(b=(410, 372), div=22, a2=76, a3=132, cierre=27, pliegue=(1, 44), r=(120, 190)),
+    "trex": dict(b=(430, 430), div=23, a2=80, a3=134, cierre=27, pliegue=(1, 46), r=(120, 190)),
+    "megalodon": dict(b=(520, 420), div=26, a2=88, a3=140, cierre=27, pliegue=(1, 52), r=(120, 190)),
     "hipo": dict(b=(400, 370), div=2, a2=50, a3=125, cierre=27, pliegue=(-32, 38), r=(235, 300)),
 }
 
@@ -74,9 +77,13 @@ def main():
         im[..., :3] *= im[..., 3:4]
         os.makedirs(f"{R}/{a}", exist_ok=True)
         n = ABRE + int(c["cierre"] / PASO)
-        mascara = np.zeros(im.shape[:2], np.uint8)
-        for pol in DIENTES[a]:
-            cv2.fillPoly(mascara, [np.array(pol, np.int32)], 255, cv2.LINE_AA)
+        ya = f"{R}/originales/{a}-dientes.webp"
+        if os.path.exists(ya):  # cabezas de cabezas_mordida.mjs: los dientes ya vienen separados
+            mascara = cv2.imread(ya, cv2.IMREAD_UNCHANGED)[..., 3]
+        else:
+            mascara = np.zeros(im.shape[:2], np.uint8)
+            for pol in DIENTES[a]:
+                cv2.fillPoly(mascara, [np.array(pol, np.int32)], 255, cv2.LINE_AA)
         dientes = im * (cv2.GaussianBlur(mascara, (3, 3), 0)[..., None].astype(np.float32) / 255)
         for k in range(n + 1):
             for pref, src, q in (("", im, 86), ("d", dientes, 88)):

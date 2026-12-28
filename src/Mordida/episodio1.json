@@ -1,5 +1,7 @@
 {
   "titulo": "¿PUEDE UN HIPOPÓTAMO ROMPERLO TODO?",
+  "cierre": "¡EL METEORITO AGUANTA!",
+  "pregunta": "¿QUÉ ANIMAL SIGUE? COMENTA 👇",
   "animales": {
     "lobo": { "nombre": "LOBO", "max": 593 },
     "leon": { "nombre": "LEÓN", "max": 1768 },

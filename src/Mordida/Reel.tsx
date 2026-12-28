@@ -3,18 +3,17 @@ import { Audio } from "@remotion/media";
 import { AbsoluteFill, Easing, interpolate, random, staticFile, useCurrentFrame } from "remotion";
 import { useFuenteAnton } from "../comun/MotionGraficos";
 import { alturaCabeza, Cabeza, CERRADA, Chispas, contacto, CREMA, FICHA, FUENTE, Laboratorio, MARINO, NARANJA, P, Pieza, ROJO, Rotura, Tubo } from "./Piezas";
-import { ANIMALES, curva, fuerzaEn, INICIOS, OBJETOS, ORDEN, Prueba, PRUEBAS, recordEn, rompe, TITULO, tope } from "./tiempo";
+import { Animal, curva, Episodio, EPISODIO_1, EPISODIO_2, Prueba } from "./tiempo";
 
 const c = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const suave = Easing.bezier(0.22, 1, 0.36, 1);
 const formato = (n: number) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-const LIMITES = ORDEN.map((o) => OBJETOS[o].limite);
-const ULTIMA = PRUEBAS.length - 1;
 
-const PEN = { lobo: 38, leon: 32, hipo: 32 }; // cuánto se clavan los colmillos (px por lado)
+const PEN: Record<Animal, number> = { lobo: 38, leon: 32, hipo: 32, cocodrilo: 32, trex: 36, megalodon: 44 }; // cuánto se clavan los colmillos (px por lado)
 
 // Posición de la mandíbula, la cabeza y el objeto en el fotograma local f de la prueba i
-const estado = (i: number, f: number) => {
+const estado = (ep: Episodio, i: number, f: number) => {
+  const { pruebas: PRUEBAS, ultima: ULTIMA, rompe } = ep;
   const p = PRUEBAS[i];
   const final = i === ULTIMA;
   const ficha = FICHA[p.objeto];
@@ -44,8 +43,8 @@ const estado = (i: number, f: number) => {
   return { k, x: x + Math.sin(f * 2.9) * temblor * 0.8, y: top + Math.cos(f * 3.7) * temblor * 0.6, giro: giro + Math.sin(f * 2.3) * temblor * 0.13, u: f > p.entra ? u : 0, s, roto, final, p };
 };
 
-const Panel: React.FC<{ p: Prueba; fuerza: number; s: number; roto: boolean; final: boolean }> = ({ p, fuerza, s, roto, final }) => {
-  const o = OBJETOS[p.objeto];
+const Panel: React.FC<{ ep: Episodio; p: Prueba; fuerza: number; s: number; roto: boolean; final: boolean }> = ({ ep, p, fuerza, s, roto, final }) => {
+  const o = ep.objeto(p.objeto);
   const max = !roto && s >= 0 && (final || s < p.fin - 6);
   const hecho = roto && s >= 0;
   const pop = interpolate(s, [0, 3, 6], [0.5, 1.18, 1], c);
@@ -74,13 +73,15 @@ const Panel: React.FC<{ p: Prueba; fuerza: number; s: number; roto: boolean; fin
   );
 };
 
-export const ReelMordida: React.FC = () => {
+const Mordida: React.FC<{ ep: Episodio }> = ({ ep }) => {
+  const { pruebas: PRUEBAS, inicios: INICIOS, orden: ORDEN, rompe, tope, fuerzaEn, recordEn } = ep;
+  const LIMITES = ORDEN.map((o) => ep.objeto(o).limite);
   useFuenteAnton();
   const frame = useCurrentFrame();
   let i = 0;
   INICIOS.forEach((ini, n) => { if (frame >= ini) i = n; });
   const f = frame - INICIOS[i];
-  const e = estado(i, f);
+  const e = estado(ep, i, f);
   const { p, s, final, roto } = e;
   const fuerza = fuerzaEn(p, f, final);
   const record = recordEn(frame);
@@ -114,7 +115,7 @@ export const ReelMordida: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#b4bfce", overflow: "hidden" }}>
-      <Audio src={staticFile("mordida/audio1.wav")} />
+      <Audio src={staticFile(`mordida/audio${ep.numero}.wav`)} />
       <AbsoluteFill style={{ transform: `translate(${camX}px, ${camY}px) scale(${zoom})`, transformOrigin: `${P.x}px ${P.y}px` }}>
         <Laboratorio />
         <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><ellipse cx={P.x} cy={1690} rx={44} ry={13} fill={MARINO} /></svg>
@@ -144,30 +145,33 @@ export const ReelMordida: React.FC = () => {
         {PRUEBAS.map((q, n) => (rompe(q) && n <= i ? <Rotura key={n} o={q.objeto} t={frame - INICIOS[n] - q.entra - q.aprieta} id={`r${n}`} /> : null))}
       </AbsoluteFill>
 
-      <Tubo frame={frame} record={record} rotos={rotos} activo={p.objeto} limites={LIMITES} formato={formato} pulso={Math.sin(frame * 0.35)} />
+      <Tubo frame={frame} record={record} rotos={rotos} activo={p.objeto} orden={ORDEN} limites={LIMITES} formato={formato} pulso={Math.sin(frame * 0.35)} />
 
       {/* título y animal */}
       {primero && (
-        <div style={{ position: "absolute", left: 30, top: 150, padding: "10px 24px 12px", borderRadius: 12, background: MARINO, color: NARANJA, fontFamily: FUENTE, fontSize: 62, lineHeight: 1.15, whiteSpace: "nowrap", opacity: etiquetaSale }}>{TITULO}</div>
+        <div style={{ position: "absolute", left: 30, top: 150, padding: "10px 24px 12px", borderRadius: 12, background: MARINO, color: NARANJA, fontFamily: FUENTE, fontSize: 62, lineHeight: 1.15, whiteSpace: "nowrap", opacity: etiquetaSale }}>{ep.titulo}</div>
       )}
       <div style={{ position: "absolute", left: 30, top: 262, padding: "8px 24px 10px", borderRadius: 12, background: MARINO, color: "#fff", fontFamily: FUENTE, fontSize: 54, lineHeight: 1.15, whiteSpace: "nowrap", opacity: etiqueta * etiquetaSale, transform: `translateX(${(1 - etiqueta) * -80}px)` }}>
-        <span style={{ color: NARANJA }}>⚡ {ANIMALES[p.animal].nombre}</span> · {formato(ANIMALES[p.animal].max)} N
+        <span style={{ color: NARANJA }}>⚡ {ep.animal(p.animal).nombre}</span> · {formato(ep.animal(p.animal).max)} N
       </div>
 
       {cierre < 1 && (
         <div style={{ opacity: 1 - cierre }}>
-          <Panel p={p} fuerza={fuerza} s={s} roto={roto} final={final} />
+          <Panel ep={ep} p={p} fuerza={fuerza} s={s} roto={roto} final={final} />
         </div>
       )}
 
       {/* cierre */}
       {cierre > 0 && (
         <div style={{ position: "absolute", left: 30, top: 1092, width: 760, borderRadius: 24, background: MARINO, border: `7px solid ${NARANJA}`, boxSizing: "border-box", padding: "20px 28px 24px", fontFamily: FUENTE, color: "#fff", lineHeight: 1.18, opacity: cierre, transform: `translateY(${(1 - cierre) * 120}px)` }}>
-          <div style={{ fontSize: 64, color: NARANJA, whiteSpace: "nowrap" }}>¡EL METEORITO AGUANTA!</div>
-          <div style={{ fontSize: 46, whiteSpace: "nowrap" }}>{ORDEN.length - 1} de {ORDEN.length} objetos rotos · récord {formato(tope(p))} N</div>
-          <div style={{ marginTop: 14, display: "inline-block", fontSize: 50, color: MARINO, background: "#fff", borderRadius: 12, padding: "6px 18px", opacity: interpolate(s, [38, 46], [0, 1], c), transform: `scale(${interpolate(s, [38, 43, 47], [0.7, 1.07, 1], c)})`, transformOrigin: "left center" }}>¿QUÉ ANIMAL SIGUE? COMENTA 👇</div>
+          <div style={{ fontSize: 64, color: NARANJA, whiteSpace: "nowrap" }}>{ep.cierre}</div>
+          <div style={{ fontSize: tope(p) >= 100000 ? 43 : 46, whiteSpace: "nowrap" }}>{ORDEN.length - 1} de {ORDEN.length} objetos rotos · récord {formato(tope(p))} N</div>
+          <div style={{ marginTop: 14, display: "inline-block", whiteSpace: "nowrap", fontSize: 50, color: MARINO, background: "#fff", borderRadius: 12, padding: "6px 18px", opacity: interpolate(s, [38, 46], [0, 1], c), transform: `scale(${interpolate(s, [38, 43, 47], [0.7, 1.07, 1], c)})`, transformOrigin: "left center" }}>{ep.pregunta}</div>
         </div>
       )}
     </AbsoluteFill>
   );
 };
+
+export const ReelMordida: React.FC = () => <Mordida ep={EPISODIO_1} />;
+export const ReelMordida2: React.FC = () => <Mordida ep={EPISODIO_2} />;

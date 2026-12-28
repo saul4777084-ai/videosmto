@@ -1,5 +1,8 @@
-import { ReelMordida } from "./Mordida/Reel";
-import { DURACION_MORDIDA } from "./Mordida/tiempo";
+import { ReelMuelas } from "./Bocados/ReelMuelas";
+import { ReelBocados } from "./Bocados/Reel";
+import { DURACION_BOCADOS } from "./Bocados/tiempo";
+import { ReelMordida, ReelMordida2 } from "./Mordida/Reel";
+import { EPISODIO_1, EPISODIO_2 } from "./Mordida/tiempo";
 import { ReelHubble } from "./Hubble/Reel";
 import { DURACION_TOTAL as DURACION_HUBBLE } from "./Hubble/escenas";
 import { ReelLaika } from "./Laika/Reel";
@@ -149,6 +152,8 @@ import { ReelPaperclip } from "./Paperclip/Reel";
 import { DURACION_TOTAL as DURACION_PAPERCLIP } from "./Paperclip/escenas";
 import { ReelCubaEEUU } from "./CubaEEUU/Reel";
 import { DURACION_TOTAL as DURACION_CUBA_EEUU } from "./CubaEEUU/escenas";
+import { ReelCubaLibre } from "./CubaLibre/Reel";
+import { DURACION_TOTAL as DURACION_CUBA_LIBRE } from "./CubaLibre/escenas";
 import { DURACION_TOTAL as DURACION_CHICXULUB } from "./Chicxulub/escenas";
 import { ReelEcuador } from "./Ecuador/Reel";
 import { DURACION_TOTAL as DURACION_ECUADOR } from "./Ecuador/escenas";
@@ -163,6 +168,7 @@ import { DURACION_TOTAL as DURACION_NEMO } from "./Nemo/escenas";
 import { DURACION_TOTAL as DURACION_GRANDES } from "./Grandes/escenas";
 import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { PREGUNTAS_FB } from "./ImagenesFB/Preguntas";
+import { ACTUALIDAD_FB } from "./ImagenesFB/Actualidad";
 import { DURACION_TOTAL as DURACION_PAPEL } from "./Papel/escenas";
 import { DURACION_TOTAL as DURACION_ARMADA } from "./Armada/escenas";
 import { DURACION_TOTAL as DURACION_ANIBAL } from "./Anibal/escenas";
@@ -338,6 +344,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelRoswell" component={ReelRoswell} durationInFrames={DURACION_ROSWELL} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelPaperclip" component={ReelPaperclip} durationInFrames={DURACION_PAPERCLIP} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelCubaEEUU" component={ReelCubaEEUU} durationInFrames={DURACION_CUBA_EEUU} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelCubaLibre" component={ReelCubaLibre} durationInFrames={DURACION_CUBA_LIBRE} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelEcuador" component={ReelEcuador} durationInFrames={DURACION_ECUADOR} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelGagarin" component={ReelGagarin} durationInFrames={DURACION_GAGARIN} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMeteorito" component={ReelMeteorito} durationInFrames={DURACION_METEORITO} fps={FPS} width={1080} height={1920} />
@@ -355,7 +362,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelInventosJapon11" component={ReelInventosJapon11} durationInFrames={DURACION_INVENTOS11} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon12" component={ReelInventosJapon12} durationInFrames={DURACION_INVENTOS12} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrarioMotion" component={MuestrarioMotion} durationInFrames={DURACION_MUESTRARIO_MOTION} fps={FPS} width={1080} height={1920} />
-      {Object.entries({ ...IMAGENES_FB, ...PREGUNTAS_FB }).map(([id, C]) => (
+      {Object.entries({ ...IMAGENES_FB, ...PREGUNTAS_FB, ...ACTUALIDAD_FB }).map(([id, C]) => (
         <Still key={id} id={id} component={C} width={ANCHO_FB} height={ALTO_FB} />
       ))}
       <Composition id="ReelPapel" component={ReelPapel} durationInFrames={DURACION_PAPEL} fps={FPS} width={1080} height={1920} />
@@ -426,7 +433,10 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelEstacion" component={ReelEstacion} durationInFrames={DURACION_ESTACION} fps={30} width={1080} height={1920} />
       <Composition id="ReelLaika" component={ReelLaika} durationInFrames={DURACION_LAIKA} fps={30} width={1080} height={1920} />
       <Composition id="ReelHubble" component={ReelHubble} durationInFrames={DURACION_HUBBLE} fps={30} width={1080} height={1920} />
-      <Composition id="ReelMordida" component={ReelMordida} durationInFrames={DURACION_MORDIDA} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMuelas" component={ReelMuelas} durationInFrames={DURACION_BOCADOS} fps={30} width={1080} height={1920} />
+      <Composition id="ReelBocados" component={ReelBocados} durationInFrames={DURACION_BOCADOS} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMordida" component={ReelMordida} durationInFrames={EPISODIO_1.duracion} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMordida2" component={ReelMordida2} durationInFrames={EPISODIO_2.duracion} fps={30} width={1080} height={1920} />
     </>
   );
 };

@@ -1,0 +1,36 @@
+{
+  "titulo": "¿PUEDE UN MEGALODÓN ROMPERLO TODO?",
+  "cierre": "¡NI EL MEGALODÓN PUDO!",
+  "pregunta": "¿QUIÉN PODRÁ? COMENTA 👇",
+  "animales": {
+    "lobo": { "nombre": "LOBO", "max": 593 },
+    "leon": { "nombre": "LEÓN", "max": 1768 },
+    "hipo": { "nombre": "HIPOPÓTAMO", "max": 8100 },
+    "cocodrilo": { "nombre": "COCODRILO", "max": 16414 },
+    "trex": { "nombre": "T. REX", "max": 57000 },
+    "megalodon": { "nombre": "MEGALODÓN", "max": 182201 }
+  },
+  "objetos": {
+    "huevo": { "nombre": "HUEVO DE AVESTRUZ", "limite": 540 },
+    "sandia": { "nombre": "SANDÍA", "limite": 1100 },
+    "coco": { "nombre": "COCO", "limite": 3000 },
+    "bolos": { "nombre": "BOLA DE BOLOS", "limite": 12000 },
+    "coche": { "nombre": "COCHE", "limite": 45000 },
+    "hormigon": { "nombre": "HORMIGÓN", "limite": 150000 },
+    "meteorito": { "nombre": "METEORITO DE HIERRO", "limite": 1000000 }
+  },
+  "pruebas": [
+    { "animal": "lobo", "objeto": "huevo", "entra": 4, "aprieta": 18, "fin": 18, "sale": 0 },
+    { "animal": "lobo", "objeto": "sandia", "entra": 11, "aprieta": 24, "fin": 22, "sale": 12 },
+    { "animal": "leon", "objeto": "sandia", "entra": 13, "aprieta": 20, "fin": 18, "sale": 0 },
+    { "animal": "leon", "objeto": "coco", "entra": 11, "aprieta": 24, "fin": 22, "sale": 12 },
+    { "animal": "hipo", "objeto": "coco", "entra": 13, "aprieta": 20, "fin": 18, "sale": 0 },
+    { "animal": "hipo", "objeto": "bolos", "entra": 11, "aprieta": 26, "fin": 22, "sale": 12 },
+    { "animal": "cocodrilo", "objeto": "bolos", "entra": 13, "aprieta": 22, "fin": 18, "sale": 0 },
+    { "animal": "cocodrilo", "objeto": "coche", "entra": 11, "aprieta": 28, "fin": 22, "sale": 12 },
+    { "animal": "trex", "objeto": "coche", "entra": 13, "aprieta": 24, "fin": 20, "sale": 0 },
+    { "animal": "trex", "objeto": "hormigon", "entra": 11, "aprieta": 30, "fin": 22, "sale": 12 },
+    { "animal": "megalodon", "objeto": "hormigon", "entra": 14, "aprieta": 32, "fin": 22, "sale": 0 },
+    { "animal": "megalodon", "objeto": "meteorito", "entra": 12, "aprieta": 120, "fin": 108, "sale": 0 }
+  ]
+}

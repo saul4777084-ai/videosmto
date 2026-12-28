@@ -61,12 +61,24 @@
   **Render de mapas (Tierra) SIEMPRE con `--concurrency=1`:** con varias pestañas Chromium mete fotogramas rotos y
   rutas/etiquetas que parpadean. No renderices nada más en paralelo. Comprueba el MP4 con
   `python3 scripts/parpadeo.py VIDEO.mp4` (detecta fotogramas que cambian y vuelven) antes de entregarlo.
-- **Prueba de mordida (vídeos de «¿puede X romperlo todo?», los pidió el usuario con un ejemplo de gatos):** `src/Mordida`
-  (composición `ReelMordida`). Los datos y tiempos de cada episodio van en `episodio1.json` (los leen el vídeo y el audio).
-  Animal nuevo: cabeza de perfil mirando a la derecha con la boca abierta y fondo transparente en
-  `public/mordida/originales/`, añadir bisagra, ángulos y colmillos en `scripts/mandibula.py` y en `CABEZAS` (`Piezas.tsx`).
-  Objetos: `scripts/objetos_mordida.mjs` (shader) + `FICHA`. Audio: `python3 scripts/audio_mordida.py`. Sin voz y **SIN avatar**
-  (lo pidió el usuario). ElevenLabs gratis solo deja generar 3 imágenes al día.
+- **Prueba de mordida (vídeos de «¿puede X romperlo todo?», los pidió el usuario con un ejemplo de gatos):** `src/Mordida`.
+  Sin voz y **SIN avatar** (lo pidió el usuario). Cada episodio es un `episodio<N>.json` (animales, objetos de menos a más
+  duro, pruebas con sus fotogramas y textos de cierre) que leen el vídeo y el audio; se registra en `tiempo.ts`, `Reel.tsx` y
+  `src/Root.tsx`. Audio: `python3 scripts/audio_mordida.py N`.
+  Animales listos: lobo, leon, hipo (ElevenLabs), cocodrilo, trex, megalodon (modelados en `scripts/cabezas_mordida.mjs`).
+  Animal nuevo: cabeza de perfil mirando a la derecha, boca abierta y fondo transparente en `public/mordida/originales/`
+  (si es por código, con su `-dientes`), y luego `scripts/mandibula.py` (bisagra, ángulos), `CABEZAS` (`Piezas.tsx`), `PEN`
+  (`Reel.tsx`) y `grunido`/`base` del audio. Objetos: `scripts/objetos_mordida.mjs` (shader) + `FICHA`.
+  ElevenLabs gratis solo deja generar 3 imágenes al día.
+- **Mordiscos espaciales (estilo propio en dibujos animados, a partir de un ejemplo que mandó el usuario):** `src/Bocados`.
+  Personajes de perfil que muerden objetos servidos por un ovni; consola con dolorímetro y dientes perdidos; gana el agujero
+  negro. Sin voz ni avatar. `episodio1.json` lo leen el vídeo y `scripts/audio_bocados.py N`. Personaje nuevo: `FICHAS` en
+  `Personajes.tsx` (bisagra en 360,600), `COLORES` en `Reel.tsx` y `VOZ` en el audio. Objeto nuevo: `DIBUJOS`, `MEDIDAS` y `CARA`
+  en `Objetos.tsx`, y `MATERIAL` en el audio. Un grito por prueba en `GRITOS`. Síntesis compartida: `scripts/sintesis.py`.
+  **Versión preferida: `src/Bocados/ReelMuelas.tsx`** (el usuario pidió «más similar al que te envié, que se vean las muelas
+  así arriba y abajo»): fila de muelas de progreso arriba, radiografía con dos hileras y pulso abajo, boca con encía y muelas
+  de arriba y de abajo a la vista (`pose.muelas`), frasco de dientes, brazo mecánico y mandíbula gigante entre personajes;
+  objetos sin carita. Audio: `python3 scripts/audio_bocados.py 1 muelas`. Los episodios nuevos, con esta versión.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 

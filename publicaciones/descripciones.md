@@ -1283,3 +1283,47 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Japon #InventosJaponeses #Inventos #Gadgets #LifeHacks #Viajes #Maleta #Curiosidades #Viral
 - Voz de Gerardo (ElevenLabs), 59 s, clip subido a 1080p, con motion graphics. Sin avatar.
 - Fuera del montaje: la bebida de gelatina, el «churro» de Oreo y el cortaúñas panda.
+## reel-mordida-2.mp4 — «¿Puede un megalodón romperlo todo?» (6 animales)
+> 🦈💥 Lobo, león, hipopótamo, cocodrilo, T. rex y MEGALODÓN: 6 mordidas contra un coche, un bloque de hormigón… y un METEORITO ☄️ ¿Quién crees que podrá romperlo? Comenta 👇
+> #Megalodon #TRex #Cocodrilo #Leon #Hipopotamo #FuerzaDeMordida #Dinosaurios #Meteorito #Simulacion #Curiosidades
+- Sin voz y sin avatar, 30,6 s. Es una SIMULACIÓN (lo pone en pantalla).
+- Datos: lobo 593 N y león 1.768 N (estimación en los colmillos, Christiansen y Wroe 2007); hipopótamo ~8.100 N (cifra divulgada,
+  sin comprobar en la fuente original); cocodrilo marino 16.414 N (medido, récord Guinness; ejemplar de 4,59 m); T. rex 35.000–57.000 N
+  (Bates y Falkingham 2012; se usa el máximo); megalodón 108.514–182.201 N (cifra del Natural History Museum; se usa el máximo).
+  No todas se miden en el mismo punto de la boca (colmillos o muelas), así que la comparación es orientativa.
+  Los límites de los objetos son aproximados, para la simulación.
+- Lobo, león e hipopótamo: imágenes de ElevenLabs (plan gratis: revisar licencia antes de monetizar). Cocodrilo, T. rex, megalodón
+  y objetos: modelados por código.
+
+## reel-mordiscos-espaciales.mp4 — «Mordiscos espaciales» (dibujos animados, estilo propio)
+> 🚀😬 ¿Quién muerde más fuerte en el espacio? Astronauta, chimpancé, marciano, robot, tiburón cósmico… y un AGUJERO NEGRO que se lo come TODO 🕳️ ¿Qué le doy ahora? Comenta 👇
+> #Espacio #AgujeroNegro #Astronauta #Marciano #Robot #Tiburon #Animacion #Humor #DibujosAnimados #Satisfying
+- Sin voz y sin avatar, 52,3 s. Es humor: no lleva datos reales.
+- Personajes, objetos, música y efectos hechos por código (sin material de terceros, salvo la fuente Montserrat, licencia libre).
+
+## reel-mordiscos-muelas.mp4 — «Mordiscos espaciales», versión con muelas (la que pidió el usuario)
+> 🦷💥 ¿Quién tiene las muelas más duras del espacio? Astronauta, chimpancé, marciano, robot, tiburón cósmico… y un AGUJERO NEGRO que se lo come TODO 🕳️ ¿Qué muerdo ahora? Comenta 👇
+> #Muelas #Dientes #Espacio #AgujeroNegro #Astronauta #Marciano #Tiburon #Animacion #Humor #Satisfying
+- Sin voz y sin avatar, 52,3 s. Es humor: no lleva datos reales. Dibujos, música y efectos hechos por código.
+- Publicar esta o `reel-mordiscos-espaciales.mp4`, no las dos seguidas: comparten personajes y orden.
+
+## reel-cuba_libre.mp4 — «¿Qué pasaría si Trump "liberara" Cuba?»
+> 🇨🇺🔓 ¿Y si se acabara el embargo y cayera el régimen? Ni siquiera Trump podría hacerlo solo… Vuelos de una hora desde Miami, turismo disparado, un millón de cubanos que podrían volver… y casi 6.000 propiedades reclamadas 😳 ¿Veremos una Cuba sin embargo? Comenta 👇
+> #Cuba #Trump #EstadosUnidos #Embargo #QuePasariaSi #Miami #LaHabana #Geopolitica #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), 111 s, mapa realista (satélite Sentinel-2), sin avatar. Escenario hipotético, tono neutral.
+- Actualidad (28/12/2026, CNBC, ABC, Axios, Al Jazeera, CBS): cazas F-35 golpearon 4 objetivos militares (astillero y
+  almacenes de drones) en el puerto de La Habana; Trump: «fase uno… Cuba será libre»; Díaz-Canel: «completamente
+  injustificado». Las explosiones del vídeo son ilustrativas (posición aproximada).
+- Datos: embargo desde febrero de 1962; ONU 30/10/2024: 187 a favor de levantarlo, 2 en contra (EE. UU. e Israel) y
+  1 abstención; ley Helms-Burton (1996): exige un gobierno de transición sin Fidel ni Raúl Castro y elecciones libres
+  (decide el Congreso); apagón total de la red cubana el 18/10/2024; CBP: ~224.000 (2022), ~200.000 (2023) y ~217.000
+  (2024) cubanos en la frontera; vuelo Miami–La Habana ~1 h; turismo 2024: R. Dominicana ~11,2 millones, Cuba ~2,2
+  millones (Cuba 109.884 km², R. Dominicana 48.671 km²); ~1,3 millones de nacidos en Cuba viven en EE. UU.; la FCSC
+  certificó 5.913 reclamaciones por propiedades nacionalizadas en 1959-1960.
+
+## imagenes-fb/fb-ataque-cuba.jpg — «Última hora: EE. UU. ataca Cuba» (imagen para Facebook)
+> 🚨 ÚLTIMA HORA: Estados Unidos bombardeó 4 objetivos militares en el puerto de La Habana. Trump lo llama «la fase uno» y dice que «Cuba será libre»; Díaz-Canel, «completamente injustificado». ¿Qué crees que pasará ahora? A) Negociación B) Más ataques C) Cambio de gobierno 👇 Comenta A, B o C
+> #Cuba #EstadosUnidos #Trump #LaHabana #UltimaHora #Noticias #Geopolitica #Mapas
+- Imagen 1080×1350, mapa realista. Datos del 28/12/2026 (CNBC, ABC, Axios, Al Jazeera, CBS); primeras informaciones,
+  pueden cambiar: revisa las noticias antes de publicar. Tono neutral (las dos versiones). Sin respuesta correcta:
+  es una pregunta de opinión.

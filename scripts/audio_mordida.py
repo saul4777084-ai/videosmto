@@ -2,30 +2,12 @@
 Uso: python3 scripts/audio_mordida.py [N]  →  public/mordida/audio<N>.wav"""
 import json, os, sys, wave
 import numpy as np
-from scipy.signal import butter, sosfilt
+from sintesis import SR, campanita, crujidos, fallo, filtro, golpe, mordisco, norm, rng, ruido, silbido, t_
 
-SR = 44100
 RAIZ = os.path.join(os.path.dirname(__file__), "..")
 N = sys.argv[1] if len(sys.argv) > 1 else "1"
 D = json.load(open(f"{RAIZ}/src/Mordida/episodio{N}.json"))
-rng = np.random.default_rng(7)
 seg = lambda f: f / 30
-
-
-def filtro(x, tipo, f, orden=2):
-    return sosfilt(butter(orden, f, tipo, fs=SR, output="sos"), x)
-
-
-def ruido(d):
-    return rng.standard_normal(int(d * SR))
-
-
-def t_(d):
-    return np.arange(int(d * SR)) / SR
-
-
-def norm(x, a=1.0):
-    return x / (np.max(np.abs(x)) + 1e-9) * a
 
 
 def curva(u, final):  # misma fórmula que en tiempo.ts
@@ -45,42 +27,25 @@ def tension(d, base, final, cola):
     return x * env * 0.5
 
 
-def crujidos(d, dens0, dens1, fc, ancho=0.5):
-    """granos de ruido cada vez más densos (madera, cáscara, hueso)"""
-    x = np.zeros(int(d * SR) + SR // 4)
-    t = 0.02
-    while t < d:
-        u = t / d
-        g = ruido(0.004 + rng.random() * 0.02)
-        g *= np.exp(-np.linspace(0, 7, len(g)))
-        g = filtro(g, "bandpass", [fc * (1 - ancho) * (0.8 + rng.random() * 0.4), min(18000, fc * (1 + ancho) * (0.9 + rng.random() * 0.5))])
-        i = int(t * SR)
-        x[i:i + len(g)] += norm(g, (0.25 + 0.75 * u) * (0.4 + rng.random() * 0.6))
-        t += rng.exponential(1 / (dens0 + (dens1 - dens0) * u))
-    return x
-
-
-def golpe(f0=120, f1=42, d=0.32):
-    t = t_(d)
-    f = f1 + (f0 - f1) * np.exp(-t * 28)
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 11)
-
-
-def mordisco():
-    t = t_(0.12)
-    return norm(filtro(ruido(0.12), "bandpass", [700, 3800]) * np.exp(-t * 60), 0.8) + 0.7 * np.pad(golpe(190, 80, 0.1), (0, len(t) - int(0.1 * SR)))
-
-
 def rotura(o):
     d = 0.75
     t = t_(d)
-    base = {"lata": (2500, 9000), "nuez": (1100, 6500), "sandia": (250, 2600), "calabaza": (300, 3200), "coco": (700, 5200), "ladrillo": (400, 5000)}.get(o, (600, 6000))
+    base = {"lata": (2500, 9000), "nuez": (1100, 6500), "sandia": (250, 2600), "calabaza": (300, 3200), "coco": (700, 5200), "ladrillo": (400, 5000), "huevo": (1500, 7500), "bolos": (600, 7000), "coche": (500, 8000), "hormigon": (220, 4200)}.get(o, (600, 6000))
     x = norm(filtro(ruido(d), "bandpass", base) * np.exp(-t * 13), 0.9)
     k = crujidos(0.32, 90, 25, sum(base) / 2)
     x[: min(len(x), len(k))] += 0.8 * k[: len(x)]
-    if o in ("sandia", "calabaza", "coco"):  # chof de pulpa o agua
+    if o in ("sandia", "calabaza", "coco", "huevo"):  # chof de pulpa o agua
         chof = filtro(ruido(d), "lowpass", 900) * np.exp(-t * 9) * (1 + 0.8 * np.sin(2 * np.pi * (38 - 30 * t) * t))
         x += norm(chof, 0.8)
+    if o == "coche":  # chapa que se dobla y cristales
+        x += sum(0.20 * np.sin(2 * np.pi * f * t * (1 - 0.06 * t)) * np.exp(-t * 6) for f in (310, 505, 870, 1430))
+        for _ in range(26):
+            i, tt = int(rng.random() * 0.4 * SR), t_(0.09)
+            c = np.sin(2 * np.pi * (3200 + rng.random() * 5200) * tt) * np.exp(-tt * 55) * 0.16
+            x[i:i + len(c)] += c[: len(x) - i]
+    if o in ("hormigon", "coche"):
+        g2 = golpe(95, 30, 0.6)
+        x[: len(g2)] += 0.9 * g2
     if o == "lata":  # gas + metal
         x += norm(filtro(ruido(d), "highpass", 5000) * np.exp(-t * 5), 0.45)
         x += sum(0.16 * np.sin(2 * np.pi * f * t) * np.exp(-t * 16) for f in (1870, 2930, 4210))
@@ -96,7 +61,7 @@ def rotura(o):
 
 def grunido(a, d):
     t = t_(d)
-    f0, r, formantes = {"lobo": (92, 34, (520, 1250, 2500)), "leon": (62, 24, (340, 820, 1900)), "hipo": (48, 17, (240, 560, 1250))}[a]
+    f0, r, formantes = {"lobo": (92, 34, (520, 1250, 2500)), "leon": (62, 24, (340, 820, 1900)), "hipo": (48, 17, (240, 560, 1250)), "cocodrilo": (40, 13, (190, 430, 1050)), "trex": (54, 21, (260, 640, 1700)), "megalodon": (31, 7, (110, 230, 520))}[a]
     f = f0 * (1 + 0.12 * np.sin(np.pi * t / d)) * (1 + 0.02 * np.cumsum(ruido(d)) / 200)
     fase = np.cumsum(f) / SR
     s = 2 * (fase % 1) - 1 + 0.5 * ruido(d)
@@ -104,33 +69,6 @@ def grunido(a, d):
     x = sum(filtro(s, "bandpass", [q * 0.75, q * 1.3]) / (k + 1) for k, q in enumerate(formantes))
     env = np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.18)
     return norm(np.tanh(norm(x) * 2.2), 1) * env
-
-
-def silbido(d, sube=True):
-    t = t_(d)
-    n = ruido(d)
-    f = np.linspace(500, 3800, 24) if sube else np.linspace(3200, 400, 24)
-    x = np.concatenate([filtro(n, "bandpass", [q * 0.7, q * 1.4])[i * len(n) // 24:(i + 1) * len(n) // 24] for i, q in enumerate(f)])
-    return norm(x) * np.sin(np.pi * t / d) ** 1.5
-
-
-def fallo():
-    x = np.zeros(int(0.42 * SR))
-    for i, f in enumerate((233, 175)):
-        t = t_(0.18)
-        b = np.tanh(3 * np.sin(2 * np.pi * f * t)) * np.exp(-t * 7) * np.minimum(1, t / 0.005)
-        j = int(i * 0.17 * SR)
-        x[j:j + len(b)] += b
-    return filtro(x, "lowpass", 2400) * 0.8
-
-
-def campanita(notas, paso=0.07):
-    x = np.zeros(int((paso * len(notas) + 0.7) * SR))
-    t = t_(0.7)
-    for i, f in enumerate(notas):
-        j = int(i * paso * SR)
-        x[j:j + len(t)] += (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 7)
-    return norm(x)
 
 
 total = sum(p["entra"] + p["aprieta"] + p["fin"] + p["sale"] for p in D["pruebas"])
@@ -163,7 +101,7 @@ for i, p in enumerate(D["pruebas"]):
     if previo and previo["objeto"] != o:
         pon(silbido(0.28), ini, 0.2, 0.2)
     pon(mordisco(), toque - 1, 0.55)
-    base = {"lobo": 262, "leon": 220, "hipo": 175}[a]
+    base = {"lobo": 262, "leon": 220, "hipo": 175, "cocodrilo": 165, "trex": 147, "megalodon": 131}[a]
     ok = fmax >= lim
     d = seg(p["aprieta"])
     pon(tension(d, base, final, 0 if ok else seg(16 if final else p["fin"] - 8)), toque, 0.2)
@@ -174,7 +112,7 @@ for i, p in enumerate(D["pruebas"]):
             pon(sum(np.sin(2 * np.pi * f * (1 + 0.004 * k) * t) * np.exp(-t * (9 + j * 4)) for j, f in enumerate((1420, 2310, 3890))) / 3, toque + 8 + k * 12, 0.13, 0.2)
         pon(grunido(a, d * 0.95), toque + 4, 0.36, -0.2)
     else:
-        fc = {"lata": 4200, "nuez": 2600, "sandia": 1100, "calabaza": 1300, "coco": 1900, "ladrillo": 1600}[o]
+        fc = {"lata": 4200, "nuez": 2600, "sandia": 1100, "calabaza": 1300, "coco": 1900, "ladrillo": 1600, "huevo": 3400, "bolos": 2400, "coche": 1900, "hormigon": 1200}[o]
         pon(crujidos(d + (0 if ok else 0.5), 8, 45, fc), toque, 0.38)
     if ok:
         pon(rotura(o), des, 0.95, 0.1)
