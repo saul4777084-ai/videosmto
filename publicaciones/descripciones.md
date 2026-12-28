@@ -1265,7 +1265,7 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 ## reel-mordida.mp4 — «¿Puede un hipopótamo romperlo todo?»
 > 🦛💥 Lobo, león e hipopótamo contra una lata, una sandía, un coco, un ladrillo… y un METEORITO de hierro ☄️ ¿Quién rompe más? ¿Qué animal ponemos en la parte 2: cocodrilo 🐊, T. rex 🦖 o megalodón 🦈? Comenta 👇
 > #Animales #Hipopotamo #Leon #Lobo #FuerzaDeMordida #Meteorito #Simulacion #Curiosidades #SabiasQue
-- Sin voz (tono, crujidos y gruñidos sintetizados), 24,6 s, avatar abajo a la derecha. Es una SIMULACIÓN (lo pone en pantalla).
+- Sin voz (tono, crujidos y gruñidos sintetizados), 24,6 s, sin avatar. Es una SIMULACIÓN (lo pone en pantalla).
 - Datos: mordida estimada en los colmillos del lobo (593 N) y del león (1.768 N) según Wroe, McHenry y Thomason (2005) y
   Christiansen y Wroe (2007); los ~8.100 N del hipopótamo son la cifra divulgada (hembra, medición de B. Barklow), no comprobada
   en la fuente original. La sandía (~1.100 N) sale de ensayos de compresión de fruta entera; los límites de los demás objetos

@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798488965.4746315,
-    "seen": 1798488982.9341025,
-    "ast_hash": "dd9af8bb194a1188d20b1df3da5cce19",
+    "mtime": 1798489409.5439193,
+    "seen": 1798489587.7669785,
+    "ast_hash": "42d776a56bf927405102f1666b6e0012",
     "semantic_hash": ""
   },
   "README.md": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1798488965.456507,
-    "seen": 1798488982.9341142,
-    "ast_hash": "6f5bed85d205dee3f7c8891355e37522",
+    "mtime": 1798489409.5452719,
+    "seen": 1798489587.7669945,
+    "ast_hash": "3346e5356ef29761bca4071199ca691b",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -9252,9 +9252,9 @@
     "semantic_hash": ""
   },
   "src/Mordida/Reel.tsx": {
-    "mtime": 1798489150.3174648,
-    "seen": 1798489333.2128444,
-    "ast_hash": "f020462c5478b94d10f964b5b4f8fabd",
+    "mtime": 1798489409.5432618,
+    "seen": 1798489587.7662096,
+    "ast_hash": "0d16084f050967d80d6ebd6eb26431c5",
     "semantic_hash": ""
   },
   "src/Mordida/episodio1.json": {
@@ -10470,9 +10470,9 @@
     "semantic_hash": ""
   },
   "videos/reel-mordida.mp4": {
-    "mtime": 1798489317.606005,
-    "seen": 1798489333.2143273,
-    "ast_hash": "ccf5dde1d53f2f0768813dfc29f81535",
+    "mtime": 1798489568.2148526,
+    "seen": 1798489587.7682214,
+    "ast_hash": "3e7bd96d36d449880076a011651141a0",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

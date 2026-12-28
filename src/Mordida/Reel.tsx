@@ -1,9 +1,7 @@
 import React from "react";
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, Easing, interpolate, random, staticFile, useCurrentFrame } from "remotion";
-import { AvatarPoses } from "../comun/AvatarPoses";
 import { useFuenteAnton } from "../comun/MotionGraficos";
-import { Gesto } from "../comun/tipos";
 import { alturaCabeza, Cabeza, CERRADA, Chispas, contacto, CREMA, FICHA, FUENTE, Laboratorio, MARINO, NARANJA, P, Pieza, ROJO, Rotura, Tubo } from "./Piezas";
 import { ANIMALES, curva, fuerzaEn, INICIOS, OBJETOS, ORDEN, Prueba, PRUEBAS, recordEn, rompe, TITULO, tope } from "./tiempo";
 
@@ -114,31 +112,6 @@ export const ReelMordida: React.FC = () => {
   const primero = i < PRUEBAS.findIndex((q) => q.animal !== PRUEBAS[0].animal);
   const cierre = final ? interpolate(s, [16, 28], [0, 1], { ...c, easing: suave }) : 0;
 
-  // avatar abajo a la derecha, reacciona a cada resultado
-  const gestoDe = (n: number, g: number): Gesto => {
-    const q = PRUEBAS[n];
-    const t = g - q.entra - q.aprieta;
-    if (n === ULTIMA) return t >= 16 ? "senalar" : t >= 0 ? "negar" : g > q.entra + 45 ? "alarma" : "explicar";
-    if (t < 0) return "explicar";
-    return rompe(q) ? "alarma" : "negar";
-  };
-  const gesto = gestoDe(i, f);
-  let desde = 0;
-  while (desde < 12 && frame - desde > 0) {
-    const g = frame - desde - 1;
-    let n = 0;
-    INICIOS.forEach((ini, m) => { if (g >= ini) n = m; });
-    if (gestoDe(n, g - INICIOS[n]) !== gesto) break;
-    desde++;
-  }
-  const previo = (() => {
-    const g = frame - desde - 1;
-    if (g < 0) return null;
-    let n = 0;
-    INICIOS.forEach((ini, m) => { if (g >= ini) n = m; });
-    return gestoDe(n, g - INICIOS[n]);
-  })();
-
   return (
     <AbsoluteFill style={{ backgroundColor: "#b4bfce", overflow: "hidden" }}>
       <Audio src={staticFile("mordida/audio1.wav")} />
@@ -195,10 +168,6 @@ export const ReelMordida: React.FC = () => {
           <div style={{ marginTop: 14, display: "inline-block", fontSize: 50, color: MARINO, background: "#fff", borderRadius: 12, padding: "6px 18px", opacity: interpolate(s, [38, 46], [0, 1], c), transform: `scale(${interpolate(s, [38, 43, 47], [0.7, 1.07, 1], c)})`, transformOrigin: "left center" }}>¿QUÉ ANIMAL SIGUE? COMENTA 👇</div>
         </div>
       )}
-
-      <div style={{ position: "absolute", right: -125, bottom: -70, transform: "scaleX(-1)" }}>
-        <AvatarPoses gesto={gesto} gestoAnterior={previo} frameLocal={desde} frameGlobal={frame} ancho={570} />
-      </div>
     </AbsoluteFill>
   );
 };
