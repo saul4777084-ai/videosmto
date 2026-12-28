@@ -149,6 +149,8 @@ import { ReelPaperclip } from "./Paperclip/Reel";
 import { DURACION_TOTAL as DURACION_PAPERCLIP } from "./Paperclip/escenas";
 import { ReelCubaEEUU } from "./CubaEEUU/Reel";
 import { DURACION_TOTAL as DURACION_CUBA_EEUU } from "./CubaEEUU/escenas";
+import { ReelCubaLibre } from "./CubaLibre/Reel";
+import { DURACION_TOTAL as DURACION_CUBA_LIBRE } from "./CubaLibre/escenas";
 import { DURACION_TOTAL as DURACION_CHICXULUB } from "./Chicxulub/escenas";
 import { ReelEcuador } from "./Ecuador/Reel";
 import { DURACION_TOTAL as DURACION_ECUADOR } from "./Ecuador/escenas";
@@ -338,6 +340,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelRoswell" component={ReelRoswell} durationInFrames={DURACION_ROSWELL} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelPaperclip" component={ReelPaperclip} durationInFrames={DURACION_PAPERCLIP} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelCubaEEUU" component={ReelCubaEEUU} durationInFrames={DURACION_CUBA_EEUU} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelCubaLibre" component={ReelCubaLibre} durationInFrames={DURACION_CUBA_LIBRE} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelEcuador" component={ReelEcuador} durationInFrames={DURACION_ECUADOR} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelGagarin" component={ReelGagarin} durationInFrames={DURACION_GAGARIN} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMeteorito" component={ReelMeteorito} durationInFrames={DURACION_METEORITO} fps={FPS} width={1080} height={1920} />
