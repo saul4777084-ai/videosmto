@@ -6,12 +6,16 @@
 // fiscal 2022), ~200.000 (2023) y ~217.000 (2024), más de medio millón. Vuelo Miami–La Habana: ~1 h. Turismo 2024:
 // República Dominicana ~11,2 millones de visitantes; Cuba ~2,2 millones (Cuba 109.884 km², R. Dominicana 48.671 km²).
 // Nacidos en Cuba que viven en EE. UU.: ~1,3 millones. La FCSC certificó 5.913 reclamaciones por propiedades
-// nacionalizadas (1959-1960).
+// nacionalizadas (1959-1960). Ataque del 28-12-2026 (CNBC, ABC, Axios, Al Jazeera, CBS): cazas F-35 golpearon
+// 4 objetivos militares (un astillero y almacenes de drones) en el puerto de La Habana; Trump lo llamó «fase uno»
+// y dijo «Cuba será libre»; Díaz-Canel lo calificó de «completamente injustificado».
 import { Enfasis, Escena, framesDe, Gesto } from "../comun/tipos";
 import alineado from "./tiempos.json";
 
 export type Ilustracion =
   | "gancho"
+  | "ataque"
+  | "reacciones"
   | "embargo"
   | "onu"
   | "ley"
@@ -29,6 +33,8 @@ type Clave = { palabra: string } & Omit<Enfasis, "en">;
 
 const ESCENA: { ilustracion: Ilustracion; gesto: Gesto; clave: string[]; sinSubtitulos?: boolean; enfasis?: Clave }[] = [
   { ilustracion: "gancho", gesto: "presentar", clave: [], sinSubtitulos: true },
+  { ilustracion: "ataque", gesto: "alarma", clave: ["hipótesis:", "28", "2026,", "bombardeó", "4", "Habana."] },
+  { ilustracion: "reacciones", gesto: "explicar", clave: ["Trump", "«la", "uno»", "libre;", "Díaz-Canel", "«completamente", "injustificado»."] },
   { ilustracion: "embargo", gesto: "explicar", clave: ["embargo", "1962,", "60", "años."] },
   { ilustracion: "onu", gesto: "contar", clave: ["ONU,", "187", "2"] },
   { ilustracion: "ley", gesto: "negar", clave: ["solo:", "1996,", "Castro", "elecciones", "libres."] },

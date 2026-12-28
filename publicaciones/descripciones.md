@@ -1272,6 +1272,17 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   (lata, nuez, calabaza, coco, ladrillo, meteorito) son aproximados, para la simulación.
 - Cabezas generadas con ElevenLabs (plan gratis: revisar su licencia antes de monetizar); objetos dibujados por código.
 
+## reel-inventos-japon-11.mp4 — «6 cosas que solo vas a ver en Japón»
+> 🇯🇵😱 Una impresora de uñas, chocolate para dormir, arena GRATIS contra el hielo, ramen con piedra ardiendo, un bento que se calienta solo en el tren bala… y la comida de Super Nintendo World 🍄⭐ ¿Cuál probarías primero? 👇
+> #Japon #CosasDeJapon #SoloEnJapon #Inventos #SuperNintendoWorld #Ramen #Bento #Curiosidades #Viral
+- Voz de Gerardo (ElevenLabs), 64 s, clip subido a 1080p, con motion graphics (transiciones de número, barra de ranking, círculos, flechas y etiquetas). Sin avatar.
+- Fuera del montaje: la estación de drones (la bolsa es de Meituan, empresa china), la tarjeta multiherramienta y el pastillero.
+
+## reel-inventos-japon-12.mp4 — «6 inventos japoneses que te solucionan la vida»
+> 🇯🇵🤯 Monedero que ordena las monedas, palomitas que se inflan en su bandeja, una toalla del tamaño de una pastilla, un boli que borra manchas, un candado con huella… y la máquina de vacío del hotel para que todo quepa en la maleta 🧳 ¿Cuál te llevarías? 👇
+> #Japon #InventosJaponeses #Inventos #Gadgets #LifeHacks #Viajes #Maleta #Curiosidades #Viral
+- Voz de Gerardo (ElevenLabs), 59 s, clip subido a 1080p, con motion graphics. Sin avatar.
+- Fuera del montaje: la bebida de gelatina, el «churro» de Oreo y el cortaúñas panda.
 ## reel-mordida-2.mp4 — «¿Puede un megalodón romperlo todo?» (6 animales)
 > 🦈💥 Lobo, león, hipopótamo, cocodrilo, T. rex y MEGALODÓN: 6 mordidas contra un coche, un bloque de hormigón… y un METEORITO ☄️ ¿Quién crees que podrá romperlo? Comenta 👇
 > #Megalodon #TRex #Cocodrilo #Leon #Hipopotamo #FuerzaDeMordida #Dinosaurios #Meteorito #Simulacion #Curiosidades
@@ -1305,10 +1316,20 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 ## reel-cuba_libre.mp4 — «¿Qué pasaría si Trump "liberara" Cuba?»
 > 🇨🇺🔓 ¿Y si se acabara el embargo y cayera el régimen? Ni siquiera Trump podría hacerlo solo… Vuelos de una hora desde Miami, turismo disparado, un millón de cubanos que podrían volver… y casi 6.000 propiedades reclamadas 😳 ¿Veremos una Cuba sin embargo? Comenta 👇
 > #Cuba #Trump #EstadosUnidos #Embargo #QuePasariaSi #Miami #LaHabana #Geopolitica #Mapas #Curiosidades
-- Voz de Gerardo (ElevenLabs), 92 s, mapa realista (satélite Sentinel-2), sin avatar. Escenario hipotético, tono neutral.
+- Voz de Gerardo (ElevenLabs), 111 s, mapa realista (satélite Sentinel-2), sin avatar. Escenario hipotético, tono neutral.
+- Actualidad (28/12/2026, CNBC, ABC, Axios, Al Jazeera, CBS): cazas F-35 golpearon 4 objetivos militares (astillero y
+  almacenes de drones) en el puerto de La Habana; Trump: «fase uno… Cuba será libre»; Díaz-Canel: «completamente
+  injustificado». Las explosiones del vídeo son ilustrativas (posición aproximada).
 - Datos: embargo desde febrero de 1962; ONU 30/10/2024: 187 a favor de levantarlo, 2 en contra (EE. UU. e Israel) y
   1 abstención; ley Helms-Burton (1996): exige un gobierno de transición sin Fidel ni Raúl Castro y elecciones libres
   (decide el Congreso); apagón total de la red cubana el 18/10/2024; CBP: ~224.000 (2022), ~200.000 (2023) y ~217.000
   (2024) cubanos en la frontera; vuelo Miami–La Habana ~1 h; turismo 2024: R. Dominicana ~11,2 millones, Cuba ~2,2
   millones (Cuba 109.884 km², R. Dominicana 48.671 km²); ~1,3 millones de nacidos en Cuba viven en EE. UU.; la FCSC
   certificó 5.913 reclamaciones por propiedades nacionalizadas en 1959-1960.
+
+## imagenes-fb/fb-ataque-cuba.jpg — «Última hora: EE. UU. ataca Cuba» (imagen para Facebook)
+> 🚨 ÚLTIMA HORA: Estados Unidos bombardeó 4 objetivos militares en el puerto de La Habana. Trump lo llama «la fase uno» y dice que «Cuba será libre»; Díaz-Canel, «completamente injustificado». ¿Qué crees que pasará ahora? A) Negociación B) Más ataques C) Cambio de gobierno 👇 Comenta A, B o C
+> #Cuba #EstadosUnidos #Trump #LaHabana #UltimaHora #Noticias #Geopolitica #Mapas
+- Imagen 1080×1350, mapa realista. Datos del 28/12/2026 (CNBC, ABC, Axios, Al Jazeera, CBS); primeras informaciones,
+  pueden cambiar: revisa las noticias antes de publicar. Tono neutral (las dos versiones). Sin respuesta correcta:
+  es una pregunta de opinión.

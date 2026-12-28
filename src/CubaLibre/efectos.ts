@@ -5,6 +5,8 @@ import { ESCENARIOS, Ilustracion } from "./escenas";
 const e = ESCENARIOS;
 export const EFECTOS: Record<Ilustracion, Golpe[]> = {
   gancho: [[0, "whoosh", 0.3], [e.gancho.en("Cuba:") - 4, "metal", 0.35], [e.gancho.en("embargo?") - 6, "golpe", 0.45]],
+  ataque: [[0, "whoosh", 0.35], [e.ataque.en("bombardeo") - 14, "whoosh", 0.45], [e.ataque.en("bombardeo") - 2, "explosion", 0.4], [e.ataque.en("Habana.") - 6, "golpe", 0.4]],
+  reacciones: [[e.reacciones.en("Trump") - 4, "pop", 0.35], [e.reacciones.en("Diaz-Canel") - 4, "pop", 0.35]],
   embargo: [[0, "swoosh", 0.3], [e.embargo.en("embargo") - 4, "metal", 0.4], [e.embargo.en("60") - 4, "reloj", 0.35]],
   onu: [[0, "whoosh", 0.3], [e.onu.en("187") - 4, "pop", 0.35], [e.onu.en("2") - 4, "negacion", 0.35]],
   ley: [[e.ley.en("1996,") - 6, "papel", 0.45], [e.ley.en("Castro") - 4, "lapiz", 0.35], [e.ley.en("libres.") - 4, "lapiz", 0.35]],
