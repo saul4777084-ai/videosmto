@@ -61,6 +61,12 @@
   **Render de mapas (Tierra) SIEMPRE con `--concurrency=1`:** con varias pestañas Chromium mete fotogramas rotos y
   rutas/etiquetas que parpadean. No renderices nada más en paralelo. Comprueba el MP4 con
   `python3 scripts/parpadeo.py VIDEO.mp4` (detecta fotogramas que cambian y vuelven) antes de entregarlo.
+- **Prueba de mordida (vídeos de «¿puede X romperlo todo?», los pidió el usuario con un ejemplo de gatos):** `src/Mordida`
+  (composición `ReelMordida`). Los datos y tiempos de cada episodio van en `episodio1.json` (los leen el vídeo y el audio).
+  Animal nuevo: cabeza de perfil mirando a la derecha con la boca abierta y fondo transparente en
+  `public/mordida/originales/`, añadir bisagra, ángulos y colmillos en `scripts/mandibula.py` y en `CABEZAS` (`Piezas.tsx`).
+  Objetos: `scripts/objetos_mordida.mjs` (shader) + `FICHA`. Audio: `python3 scripts/audio_mordida.py`. Sin voz, avatar abajo a
+  la derecha. ElevenLabs gratis solo deja generar 3 imágenes al día.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 

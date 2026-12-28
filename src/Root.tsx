@@ -1,3 +1,5 @@
+import { ReelMordida } from "./Mordida/Reel";
+import { DURACION_MORDIDA } from "./Mordida/tiempo";
 import { ReelHubble } from "./Hubble/Reel";
 import { DURACION_TOTAL as DURACION_HUBBLE } from "./Hubble/escenas";
 import { ReelLaika } from "./Laika/Reel";
@@ -420,6 +422,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelEstacion" component={ReelEstacion} durationInFrames={DURACION_ESTACION} fps={30} width={1080} height={1920} />
       <Composition id="ReelLaika" component={ReelLaika} durationInFrames={DURACION_LAIKA} fps={30} width={1080} height={1920} />
       <Composition id="ReelHubble" component={ReelHubble} durationInFrames={DURACION_HUBBLE} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMordida" component={ReelMordida} durationInFrames={DURACION_MORDIDA} fps={30} width={1080} height={1920} />
     </>
   );
 };
