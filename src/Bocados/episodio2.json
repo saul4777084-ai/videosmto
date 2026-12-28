@@ -1,0 +1,24 @@
+{
+  "marca": "MORDISCOS ESPACIALES",
+  "personajes": { "abuela": "ABUELA", "perro": "PERRO ASTRONAUTA", "unicornio": "UNICORNIO", "yeti": "YETI", "trex": "T. REX", "sol": "EL SOL" },
+  "objetos": { "dona": "DONA", "hueso": "HUESO", "telescopio": "TELESCOPIO", "rover": "ROVER", "ovni": "OVNI", "diamante": "DIAMANTE", "marte": "MARTE", "jupiter": "JÚPITER" },
+  "pruebas": [
+    { "quien": "abuela", "objeto": "dona", "ok": true, "entra": 16, "aprieta": 18, "fin": 26 },
+    { "quien": "abuela", "objeto": "hueso", "ok": false, "entra": 20, "aprieta": 46, "fin": 50 },
+    { "quien": "perro", "objeto": "dona", "ok": true, "entra": 24, "aprieta": 12, "fin": 22 },
+    { "quien": "perro", "objeto": "hueso", "ok": true, "entra": 20, "aprieta": 22, "fin": 26 },
+    { "quien": "perro", "objeto": "telescopio", "ok": false, "entra": 20, "aprieta": 48, "fin": 46 },
+    { "quien": "unicornio", "objeto": "hueso", "ok": true, "entra": 24, "aprieta": 14, "fin": 22 },
+    { "quien": "unicornio", "objeto": "telescopio", "ok": true, "entra": 20, "aprieta": 24, "fin": 26 },
+    { "quien": "unicornio", "objeto": "rover", "ok": false, "entra": 20, "aprieta": 50, "fin": 46 },
+    { "quien": "yeti", "objeto": "telescopio", "ok": true, "entra": 24, "aprieta": 12, "fin": 22 },
+    { "quien": "yeti", "objeto": "rover", "ok": true, "entra": 20, "aprieta": 24, "fin": 26 },
+    { "quien": "yeti", "objeto": "ovni", "ok": false, "entra": 20, "aprieta": 52, "fin": 46 },
+    { "quien": "trex", "objeto": "ovni", "ok": true, "entra": 24, "aprieta": 16, "fin": 24 },
+    { "quien": "trex", "objeto": "diamante", "ok": true, "entra": 20, "aprieta": 32, "fin": 26 },
+    { "quien": "trex", "objeto": "marte", "ok": false, "entra": 20, "aprieta": 60, "fin": 48 },
+    { "quien": "sol", "objeto": "marte", "ok": true, "entra": 30, "aprieta": 26, "fin": 26 },
+    { "quien": "sol", "objeto": "jupiter", "ok": true, "entra": 22, "aprieta": 34, "fin": 34 }
+  ],
+  "final": 150
+}

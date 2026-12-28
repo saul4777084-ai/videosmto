@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, continueRender, delayRender, Easing, interpolate, random, spring, staticFile, useCurrentFrame } from "remotion";
-import { AgujeroNegro, Animo, boca, Personaje, Pose } from "./Personajes";
+import { AgujeroNegro, Animo, boca, DePerfil, Personaje, Pose } from "./Personajes";
 import { CARA, GafasDeSol, MEDIDAS, Objeto, TINTA } from "./Objetos";
 import { Cosa, COSAS, INICIO_FINAL, INICIOS, MARCA, NOMBRES, ORDEN, PERDIDOS, Prueba, PRUEBAS, Quien } from "./tiempo";
 
@@ -31,6 +31,12 @@ export const COLORES: Record<Quien, [string, string, string]> = {
   robot: ["#ffc02e", "#e0671b", "#7b3ff2"],
   tiburon: ["#ff7fb4", "#c22a86", "#7df0ff"],
   agujero: ["#2f7bd9", "#141a63", "#ff8a1f"],
+  abuela: ["#ffd45c", "#ec8a1c", "#7b3ff2"],
+  perro: ["#5fb4ff", "#2450c4", "#ffd23f"],
+  unicornio: ["#b98aff", "#6a2fc9", "#ffd23f"],
+  yeti: ["#ff9a76", "#cf3d55", "#ffd23f"],
+  trex: ["#33d6b8", "#0c6a7c", "#ff5fa2"],
+  sol: ["#6a58ea", "#281c80", "#ff8a1f"],
 };
 
 const Fondo: React.FC<{ q: Quien; f: number }> = ({ q, f }) => {
@@ -366,7 +372,7 @@ const Escena: React.FC<{ frame: number }> = ({ frame }) => {
           </>
         ) : (
           <g transform={`translate(${TX + e.px} ${TY}) scale(${ESC})`}>
-            <Personaje quien={p.quien as Exclude<Quien, "agujero">} pose={e.pose}>
+            <Personaje quien={p.quien as DePerfil} pose={e.pose}>
               <g transform={`translate(${(e.ox - TX - e.px) / ESC} ${(e.oy - TY) / ESC}) rotate(${e.og}) scale(${e.oe * KO})`}>{cuerpo}</g>
             </Personaje>
           </g>

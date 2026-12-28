@@ -2,10 +2,11 @@
 // frasco de dientes, brazo mecánico que mete los objetos y mandíbula gigante entre personajes.
 import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, random, spring, staticFile, useCurrentFrame } from "remotion";
-import { AgujeroNegro, Animo, boca, Personaje, Pose } from "./Personajes";
+import { AgujeroNegro, Animo, boca, conColmillos, DePerfil, esGigante, Personaje, Pose } from "./Personajes";
+import { Sol } from "./Personajes2";
 import { MEDIDAS, Objeto, TINTA } from "./Objetos";
 import { COLORES, estrella, FUENTE, Grietas, Mordido, tramo, useFuente } from "./Reel";
-import { Cosa, COSAS, INICIO_FINAL, INICIOS, NOMBRES, ORDEN, PERDIDOS, Prueba, PRUEBAS, Quien } from "./tiempo";
+import { Cosa, COSAS, EP1, EP2, Episodio, NOMBRES, PERDIDOS, Prueba, Quien } from "./tiempo";
 
 // El personaje se dibuja mirando a la derecha y aquí se refleja: queda a la derecha de la pantalla, mirando a la izquierda.
 const E = 0.93;
@@ -19,20 +20,21 @@ const X = (x: number) => MX - x * E;
 const Y = (y: number) => TY + y * E;
 
 const contacto = (q: Quien, o: Cosa) => {
-  const pico = q === "tiburon" || q === "marciano";
+  const pico = conColmillos(q);
   const d = boca(q) - 360 - 80;
-  const medio = MEDIDAS[o].h * KO * (o === "cohete" ? 0.33 : o === "satelite" ? 0.36 : 0.4) + (pico ? 72 : 70) - (pico ? 56 : 64);
+  const medio = MEDIDAS[o].h * KO * ({ cohete: 0.33, satelite: 0.36, ovni: 0.27, telescopio: 0.45, hueso: 0.44, diamante: 0.34 }[o as string] ?? 0.4) + (pico ? 72 : 70) - (pico ? 56 : 64);
   return 2 * Math.asin(Math.min(0.6, medio / d));
 };
 
 type Estado = { p: Prueba; i: number; f: number; s: number; u: number; pose: Pose; ox: number; dolor: number; mordido: boolean; px: number; nuevo: boolean };
-const estado = (frame: number): Estado => {
+const estado = (ep: Episodio, frame: number): Estado => {
+  const { pruebas: PRUEBAS, inicios: INICIOS } = ep;
   let i = PRUEBAS.length - 1;
   while (i > 0 && frame < INICIOS[i]) i--;
   const p = PRUEBAS[i];
   const f = Math.min(frame - INICIOS[i], p.entra + p.aprieta + p.fin - 1);
   const nuevo = i === 0 || PRUEBAS[i - 1].quien !== p.quien;
-  const hoyo = p.quien === "agujero";
+  const hoyo = esGigante(p.quien);
   const con = hoyo ? 0 : contacto(p.quien, p.objeto);
   const des = p.entra + p.aprieta;
   const s = f - des;
@@ -65,13 +67,17 @@ const estado = (frame: number): Estado => {
     animo = "dolor";
   }
   const px = s >= 0 && !p.ok ? -58 * Math.exp(-s / 8) : 0;
-  return { p, i, f, s, u, ox, dolor, px, nuevo, mordido: s >= 0 && p.ok, pose: { abre, animo, dolor, rotos: s >= 0 && !p.ok, grietas: p.ok ? 0 : s < 0 ? u : 1, f: frame, muelas: true } };
+  return { p, i, f, s, u, ox, dolor, px, nuevo, mordido: s >= 0 && p.ok, pose: { abre, animo, dolor, rotos: s >= 0 && !p.ok, grietas: p.ok ? 0 : s < 0 ? u : 1, f: frame, muelas: true, sinDientes: p.quien === "abuela" && !p.ok && s >= 0 } };
 };
 
 // pulso cardiaco: fase acumulada para que el ritmo cambie sin saltos
-const DOLOR = Array.from({ length: INICIO_FINAL }, (_, f) => estado(f).dolor);
-const FASE = DOLOR.reduce<number[]>((a, d, i) => [...a, (i ? a[i - 1] : 0) + 0.026 + d * 0.085], []);
-const latido = (t: number, d: number) => {
+const pulso = (ep: Episodio) => {
+  const dolor = Array.from({ length: ep.inicioFinal }, (_, f) => estado(ep, f).dolor);
+  let suma = 0;
+  return { dolor, fase: dolor.map((d) => (suma += 0.026 + d * 0.085)) };
+};
+const PULSOS: Record<number, ReturnType<typeof pulso>> = { 1: pulso(EP1), 2: pulso(EP2) };
+const latido = (FASE: number[], t: number, d: number) => {
   const k = Math.floor(t);
   const a = k < 0 ? 5 + 0.027 * k : FASE[Math.min(k, FASE.length - 1)];
   const c = (a + (t - k) * 0.03) % 1;
@@ -141,8 +147,9 @@ const Frasco: React.FC<{ n: number; salto: number }> = ({ n, salto }) => (
 // ---------- radiografía con muelas de arriba y de abajo ----------
 const RAD = { x: 44, y: 1458, w: 890, h: 296 };
 const RAIZ = "M-32 -44 Q-36 -58 -20 -58 Q0 -48 20 -58 Q36 -58 32 -44 Q36 -20 28 46 H11 Q8 8 0 4 Q-8 8 -11 46 H-28 Q-36 -20 -32 -44 Z";
-const Radiografia: React.FC<{ e: Estado; frame: number }> = ({ e, frame }) => {
-  const hoyo = e.p.quien === "agujero";
+const Radiografia: React.FC<{ ep: Episodio; e: Estado; frame: number }> = ({ ep, e, frame }) => {
+  const { dolor: DOLOR, fase: FASE } = PULSOS[ep.numero];
+  const hoyo = esGigante(e.p.quien);
   const mal = e.dolor > 0.55 && !hoyo;
   const parp = mal && Math.floor(frame / 4) % 2 === 0;
   const c = mal ? "#ff5a6c" : "#4dffc3";
@@ -152,7 +159,7 @@ const Radiografia: React.FC<{ e: Estado; frame: number }> = ({ e, frame }) => {
   const pts = Array.from({ length: 170 }, (_, k) => {
     const x = 26 + (k * (RAD.w - 52)) / 169;
     const t = frame - (169 - k) * 0.62;
-    return `${x.toFixed(1)} ${(50 - 40 * latido(t, DOLOR[Math.max(0, Math.min(DOLOR.length - 1, Math.floor(t)))])).toFixed(1)}`;
+    return `${x.toFixed(1)} ${(50 - 40 * latido(FASE, t, DOLOR[Math.max(0, Math.min(DOLOR.length - 1, Math.floor(t)))])).toFixed(1)}`;
   });
   const barrido = ((frame * 9) % (RAD.w + 200)) - 100;
   return (
@@ -167,7 +174,7 @@ const Radiografia: React.FC<{ e: Estado; frame: number }> = ({ e, frame }) => {
         {hoyo ? (
           <g transform={`translate(${RAD.w / 2} 190)`}>
             {[0, 1, 2, 3].map((k) => <ellipse key={k} rx={(70 + k * 92 + frame * 2.2) % 400} ry={((70 + k * 92 + frame * 2.2) % 400) * 0.24} fill="none" stroke={c} strokeWidth={5} opacity={0.35} />)}
-            <text textAnchor="middle" y={24} fontFamily={FUENTE} fontWeight={900} fontSize={66} fill={c}>{frame % 20 < 14 ? "¿¿QUÉ ES??" : ""}</text>
+            <text textAnchor="middle" y={24} fontFamily={FUENTE} fontWeight={900} fontSize={66} fill={c}>{frame % 20 < 14 ? (e.p.quien === "sol" ? "¡¡5.500 °C!!" : "¿¿QUÉ ES??") : ""}</text>
           </g>
         ) : (
           [1, -1].map((s) =>
@@ -225,7 +232,8 @@ const Mandibula: React.FC<{ c: number; punta: boolean }> = ({ c, punta }) => {
   );
 };
 
-const Titulo: React.FC<{ e: Estado; frame: number }> = ({ e, frame }) => {
+const Titulo: React.FC<{ ep: Episodio; e: Estado; frame: number }> = ({ ep, e, frame }) => {
+  const ORDEN = ep.orden;
   const { p, f, s } = e;
   const mal = !p.ok && s >= 0;
   const z = spring({ frame: f + (e.i ? 0 : 20), fps: 30, config: { damping: 11, stiffness: 230 }, durationInFrames: 14 });
@@ -283,10 +291,29 @@ const Volando: React.FC<{ s: number; x: number; y: number }> = ({ s, x, y }) => 
   );
 };
 
-const Escena: React.FC<{ frame: number }> = ({ frame }) => {
-  const e = estado(frame);
+const Gigantes: React.FC<{ q: Quien; f: number; come: number; feliz: boolean; mira: number }> = ({ q, ...r }) => (q === "sol" ? <Sol {...r} /> : <AgujeroNegro {...r} muelas />);
+
+// a la abuela se le sale la dentadura postiza, que se va castañeteando
+const Dentadura: React.FC<{ s: number; x: number; y: number }> = ({ s, x, y }) => {
+  if (s < 0 || s > 46) return null;
+  const c = 16 + 15 * Math.abs(Math.sin(s * 0.7));
+  return (
+    <g transform={`translate(${x - 60 - 9.5 * s} ${y - 40 - 27 * s + 0.86 * s * s}) rotate(${-s * 7})`}>
+      {[1, -1].map((k) => (
+        <g key={k} transform={`scale(1 ${k}) rotate(${-c * 0.5}) translate(0 ${-c * 0.4})`}>
+          <path d="M-104 0 Q-112 -62 0 -66 Q112 -62 104 0 Z" fill="#ff6f8d" stroke={TINTA} strokeWidth={11} strokeLinejoin="round" />
+          {[-2, -1, 0, 1, 2].map((i) => <path key={i} d={`M${i * 39 - 18} -30 V-4 q0 14 18 14 q18 0 18 -14 V-30 Q${i * 39} -44 ${i * 39 - 18} -30 Z`} fill="#fff" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />)}
+        </g>
+      ))}
+    </g>
+  );
+};
+
+const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
+  const PRUEBAS = ep.pruebas;
+  const e = estado(ep, frame);
   const { p, i, f, s, u } = e;
-  const hoyo = p.quien === "agujero";
+  const hoyo = esGigante(p.quien);
   const m = MEDIDAS[p.objeto];
   const bx = hoyo ? HOYO.x - 40 : X(boca(p.quien) - 80);
   const by = hoyo ? HOYO.y + 40 : Y(600);
@@ -324,13 +351,13 @@ const Escena: React.FC<{ frame: number }> = ({ frame }) => {
           <>
             <g transform={`translate(${px0 - sorbe * 700} ${by}) scale(${-E} ${E})`}><Brazo x={(m.w / 2) * KO * 0.8} /></g>
             <g transform={`translate(${HOYO.x} ${HOYO.y}) scale(${-1 - (s >= 0 ? 0.16 * Math.exp(-s / 6) * Math.cos(s * 0.8) : 0)} ${1 + (s >= 0 ? 0.16 * Math.exp(-s / 6) * Math.cos(s * 0.8) : 0)})`}>
-              <AgujeroNegro f={frame} come={s >= 0 ? Math.max(0, 1 - s / 4) : Math.max(u, 0.35 * tramo(f, p.entra - 14, p.entra))} feliz={s > 3} mira={1} muelas />
+              <Gigantes q={p.quien} f={frame} come={s >= 0 ? Math.max(0, 1 - s / 4) : Math.max(u, 0.35 * tramo(f, p.entra - 14, p.entra))} feliz={s > 3} mira={1} />
             </g>
             {s < 0 && <g transform={`translate(${bocaH.x + dx * Math.cos(giro) - dy * Math.sin(giro)} ${bocaH.y + dx * Math.sin(giro) + dy * Math.cos(giro)}) rotate(${(giro * 180) / Math.PI}) scale(${-0.8 * KO * (1 - 0.9 * sorbe)} ${0.8 * KO * (1 - 0.9 * sorbe)})`}>{objeto}</g>}
           </>
         ) : (
           <g transform={`translate(${MX - e.px * E} ${TY}) scale(${-E} ${E})`}>
-            <Personaje quien={p.quien as Exclude<Quien, "agujero">} pose={e.pose}>
+            <Personaje quien={p.quien as DePerfil} pose={e.pose}>
               <g transform={`translate(${boca(p.quien) - HONDO + (m.w / 2) * KO + e.ox - e.px} 600) rotate(${s >= 0 && !p.ok ? Math.sin(s * 0.9) * 6 * Math.exp(-s / 8) : 0})`}>
                 <Brazo x={(m.w / 2) * KO} />
                 <g transform={`scale(${KO})`}>{objeto}</g>
@@ -347,17 +374,18 @@ const Escena: React.FC<{ frame: number }> = ({ frame }) => {
       </g>
       <rect y={MESA} width={1080} height={520} fill="#cfc4f2" /><rect y={MESA} width={1080} height={16} fill="#f2edff" /><rect y={1800} width={1080} height={140} fill="#b3a4e6" /><path d={`M0 ${MESA} H1080`} stroke={TINTA} strokeWidth={12} />
       <Frasco n={derrotas + caidos} salto={1 + 0.5 * Math.exp(-ultimo / 3)} />
-      <Radiografia e={e} frame={frame} />
+      <Radiografia ep={ep} e={e} frame={frame} />
       {!p.ok && <Volando s={s} x={bx} y={by} />}
-      <Titulo e={e} frame={frame} />
+      {!p.ok && p.quien === "abuela" && <Dentadura s={s} x={bx} y={by} />}
+      <Titulo ep={ep} e={e} frame={frame} />
       {!p.ok && s >= 0 && s < 3 && <rect width={1080} height={1920} fill={s < 1 ? "#fff" : "#ff3d54"} opacity={0.6 - s * 0.15} />}
-      <Mandibula c={tapa} punta={quienM === "marciano" || quienM === "tiburon"} />
+      <Mandibula c={tapa} punta={conColmillos(quienM)} />
     </svg>
   );
 };
 
 // ---------- final ----------
-const Final: React.FC<{ f: number; frame: number }> = ({ f, frame }) => {
+const FinalAgujero: React.FC<{ ep: Episodio; f: number; frame: number }> = ({ ep, f, frame }) => {
   const t = Easing.in(Easing.cubic)(tramo(f, 0, 34));
   const cx = HOYO.x - 40;
   const cy = HOYO.y + 62;
@@ -392,20 +420,68 @@ const Final: React.FC<{ f: number; frame: number }> = ({ f, frame }) => {
       </svg>
       {t < 1 && (
         <AbsoluteFill style={{ transform: `translate(${t * (540 - cx)}px, ${t * (962 - cy)}px) rotate(${-t * 400}deg) scale(${1 - t})`, transformOrigin: `${cx}px ${cy}px`, borderRadius: 540 * Math.min(1, t * 6), overflow: "hidden" }}>
-          <Escena frame={frame} />
+          <Escena ep={ep} frame={frame} />
         </AbsoluteFill>
       )}
     </AbsoluteFill>
   );
 };
 
-export const ReelMuelas: React.FC = () => {
-  const frame = useCurrentFrame();
-  useFuente();
+// el Sol se hincha como una gigante roja hasta tapar la pantalla
+const FinalSol: React.FC<{ ep: Episodio; f: number; frame: number }> = ({ ep, f, frame }) => {
+  const ap = (a: number, d = 11) => spring({ frame: f - a, fps: 30, config: { damping: d, stiffness: 190 }, durationInFrames: 18 });
+  const crece = Easing.in(Easing.cubic)(tramo(f, 0, 30));
+  const eructo = f >= 76 && f < 98;
+  const s = f - 76;
+  const mastica = f > 44 && f < 70 ? 0.3 * Math.abs(Math.sin((f - 44) * 0.42)) : 0;
+  const calma = Easing.out(Easing.cubic)(tramo(f, 30, 46));
   return (
-    <AbsoluteFill style={{ backgroundColor: "#0a0418" }}>
-      <Audio src={staticFile("bocados/audio1-muelas.wav")} />
-      {frame < INICIO_FINAL ? <Escena frame={frame} /> : <Final f={frame - INICIO_FINAL} frame={frame} />}
+    <AbsoluteFill style={{ backgroundColor: "#170f52" }}>
+      {f < 31 && <Escena ep={ep} frame={frame} />}
+      <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>
+        {f < 31 ? (
+          <g transform={`translate(${interpolate(crece, [0, 1], [HOYO.x, 540])} ${interpolate(crece, [0, 1], [HOYO.y, 900])}) scale(${-1 - crece * 5} ${1 + crece * 5})`}><Sol f={frame} come={crece} feliz={false} mira={1} /></g>
+        ) : (
+          <>
+            <rect width={1080} height={1920} fill="url(#cielo2)" />
+            <defs><radialGradient id="cielo2" cx="0.5" cy="0.47" r="0.6"><stop offset="0" stopColor="#ff8a1f" /><stop offset="0.45" stopColor="#c2304f" /><stop offset="1" stopColor="#170f52" /></radialGradient></defs>
+            {Array.from({ length: 46 }, (_, i) => <circle key={i} cx={random(`sa${i}`) * 1080} cy={((random(`sb${i}`) * 1920 - f * (2 + (i % 4))) % 1920 + 1920) % 1920} r={3 + (i % 4) * 2.4} fill={["#ffe06b", "#ffa51f", "#fff"][i % 3]} opacity={0.75} />)}
+            <g transform={`translate(540 ${900 + Math.sin(f * 0.1) * 8}) scale(${interpolate(calma, [0, 1], [6, 1.16]) * (eructo ? 1 + 0.06 * Math.sin(s * 1.5) : 1)})`}>
+              <Sol f={frame} come={f < 44 ? 1 - calma : eructo ? 0.95 * (1 - s / 22) : mastica} feliz={f >= 44 && f < 70} mira={f > 112 ? 0 : 1} gafas={Easing.out(Easing.bounce)(tramo(f, 104, 122))} />
+            </g>
+            {eructo && Array.from({ length: 9 }, (_, k) => {
+              const t = tramo(s, k * 0.8, 13 + k);
+              return t > 0 && t < 1 && <g key={k} transform={`translate(${620 + t * 430} ${975 + (random(`lu${k}`) - 0.5) * 330 * t}) scale(${(0.5 + 1.5 * t) * (1 - t * 0.6)}) rotate(${s * 9 + k * 40})`}><path d={estrella(62, 34, 7, `ll${k}`)} fill={["#ff5a2b", "#ffa51f", "#ffe06b"][k % 3]} stroke={TINTA} strokeWidth={8} strokeLinejoin="round" /></g>;
+            })}
+            <g fontFamily={FUENTE} fontWeight={900} textAnchor="middle" strokeLinejoin="round" paintOrder="stroke" stroke={TINTA}>
+              {f > 46 && <g transform={`translate(540 270) scale(${ap(46)}) rotate(-3)`}><text fontSize={92} fill="#ffd23f" strokeWidth={22}>¡LOS DEJÓ</text><text y={126} fontSize={136} fill="#fff" strokeWidth={24}>TOSTADOS!</text></g>}
+              {f > 92 && (
+                <g transform={`translate(540 1480) scale(${ap(92)})`}>
+                  <rect x={-450} y={-110} width={900} height={230} rx={56} fill="#7b3ff2" stroke={TINTA} strokeWidth={14} />
+                  <text y={-12} fontSize={60} fill="#fff" strokeWidth={14}>¿QUIÉN VIENE AHORA?</text>
+                  <text y={78} fontSize={66} fill="#ffd23f" strokeWidth={14}>COMENTA 👇</text>
+                </g>
+              )}
+            </g>
+          </>
+        )}
+      </svg>
     </AbsoluteFill>
   );
 };
+
+const Muelas: React.FC<{ ep: Episodio }> = ({ ep }) => {
+  const frame = useCurrentFrame();
+  useFuente();
+  const f = frame - ep.inicioFinal;
+  const Fin = ep.pruebas[ep.pruebas.length - 1].quien === "sol" ? FinalSol : FinalAgujero;
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#0a0418" }}>
+      <Audio src={staticFile(`bocados/audio${ep.numero}-muelas.wav`)} />
+      {f < 0 ? <Escena ep={ep} frame={frame} /> : <Fin ep={ep} f={f} frame={frame} />}
+    </AbsoluteFill>
+  );
+};
+
+export const ReelMuelas: React.FC = () => <Muelas ep={EP1} />;
+export const ReelMuelas2: React.FC = () => <Muelas ep={EP2} />;

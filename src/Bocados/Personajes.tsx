@@ -1,111 +1,17 @@
 import React from "react";
 import { random } from "remotion";
 import { TINTA } from "./Objetos";
+import { BocaMuelas, Dientes, Diente, Ficha, fila, L, l, Ojo, Pose, Sudor, Traje } from "./Partes";
+import { FICHAS2 } from "./Personajes2";
 import { Quien } from "./tiempo";
 
-const L = { stroke: TINTA, strokeWidth: 13, strokeLinejoin: "round", strokeLinecap: "round" } as const;
-const l = { stroke: TINTA, strokeWidth: 8, strokeLinejoin: "round", strokeLinecap: "round", fill: "none" } as const;
+export type { Animo, Pose } from "./Partes";
+// los que comen de frente (agujero negro y Sol) no llevan ficha
+export type Gigante = "agujero" | "sol";
+export type DePerfil = Exclude<Quien, Gigante>;
+export const esGigante = (q: Quien): q is Gigante => q === "agujero" || q === "sol";
 
-export type Animo = "normal" | "goloso" | "esfuerzo" | "dolor" | "feliz";
-export type Pose = { abre: number; animo: Animo; dolor: number; rotos: boolean; grietas: number; f: number; muelas?: boolean };
-
-// ---------- ojo ----------
-const Ojo: React.FC<{ x: number; y: number; r: number; iris: string; pose: Pose; parpado?: string; semilla?: number }> = ({ x, y, r, iris, pose, parpado = "#0000", semilla = 0 }) => {
-  const { animo, dolor, f } = pose;
-  const parpadea = (f + semilla * 17) % 78 < 4;
-  if (animo === "dolor") return <path d={`M${x - r * 0.7} ${y - r * 0.6} L${x + r * 0.6} ${y} L${x - r * 0.7} ${y + r * 0.6}`} {...l} strokeWidth={15} />;
-  if (animo === "feliz" || parpadea) return <path d={`M${x - r * 0.8} ${y + r * 0.2} Q${x} ${y - r * 0.9} ${x + r * 0.8} ${y + r * 0.2}`} {...l} strokeWidth={14} />;
-  const tiembla = animo === "esfuerzo" ? Math.sin(f * 2.7) * 4 * dolor : 0;
-  const pr = r * (animo === "goloso" ? 0.62 : animo === "esfuerzo" ? 0.5 - dolor * 0.24 : 0.5);
-  const px = x + r * 0.26 + tiembla;
-  const py = y + r * (animo === "goloso" ? 0.18 : 0.1);
-  return (
-    <g>
-      <circle cx={x} cy={y} r={r} fill="#fff" {...L} />
-      {animo === "esfuerzo" && dolor > 0.35 && (
-        <g stroke="#ff4d5e" strokeWidth={5} fill="none" strokeLinecap="round" opacity={Math.min(1, (dolor - 0.35) * 3)}>
-          {[0.5, 1.6, 2.8, 3.9, 5.2].map((a) => <path key={a} d={`M${x + Math.cos(a) * r * 0.9} ${y + Math.sin(a) * r * 0.9} l${-Math.cos(a) * r * 0.2 + 5} ${-Math.sin(a) * r * 0.2} l${-Math.cos(a) * r * 0.2 - 5} ${-Math.sin(a) * r * 0.2 + 4}`} />)}
-        </g>
-      )}
-      <circle cx={px} cy={py} r={pr} fill={iris} stroke={TINTA} strokeWidth={6} />
-      <circle cx={px + 2} cy={py} r={pr * 0.55} fill={TINTA} />
-      <circle cx={px - pr * 0.3} cy={py - pr * 0.4} r={pr * 0.3} fill="#fff" />
-      {animo === "esfuerzo" && <path d={`M${x - r} ${y - r * 0.15} Q${x} ${y - r * 1.5} ${x + r} ${y - r * 0.15 + r * 0.2 * dolor} Z`} fill={parpado} {...L} strokeWidth={9} />}
-    </g>
-  );
-};
-
-const Sudor: React.FC<{ x: number; y: number; pose: Pose }> = ({ x, y, pose }) => {
-  if (!(pose.animo === "esfuerzo" || (pose.muelas && pose.animo === "dolor")) || pose.dolor < 0.2) return null;
-  return (
-    <>
-      {[0, 1, 2].map((i) => {
-        const t = ((pose.f + i * 9) % 26) / 26;
-        return <path key={i} transform={`translate(${x - i * 46 - t * 34} ${y - i * 26 + t * 110 - 40}) rotate(18) scale(${0.8 + 0.3 * pose.dolor})`} d="M0 -26 Q22 6 0 18 Q-22 6 0 -26 Z" fill="#6fe3ff" stroke={TINTA} strokeWidth={6} opacity={1 - t * t} />;
-      })}
-    </>
-  );
-};
-
-// ---------- dientes ----------
-type Diente = [number, number, number]; // x, ancho, alto
-const Dientes: React.FC<{ lista: Diente[]; arriba: boolean; punta: boolean; color?: string; pose: Pose; y: number }> = ({ lista, arriba, punta, color = "#fff", pose, y }) => (
-  <>
-    {lista.map(([x, w, h], i) => {
-      const s = arriba ? 1 : -1;
-      const roto = pose.rotos && i >= lista.length - (arriba ? 2 : 1);
-      const delante = i >= lista.length - 3;
-      if (roto) return <path key={i} d={`M${x} ${y - 4 * s} V${y + h * 0.34 * s} l${w * 0.25} ${-h * 0.18 * s} l${w * 0.22} ${h * 0.24 * s} l${w * 0.25} ${-h * 0.24 * s} L${x + w} ${y + h * 0.2 * s} V${y - 4 * s} Z`} fill={color} {...L} strokeWidth={7} />;
-      if (pose.muelas && !punta && i < lista.length - 2)
-        return (
-          <g key={i}>
-            <path d={`M${x} ${y - 6 * s} V${y + (h - 16) * s} q${w * 0.05} ${20 * s} ${w * 0.27} ${16 * s} q${w * 0.18} ${-13 * s} ${w * 0.36} 0 q${w * 0.22} ${4 * s} ${w * 0.27} ${-16 * s} L${x + w} ${y - 6 * s} Z`} fill={color} {...L} strokeWidth={8} />
-            <path d={`M${x + w * 0.5} ${y + (h - 16) * s} v${-13 * s}`} {...l} strokeWidth={5} />
-            <path d={`M${x + w * 0.24} ${y + 14 * s} v${(h - 38) * s}`} stroke="#fff" strokeWidth={6} strokeLinecap="round" />
-          </g>
-        );
-      const d = punta ? `M${x} ${y - 5 * s} L${x + w * 0.62} ${y + h * s} L${x + w} ${y - 5 * s} Z` : `M${x} ${y - 5 * s} V${y + (h - 13) * s} q0 ${13 * s} 13 ${13 * s} h${w - 26} q13 0 13 ${-13 * s} V${y - 5 * s} Z`;
-      return (
-        <g key={i}>
-          <path d={d} fill={color} {...L} strokeWidth={8} />
-          {delante && pose.grietas > 0.15 && <path d={`M${x + w * 0.5} ${y} l${-w * 0.16} ${h * 0.28 * s} l${w * 0.24} ${h * 0.2 * s}${pose.grietas > 0.6 ? ` l${-w * 0.2} ${h * 0.26 * s}` : ""}`} {...l} strokeWidth={5} />}
-        </g>
-      );
-    })}
-  </>
-);
-
-const fila = (x0: number, n: number, w: number, h: number, hueco = 0, crece = 0): Diente[] => Array.from({ length: n }, (_, i) => [x0 + i * (w + hueco), w, h + i * crece]);
-
-// ---------- personajes ----------
-// Bisagra en (360, 600). La línea de los labios es y = 600; miran a la derecha.
-type Ficha = {
-  morro: number; // x de la punta de los labios
-  piel: string;
-  boca: string;
-  Cuerpo: React.FC<{ pose: Pose }>;
-  Arriba: React.FC<{ pose: Pose }>;
-  Abajo: React.FC<{ pose: Pose }>;
-  sup: Diente[];
-  inf: Diente[];
-  punta: boolean;
-  colorDiente?: string;
-  sudor: [number, number];
-  encia?: string;
-};
-
-const Traje: React.FC<{ color: string; sombra: string; aro: string; parche: React.ReactNode }> = ({ color, sombra, aro, parche }) => (
-  <g>
-    <path d="M-260 1300 Q-230 960 60 900 H470 Q640 940 690 1300 Z" fill={color} {...L} />
-    <path d="M430 910 Q600 960 640 1300 H500 Q500 1040 380 920 Z" fill={sombra} />
-    <path d="M-60 960 Q-120 1100 -110 1300 M520 985 Q560 1120 556 1300" {...l} />
-    <ellipse cx={270} cy={890} rx={236} ry={52} fill={aro} {...L} />
-    <ellipse cx={270} cy={874} rx={190} ry={34} fill={TINTA} />
-    <g transform="translate(330 1040)">{parche}</g>
-  </g>
-);
-
-const FICHAS: Record<Exclude<Quien, "agujero">, Ficha> = {
+const FICHAS1: Record<Exclude<DePerfil, keyof typeof FICHAS2>, Ficha> = {
   astronauta: {
     morro: 700, piel: "#ffc79a", boca: "#7a1535", punta: false, sudor: [500, 330],
     sup: fila(424, 5, 52, 56), inf: fila(424, 5, 50, 50),
@@ -276,13 +182,16 @@ const FICHAS: Record<Exclude<Quien, "agujero">, Ficha> = {
   },
 };
 
+const ficha = (q: DePerfil): Ficha => (q in FICHAS2 ? FICHAS2[q as keyof typeof FICHAS2] : FICHAS1[q as keyof typeof FICHAS1]);
+export const conColmillos = (q: Quien) => !esGigante(q) && ficha(q).punta;
+
 const BIS = [360, 600] as const;
 
-export const boca = (q: Quien) => (q === "agujero" ? 700 : FICHAS[q].morro);
+export const boca = (q: Quien) => (esGigante(q) ? 700 : ficha(q).morro);
 
 // `children` = el objeto: queda dentro de la boca, por detrás de labios y dientes
-export const Personaje: React.FC<{ quien: Exclude<Quien, "agujero">; pose: Pose; children?: React.ReactNode }> = ({ quien, pose, children }) => {
-  const F = FICHAS[quien];
+export const Personaje: React.FC<{ quien: DePerfil; pose: Pose; children?: React.ReactNode }> = ({ quien, pose, children }) => {
+  const F = ficha(quien);
   const g = (pose.abre * 180) / Math.PI / 2;
   const a = pose.abre / 2;
   const [hx, hy] = BIS;
@@ -316,12 +225,12 @@ export const Personaje: React.FC<{ quien: Exclude<Quien, "agujero">; pose: Pose;
         </g>
         {children}
         <g transform={`translate(0 ${S}) rotate(${g} ${hx} ${hy})`}>
-          <Dientes lista={baja(F.inf, 20)} arriba={false} punta={F.punta} color={F.colorDiente} pose={pose} y={602} />
+          <Dientes lista={pose.sinDientes ? [] : baja(F.inf, 20)} arriba={false} punta={F.punta} color={F.colorDiente} pose={pose} y={602} />
           {encia(F.inf, -1)}
           <F.Abajo pose={pose} />
         </g>
         <g transform={`translate(0 ${-S}) rotate(${-g} ${hx} ${hy})`}>
-          <Dientes lista={baja(F.sup, 18)} arriba punta={F.punta} color={F.colorDiente} pose={pose} y={598} />
+          <Dientes lista={pose.sinDientes ? [] : baja(F.sup, 18)} arriba punta={F.punta} color={F.colorDiente} pose={pose} y={598} />
           {encia(F.sup, 1)}
           <F.Arriba pose={pose} />
           <Sudor x={F.sudor[0]} y={F.sudor[1]} pose={pose} />
@@ -351,34 +260,6 @@ export const Personaje: React.FC<{ quien: Exclude<Quien, "agujero">; pose: Pose;
 };
 
 // ---------- agujero negro ----------
-// boca de frente con muelas arriba y abajo
-const BocaMuelas: React.FC<{ come: number; f: number }> = ({ come, f }) => {
-  const W = 118 + come * 14;
-  const H = 52 + come * 84;
-  const forma = `M${-W} ${-H * 0.62} Q0 ${-H * 1.12} ${W} ${-H * 0.62} Q${W * 1.16} 0 ${W * 0.9} ${H * 0.66} Q0 ${H * 1.22} ${-W * 0.9} ${H * 0.66} Q${-W * 1.16} 0 ${-W} ${-H * 0.62} Z`;
-  return (
-    <g transform="translate(40 62)">
-      <clipPath id="bocaHoyo"><path d={forma} /></clipPath>
-      <path d={forma} fill="#2a0f5e" stroke="#ff3f9e" strokeWidth={26} strokeLinejoin="round" />
-      <g clipPath="url(#bocaHoyo)">
-        {[0.8, 0.5, 0.22].map((q, i) => <ellipse key={q} rx={W * q} ry={H * q} fill="none" stroke={["#7b3ff2", "#ff3f9e", "#ffe06b"][i]} strokeWidth={8} strokeDasharray="60 26" strokeDashoffset={-f * (6 + i * 5)} />)}
-        {[1, -1].map((s) => (
-          <g key={s}>
-            {[-2, -1, 0, 1, 2].map((i) => {
-              const w = W * 0.42;
-              const x = (i - 0.5) * w;
-              const y0 = -s * (H * 0.99 - Math.abs(i) * H * 0.07);
-              const h = 50 + (1 - Math.abs(i) / 3) * 6;
-              return <path key={i} d={`M${x + 1} ${y0 - 30 * s} V${y0 + (h - 14) * s} q2 ${18 * s} ${w * 0.27} ${14 * s} q${w * 0.18} ${-11 * s} ${w * 0.38} 0 q${w * 0.26} ${4 * s} ${w * 0.3} ${-14 * s} V${y0 - 30 * s} Z`} fill="#fff" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />;
-            })}
-          </g>
-        ))}
-      </g>
-      <path d={forma} fill="none" stroke={TINTA} strokeWidth={7} />
-    </g>
-  );
-};
-
 export const AgujeroNegro: React.FC<{ f: number; come: number; feliz: boolean; mira: number; muelas?: boolean }> = ({ f, come, feliz, mira, muelas = false }) => {
   const r = 230 + come * 46 + Math.sin(f * 0.2) * 5;
   const anillo = (dy: number, op: number, frente: boolean) => (

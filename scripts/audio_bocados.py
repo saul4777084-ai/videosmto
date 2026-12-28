@@ -48,11 +48,16 @@ personaje = lambda f: P[max(0, int(np.searchsorted(ini, f, "right")) - 1 if f < 
 orden = list(D["personajes"])
 PATRON = [0, None, 0, 12, None, 10, 7, None, 0, None, 3, 5, None, 7, 10, None]  # semicorcheas de dos tiempos
 MELO = [None, 12, None, None, 15, None, 12, None, None, 17, None, 15, None, None, 10, None]
+ACORDES = [0, 0, 3, -2]
+if N == "2":  # episodio 2: más saltarín y en mayor
+    PATRON = [0, None, 7, None, 12, None, 7, 4, 0, None, 7, None, 9, None, 7, 5]
+    MELO = [16, None, 19, None, None, 16, None, 12, None, 14, None, 16, None, 19, 21, None]
+    ACORDES = [0, 5, -3, 7]
 paso = 3.75
 for k in range(int(fin_juego / paso)):
     f = k * paso
     raiz = 33 + orden.index(personaje(f))  # sube un semitono con cada personaje
-    acorde = [0, 0, 3, -2][(k // 32) % 4]
+    acorde = ACORDES[(k // 32) % 4]
     q = k % 16
     if PATRON[q] is not None:
         pon(musica, bajo(raiz + acorde + PATRON[q]), f, 0.34)
@@ -66,7 +71,8 @@ for k in range(int(fin_juego / paso)):
         pon(musica, plato, f, 0.05, 0.3)
 
 # ---------- voces inventadas ----------
-VOZ = {"astronauta": (190, (650, 1100, 2500)), "chimpance": (330, (800, 1500, 2900)), "marciano": (430, (500, 1900, 3300)), "robot": (150, (600, 1200, 2400)), "tiburon": (85, (380, 850, 1900)), "agujero": (48, (180, 420, 900))}
+VOZ = {"astronauta": (190, (650, 1100, 2500)), "chimpance": (330, (800, 1500, 2900)), "marciano": (430, (500, 1900, 3300)), "robot": (150, (600, 1200, 2400)), "tiburon": (85, (380, 850, 1900)), "agujero": (48, (180, 420, 900)),
+       "abuela": (270, (750, 1700, 2900)), "perro": (210, (620, 1250, 2500)), "unicornio": (380, (900, 1800, 3100)), "yeti": (100, (420, 900, 2000)), "trex": (62, (320, 760, 1800)), "sol": (58, (240, 560, 1200))}
 
 
 def voz(q, d, curva_tono, fuerza=1.0):
@@ -86,15 +92,18 @@ def voz(q, d, curva_tono, fuerza=1.0):
     return norm(np.tanh(norm(x) * 1.8 * fuerza)) * env
 
 
-MATERIAL = {"malvavisco": (220, 1500), "galleta": (1300, 7000), "casco": (900, 6500), "satelite": (1500, 9000), "meteorito": (300, 4200), "cohete": (500, 7500), "luna": (260, 3600), "saturno": (400, 5000)}
-METAL = {"casco", "satelite", "cohete"}
+MATERIAL = {"malvavisco": (220, 1500), "galleta": (1300, 7000), "casco": (900, 6500), "satelite": (1500, 9000), "meteorito": (300, 4200), "cohete": (500, 7500), "luna": (260, 3600), "saturno": (400, 5000),
+            "dona": (240, 1800), "hueso": (1100, 6500), "telescopio": (1300, 8500), "rover": (700, 7500), "ovni": (900, 8500), "diamante": (3000, 12000), "marte": (260, 3800), "jupiter": (200, 2600)}
+METAL = {"casco", "satelite", "cohete", "telescopio", "rover", "ovni"}
+BLANDO = {"malvavisco", "dona"}
+GIGANTES = {"agujero", "sol"}
 
 
 def bocado(o):
     d = 0.6
     t = t_(d)
     a, b = MATERIAL[o]
-    if o == "malvavisco":  # blando: chof elástico
+    if o in BLANDO:  # blando: chof elástico
         x = np.sin(2 * np.pi * np.cumsum(300 - 330 * t) / SR) * np.exp(-t * 9) + 0.5 * norm(filtro(ruido(d), "lowpass", 900)) * np.exp(-t * 16)
         return norm(x)
     x = norm(filtro(ruido(d), "bandpass", [a, b])) * np.exp(-t * 14)
@@ -102,6 +111,11 @@ def bocado(o):
     x[: len(k)] += 0.8 * k[: len(x)]
     if o in METAL:
         x += sum(0.2 * np.sin(2 * np.pi * f * t) * np.exp(-t * 9) for f in (530, 890, 1430, 2310))
+    if o == "diamante":  # tintineo de cristal
+        for _ in range(22):
+            i, tt = int(rng.random() * 0.4 * SR), t_(0.16)
+            c = np.sin(2 * np.pi * (2800 + rng.random() * 5600) * tt) * np.exp(-tt * 34) * 0.26
+            x[i:i + len(c)] += c[: len(x) - i]
     g = golpe(150, 45, 0.4)
     x[: len(g)] += 0.8 * g
     return norm(x)
@@ -164,7 +178,7 @@ for i, p in enumerate(P):
         if i:
             pon(efectos, mandibula() if MUELAS else silbido(0.4), a - (8 if MUELAS else 0), 0.95 if MUELAS else 0.42, 0 if MUELAS else -0.3)
         pon(efectos, voz(q, 0.42, [1, 1.25, 1.1]), a + 4, 0.3, -0.3)
-    if q == "agujero":
+    if q in GIGANTES:
         pon(efectos, espiral(d), toque, 0.5)
         pon(efectos, golpe(110, 30, 0.7), des, 0.95)
         pon(efectos, voz(q, 0.7, [1, 1.4, 0.9]), des + 6, 0.4)

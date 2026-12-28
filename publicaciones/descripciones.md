@@ -1296,6 +1296,12 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 - Sin voz y sin avatar, 52,3 s. Es humor: no lleva datos reales. Dibujos, música y efectos hechos por código.
 - Publicar esta o `reel-mordiscos-espaciales.mp4`, no las dos seguidas: comparten personajes y orden.
 
+## reel-mordiscos-muelas-2.mp4 — «Mordiscos espaciales» 2: abuela, perro, unicornio, yeti, T. rex y el Sol
+> 👵🦷💥 ¡A la abuela se le salió la dentadura! Perro astronauta, unicornio, yeti, T. rex… ¿y quién se come JÚPITER? ☀️😎 ¿Quién viene ahora? Comenta 👇
+> #Muelas #Dientes #Espacio #Abuela #Unicornio #Yeti #TRex #Jupiter #Animacion #Humor
+- Sin voz y sin avatar, 50 s. Es humor; el único dato es real y aproximado: la superficie del Sol ronda los 5.500 °C.
+- Personajes, objetos, música y efectos hechos por código.
+
 ## reel-cuba_libre.mp4 — «¿Qué pasaría si Trump "liberara" Cuba?»
 > 🇨🇺🔓 ¿Y si se acabara el embargo y cayera el régimen? Ni siquiera Trump podría hacerlo solo… Vuelos de una hora desde Miami, turismo disparado, un millón de cubanos que podrían volver… y casi 6.000 propiedades reclamadas 😳 ¿Veremos una Cuba sin embargo? Comenta 👇
 > #Cuba #Trump #EstadosUnidos #Embargo #QuePasariaSi #Miami #LaHabana #Geopolitica #Mapas #Curiosidades

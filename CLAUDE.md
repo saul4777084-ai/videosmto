@@ -79,6 +79,9 @@
   así arriba y abajo»): fila de muelas de progreso arriba, radiografía con dos hileras y pulso abajo, boca con encía y muelas
   de arriba y de abajo a la vista (`pose.muelas`), frasco de dientes, brazo mecánico y mandíbula gigante entre personajes;
   objetos sin carita. Audio: `python3 scripts/audio_bocados.py 1 muelas`. Los episodios nuevos, con esta versión.
+  Episodio 2 (`episodio2.json`, composición `ReelMuelas2`): abuela, perro, unicornio, yeti, T. rex y el Sol
+  (`Personajes2.tsx`; piezas comunes en `Partes.tsx`). Episodio nuevo: JSON + `crearEpisodio` en `tiempo.ts` + `PULSOS` y final
+  propio en `ReelMuelas.tsx` + `Root.tsx`. El campeón final come de frente (`esGigante`). Cada episodio, con personajes y objetos nuevos.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 

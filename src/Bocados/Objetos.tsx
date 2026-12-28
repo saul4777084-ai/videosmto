@@ -15,6 +15,14 @@ export const MEDIDAS: Record<Cosa, { w: number; h: number; migas: string[]; dent
   cohete: { w: 400, h: 200, migas: ["#fff", "#ff4d5e", "#8fa0c4"], dentro: "#5b6a92" },
   luna: { w: 310, h: 300, migas: ["#e9e6da", "#bdb9ad", "#fffdf2"], dentro: "#fff6c9" },
   saturno: { w: 430, h: 270, migas: ["#ffcf6b", "#ff9d5c", "#b88cff"], dentro: "#ffe9b0" },
+  dona: { w: 290, h: 270, migas: ["#ff7fb4", "#e2a55c", "#ffd23f"], dentro: "#f7d9a0" },
+  hueso: { w: 380, h: 190, migas: ["#fffaf0", "#e6dcc6", "#ffd9d9"], dentro: "#ff9d9d" },
+  telescopio: { w: 390, h: 190, migas: ["#7b3ff2", "#ffd23f", "#9ff0ff"], dentro: "#cfd8ea" },
+  rover: { w: 370, h: 250, migas: ["#f0f3fb", "#ffb020", "#3b4666"], dentro: "#8fa0c4" },
+  ovni: { w: 400, h: 230, migas: ["#ff5fd2", "#9ff0ff", "#58e07a"], dentro: "#c6ff5a" },
+  diamante: { w: 310, h: 270, migas: ["#9ff0ff", "#fff", "#53c8f5"], dentro: "#eaffff" },
+  marte: { w: 310, h: 300, migas: ["#e0623a", "#a83a22", "#ffb08a"], dentro: "#ffb35c" },
+  jupiter: { w: 360, h: 340, migas: ["#e8b98a", "#fff0d9", "#b8653f"], dentro: "#fff0d9" },
 };
 
 const Carita: React.FC<{ x: number; y: number; s?: number; miedo: boolean | null }> = ({ x, y, s = 1, miedo }) => miedo === null ? null : (
@@ -120,6 +128,80 @@ const DIBUJOS: Record<Cosa, (miedo: boolean | null) => React.ReactNode> = {
       <Carita x={26} y={-28} s={1.15} miedo={m} />
     </>
   ),
+  dona: () => (
+    <>
+      <path fillRule="evenodd" d="M0 -132 A142 132 0 1 1 -0.1 -132 Z M0 -44 A46 44 0 1 0 0.1 -44 Z" fill="#e2a55c" {...L} />
+      <path fillRule="evenodd" d="M0 -124 Q100 -124 126 -40 Q142 20 104 40 Q88 84 48 74 Q10 112 -26 82 Q-74 96 -92 48 Q-140 30 -126 -36 Q-100 -122 0 -124 Z M0 -50 A52 50 0 1 0 0.1 -50 Z" fill="#ff7fb4" {...L} strokeWidth={7} />
+      {[[-84, -48, 30, "#ffd23f"], [-40, -92, -20, "#53d8ff"], [22, -88, 60, "#fff"], [76, -62, 10, "#58e07a"], [98, -6, 80, "#ffd23f"], [70, 36, -30, "#53d8ff"], [-80, 14, 70, "#fff"], [-54, 54, 10, "#58e07a"], [6, 74, -50, "#ffd23f"]].map(([x, y, a, c]) => <rect key={`${x}`} x={-15} y={-6} width={30} height={12} rx={6} transform={`translate(${x} ${y}) rotate(${a})`} fill={String(c)} stroke={TINTA} strokeWidth={4} />)}
+    </>
+  ),
+  hueso: () => (
+    <>
+      <path d="M-104 -34 H104 Q96 -92 146 -92 Q192 -88 184 -38 Q196 -8 184 12 Q196 88 146 92 Q98 92 104 34 H-104 Q-96 92 -146 92 Q-192 88 -184 38 Q-196 8 -184 -12 Q-196 -88 -146 -92 Q-98 -92 -104 -34 Z" fill="#fffaf0" {...L} />
+      <path d="M-104 10 Q0 26 104 10 V28 H-104 Z M-180 44 Q-150 74 -112 50 Q-106 84 -146 86 Q-178 84 -180 44 M180 44 Q150 74 112 50 Q106 84 146 86 Q178 84 180 44" fill="#e6dcc6" />
+      <path d="M-60 -16 H30 M54 -16 h8" stroke="#fff" strokeWidth={13} strokeLinecap="round" />
+    </>
+  ),
+  telescopio: () => (
+    <>
+      <path d="M96 -40 H190 V40 H96 Z" fill="#5b6a92" {...L} /><path d="M-40 -62 L110 -52 V52 L-40 62 Z" fill="#9d6bff" {...L} />
+      <path d="M-150 -78 L-30 -70 V70 L-150 78 Z" fill="#7b3ff2" {...L} /><path d="M-150 28 L-30 26 V70 L-150 78 Z M-24 26 L106 20 V48 L-24 58 Z" fill="#4a1fb8" opacity={0.6} />
+      <rect x={-190} y={-93} width={46} height={186} rx={16} fill="#ffd23f" {...L} /><rect x={-46} y={-74} width={24} height={148} rx={10} fill="#ffd23f" {...L} strokeWidth={8} />
+      <path d="M-128 -44 L-54 -40 M-8 -36 L60 -32" stroke="#d9c6ff" strokeWidth={13} strokeLinecap="round" />
+      <path transform="translate(-92 0) scale(1.5)" d="M0 -18 Q3 -3 18 0 Q3 3 0 18 Q-3 3 -18 0 Q-3 -3 0 -18 Z" fill="#ffd23f" />
+    </>
+  ),
+  rover: () => (
+    <>
+      <path d="M40 -40 V-104" {...l} strokeWidth={26} /><path d="M40 -40 V-104" stroke="#cfd8ea" strokeWidth={11} />
+      <rect x={-6} y={-122} width={100} height={50} rx={14} fill="#f0f3fb" {...L} /><circle cx={18} cy={-97} r={14} fill="#53d8ff" {...L} strokeWidth={7} /><circle cx={62} cy={-97} r={10} fill={TINTA} />
+      <path d="M-184 -46 H150 L174 -18 H-170 Z" fill="#3b6bff" {...L} /><path d="M-110 -44 l10 24 M-40 -44 l10 24 M100 -44 l12 24" {...l} strokeWidth={5} />
+      <rect x={-150} y={-18} width={300} height={72} rx={20} fill="#f0f3fb" {...L} /><path d="M-142 26 H142 V40 Q140 48 130 48 H-130 Q-142 48 -142 40 Z" fill="#c3cde6" />
+      <rect x={-112} y={-4} width={70} height={36} rx={8} fill="#ffb020" {...L} strokeWidth={7} /><path d="M10 14 h90" {...l} />
+      {[-124, 0, 124].map((x) => <g key={x}><circle cx={x} cy={82} r={43} fill="#3b4666" {...L} /><circle cx={x} cy={82} r={17} fill="#cfd8ea" {...L} strokeWidth={7} /><path d={`M${x} 48 v12 M${x} 104 v12 M${x - 34} 82 h12 M${x + 22} 82 h12`} {...l} stroke="#8fa0c4" /></g>)}
+    </>
+  ),
+  ovni: () => (
+    <>
+      <path d="M-92 -20 Q-88 -114 0 -116 Q88 -114 92 -20 Z" fill="#9ff0ff" {...L} /><path d="M-62 -40 Q-56 -86 -18 -96" stroke="#fff" strokeWidth={13} fill="none" strokeLinecap="round" />
+      <ellipse cy={18} rx={200} ry={66} fill="#ff5fd2" {...L} /><path d="M-190 26 Q-120 96 0 94 Q120 96 190 26 Q150 74 0 76 Q-150 74 -190 26" fill="#b62f97" />
+      <path d="M-96 -20 Q0 14 96 -20" {...l} strokeWidth={10} />
+      {[-136, -70, 0, 70, 136].map((x, i) => <circle key={x} cx={x} cy={34 - (Math.abs(x) / 136) * 14} r={17} fill={i % 2 ? "#fff" : "#ffd23f"} {...L} strokeWidth={7} />)}
+      <path d="M-60 80 L-84 112 M60 80 L84 112" {...l} strokeWidth={14} />
+    </>
+  ),
+  diamante: () => (
+    <>
+      <path d="M-154 -44 L-88 -132 H88 L154 -44 L0 136 Z" fill="#53c8f5" {...L} />
+      <path d="M-88 -132 L-52 -44 H-154 Z M52 -44 L88 -132 L0 -132 Z" fill="#c9f8ff" /><path d="M-52 -44 H52 L0 136 Z" fill="#9ff0ff" /><path d="M52 -44 H154 L0 136 Z" fill="#2aa3dd" /><path d="M-88 -132 H0 L-52 -44 Z" fill="#eaffff" />
+      <path d="M-154 -44 H154 M-88 -132 L-52 -44 L0 -132 L52 -44 L88 -132 M-52 -44 L0 136 L52 -44" {...l} />
+      <path d="M-154 -44 L-88 -132 H88 L154 -44 L0 136 Z" fill="none" {...L} />
+      <path transform="translate(-92 -78) scale(1.5)" d="M0 -18 Q3 -3 18 0 Q3 3 0 18 Q-3 3 -18 0 Q-3 -3 0 -18 Z" fill="#fff" />
+    </>
+  ),
+  marte: () => (
+    <>
+      <circle r={150} fill="#e0623a" {...L} />
+      <path d="M-70 -126 Q0 -96 76 -122 Q40 -146 0 -146 Q-40 -146 -70 -126" fill="#fff" />
+      <path d="M-140 -30 Q-60 -66 10 -40 Q70 -20 138 -46 Q146 0 140 24 Q70 0 0 14 Q-80 24 -142 10 Z" fill="#a83a22" opacity={0.75} />
+      <path d="M-128 66 Q0 140 140 40 Q118 142 0 144 Q-92 142 -128 66" fill="#a83a22" />
+      <path d="M-96 40 q40 -16 70 4 q40 18 90 -2" {...l} strokeWidth={9} />
+      {[[-88, -70, 18], [78, -78, 22], [70, 74, 24], [-40, 92, 20], [16, -74, 12]].map(([x, y, r]) => <ellipse key={x} cx={x} cy={y} rx={r} ry={r * 0.8} fill="#a83a22" stroke={TINTA} strokeWidth={6} />)}
+      <circle r={150} fill="none" {...L} />
+    </>
+  ),
+  jupiter: () => (
+    <>
+      <clipPath id="jup"><circle r={168} /></clipPath>
+      <circle r={168} fill="#fff0d9" {...L} />
+      <g clipPath="url(#jup)">
+        <path d="M-180 -120 Q-60 -96 60 -118 T180 -112 V-74 Q60 -90 -40 -70 T-180 -80 Z" fill="#e8b98a" /><path d="M-180 -48 Q-80 -24 20 -46 T180 -40 V6 Q80 -12 -20 8 T-180 0 Z" fill="#b8653f" />
+        <path d="M-180 36 Q-60 60 40 38 T180 44 V70 Q60 60 -40 78 T-180 66 Z" fill="#e8b98a" /><path d="M-180 104 Q0 128 180 100 V180 H-180 Z" fill="#c98455" />
+      </g>
+      <ellipse cx={-52} cy={52} rx={48} ry={30} fill="#e0431b" stroke={TINTA} strokeWidth={8} /><ellipse cx={-52} cy={52} rx={24} ry={12} fill="#ff8a5c" />
+      <circle r={168} fill="none" {...L} />
+    </>
+  ),
 };
 
 export const Objeto: React.FC<{ o: Cosa; miedo?: boolean | null }> = ({ o, miedo = false }) => <>{DIBUJOS[o](miedo)}</>;
@@ -133,4 +215,5 @@ export const GafasDeSol: React.FC<{ y: number }> = ({ y }) => (
 // dónde lleva cada objeto la cara (para las gafas de sol)
 export const CARA: Record<Cosa, [number, number, number]> = {
   malvavisco: [88, -10, 0.8], galleta: [62, 8, 0.85], casco: [-20, -24, 0.9], satelite: [0, -16, 0.8], meteorito: [38, -14, 0.95], cohete: [18, -10, 0.75], luna: [36, 2, 1.1], saturno: [26, -28, 1],
+  dona: [0, 0, 1], hueso: [0, 0, 1], telescopio: [0, 0, 1], rover: [0, 0, 1], ovni: [0, 0, 1], diamante: [0, 0, 1], marte: [0, 0, 1], jupiter: [0, 0, 1],
 };
