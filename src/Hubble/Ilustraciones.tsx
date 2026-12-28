@@ -501,16 +501,16 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
   // 10. El campo profundo: un trozo de cielo vacío lleno de galaxias
   campo: ({ f }) => {
     const e = esc.campo;
-    const z = interpolate(f, [e.en("vacio") - 4, e.en("3000") - 4], [0.012, 1], { ...clamp, easing: (x) => x * x * x });
+    const z = interpolate(f, [e.en("vacio") - 4, e.en("3000") - 4], [0.06, 1], { ...clamp, easing: (x) => x * x * x });
     return (
       <AbsoluteFill style={{ background: "#000" }}>
         {Array.from({ length: 70 }, (_, i) => (
           <div key={i} style={{ position: "absolute", left: azar(i) * 1080, top: azar(i + 1) * 1920, width: 3, height: 3, borderRadius: 2, background: "#fff", opacity: (0.3 + azar(i + 2) * 0.6) * (1 - z) }} />
         ))}
-        <div style={{ position: "absolute", left: 540 - 540 * z, top: 1000 - 960 * z, width: 1080 * z, height: 1920 * z, overflow: "hidden", border: z < 0.6 ? "3px solid #ffd166" : "none" }}>
+        <div style={{ position: "absolute", left: 540 - 540 * z, top: 1000 - 960 * z, width: 1080 * z, height: 1920 * z, overflow: "hidden", border: z < 0.6 ? "4px solid #ffd166" : "none", boxShadow: z < 0.6 ? `0 0 ${30 + Math.sin(f * 0.25) * 15}px #ffd166` : "none" }}>
           <Img src={campoProfundo()} style={{ width: 1080 * z, height: 1920 * z }} />
         </div>
-        <Caja f={f} inicio={e.en("vacio") - 6} texto="⬛ un trozo de cielo «vacío»" y={490} tam={42} fondo="#1b2a44" />
+        <Caja f={f} inicio={2} texto="🔭 un trozo de cielo «vacío»" y={490} tam={42} fondo="#1b2a44" />
         <Contador f={f} inicio={e.en("3000") - 10} fin={e.en("3000") + 10} hasta={3000} y={1180} antes="~" despues="galaxias" />
       </AbsoluteFill>
     );
