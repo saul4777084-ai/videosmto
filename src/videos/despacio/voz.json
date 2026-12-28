@@ -1,0 +1,255 @@
+{
+ "audio": "voz_elevenlabs.mp3",
+ "frases": [
+  {
+   "texto": "¿Qué le pasa a tu cuerpo si comes despacio durante 30 días?",
+   "a": 0.06,
+   "b": 3.1,
+   "dur": 3.04,
+   "palabras": [
+    0,
+    0.1,
+    0.2,
+    0.4,
+    0.54,
+    0.64,
+    0.92,
+    1.12,
+    1.34,
+    1.82,
+    2.1,
+    2.44
+   ]
+  },
+  {
+   "texto": "Solo masticar más y comer sin prisa. Vamos a verlo por dentro.",
+   "a": 3.65,
+   "b": 7.92,
+   "dur": 4.27,
+   "palabras": [
+    0.03,
+    0.39,
+    0.81,
+    1.05,
+    1.57,
+    1.81,
+    2.03,
+    2.89,
+    3.17,
+    3.37,
+    3.61,
+    3.77
+   ]
+  },
+  {
+   "texto": "1 día. Al masticar más, la saliva empieza a digerir la comida en tu boca.",
+   "a": 9.25,
+   "b": 14.35,
+   "dur": 5.1,
+   "palabras": [
+    0.03,
+    0.59,
+    1.55,
+    1.71,
+    2.13,
+    2.73,
+    2.77,
+    3.01,
+    3.41,
+    3.65,
+    4.01,
+    4.15,
+    4.39,
+    4.59,
+    4.69
+   ]
+  },
+  {
+   "texto": "Y llega a tu estómago en trozos pequeños, más fáciles de digerir.",
+   "a": 14.63,
+   "b": 18.61,
+   "dur": 3.98,
+   "palabras": [
+    0.03,
+    0.31,
+    0.49,
+    0.65,
+    0.71,
+    1.17,
+    1.39,
+    1.63,
+    2.25,
+    2.79,
+    3.29,
+    3.37
+   ]
+  },
+  {
+   "texto": "1 semana. Al comer, tu intestino avisa a tu cerebro de que ya estás lleno.",
+   "a": 20.23,
+   "b": 25.01,
+   "dur": 4.78,
+   "palabras": [
+    0.03,
+    0.23,
+    1.19,
+    1.33,
+    1.99,
+    2.03,
+    2.49,
+    2.79,
+    2.93,
+    3.03,
+    3.43,
+    3.61,
+    3.75,
+    3.99,
+    4.31
+   ]
+  },
+  {
+   "texto": "Ese aviso tarda unos minutos. Si comes despacio, llega a tiempo.",
+   "a": 25.47,
+   "b": 29.67,
+   "dur": 4.2,
+   "palabras": [
+    0.03,
+    0.25,
+    0.53,
+    0.89,
+    1.15,
+    1.61,
+    2.21,
+    2.45,
+    3.33,
+    3.53,
+    3.71
+   ]
+  },
+  {
+   "texto": "2 semanas. Un análisis de 22 estudios encontró que, comiendo despacio, comes menos.",
+   "a": 30.87,
+   "b": 37.16,
+   "dur": 6.29,
+   "palabras": [
+    0.03,
+    0.65,
+    1.59,
+    1.81,
+    2.25,
+    2.39,
+    2.75,
+    3.31,
+    3.81,
+    4.25,
+    4.59,
+    5.59,
+    5.77
+   ]
+  },
+  {
+   "texto": "Y no te quedas con más hambre después.",
+   "a": 37.62,
+   "b": 40.01,
+   "dur": 2.39,
+   "palabras": [
+    0.04,
+    0.22,
+    0.34,
+    0.5,
+    0.86,
+    1.08,
+    1.42,
+    1.74
+   ]
+  },
+  {
+   "texto": "1 mes. En un estudio con casi 60.000 personas, quienes comían despacio tenían la mitad de obesidad.",
+   "a": 41.91,
+   "b": 49.26,
+   "dur": 7.35,
+   "palabras": [
+    0.03,
+    0.25,
+    1.55,
+    1.71,
+    1.83,
+    2.21,
+    2.51,
+    3.01,
+    3.51,
+    4.41,
+    4.59,
+    4.99,
+    5.57,
+    5.99,
+    6.31,
+    6.57,
+    6.79
+   ]
+  },
+  {
+   "texto": "Y como tragas menos aire, te sientes menos hinchado.",
+   "a": 49.83,
+   "b": 52.84,
+   "dur": 3.01,
+   "palabras": [
+    0.03,
+    0.27,
+    0.43,
+    0.79,
+    1.01,
+    1.67,
+    1.71,
+    2.03,
+    2.43
+   ]
+  },
+  {
+   "texto": "Deja el tenedor entre bocados y come sin pantallas.",
+   "a": 54.23,
+   "b": 57.66,
+   "dur": 3.43,
+   "palabras": [
+    0.03,
+    0.71,
+    0.83,
+    1.17,
+    1.39,
+    1.85,
+    2.18,
+    2.51,
+    2.73
+   ]
+  },
+  {
+   "texto": "Intenta que cada comida dure unos 20 minutos.",
+   "a": 58.07,
+   "b": 61.1,
+   "dur": 3.03,
+   "palabras": [
+    0.03,
+    0.67,
+    0.85,
+    1.07,
+    1.43,
+    1.75,
+    1.93,
+    2.33
+   ]
+  },
+  {
+   "texto": "¿Tú comes rápido o despacio?",
+   "a": 61.95,
+   "b": 63.77,
+   "dur": 1.82,
+   "palabras": [
+    0.03,
+    0.33,
+    0.53,
+    0.89,
+    1.25
+   ]
+  }
+ ]
+}

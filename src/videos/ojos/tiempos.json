@@ -1,41 +1,41 @@
 {
- "duracion": 67.89,
+ "duracion": 66.89,
  "escenas": [
   {
    "id": "intro",
    "titulo": "INTRODUCCIÓN",
    "inicio": 0.0,
-   "fin": 12.424
+   "fin": 12.25
   },
   {
    "id": "dia1",
    "titulo": "1 DÍA",
-   "inicio": 12.424,
-   "fin": 21.887
+   "inicio": 12.25,
+   "fin": 22.32
   },
   {
    "id": "sem1",
    "titulo": "1 SEMANA",
-   "inicio": 21.887,
-   "fin": 31.57
+   "inicio": 22.32,
+   "fin": 31.94
   },
   {
    "id": "sem2",
    "titulo": "2 SEMANAS",
-   "inicio": 31.57,
-   "fin": 43.794
+   "inicio": 31.94,
+   "fin": 43.96
   },
   {
    "id": "mes1",
    "titulo": "1 MES",
-   "inicio": 43.794,
-   "fin": 54.291
+   "inicio": 43.96,
+   "fin": 54.14
   },
   {
    "id": "final",
    "titulo": "FINAL",
-   "inicio": 54.291,
-   "fin": 67.89
+   "inicio": 54.14,
+   "fin": 66.89
   }
  ],
  "frases": [
@@ -44,281 +44,281 @@
    "texto": "¿Qué le pasa a tus ojos si sigues la regla 20-20-20 durante 30 días?",
    "voz": "¿Qué le pasa a tus ojos si sigues la regla veinte, veinte, veinte durante treinta días?",
    "inicio": 0.6,
-   "fin": 5.833,
+   "fin": 5.96,
    "pausa": 0.5,
    "palabras": [
     0.6,
-    0.985,
-    1.216,
-    1.6,
-    1.754,
-    2.062,
-    2.447,
-    2.678,
-    3.216,
-    3.447,
-    3.909,
-    4.602,
-    5.217,
-    5.448
+    0.69,
+    0.79,
+    1.01,
+    1.17,
+    1.29,
+    1.69,
+    1.99,
+    2.27,
+    2.45,
+    2.75,
+    4.55,
+    4.95,
+    5.37
    ]
   },
   {
    "escena": "intro",
    "texto": "Cada 20 minutos de pantalla, mira algo a 6 metros durante 20 segundos.",
    "voz": "Cada veinte minutos de pantalla, mira algo a seis metros durante veinte segundos.",
-   "inicio": 6.333,
-   "fin": 11.524,
+   "inicio": 6.46,
+   "fin": 11.35,
    "pausa": 0.0,
    "palabras": [
-    6.333,
-    6.704,
-    6.926,
-    7.519,
-    7.742,
-    8.484,
-    8.854,
-    9.225,
-    9.374,
-    9.522,
-    10.041,
-    10.634,
-    10.857
+    6.49,
+    6.69,
+    6.97,
+    7.35,
+    7.61,
+    8.11,
+    8.83,
+    9.19,
+    9.33,
+    9.55,
+    9.89,
+    10.27,
+    10.73
    ]
   },
   {
    "escena": "dia1",
    "texto": "1 día. Frente a una pantalla, parpadeas la mitad de veces.",
    "voz": "Un día. Frente a una pantalla, parpadeas la mitad de veces.",
-   "inicio": 13.024,
-   "fin": 16.787,
+   "inicio": 12.85,
+   "fin": 17.57,
    "pausa": 0.3,
    "palabras": [
-    13.024,
-    13.154,
-    13.478,
-    13.933,
-    14.062,
-    14.322,
-    14.971,
-    15.619,
-    15.814,
-    16.203,
-    16.398
+    12.88,
+    13.56,
+    14.5,
+    14.72,
+    14.94,
+    15.06,
+    16.02,
+    16.52,
+    16.66,
+    16.88,
+    17.08
    ]
   },
   {
    "escena": "dia1",
    "texto": "Y el músculo que enfoca de cerca no descansa ni un momento.",
    "voz": "Y el músculo que enfoca de cerca no descansa ni un momento.",
-   "inicio": 17.087,
-   "fin": 20.987,
+   "inicio": 17.87,
+   "fin": 21.42,
    "pausa": 0.0,
    "palabras": [
-    17.087,
-    17.219,
-    17.418,
-    17.946,
-    18.211,
-    18.674,
-    18.872,
-    19.268,
-    19.467,
-    20.062,
-    20.26,
-    20.458
+    17.9,
+    18.24,
+    18.34,
+    18.7,
+    18.88,
+    19.22,
+    19.38,
+    19.66,
+    20.06,
+    20.6,
+    20.8,
+    20.9
    ]
   },
   {
    "escena": "sem1",
    "texto": "1 semana. Cada vez que miras lejos, ese músculo se relaja.",
    "voz": "Una semana. Cada vez que miras lejos, ese músculo se relaja.",
-   "inicio": 22.487,
-   "fin": 26.786,
+   "inicio": 22.92,
+   "fin": 27.41,
    "pausa": 0.3,
    "palabras": [
-    22.487,
-    22.635,
-    23.228,
-    23.599,
-    23.895,
-    24.192,
-    24.636,
-    25.155,
-    25.452,
-    26.045,
-    26.267
+    22.95,
+    23.35,
+    24.41,
+    24.59,
+    24.77,
+    24.91,
+    25.19,
+    25.53,
+    25.99,
+    26.51,
+    26.71
    ]
   },
   {
    "escena": "sem1",
    "texto": "Y vuelves a parpadear, así que tus ojos se secan menos.",
    "voz": "Y vuelves a parpadear, así que tus ojos se secan menos.",
-   "inicio": 27.086,
-   "fin": 30.67,
+   "inicio": 27.71,
+   "fin": 31.04,
    "pausa": 0.0,
    "palabras": [
-    27.086,
-    27.216,
-    27.737,
-    27.868,
-    28.585,
-    28.845,
-    29.106,
-    29.367,
-    29.692,
-    29.888,
-    30.279
+    27.71,
+    27.8,
+    28.14,
+    28.28,
+    29.02,
+    29.24,
+    29.44,
+    29.64,
+    29.92,
+    30.22,
+    30.56
    ]
   },
   {
    "escena": "sem2",
    "texto": "2 semanas. En un estudio, tras 2 semanas siguiendo la regla, bajaron el cansancio y la sequedad de los ojos.",
    "voz": "Dos semanas. En un estudio, tras dos semanas siguiendo la regla, bajaron el cansancio y la sequedad de los ojos.",
-   "inicio": 32.17,
-   "fin": 39.189,
+   "inicio": 32.54,
+   "fin": 39.36,
    "pausa": 0.3,
    "palabras": [
-    32.17,
-    32.3,
-    32.885,
-    33.08,
-    33.275,
-    33.86,
-    34.185,
-    34.315,
-    34.834,
-    35.484,
-    35.679,
-    36.134,
-    36.654,
-    36.849,
-    37.499,
-    37.629,
-    37.824,
-    38.409,
-    38.604,
-    38.864
+    32.57,
+    32.91,
+    33.81,
+    34.23,
+    34.35,
+    34.97,
+    35.11,
+    35.31,
+    35.69,
+    36.11,
+    36.29,
+    36.85,
+    37.23,
+    37.39,
+    37.95,
+    38.11,
+    38.4,
+    38.69,
+    38.79,
+    38.91
    ]
   },
   {
    "escena": "sem2",
    "texto": "Y al final del día, tu vista se nota más descansada.",
    "voz": "Y al final del día, tu vista se nota más descansada.",
-   "inicio": 39.489,
-   "fin": 42.894,
+   "inicio": 39.66,
+   "fin": 43.06,
    "pausa": 0.0,
    "palabras": [
-    39.489,
-    39.62,
-    39.816,
-    40.209,
-    40.471,
-    40.798,
-    40.995,
-    41.388,
-    41.584,
-    41.912,
-    42.174
+    39.69,
+    39.98,
+    40.08,
+    40.28,
+    40.5,
+    41.1,
+    41.2,
+    41.48,
+    41.68,
+    41.86,
+    42.28
    ]
   },
   {
    "escena": "mes1",
    "texto": "1 mes. Pero ojo: cuando dejaron la regla, las molestias volvieron en una semana.",
    "voz": "Un mes. Pero ojo: cuando dejaron la regla, las molestias volvieron en una semana.",
-   "inicio": 44.394,
-   "fin": 49.906,
+   "inicio": 44.56,
+   "fin": 50.19,
    "pausa": 0.3,
    "palabras": [
-    44.394,
-    44.532,
-    44.877,
-    45.221,
-    45.565,
-    46.048,
-    46.599,
-    46.806,
-    47.288,
-    47.563,
-    48.252,
-    48.941,
-    49.148,
-    49.423
+    44.59,
+    44.77,
+    45.71,
+    46.01,
+    46.87,
+    47.01,
+    47.43,
+    47.59,
+    48.23,
+    48.31,
+    48.77,
+    49.23,
+    49.45,
+    49.65
    ]
   },
   {
    "escena": "mes1",
    "texto": "Por eso solo funciona si la conviertes en hábito.",
    "voz": "Por eso solo funciona si la conviertes en hábito.",
-   "inicio": 50.206,
-   "fin": 53.391,
+   "inicio": 50.49,
+   "fin": 53.24,
    "pausa": 0.0,
    "palabras": [
-    50.206,
-    50.466,
-    50.726,
-    51.051,
-    51.636,
-    51.831,
-    52.026,
-    52.741,
-    52.936
+    50.52,
+    50.8,
+    51.12,
+    51.34,
+    51.78,
+    52.02,
+    52.14,
+    52.68,
+    52.8
    ]
   },
   {
    "escena": "final",
    "texto": "Pon un aviso cada 20 minutos y aleja la pantalla un brazo.",
    "voz": "Pon un aviso cada veinte minutos y aleja la pantalla un brazo.",
-   "inicio": 54.891,
-   "fin": 59.149,
+   "inicio": 54.74,
+   "fin": 58.81,
    "pausa": 0.4,
    "palabras": [
-    54.891,
-    55.185,
-    55.405,
-    55.846,
-    56.213,
-    56.433,
-    57.02,
-    57.167,
-    57.607,
-    57.827,
-    58.488,
-    58.708
+    54.77,
+    55.45,
+    55.65,
+    55.95,
+    56.19,
+    56.49,
+    56.97,
+    57.35,
+    57.69,
+    57.81,
+    58.19,
+    58.39
    ]
   },
   {
    "escena": "final",
    "texto": "Si las molestias siguen, ve al oculista.",
    "voz": "Si las molestias siguen, ve al oculista.",
-   "inicio": 59.549,
-   "fin": 62.24,
+   "inicio": 59.21,
+   "fin": 61.65,
    "pausa": 0.4,
    "palabras": [
-    59.549,
-    59.75,
-    60.02,
-    60.692,
-    61.231,
-    61.433,
-    61.634
+    59.26,
+    59.36,
+    59.5,
+    59.94,
+    60.78,
+    61.07,
+    61.36
    ]
   },
   {
    "escena": "final",
    "texto": "¿Cuántas horas pasas frente a una pantalla?",
    "voz": "¿Cuántas horas pasas frente a una pantalla?",
-   "inicio": 62.64,
-   "fin": 65.29,
+   "inicio": 62.05,
+   "fin": 64.29,
    "pausa": 0.0,
    "palabras": [
-    62.64,
-    63.195,
-    63.564,
-    63.934,
-    64.366,
-    64.489,
-    64.735
+    62.08,
+    62.44,
+    62.7,
+    63.1,
+    63.34,
+    63.58,
+    63.7
    ]
   }
  ],
@@ -326,384 +326,384 @@
   {
    "texto": "¿Qué le pasa a tus ojos",
    "inicio": 0.6,
-   "fin": 2.447,
+   "fin": 1.69,
    "palabras": [
     0.6,
-    0.985,
-    1.216,
-    1.6,
-    1.754,
-    2.062
+    0.69,
+    0.79,
+    1.01,
+    1.17,
+    1.29
    ]
   },
   {
    "texto": "si sigues la regla",
-   "inicio": 2.447,
-   "fin": 3.909,
+   "inicio": 1.69,
+   "fin": 2.75,
    "palabras": [
-    2.447,
-    2.678,
-    3.216,
-    3.447
+    1.69,
+    1.99,
+    2.27,
+    2.45
    ]
   },
   {
    "texto": "20-20-20 durante 30 días?",
-   "inicio": 3.909,
-   "fin": 5.833,
+   "inicio": 2.75,
+   "fin": 5.96,
    "palabras": [
-    3.909,
-    4.602,
-    5.217,
-    5.448
+    2.75,
+    4.55,
+    4.95,
+    5.37
    ]
   },
   {
    "texto": "Cada 20 minutos de pantalla,",
-   "inicio": 6.333,
-   "fin": 8.484,
+   "inicio": 6.49,
+   "fin": 8.11,
    "palabras": [
-    6.333,
-    6.704,
-    6.926,
-    7.519,
-    7.742
+    6.49,
+    6.69,
+    6.97,
+    7.35,
+    7.61
    ]
   },
   {
    "texto": "mira algo a 6",
-   "inicio": 8.484,
-   "fin": 9.522,
+   "inicio": 8.11,
+   "fin": 9.55,
    "palabras": [
-    8.484,
-    8.854,
-    9.225,
-    9.374
+    8.11,
+    8.83,
+    9.19,
+    9.33
    ]
   },
   {
    "texto": "metros durante 20 segundos.",
-   "inicio": 9.522,
-   "fin": 11.524,
+   "inicio": 9.55,
+   "fin": 11.35,
    "palabras": [
-    9.522,
-    10.041,
-    10.634,
-    10.857
+    9.55,
+    9.89,
+    10.27,
+    10.73
    ]
   },
   {
    "texto": "1 día.",
-   "inicio": 13.024,
-   "fin": 13.478,
+   "inicio": 12.88,
+   "fin": 14.5,
    "palabras": [
-    13.024,
-    13.154
+    12.88,
+    13.56
    ]
   },
   {
    "texto": "Frente a una pantalla,",
-   "inicio": 13.478,
-   "fin": 14.971,
+   "inicio": 14.5,
+   "fin": 16.02,
    "palabras": [
-    13.478,
-    13.933,
-    14.062,
-    14.322
+    14.5,
+    14.72,
+    14.94,
+    15.06
    ]
   },
   {
    "texto": "parpadeas la mitad de veces.",
-   "inicio": 14.971,
-   "fin": 16.787,
+   "inicio": 16.02,
+   "fin": 17.57,
    "palabras": [
-    14.971,
-    15.619,
-    15.814,
-    16.203,
-    16.398
+    16.02,
+    16.52,
+    16.66,
+    16.88,
+    17.08
    ]
   },
   {
    "texto": "Y el músculo que enfoca",
-   "inicio": 17.087,
-   "fin": 18.674,
+   "inicio": 17.9,
+   "fin": 19.22,
    "palabras": [
-    17.087,
-    17.219,
-    17.418,
-    17.946,
-    18.211
+    17.9,
+    18.24,
+    18.34,
+    18.7,
+    18.88
    ]
   },
   {
    "texto": "de cerca no descansa ni un momento.",
-   "inicio": 18.674,
-   "fin": 20.987,
+   "inicio": 19.22,
+   "fin": 21.42,
    "palabras": [
-    18.674,
-    18.872,
-    19.268,
-    19.467,
-    20.062,
-    20.26,
-    20.458
+    19.22,
+    19.38,
+    19.66,
+    20.06,
+    20.6,
+    20.8,
+    20.9
    ]
   },
   {
    "texto": "1 semana.",
-   "inicio": 22.487,
-   "fin": 23.228,
+   "inicio": 22.95,
+   "fin": 24.41,
    "palabras": [
-    22.487,
-    22.635
+    22.95,
+    23.35
    ]
   },
   {
    "texto": "Cada vez que miras lejos,",
-   "inicio": 23.228,
-   "fin": 25.155,
+   "inicio": 24.41,
+   "fin": 25.53,
    "palabras": [
-    23.228,
-    23.599,
-    23.895,
-    24.192,
-    24.636
+    24.41,
+    24.59,
+    24.77,
+    24.91,
+    25.19
    ]
   },
   {
    "texto": "ese músculo se relaja.",
-   "inicio": 25.155,
-   "fin": 26.786,
+   "inicio": 25.53,
+   "fin": 27.41,
    "palabras": [
-    25.155,
-    25.452,
-    26.045,
-    26.267
+    25.53,
+    25.99,
+    26.51,
+    26.71
    ]
   },
   {
    "texto": "Y vuelves a parpadear,",
-   "inicio": 27.086,
-   "fin": 28.585,
+   "inicio": 27.71,
+   "fin": 29.02,
    "palabras": [
-    27.086,
-    27.216,
-    27.737,
-    27.868
+    27.71,
+    27.8,
+    28.14,
+    28.28
    ]
   },
   {
    "texto": "así que tus ojos se secan menos.",
-   "inicio": 28.585,
-   "fin": 30.67,
+   "inicio": 29.02,
+   "fin": 31.04,
    "palabras": [
-    28.585,
-    28.845,
-    29.106,
-    29.367,
-    29.692,
-    29.888,
-    30.279
+    29.02,
+    29.24,
+    29.44,
+    29.64,
+    29.92,
+    30.22,
+    30.56
    ]
   },
   {
    "texto": "2 semanas.",
-   "inicio": 32.17,
-   "fin": 32.885,
+   "inicio": 32.57,
+   "fin": 33.81,
    "palabras": [
-    32.17,
-    32.3
+    32.57,
+    32.91
    ]
   },
   {
    "texto": "En un estudio,",
-   "inicio": 32.885,
-   "fin": 33.86,
+   "inicio": 33.81,
+   "fin": 34.97,
    "palabras": [
-    32.885,
-    33.08,
-    33.275
+    33.81,
+    34.23,
+    34.35
    ]
   },
   {
    "texto": "tras 2 semanas siguiendo la regla,",
-   "inicio": 33.86,
-   "fin": 36.134,
+   "inicio": 34.97,
+   "fin": 36.85,
    "palabras": [
-    33.86,
-    34.185,
-    34.315,
-    34.834,
-    35.484,
-    35.679
+    34.97,
+    35.11,
+    35.31,
+    35.69,
+    36.11,
+    36.29
    ]
   },
   {
    "texto": "bajaron el cansancio",
-   "inicio": 36.134,
-   "fin": 37.499,
+   "inicio": 36.85,
+   "fin": 37.95,
    "palabras": [
-    36.134,
-    36.654,
-    36.849
+    36.85,
+    37.23,
+    37.39
    ]
   },
   {
    "texto": "y la sequedad de los ojos.",
-   "inicio": 37.499,
-   "fin": 39.189,
+   "inicio": 37.95,
+   "fin": 39.36,
    "palabras": [
-    37.499,
-    37.629,
-    37.824,
-    38.409,
-    38.604,
-    38.864
+    37.95,
+    38.11,
+    38.4,
+    38.69,
+    38.79,
+    38.91
    ]
   },
   {
    "texto": "Y al final del día,",
-   "inicio": 39.489,
-   "fin": 40.798,
+   "inicio": 39.69,
+   "fin": 41.1,
    "palabras": [
-    39.489,
-    39.62,
-    39.816,
-    40.209,
-    40.471
+    39.69,
+    39.98,
+    40.08,
+    40.28,
+    40.5
    ]
   },
   {
    "texto": "tu vista se nota más descansada.",
-   "inicio": 40.798,
-   "fin": 42.894,
+   "inicio": 41.1,
+   "fin": 43.06,
    "palabras": [
-    40.798,
-    40.995,
-    41.388,
-    41.584,
-    41.912,
-    42.174
+    41.1,
+    41.2,
+    41.48,
+    41.68,
+    41.86,
+    42.28
    ]
   },
   {
    "texto": "1 mes.",
-   "inicio": 44.394,
-   "fin": 44.877,
+   "inicio": 44.59,
+   "fin": 45.71,
    "palabras": [
-    44.394,
-    44.532
+    44.59,
+    44.77
    ]
   },
   {
    "texto": "Pero ojo: cuando dejaron la regla,",
-   "inicio": 44.877,
-   "fin": 47.288,
+   "inicio": 45.71,
+   "fin": 48.23,
    "palabras": [
-    44.877,
-    45.221,
-    45.565,
-    46.048,
-    46.599,
-    46.806
+    45.71,
+    46.01,
+    46.87,
+    47.01,
+    47.43,
+    47.59
    ]
   },
   {
    "texto": "las molestias volvieron en una semana.",
-   "inicio": 47.288,
-   "fin": 49.906,
+   "inicio": 48.23,
+   "fin": 50.19,
    "palabras": [
-    47.288,
-    47.563,
-    48.252,
-    48.941,
-    49.148,
-    49.423
+    48.23,
+    48.31,
+    48.77,
+    49.23,
+    49.45,
+    49.65
    ]
   },
   {
    "texto": "Por eso solo funciona",
-   "inicio": 50.206,
-   "fin": 51.636,
+   "inicio": 50.52,
+   "fin": 51.78,
    "palabras": [
-    50.206,
-    50.466,
-    50.726,
-    51.051
+    50.52,
+    50.8,
+    51.12,
+    51.34
    ]
   },
   {
    "texto": "si la conviertes en hábito.",
-   "inicio": 51.636,
-   "fin": 53.391,
+   "inicio": 51.78,
+   "fin": 53.24,
    "palabras": [
-    51.636,
-    51.831,
-    52.026,
-    52.741,
-    52.936
+    51.78,
+    52.02,
+    52.14,
+    52.68,
+    52.8
    ]
   },
   {
    "texto": "Pon un aviso cada 20 minutos",
-   "inicio": 54.891,
-   "fin": 57.02,
+   "inicio": 54.77,
+   "fin": 56.97,
    "palabras": [
-    54.891,
-    55.185,
-    55.405,
-    55.846,
-    56.213,
-    56.433
+    54.77,
+    55.45,
+    55.65,
+    55.95,
+    56.19,
+    56.49
    ]
   },
   {
    "texto": "y aleja la pantalla un brazo.",
-   "inicio": 57.02,
-   "fin": 59.149,
+   "inicio": 56.97,
+   "fin": 58.81,
    "palabras": [
-    57.02,
-    57.167,
-    57.607,
-    57.827,
-    58.488,
-    58.708
+    56.97,
+    57.35,
+    57.69,
+    57.81,
+    58.19,
+    58.39
    ]
   },
   {
    "texto": "Si las molestias siguen,",
-   "inicio": 59.549,
-   "fin": 61.231,
+   "inicio": 59.26,
+   "fin": 60.78,
    "palabras": [
-    59.549,
-    59.75,
-    60.02,
-    60.692
+    59.26,
+    59.36,
+    59.5,
+    59.94
    ]
   },
   {
    "texto": "ve al oculista.",
-   "inicio": 61.231,
-   "fin": 62.24,
+   "inicio": 60.78,
+   "fin": 61.65,
    "palabras": [
-    61.231,
-    61.433,
-    61.634
+    60.78,
+    61.07,
+    61.36
    ]
   },
   {
    "texto": "¿Cuántas horas pasas frente a una pantalla?",
-   "inicio": 62.64,
-   "fin": 65.29,
+   "inicio": 62.08,
+   "fin": 64.29,
    "palabras": [
-    62.64,
-    63.195,
-    63.564,
-    63.934,
-    64.366,
-    64.489,
-    64.735
+    62.08,
+    62.44,
+    62.7,
+    63.1,
+    63.34,
+    63.58,
+    63.7
    ]
   }
  ]
