@@ -75,6 +75,10 @@
   negro. Sin voz ni avatar. `episodio1.json` lo leen el vídeo y `scripts/audio_bocados.py N`. Personaje nuevo: `FICHAS` en
   `Personajes.tsx` (bisagra en 360,600), `COLORES` en `Reel.tsx` y `VOZ` en el audio. Objeto nuevo: `DIBUJOS`, `MEDIDAS` y `CARA`
   en `Objetos.tsx`, y `MATERIAL` en el audio. Un grito por prueba en `GRITOS`. Síntesis compartida: `scripts/sintesis.py`.
+  **Versión preferida: `src/Bocados/ReelMuelas.tsx`** (el usuario pidió «más similar al que te envié, que se vean las muelas
+  así arriba y abajo»): fila de muelas de progreso arriba, radiografía con dos hileras y pulso abajo, boca con encía y muelas
+  de arriba y de abajo a la vista (`pose.muelas`), frasco de dientes, brazo mecánico y mandíbula gigante entre personajes;
+  objetos sin carita. Audio: `python3 scripts/audio_bocados.py 1 muelas`. Los episodios nuevos, con esta versión.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 

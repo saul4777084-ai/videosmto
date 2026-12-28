@@ -1289,3 +1289,9 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 > #Espacio #AgujeroNegro #Astronauta #Marciano #Robot #Tiburon #Animacion #Humor #DibujosAnimados #Satisfying
 - Sin voz y sin avatar, 52,3 s. Es humor: no lleva datos reales.
 - Personajes, objetos, música y efectos hechos por código (sin material de terceros, salvo la fuente Montserrat, licencia libre).
+
+## reel-mordiscos-muelas.mp4 — «Mordiscos espaciales», versión con muelas (la que pidió el usuario)
+> 🦷💥 ¿Quién tiene las muelas más duras del espacio? Astronauta, chimpancé, marciano, robot, tiburón cósmico… y un AGUJERO NEGRO que se lo come TODO 🕳️ ¿Qué muerdo ahora? Comenta 👇
+> #Muelas #Dientes #Espacio #AgujeroNegro #Astronauta #Marciano #Tiburon #Animacion #Humor #Satisfying
+- Sin voz y sin avatar, 52,3 s. Es humor: no lleva datos reales. Dibujos, música y efectos hechos por código.
+- Publicar esta o `reel-mordiscos-espaciales.mp4`, no las dos seguidas: comparten personajes y orden.

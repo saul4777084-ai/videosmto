@@ -1,11 +1,13 @@
 """Música y efectos de «Mordiscos espaciales», sintetizados y sincronizados con src/Bocados/episodio<N>.json.
-Uso: python3 scripts/audio_bocados.py [N]  →  public/bocados/audio<N>.wav"""
+Uso: python3 scripts/audio_bocados.py [N] [muelas]  →  public/bocados/audio<N>[-muelas].wav
+Con «muelas» (src/Bocados/ReelMuelas.tsx) hay brazo mecánico en vez de ovni y mandíbula gigante entre personajes."""
 import json, os, sys, wave
 import numpy as np
 from sintesis import SR, campanita, crujidos, fallo, filtro, golpe, mordisco, norm, rng, ruido, silbido, t_
 
 RAIZ = os.path.join(os.path.dirname(__file__), "..")
 N = sys.argv[1] if len(sys.argv) > 1 else "1"
+MUELAS = "muelas" in sys.argv[2:]
 D = json.load(open(f"{RAIZ}/src/Bocados/episodio{N}.json"))
 P = D["pruebas"]
 dur = [p["entra"] + p["aprieta"] + p["fin"] for p in P]
@@ -112,6 +114,27 @@ def rayo(sube):  # rayo tractor del ovni
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / 0.45)
 
 
+def brazo():  # pistón neumático que mete el objeto
+    t = t_(0.4)
+    aire = norm(filtro(ruido(0.4), "highpass", 2500)) * np.exp(-((t - 0.1) / 0.09) ** 2)
+    motor = np.sign(np.sin(2 * np.pi * np.cumsum(90 + 260 * t) / SR)) * np.sin(np.pi * t / 0.4)
+    x = 0.5 * aire + 0.35 * filtro(motor, "lowpass", 1100)
+    c = golpe(420, 160, 0.09)
+    x[-len(c):] += 0.6 * c
+    return x
+
+
+def mandibula():  # muelas gigantes que se cierran sobre la pantalla
+    x = np.zeros(int(0.7 * SR))
+    w = silbido(0.27)
+    x[: len(w)] += 0.7 * w
+    i = int(0.26 * SR)
+    for g in (golpe(210, 48, 0.42), 0.8 * norm(crujidos(0.1, 160, 60, 2600)), 0.5 * norm(filtro(ruido(0.05), "bandpass", [1200, 5200]) * np.exp(-t_(0.05) * 90))):
+        n = min(len(g), len(x) - i)
+        x[i:i + n] += g[:n]
+    return norm(x)
+
+
 def tension(d, base):
     t = t_(d)
     f = base * 2 ** (1.6 * (t / d) ** 1.4)
@@ -135,11 +158,11 @@ for i, p in enumerate(P):
     toque, des = a + p["entra"], a + p["entra"] + p["aprieta"]
     d = p["aprieta"] / 30
     nuevo = i == 0 or P[i - 1]["quien"] != q
-    pon(efectos, rayo(True), a + (6 if nuevo and i else 0), 0.13, 0.5)
+    pon(efectos, brazo() if MUELAS else rayo(True), a + (6 if nuevo and i else 0), 0.3 if MUELAS else 0.13, -0.4 if MUELAS else 0.5)
     if nuevo:
         racha = 0
         if i:
-            pon(efectos, silbido(0.4), a, 0.42, -0.3)
+            pon(efectos, mandibula() if MUELAS else silbido(0.4), a - (8 if MUELAS else 0), 0.95 if MUELAS else 0.42, 0 if MUELAS else -0.3)
         pon(efectos, voz(q, 0.42, [1, 1.25, 1.1]), a + 4, 0.3, -0.3)
     if q == "agujero":
         pon(efectos, espiral(d), toque, 0.5)
@@ -172,7 +195,8 @@ for i, p in enumerate(P):
         pon(efectos, fallo(), des + 9, 0.25)
         for k in range(3):  # dientes que caen en el contador
             pon(efectos, campanita([1568 + 220 * k]), des + 24 + k * 5, 0.15, 0.3)
-        pon(efectos, campanita([392, 523, 659]), des + 20, 0.13, 0.4)  # gafas de sol
+        if not MUELAS:  # gafas de sol
+            pon(efectos, campanita([392, 523, 659]), des + 20, 0.13, 0.4)
         pon(efectos, silbido(0.35, False), des + p["fin"] - 10, 0.3, -0.5)
 
 # ---------- final ----------
@@ -201,7 +225,7 @@ mezcla = (musica * gana[:, None] * 0.75 + efectos)[:L]
 n = int(0.4 * SR)
 mezcla[-n:] *= np.linspace(1, 0, n)[:, None]
 mezcla = np.tanh(mezcla * 1.15) * 0.93
-with wave.open(f"{RAIZ}/public/bocados/audio{N}.wav", "wb") as w:
+with wave.open(f"{RAIZ}/public/bocados/audio{N}{'-muelas' if MUELAS else ''}.wav", "wb") as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((np.clip(mezcla, -1, 1) * 32767).astype("<i2").tobytes())
 print(f"{total / 30:.1f} s, pico {np.abs(mezcla).max():.2f}, rms {np.sqrt((mezcla**2).mean()):.3f}")

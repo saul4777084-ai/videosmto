@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1798494465.8895652,
-    "seen": 1798494642.0730438,
-    "ast_hash": "2e7b5620825e63fa67e85843256868b1",
+    "mtime": 1798495127.8808875,
+    "seen": 1798495238.6917198,
+    "ast_hash": "f8f9910171f83cbba2d5a27e4bb5090c",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798494637.4933395,
-    "seen": 1798494642.0734622,
-    "ast_hash": "e10b23e4917928dbbdfb3e4c0fe77ea6",
+    "mtime": 1798495233.2223494,
+    "seen": 1798495238.6923714,
+    "ast_hash": "13aa928c461b9d43beca57d5e7383556",
     "semantic_hash": ""
   },
   "README.md": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1798494637.4782302,
-    "seen": 1798494642.0734735,
-    "ast_hash": "680e6d8cc137faa015c89ffaabd4ff48",
+    "mtime": 1798495233.2022514,
+    "seen": 1798495238.6923933,
+    "ast_hash": "bd6d51f62716e2e4ffcb283c3aae2dc8",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -11670,9 +11670,9 @@
     "semantic_hash": ""
   },
   "scripts/audio_bocados.py": {
-    "mtime": 1798494465.8937414,
-    "seen": 1798494642.072329,
-    "ast_hash": "a9330bf40ca5153204f8479e5f645175",
+    "mtime": 1798495127.8806038,
+    "seen": 1798495238.6907516,
+    "ast_hash": "c09630c086a4f5034f480d0ad2957eca",
     "semantic_hash": ""
   },
   "scripts/sintesis.py": {
@@ -11682,21 +11682,21 @@
     "semantic_hash": ""
   },
   "src/Bocados/Objetos.tsx": {
-    "mtime": 1798494248.5106921,
-    "seen": 1798494642.0724683,
-    "ast_hash": "7bf2814615bb9c69872d45b1adff572e",
+    "mtime": 1798495189.0258565,
+    "seen": 1798495238.6909513,
+    "ast_hash": "b1282a9220c29cc38592dd3ae8d51344",
     "semantic_hash": ""
   },
   "src/Bocados/Personajes.tsx": {
-    "mtime": 1798494606.477435,
-    "seen": 1798494642.0724697,
-    "ast_hash": "ce84cc410cc97bcd8a367008367e6428",
+    "mtime": 1798495233.083832,
+    "seen": 1798495238.6909559,
+    "ast_hash": "3094c17bfb20151f5ccf7cb2b0f8b4cb",
     "semantic_hash": ""
   },
   "src/Bocados/Reel.tsx": {
-    "mtime": 1798494637.398906,
-    "seen": 1798494642.0724714,
-    "ast_hash": "a389e9ba9e4f73cb41899528ac66b385",
+    "mtime": 1798495233.080363,
+    "seen": 1798495238.6909597,
+    "ast_hash": "2d712e06814a17df3eb2dd238f29ab86",
     "semantic_hash": ""
   },
   "src/Bocados/episodio1.json": {
@@ -11751,6 +11751,24 @@
     "mtime": 1798490290.1885543,
     "seen": 1798494642.0744815,
     "ast_hash": "425b4d66ae718b3ae3d4134e9e5ef15b",
+    "semantic_hash": ""
+  },
+  "src/Bocados/ReelMuelas.tsx": {
+    "mtime": 1798495233.085707,
+    "seen": 1798495238.6909623,
+    "ast_hash": "d633d09b047b775171741b245873b98d",
+    "semantic_hash": ""
+  },
+  "public/bocados/audio1-muelas.wav": {
+    "mtime": 1798495130.3062477,
+    "seen": 1798495238.6941426,
+    "ast_hash": "6948166c756ba35270e2b4ff1cac34ce",
+    "semantic_hash": ""
+  },
+  "videos/reel-mordiscos-espaciales.mp4": {
+    "mtime": 1798494868.3502383,
+    "seen": 1798495238.6947358,
+    "ast_hash": "8ed32cd05ec455ec082ef968611289e9",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

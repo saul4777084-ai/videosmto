@@ -4,11 +4,11 @@ import { AgujeroNegro, Animo, boca, Personaje, Pose } from "./Personajes";
 import { CARA, GafasDeSol, MEDIDAS, Objeto, TINTA } from "./Objetos";
 import { Cosa, COSAS, INICIO_FINAL, INICIOS, MARCA, NOMBRES, ORDEN, PERDIDOS, Prueba, PRUEBAS, Quien } from "./tiempo";
 
-const lim = (x: number) => Math.max(0, Math.min(1, x));
-const tramo = (f: number, a: number, b: number) => lim((f - a) / (b - a));
-const FUENTE = "MontserratBocados, sans-serif";
+export const lim = (x: number) => Math.max(0, Math.min(1, x));
+export const tramo = (f: number, a: number, b: number) => lim((f - a) / (b - a));
+export const FUENTE = "MontserratBocados, sans-serif";
 
-const useFuente = () => {
+export const useFuente = () => {
   const [h] = React.useState(() => delayRender("fuente"));
   React.useEffect(() => {
     const c = new FontFace("MontserratBocados", `url(${staticFile("fuentes/montserrat-latin-900-normal.woff2")}) format("woff2")`, { weight: "900" });
@@ -24,7 +24,7 @@ const KO = 0.85; // escala de los objetos dentro del personaje
 const OVNI = { x: 905, y: 545 };
 const HOYO = { x: 395, y: 930 };
 
-const COLORES: Record<Quien, [string, string, string]> = {
+export const COLORES: Record<Quien, [string, string, string]> = {
   astronauta: ["#8a5cff", "#4a1fb8", "#ffd23f"],
   chimpance: ["#1fc7b6", "#0a6a7d", "#ff8a1f"],
   marciano: ["#ff7a4d", "#b3243f", "#ffd23f"],
@@ -121,14 +121,14 @@ const estado = (i: number, f: number, global: number): Estado => {
 };
 
 // ---------- objeto con mordisco ----------
-const Mordido: React.FC<{ o: Cosa; quien: Quien }> = ({ o, quien }) => {
+export const Mordido: React.FC<{ o: Cosa; quien: Quien; cara?: boolean }> = ({ o, quien, cara = true }) => {
   const { w, h, dentro } = MEDIDAS[o];
   const id = `m-${o}-${quien}`;
   const n = 5;
   const hueco = (extra: number) => (
     <>
       <rect x={-w} y={-h} width={w * 2.6} height={h * 2} fill="#fff" />
-      <rect x={-w} y={-h} width={w * 0.5 + 118 + extra} height={h * 2} fill="#000" />
+      <rect x={-w} y={-h} width={w * 0.5 + 130 + extra} height={h * 2} fill="#000" />
       {Array.from({ length: n }, (_, k) => {
         const y = -h / 2 + (h * (k + 0.5)) / n;
         return <circle key={k} cx={-w / 2 + 116 + 26 * Math.cos(((k + 0.5) / n - 0.5) * 2.4)} cy={y} r={h / n / 1.7 + extra} fill="#000" />;
@@ -141,14 +141,14 @@ const Mordido: React.FC<{ o: Cosa; quien: Quien }> = ({ o, quien }) => {
         {[0, 8, 24].map((e) => <mask key={e} id={`${id}${e}`} maskUnits="userSpaceOnUse" x={-w} y={-h} width={w * 2.6} height={h * 2}>{hueco(e)}</mask>)}
         {[["t", TINTA], ["d", dentro]].map(([k, c]) => <filter key={k} id={`${id}${k}`} x="-20%" y="-20%" width="140%" height="140%"><feFlood floodColor={c} /><feComposite in2="SourceAlpha" operator="in" /></filter>)}
       </defs>
-      <g mask={`url(#${id}0)`}><g filter={`url(#${id}t)`}><Objeto o={o} miedo /></g></g>
-      <g mask={`url(#${id}8)`}><g filter={`url(#${id}d)`}><Objeto o={o} miedo /></g></g>
-      <g mask={`url(#${id}24)`}><Objeto o={o} miedo /></g>
+      <g mask={`url(#${id}0)`}><g filter={`url(#${id}t)`}><Objeto o={o} miedo={cara ? true : null} /></g></g>
+      <g mask={`url(#${id}8)`}><g filter={`url(#${id}d)`}><Objeto o={o} miedo={cara ? true : null} /></g></g>
+      <g mask={`url(#${id}24)`}><Objeto o={o} miedo={cara ? true : null} /></g>
     </g>
   );
 };
 
-const Grietas: React.FC<{ o: Cosa; u: number }> = ({ o, u }) => {
+export const Grietas: React.FC<{ o: Cosa; u: number }> = ({ o, u }) => {
   const { w, h } = MEDIDAS[o];
   if (u < 0.25) return null;
   return (
@@ -180,7 +180,7 @@ const Ovni: React.FC<{ f: number; ox: number; oy: number; oe: number; w: number;
 };
 
 // ---------- efectos ----------
-const estrella = (r1: number, r2: number, n: number, sem: string) =>
+export const estrella = (r1: number, r2: number, n: number, sem: string) =>
   Array.from({ length: n * 2 }, (_, i) => {
     const a = (i * Math.PI) / n - Math.PI / 2;
     const r = (i % 2 ? r2 : r1) * (0.86 + 0.28 * random(`${sem}${i}`));

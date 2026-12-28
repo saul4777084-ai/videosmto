@@ -17,7 +17,7 @@ export const MEDIDAS: Record<Cosa, { w: number; h: number; migas: string[]; dent
   saturno: { w: 430, h: 270, migas: ["#ffcf6b", "#ff9d5c", "#b88cff"], dentro: "#ffe9b0" },
 };
 
-const Carita: React.FC<{ x: number; y: number; s?: number; miedo: boolean }> = ({ x, y, s = 1, miedo }) => (
+const Carita: React.FC<{ x: number; y: number; s?: number; miedo: boolean | null }> = ({ x, y, s = 1, miedo }) => miedo === null ? null : (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <ellipse cx={-26} cy={0} rx={miedo ? 14 : 9} ry={miedo ? 17 : 12} fill={miedo ? "#fff" : TINTA} stroke={TINTA} strokeWidth={5} />
     <ellipse cx={26} cy={0} rx={miedo ? 14 : 9} ry={miedo ? 17 : 12} fill={miedo ? "#fff" : TINTA} stroke={TINTA} strokeWidth={5} />
@@ -26,7 +26,7 @@ const Carita: React.FC<{ x: number; y: number; s?: number; miedo: boolean }> = (
   </g>
 );
 
-const DIBUJOS: Record<Cosa, (miedo: boolean) => React.ReactNode> = {
+const DIBUJOS: Record<Cosa, (miedo: boolean | null) => React.ReactNode> = {
   malvavisco: (m) => (
     <>
       <path d="M150 0 H230" stroke="#c98a4a" strokeWidth={20} strokeLinecap="round" />
@@ -103,7 +103,7 @@ const DIBUJOS: Record<Cosa, (miedo: boolean) => React.ReactNode> = {
       <circle r={150} fill="#f1eddc" {...L} />
       <path d="M-128 66 Q0 140 140 40 Q118 142 0 144 Q-92 142 -128 66" fill="#c9c4b2" />
       {[[-76, -72, 30], [-104, 8, 20], [-34, 88, 28], [16, -108, 18], [96, -70, 22], [80, 82, 16]].map(([x, y, r]) => <g key={`${x}${y}`}><circle cx={x} cy={y} r={r} fill="#c9c4b2" stroke={TINTA} strokeWidth={6} /><path d={`M${x - r * 0.6} ${y + r * 0.2} a${r * 0.7} ${r * 0.7} 0 0 1 ${r * 0.8} ${-r * 0.8}`} stroke="#a8a290" strokeWidth={6} fill="none" /></g>)}
-      <circle cx={-18} cy={34} r={13} fill="#ffb3b3" opacity={0.9} /><circle cx={92} cy={34} r={13} fill="#ffb3b3" opacity={0.9} />
+      {m !== null && <><circle cx={-18} cy={34} r={13} fill="#ffb3b3" opacity={0.9} /><circle cx={92} cy={34} r={13} fill="#ffb3b3" opacity={0.9} /></>}
       <Carita x={36} y={2} s={1.25} miedo={m} />
     </>
   ),
@@ -122,7 +122,7 @@ const DIBUJOS: Record<Cosa, (miedo: boolean) => React.ReactNode> = {
   ),
 };
 
-export const Objeto: React.FC<{ o: Cosa; miedo?: boolean }> = ({ o, miedo = false }) => <>{DIBUJOS[o](miedo)}</>;
+export const Objeto: React.FC<{ o: Cosa; miedo?: boolean | null }> = ({ o, miedo = false }) => <>{DIBUJOS[o](miedo)}</>;
 
 export const GafasDeSol: React.FC<{ y: number }> = ({ y }) => (
   <g transform={`translate(0 ${y}) rotate(-4)`}>

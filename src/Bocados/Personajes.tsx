@@ -7,7 +7,7 @@ const L = { stroke: TINTA, strokeWidth: 13, strokeLinejoin: "round", strokeLinec
 const l = { stroke: TINTA, strokeWidth: 8, strokeLinejoin: "round", strokeLinecap: "round", fill: "none" } as const;
 
 export type Animo = "normal" | "goloso" | "esfuerzo" | "dolor" | "feliz";
-export type Pose = { abre: number; animo: Animo; dolor: number; rotos: boolean; grietas: number; f: number };
+export type Pose = { abre: number; animo: Animo; dolor: number; rotos: boolean; grietas: number; f: number; muelas?: boolean };
 
 // ---------- ojo ----------
 const Ojo: React.FC<{ x: number; y: number; r: number; iris: string; pose: Pose; parpado?: string; semilla?: number }> = ({ x, y, r, iris, pose, parpado = "#0000", semilla = 0 }) => {
@@ -36,7 +36,7 @@ const Ojo: React.FC<{ x: number; y: number; r: number; iris: string; pose: Pose;
 };
 
 const Sudor: React.FC<{ x: number; y: number; pose: Pose }> = ({ x, y, pose }) => {
-  if (pose.animo !== "esfuerzo" || pose.dolor < 0.2) return null;
+  if (!(pose.animo === "esfuerzo" || (pose.muelas && pose.animo === "dolor")) || pose.dolor < 0.2) return null;
   return (
     <>
       {[0, 1, 2].map((i) => {
@@ -56,6 +56,14 @@ const Dientes: React.FC<{ lista: Diente[]; arriba: boolean; punta: boolean; colo
       const roto = pose.rotos && i >= lista.length - (arriba ? 2 : 1);
       const delante = i >= lista.length - 3;
       if (roto) return <path key={i} d={`M${x} ${y - 4 * s} V${y + h * 0.34 * s} l${w * 0.25} ${-h * 0.18 * s} l${w * 0.22} ${h * 0.24 * s} l${w * 0.25} ${-h * 0.24 * s} L${x + w} ${y + h * 0.2 * s} V${y - 4 * s} Z`} fill={color} {...L} strokeWidth={7} />;
+      if (pose.muelas && !punta && i < lista.length - 2)
+        return (
+          <g key={i}>
+            <path d={`M${x} ${y - 6 * s} V${y + (h - 16) * s} q${w * 0.05} ${20 * s} ${w * 0.27} ${16 * s} q${w * 0.18} ${-13 * s} ${w * 0.36} 0 q${w * 0.22} ${4 * s} ${w * 0.27} ${-16 * s} L${x + w} ${y - 6 * s} Z`} fill={color} {...L} strokeWidth={8} />
+            <path d={`M${x + w * 0.5} ${y + (h - 16) * s} v${-13 * s}`} {...l} strokeWidth={5} />
+            <path d={`M${x + w * 0.24} ${y + 14 * s} v${(h - 38) * s}`} stroke="#fff" strokeWidth={6} strokeLinecap="round" />
+          </g>
+        );
       const d = punta ? `M${x} ${y - 5 * s} L${x + w * 0.62} ${y + h * s} L${x + w} ${y - 5 * s} Z` : `M${x} ${y - 5 * s} V${y + (h - 13) * s} q0 ${13 * s} 13 ${13 * s} h${w - 26} q13 0 13 ${-13 * s} V${y - 5 * s} Z`;
       return (
         <g key={i}>
@@ -83,6 +91,7 @@ type Ficha = {
   punta: boolean;
   colorDiente?: string;
   sudor: [number, number];
+  encia?: string;
 };
 
 const Traje: React.FC<{ color: string; sombra: string; aro: string; parche: React.ReactNode }> = ({ color, sombra, aro, parche }) => (
@@ -118,7 +127,7 @@ const FICHAS: Record<Exclude<Quien, "agujero">, Ficha> = {
         <ellipse cx={474} cy={536} rx={44} ry={26} fill="#ff8f86" opacity={0.75} />
         <Ojo x={566} y={432} r={60} iris="#2bb5a0" parpado="#f0a878" pose={pose} />
         <path d={pose.animo === "esfuerzo" ? "M494 372 Q560 372 634 408" : "M498 360 Q560 318 632 356"} stroke="#d9541e" strokeWidth={26} strokeLinecap="round" fill="none" />
-        <path d="M548 590 Q560 536 640 540 Q742 540 758 604 Q730 622 700 604 Q660 634 624 606 Q586 626 548 590 Z" fill="#d9541e" {...L} />
+        <path transform={pose.muelas ? "translate(22 -14) scale(0.98 0.96)" : undefined} d="M548 590 Q560 536 640 540 Q742 540 758 604 Q730 622 700 604 Q660 634 624 606 Q586 626 548 590 Z" fill="#d9541e" {...L} />
       </>
     ),
     Abajo: () => (
@@ -172,7 +181,7 @@ const FICHAS: Record<Exclude<Quien, "agujero">, Ficha> = {
       const b = Math.sin(pose.f * 0.35) * 14 + pose.dolor * Math.sin(pose.f * 1.9) * 16;
       return (
         <>
-          {[[250, 210, 150 + b, 100], [430, 170, 480 + b, 82]].map(([x, y, x2, y2]) => (
+          {[[230, 220, 90 + b, 130], [400, 168, 400 + b, 84]].map(([x, y, x2, y2]) => (
             <g key={x}><path d={`M${x} ${y} Q${x - 10} ${y2 + 50} ${x2} ${y2}`} {...l} strokeWidth={24} /><path d={`M${x} ${y} Q${x - 10} ${y2 + 50} ${x2} ${y2}`} fill="none" stroke="#8be04a" strokeWidth={9} strokeLinecap="round" /><circle cx={x2} cy={y2} r={36} fill={pose.animo === "esfuerzo" ? "#ff4d5e" : "#ff5fd2"} {...L} /><circle cx={x2 - 10} cy={y2 - 12} r={9} fill="#fff" /></g>
           ))}
           <path d="M340 690 Q90 640 78 390 Q90 140 370 136 Q640 150 668 400 Q676 470 726 520 Q754 570 716 606 H372 Z" fill="#8be04a" {...L} />
@@ -194,7 +203,7 @@ const FICHAS: Record<Exclude<Quien, "agujero">, Ficha> = {
     ),
   },
   robot: {
-    morro: 740, piel: "#9fb2dc", boca: "#101c3d", punta: false, colorDiente: "#e8eefc", sudor: [480, 240],
+    morro: 740, piel: "#9fb2dc", boca: "#101c3d", punta: false, colorDiente: "#e8eefc", encia: "#5a6fa8", sudor: [480, 240],
     sup: fila(420, 5, 60, 58), inf: fila(420, 5, 60, 54),
     Cuerpo: () => (
       <>
@@ -281,6 +290,45 @@ export const Personaje: React.FC<{ quien: Exclude<Quien, "agujero">; pose: Pose;
   const U = [hx + Math.cos(a) * largo, hy - Math.sin(a) * largo];
   const D = [hx + Math.cos(a) * largo, hy + Math.sin(a) * largo];
   const k = 0.5;
+  if (pose.muelas) {
+    // boca con las dos hileras a la vista: cada mandíbula se separa lo que miden sus dientes más la encía
+    const S = F.punta ? 56 : 64;
+    const G = 24;
+    const enc = F.encia ?? "#e8567a";
+    const giro = (x: number, y: number, s: number) => [hx + (x - hx) * Math.cos(a) - (y - hy) * Math.sin(a) * s, hy + (x - hx) * Math.sin(a) * s + (y - hy) * Math.cos(a) + S * s];
+    const [u0, u1, u2] = [380, 446, F.morro - 14].map((x) => giro(x, 600, -1).join(" "));
+    const [d0, d1, d2] = [380, 446, F.morro - 60].map((x) => giro(x, 600, 1).join(" "));
+    const encia = (lista: Diente[], s: number) => {
+      const y = s > 0 ? 598 : 602;
+      const x0 = lista[0][0] - 16;
+      const x1 = lista[lista.length - 1][0] + lista[lista.length - 1][1] + 8;
+      return <path d={`M${x0} ${y - 14 * s} V${y + G * 0.7 * s} ${lista.map(([x, w]) => `L${x} ${y + (G + 5) * s} Q${x + w / 2} ${y + (G - 11) * s} ${x + w} ${y + (G + 5) * s}`).join(" ")} L${x1} ${y + G * 0.7 * s} V${y - 14 * s} Z`} fill={enc} {...L} strokeWidth={7} />;
+    };
+    const baja = (lista: Diente[], extra: number): Diente[] => lista.map(([x, w, h]) => [x, w, h + extra]);
+    return (
+      <g>
+        <F.Cuerpo pose={pose} />
+        <ellipse cx={344} cy={hy + 6} rx={72} ry={S + 44} fill={F.piel} {...L} />
+        <path d={`M${u0} L${u2} L${d2} L${d0} Q${hx - 26} ${hy} ${u0} Z`} fill={F.boca} {...L} strokeWidth={9} />
+        <path d={`M${u0} L${u1} Q${hx + 74} ${hy} ${d1} L${d0} Q${hx - 26} ${hy} ${u0} Z`} fill={enc} opacity={0.55} stroke={TINTA} strokeWidth={7} />
+        <g transform={`translate(0 ${S}) rotate(${g} ${hx} ${hy})`}>
+          <path d={`M${hx + 60} 606 Q${hx + 90} 540 ${hx + largo * 0.5} 552 Q${hx + largo * 0.82} 556 ${hx + largo * 0.76} 606 Z`} fill={quien === "robot" ? "#ff8a1f" : quien === "marciano" ? "#ff5fd2" : "#ff7f9b"} {...L} strokeWidth={8} />
+        </g>
+        {children}
+        <g transform={`translate(0 ${S}) rotate(${g} ${hx} ${hy})`}>
+          <Dientes lista={baja(F.inf, 20)} arriba={false} punta={F.punta} color={F.colorDiente} pose={pose} y={602} />
+          {encia(F.inf, -1)}
+          <F.Abajo pose={pose} />
+        </g>
+        <g transform={`translate(0 ${-S}) rotate(${-g} ${hx} ${hy})`}>
+          <Dientes lista={baja(F.sup, 18)} arriba punta={F.punta} color={F.colorDiente} pose={pose} y={598} />
+          {encia(F.sup, 1)}
+          <F.Arriba pose={pose} />
+          <Sudor x={F.sudor[0]} y={F.sudor[1]} pose={pose} />
+        </g>
+      </g>
+    );
+  }
   return (
     <g>
       <F.Cuerpo pose={pose} />
@@ -303,7 +351,35 @@ export const Personaje: React.FC<{ quien: Exclude<Quien, "agujero">; pose: Pose;
 };
 
 // ---------- agujero negro ----------
-export const AgujeroNegro: React.FC<{ f: number; come: number; feliz: boolean; mira: number }> = ({ f, come, feliz, mira }) => {
+// boca de frente con muelas arriba y abajo
+const BocaMuelas: React.FC<{ come: number; f: number }> = ({ come, f }) => {
+  const W = 118 + come * 14;
+  const H = 52 + come * 84;
+  const forma = `M${-W} ${-H * 0.62} Q0 ${-H * 1.12} ${W} ${-H * 0.62} Q${W * 1.16} 0 ${W * 0.9} ${H * 0.66} Q0 ${H * 1.22} ${-W * 0.9} ${H * 0.66} Q${-W * 1.16} 0 ${-W} ${-H * 0.62} Z`;
+  return (
+    <g transform="translate(40 62)">
+      <clipPath id="bocaHoyo"><path d={forma} /></clipPath>
+      <path d={forma} fill="#2a0f5e" stroke="#ff3f9e" strokeWidth={26} strokeLinejoin="round" />
+      <g clipPath="url(#bocaHoyo)">
+        {[0.8, 0.5, 0.22].map((q, i) => <ellipse key={q} rx={W * q} ry={H * q} fill="none" stroke={["#7b3ff2", "#ff3f9e", "#ffe06b"][i]} strokeWidth={8} strokeDasharray="60 26" strokeDashoffset={-f * (6 + i * 5)} />)}
+        {[1, -1].map((s) => (
+          <g key={s}>
+            {[-2, -1, 0, 1, 2].map((i) => {
+              const w = W * 0.42;
+              const x = (i - 0.5) * w;
+              const y0 = -s * (H * 0.99 - Math.abs(i) * H * 0.07);
+              const h = 50 + (1 - Math.abs(i) / 3) * 6;
+              return <path key={i} d={`M${x + 1} ${y0 - 30 * s} V${y0 + (h - 14) * s} q2 ${18 * s} ${w * 0.27} ${14 * s} q${w * 0.18} ${-11 * s} ${w * 0.38} 0 q${w * 0.26} ${4 * s} ${w * 0.3} ${-14 * s} V${y0 - 30 * s} Z`} fill="#fff" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />;
+            })}
+          </g>
+        ))}
+      </g>
+      <path d={forma} fill="none" stroke={TINTA} strokeWidth={7} />
+    </g>
+  );
+};
+
+export const AgujeroNegro: React.FC<{ f: number; come: number; feliz: boolean; mira: number; muelas?: boolean }> = ({ f, come, feliz, mira, muelas = false }) => {
   const r = 230 + come * 46 + Math.sin(f * 0.2) * 5;
   const anillo = (dy: number, op: number, frente: boolean) => (
     <g transform={`rotate(-14)`} opacity={op}>
@@ -327,7 +403,8 @@ export const AgujeroNegro: React.FC<{ f: number; come: number; feliz: boolean; m
       <path d={`M${-r * 0.7} ${-r * 0.45} A${r * 0.85} ${r * 0.85} 0 0 1 ${-r * 0.1} ${-r * 0.84}`} stroke="#4b2a9c" strokeWidth={16} fill="none" strokeLinecap="round" />
       {ojo(-20, 1)}{ojo(96, 1.12)}
       {anillo(18, 1, true)}
-      <g transform="translate(60 40)">
+      {muelas && <BocaMuelas come={come} f={f} />}
+      <g transform="translate(60 40)" opacity={muelas ? 0 : 1}>
         <ellipse rx={74 + come * 26} ry={b} fill="#2a0f5e" stroke="#ff3f9e" strokeWidth={13} />
         {[0.72, 0.46, 0.22].map((k, i) => <ellipse key={k} rx={(74 + come * 26) * k} ry={b * k} fill="none" stroke={["#7b3ff2", "#ff3f9e", "#ffe06b"][i]} strokeWidth={8} strokeDasharray="60 26" strokeDashoffset={-f * (6 + i * 5)} />)}
       </g>
