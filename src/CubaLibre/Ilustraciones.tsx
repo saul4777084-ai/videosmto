@@ -171,6 +171,61 @@ const Ley: React.FC<{ y: number; f: number; inicio: number; marcas: number[] }> 
   );
 };
 
+// diana sobre el objetivo
+const Diana: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) =>
+  s <= 0 ? null : (
+    <g transform={`translate(${x} ${y}) scale(${s})`} style={{ filter: "drop-shadow(0 0 10px rgba(255,23,68,0.8))" }}>
+      <circle r={120} fill="rgba(255,23,68,0.12)" stroke="#ff1744" strokeWidth={7} />
+      <circle r={66} fill="none" stroke="#ff1744" strokeWidth={6} />
+      {[0, 90, 180, 270].map((a) => (
+        <line key={a} x1={0} y1={-142} x2={0} y2={-92} stroke="#ff1744" strokeWidth={7} transform={`rotate(${a})`} />
+      ))}
+    </g>
+  );
+
+// explosión: bola de fuego que crece y se apaga
+const Explosion: React.FC<{ x: number; y: number; f: number; inicio: number }> = ({ x, y, f, inicio }) => {
+  const t = (f - inicio) / 20;
+  if (t < 0 || t > 4) return null;
+  const fuego = t < 1 ? 1 : Math.max(0, 1 - (t - 1) / 1.2);
+  const humo = Math.min(1, t) * Math.max(0, 1 - (t - 2) / 2);
+  return (
+    <g>
+      <circle cx={x} cy={y - 40 * t} r={50 + 50 * t} fill="rgba(55,55,55,0.45)" opacity={humo} />
+      <g opacity={fuego}>
+        <circle cx={x} cy={y} r={30 + 110 * Math.min(1, t)} fill="rgba(255,87,34,0.4)" />
+        <circle cx={x} cy={y} r={16 + 70 * Math.min(1, t)} fill="rgba(255,193,7,0.8)" />
+        <circle cx={x} cy={y} r={8 + 30 * Math.min(1, t)} fill="#fff8e1" />
+      </g>
+    </g>
+  );
+};
+
+// cita de cada parte, con su color
+const Cita: React.FC<{ quien: string; texto: string; color: string; y: number; giro: number; o: number }> = ({ quien, texto, color, y, giro, o }) =>
+  o <= 0 ? null : (
+    <div
+      style={{
+        position: "absolute",
+        left: 90,
+        right: 90,
+        top: y,
+        opacity: Math.min(1, o * 2),
+        transform: `rotate(${giro}deg) scale(${0.8 + 0.2 * o})`,
+        background: "rgba(8,18,36,0.92)",
+        border: `5px solid ${color}`,
+        borderRadius: 22,
+        padding: "18px 28px",
+        boxShadow: "0 14px 30px rgba(0,0,0,0.55)",
+      }}
+    >
+      <div style={{ color, fontFamily: SANS, fontWeight: 900, fontSize: 40, letterSpacing: 2 }}>{quien}</div>
+      <div style={{ color: "#fff", fontFamily: SANS, fontWeight: 800, fontSize: 50, lineHeight: 1.15, marginTop: 8 }}>{texto}</div>
+    </div>
+  );
+
+const PUERTO = P(-82.345, 23.12, 44, 800);
+
 const formato = (n: number) => Math.round(n).toLocaleString("es-ES");
 
 export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<Ilustracion, Dibujo> => ({
@@ -197,6 +252,56 @@ export const crearIlustraciones = (esc: Record<Ilustracion, Escenario>): Record<
         </Svg>
         <Titular f={f} inicio={4} texto={"¿Y SI TRUMP\nLIBERARA CUBA?"} y={1280} tam={100} />
         <Caja f={f} inicio={em - 6} texto="¿Fin del embargo?" y={1600} fondo={ROJO_CAJA} tam={54} giro={-2} />
+        <Creditos />
+      </AbsoluteFill>
+    );
+  },
+
+  ataque: ({ f }) => {
+    const e = esc.ataque;
+    const bo = e.en("bombardeo");
+    const cam = camino(f, 0, e.en("28") + 10, CUBA, PUERTO);
+    const [hx, hy] = pt(cam, [-82.34, 23.132]);
+    return (
+      <AbsoluteFill>
+        <Mapa camara={cam} f={f}>
+          {() => <Ciudad cam={cam} ll={HABANA} nombre="La Habana" f={f} inicio={6} lado="izq" tam={32} />}
+        </Mapa>
+        <AbsoluteFill style={{ background: "#1a0000", opacity: 0.25 * k(f, bo - 6, 10) }} />
+        <Vineta />
+        <Sombra />
+        <Svg>
+          {[0, 1].map((i) => {
+            const t = k(f, bo - 18 + i * 5, 30);
+            return t > 0 && t < 1 ? <Avion key={i} x={hx - 520 + t * 1200 + i * 60} y={hy - 420 + t * 240 + i * 70} ang={12} s={1.4} /> : null;
+          })}
+          {[[-70, -20], [60, 10], [-20, 60], [110, -50]].map(([dx, dy], i) => (
+            <Explosion key={i} x={hx + dx} y={hy + dy} f={f} inicio={bo - 2 + i * 6} />
+          ))}
+          <Diana x={hx} y={hy} s={k(f, e.en("Habana.") - 8, 10)} />
+        </Svg>
+        <Anio f={f} inicio={e.en("28") - 6} texto="28 dic 2026" y={1260} />
+        <Titular f={f} inicio={e.en("4") - 6} texto={"4 OBJETIVOS\nMILITARES"} y={1400} tam={96} />
+        <Caja f={f} inicio={e.en("Habana.") - 8} texto="Puerto de La Habana" y={1640} fondo={ROJO_CAJA} tam={50} giro={-2} />
+        <Creditos />
+      </AbsoluteFill>
+    );
+  },
+
+  reacciones: ({ f }) => {
+    const e = esc.reacciones;
+    const cam = camino(f, e.dur - 40, e.dur, P(-82.35, 23.1, 24, 820), CUBA);
+    const [hx, hy] = pt(cam, [-82.34, 23.132]);
+    return (
+      <AbsoluteFill>
+        <Mapa camara={cam} f={f}>{() => <Ciudad cam={cam} ll={HABANA} nombre="La Habana" f={f} inicio={-30} lado="izq" tam={30} />}</Mapa>
+        <AbsoluteFill style={{ background: "#000", opacity: 0.3 }} />
+        <Vineta />
+        <Svg>
+          <Pulso x={hx} y={hy} f={f} color="#ff1744" />
+        </Svg>
+        <Cita quien="TRUMP" texto="«Es la fase uno… Cuba será libre»" color="#40c4ff" y={1020} giro={-2} o={k(f, e.en("Trump") - 4, 12)} />
+        <Cita quien="DÍAZ-CANEL" texto="«Completamente injustificado»" color="#ff5252" y={1380} giro={2} o={k(f, e.en("Diaz-Canel") - 4, 12)} />
         <Creditos />
       </AbsoluteFill>
     );

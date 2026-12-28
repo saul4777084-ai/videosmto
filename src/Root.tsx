@@ -166,6 +166,7 @@ import { DURACION_TOTAL as DURACION_NEMO } from "./Nemo/escenas";
 import { DURACION_TOTAL as DURACION_GRANDES } from "./Grandes/escenas";
 import { ALTO_FB, ANCHO_FB, IMAGENES_FB } from "./ImagenesFB/Imagenes";
 import { PREGUNTAS_FB } from "./ImagenesFB/Preguntas";
+import { ACTUALIDAD_FB } from "./ImagenesFB/Actualidad";
 import { DURACION_TOTAL as DURACION_PAPEL } from "./Papel/escenas";
 import { DURACION_TOTAL as DURACION_ARMADA } from "./Armada/escenas";
 import { DURACION_TOTAL as DURACION_ANIBAL } from "./Anibal/escenas";
@@ -357,7 +358,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelInventosJapon9" component={ReelInventosJapon9} durationInFrames={DURACION_INVENTOS9} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon10" component={ReelInventosJapon10} durationInFrames={DURACION_INVENTOS10} fps={FPS} width={1080} height={1920} />
       <Composition id="MuestrarioMotion" component={MuestrarioMotion} durationInFrames={DURACION_MUESTRARIO_MOTION} fps={FPS} width={1080} height={1920} />
-      {Object.entries({ ...IMAGENES_FB, ...PREGUNTAS_FB }).map(([id, C]) => (
+      {Object.entries({ ...IMAGENES_FB, ...PREGUNTAS_FB, ...ACTUALIDAD_FB }).map(([id, C]) => (
         <Still key={id} id={id} component={C} width={ANCHO_FB} height={ALTO_FB} />
       ))}
       <Composition id="ReelPapel" component={ReelPapel} durationInFrames={DURACION_PAPEL} fps={FPS} width={1080} height={1920} />
