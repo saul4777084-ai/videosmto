@@ -1250,3 +1250,14 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   en activo y 11 portaaviones, Cuba ~49.000 en activo, sin portaaviones, y una Milicia de Tropas Territoriales de
   ~1 millón; Guantánamo arrendada a EE. UU. desde 1903; éxodo del Mariel (abril-octubre 1980): ~125.000 cubanos.
   El anillo del bloqueo naval y el del «dominio del mar» son ilustrativos.
+
+## reel-hubble.mp4 — «El Hubble: el telescopio de 1.500 millones que salió miope»
+> 🔭😅 La NASA lanzó un telescopio de 1.500 millones de dólares… y las primeras fotos salieron BORROSAS. El error: 2 micras, 50 veces más fino que un pelo. La solución: siete astronautas y unas «gafas» 👓 ¿Lo sabías? Comenta A o B 👇
+> #Hubble #NASA #Espacio #Telescopio #Astronomia #Universo #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 80 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/ESA): lanzado el 24/4/1990 en el Discovery (STS-31); ~1.500 millones de dólares; 13,2 m (como un
+  autobús); espejo de 2,4 m con un error de ~2,2 micras en los bordes (aberración esférica); causa: un corrector nulo
+  mal montado, con una lente desplazada ~1,3 mm; burlas incluso en el cine (1991); STS-61 en diciembre de 1993: 7
+  astronautas, 5 paseos espaciales, instalaron COSTAR («las gafas») y la WFPC2; el Campo Profundo (1995) mostró
+  ~3.000 galaxias; más de 35 años en órbita; ayudó a fijar la edad del universo en ~13.800 millones de años.
+  Los titulares de burla del vídeo son inventados.
