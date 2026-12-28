@@ -1,0 +1,70 @@
+// «Así fabrica su luz una luciérnaga, vista por dentro» — 3D estilo animación médica (Mundo3D), voz de Gerardo (ElevenLabs).
+import { Enfasis, Escena, framesDe, Gesto } from "../comun/tipos";
+import alineado from "./tiempos.json";
+
+export type Ilustracion = "gancho" | "linterna" | "celulas" | "reaccion" | "traqueas" | "interruptor" | "espejo" | "fria" | "codigo" | "trampa" | "final";
+
+type Clave = { palabra: string } & Omit<Enfasis, "en">;
+
+const ESCENA: { ilustracion: Ilustracion; gesto: Gesto; clave: string[]; sinSubtitulos?: boolean; enfasis?: Clave }[] = [
+  { ilustracion: "gancho", gesto: "presentar", clave: ["luz", "luciérnaga...", "dentro."] },
+  { ilustracion: "linterna", gesto: "senalar", clave: ["abdomen", "linterna:", "luz."] },
+  { ilustracion: "celulas", gesto: "explicar", clave: ["miles", "células", "luciferina."] },
+  { ilustracion: "reaccion", gesto: "explicar", clave: ["enzima,", "luciferasa,", "enciende."] },
+  { ilustracion: "traqueas", gesto: "explicar", clave: ["oxígeno,", "tubos", "tráqueas."] },
+  { ilustracion: "interruptor", gesto: "contar", clave: ["encender", "apagar", "oxígeno."] },
+  { ilustracion: "espejo", gesto: "senalar", clave: ["cristales", "espejo."] },
+  { ilustracion: "fria", gesto: "explicar", clave: ["fría:", "calor."] },
+  { ilustracion: "codigo", gesto: "contar", clave: ["código,", "pareja."] },
+  { ilustracion: "trampa", gesto: "alarma", clave: ["copian", "cazar", "comérselos."] },
+  { ilustracion: "final", gesto: "saludar", clave: ["animal", "Comenta."] },
+];
+function enfasisDe(texto: string, tiempos: number[], c?: Clave): Enfasis | undefined {
+  if (!c) return undefined;
+  const { palabra, ...resto } = c;
+  const k = texto.split(" ").indexOf(palabra);
+  if (k < 0) throw new Error(`"${palabra}" no está en: ${texto}`);
+  return { en: tiempos[k], ...resto };
+}
+
+export const ESCENAS: Escena<Ilustracion>[] = alineado.frases.map((fr, i) => ({
+  texto: fr.texto,
+  segundos: fr.segundos,
+  tiempos: fr.tiempos,
+  ilustracion: ESCENA[i].ilustracion,
+  gesto: ESCENA[i].gesto,
+  clave: ESCENA[i].clave,
+  sinSubtitulos: ESCENA[i].sinSubtitulos,
+  enfasis: enfasisDe(fr.texto, fr.tiempos, ESCENA[i].enfasis),
+}));
+
+export const DURACION_TOTAL = Math.ceil(alineado.duracion * 30);
+export const CON_VOZ = !("provisional" in alineado);
+
+const normal = (p: string) =>
+  p
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9]/g, "");
+
+export type Escenario = {
+  dur: number; // frames de la escena
+  en: (palabra: string, n?: number) => number; // frame local en que se dice esa palabra
+};
+
+export const ESCENARIOS = Object.fromEntries(
+  ESCENAS.map((e) => {
+    const palabras = e.texto.split(" ").map(normal);
+    const en = (palabra: string, n = 1) => {
+      const buscada = normal(palabra);
+      let vistos = 0;
+      for (let k = 0; k < palabras.length; k++) {
+        // con voz, lo que entra con la última palabra de la frase se adelanta: que se vea antes del corte
+        if (palabras[k] === buscada && ++vistos === n) return Math.min(Math.round((e.tiempos?.[k] ?? 0) * 30), framesDe(e.segundos) - 14);
+      }
+      throw new Error(`"${palabra}" no está en: ${e.texto}`);
+    };
+    return [e.ilustracion, { dur: framesDe(e.segundos), en }];
+  }),
+) as Record<Ilustracion, Escenario>;

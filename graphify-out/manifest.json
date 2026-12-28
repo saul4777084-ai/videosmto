@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1798398360.2634354,
-    "seen": 1798398671.9839313,
-    "ast_hash": "ad16e6f162c985fc996b1275a921d5dc",
+    "mtime": 1798485671.9716158,
+    "seen": 1798485965.1863678,
+    "ast_hash": "1ad249e242ae4cb1abcd9dd75a0ed167",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1798398663.2616944,
-    "seen": 1798398671.9843862,
-    "ast_hash": "17a81e83c54b9ec57556e7b71d99166c",
+    "mtime": 1798485958.1045797,
+    "seen": 1798485965.1867504,
+    "ast_hash": "074b459c3e0422880fdea4f407c428da",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -6759,6 +6759,54 @@
     "mtime": 1798401167.5738435,
     "seen": 1798401345.767335,
     "ast_hash": "d36374728271526c740f4a3c3f2d3d24",
+    "semantic_hash": ""
+  },
+  "src/Luciernaga/Ilustraciones.tsx": {
+    "mtime": 1798485915.716478,
+    "seen": 1798485965.1862187,
+    "ast_hash": "c243ce43776c98aefc9b05a18fb346e0",
+    "semantic_hash": ""
+  },
+  "src/Luciernaga/Luciernaga3D.tsx": {
+    "mtime": 1798485915.7155814,
+    "seen": 1798485965.1862211,
+    "ast_hash": "d7e943a64b644e17616475101f349925",
+    "semantic_hash": ""
+  },
+  "src/Luciernaga/Reel.tsx": {
+    "mtime": 1798485671.9525626,
+    "seen": 1798485965.186222,
+    "ast_hash": "64ac52e4f946c421d90b5c049de4966f",
+    "semantic_hash": ""
+  },
+  "src/Luciernaga/efectos.ts": {
+    "mtime": 1798485671.9513128,
+    "seen": 1798485965.1862233,
+    "ast_hash": "35876a0826195facbfbfa86e713e4fad",
+    "semantic_hash": ""
+  },
+  "src/Luciernaga/escenas.ts": {
+    "mtime": 1798485671.9473085,
+    "seen": 1798485965.1862245,
+    "ast_hash": "1c1a7dc502c6a685b46f391353303629",
+    "semantic_hash": ""
+  },
+  "src/Luciernaga/guion.json": {
+    "mtime": 1798485432.6193879,
+    "seen": 1798485965.1862257,
+    "ast_hash": "b982e8a6a3c8e58b950eea6ae381a371",
+    "semantic_hash": ""
+  },
+  "src/Luciernaga/tiempos.json": {
+    "mtime": 1798485699.740454,
+    "seen": 1798485965.1862266,
+    "ast_hash": "2acb908bbf10706f4899cc59873b03e8",
+    "semantic_hash": ""
+  },
+  "public/voz/luciernaga.mp3": {
+    "mtime": 1798485682.116563,
+    "seen": 1798485965.1871276,
+    "ast_hash": "6c59107a0fbcaedac80cbe6e6ad7b1a6",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

@@ -1036,3 +1036,11 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   médica: siete tipos de glándulas de seda, la seda como líquido de proteínas, el conducto en embudo donde pierde agua y
   las proteínas se ordenan, las hileras con decenas de boquillas, el hilo que se endurece al tirar, comparación con un
   pelo humano y con el acero, los usos de cada seda y la tela que se come para reciclarla.
+
+## reel-luciernaga.mp4 — «Así fabrica su luz una luciérnaga (vista por dentro)»
+> ✨ Así fabrica su luz una luciérnaga… vista por dentro 🔬 Luciferina, oxígeno y un espejo de cristales. ¿Qué animal quieres ver por dentro? 👇
+> #Luciérnagas #Luciernaga #Animales #Insectos #3D #Ciencia #Curiosidades #PorDentro
+- Voz de Gerardo (ElevenLabs, cuenta nueva). Sin avatar. Subtítulos blancos con la palabra que se dice en azul.
+  3D estilo animación médica: la linterna del abdomen, las células con luciferina, la reacción con la luciferasa, el
+  oxígeno por las tráqueas como interruptor, la capa de cristales que hace de espejo, la luz fría, el código de
+  parpadeo de cada especie y las hembras que copian el código de otra especie para cazar machos.

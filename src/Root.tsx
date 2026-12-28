@@ -95,6 +95,8 @@ import { ReelPinguinos } from "./Pinguinos/Reel";
 import { ReelVibora } from "./Vibora/Reel";
 import { ReelArana } from "./Arana/Reel";
 import { DURACION_TOTAL as DURACION_ARANA } from "./Arana/escenas";
+import { ReelLuciernaga } from "./Luciernaga/Reel";
+import { DURACION_TOTAL as DURACION_LUCIERNAGA } from "./Luciernaga/escenas";
 import { DURACION_TOTAL as DURACION_TITANIC } from "./Titanic/escenas";
 import { DURACION_TOTAL as DURACION_PINGUINOS } from "./Pinguinos/escenas";
 import { DURACION_TOTAL as DURACION_VIBORA } from "./Vibora/escenas";
@@ -266,6 +268,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelPinguinos" component={ReelPinguinos} durationInFrames={DURACION_PINGUINOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelVibora" component={ReelVibora} durationInFrames={DURACION_VIBORA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelArana" component={ReelArana} durationInFrames={DURACION_ARANA} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelLuciernaga" component={ReelLuciernaga} durationInFrames={DURACION_LUCIERNAGA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelPompeya" component={ReelPompeya} durationInFrames={DURACION_POMPEYA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon2" component={ReelInventosJapon2} durationInFrames={DURACION_INVENTOS2} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelInventosJapon3" component={ReelInventosJapon3} durationInFrames={DURACION_INVENTOS3} fps={FPS} width={1080} height={1920} />
