@@ -6768,9 +6768,9 @@
     "semantic_hash": ""
   },
   "src/Luciernaga/Luciernaga3D.tsx": {
-    "mtime": 1798485915.7155814,
-    "seen": 1798485965.1862211,
-    "ast_hash": "d7e943a64b644e17616475101f349925",
+    "mtime": 1798487073.455703,
+    "seen": 1798487683.087639,
+    "ast_hash": "554b9a80880951d4e9f9fc48804482eb",
     "semantic_hash": ""
   },
   "src/Luciernaga/Reel.tsx": {
@@ -6807,6 +6807,12 @@
     "mtime": 1798485682.116563,
     "seen": 1798485965.1871276,
     "ast_hash": "6c59107a0fbcaedac80cbe6e6ad7b1a6",
+    "semantic_hash": ""
+  },
+  "videos/reel-luciernaga.mp4": {
+    "mtime": 1798487610.620678,
+    "seen": 1798487683.089395,
+    "ast_hash": "954d500ed2726792e830e4964e5e5997",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

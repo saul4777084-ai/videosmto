@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c99a9974`
+- Built from commit: `0fd24bb3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -361,8 +361,8 @@
 5. `mover()` - 173 edges
 6. `Plano()` - 173 edges
 7. `Ciudad()` - 171 edges
-8. `muelle()` - 159 edges
-9. `tramo()` - 159 edges
+8. `tramo()` - 159 edges
+9. `muelle()` - 159 edges
 10. `Titular()` - 152 edges
 
 ## Surprising Connections (you probably didn't know these)
@@ -370,12 +370,12 @@
   CLAUDE.md → src/comun/ReelBase.tsx
 - `op()` --calls--> `lerp()`  [EXTRACTED]
   src/Luciernaga/Luciernaga3D.tsx → src/comun/Mundo3D.tsx
-- `PortadaCheck()` --calls--> `Portada()`  [EXTRACTED]
-  .agents/skills/becario-reels/assets/plantilla/src/Root.tsx → .agents/skills/becario-reels/assets/plantilla/src/Portada.tsx
 - `ciudad()` --calls--> `Ciudad()`  [EXTRACTED]
   src/Deshielo/Ilustraciones.tsx → src/comun/PiezasNapoleon.tsx
 - `Thor()` --indirect_call--> `giro()`  [INFERRED]
   src/ZeusThor/Ilustraciones.tsx → src/comun/Marioneta.tsx
+- `crearIlustraciones()` --indirect_call--> `sol()`  [INFERRED]
+  src/Papel/Ilustraciones.tsx → src/Deriva/Ilustraciones.tsx
 
 ## Import Cycles
 - None detected.
@@ -1669,15 +1669,15 @@ Nodes (49): Gota(), Hilo(), puntaHilera(), crearIlustraciones(), Escena3D(), ler
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Caja()` connect `Creditos` to `Escenarios3D.tsx`, `Pizarro/Ilustraciones.tsx`, `Mongoles/Ilustraciones.tsx`, `Cortes/Ilustraciones.tsx`, `Pompeya/Ilustraciones.tsx`, `Tierra.tsx`, `Deshielo/Ilustraciones.tsx`, `Creditos`, `Armada/Ilustraciones.tsx`, `Titular`, `Anibal/Ilustraciones.tsx`, `FlechaG`, `lerp`, `Arana3D.tsx`, `Titanic/Ilustraciones.tsx`?**
-  _High betweenness centrality (0.018) - this node is a cross-community bridge._
+  _High betweenness centrality (0.015) - this node is a cross-community bridge._
 - **Should `Colon/Ilustraciones.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.1292207792207792 - nodes in this community are weakly interconnected._
-- **Why does `@remotion/layout-utils` connect `titular.tsx` to `plantilla/package.json`, `tarjetas.tsx`, `basicas.tsx`?**
-  _High betweenness centrality (0.015) - this node is a cross-community bridge._
-- **Should `tarjetas.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.10358056265984655 - nodes in this community are weakly interconnected._
 - **Why does `Dibujo` connect `muelle` to `Colon/Ilustraciones.tsx`, `Mongoles/Ilustraciones.tsx`, `Cortes/Ilustraciones.tsx`, `Tierra.tsx`, `Deshielo/Ilustraciones.tsx`, `Papel/Ilustraciones.tsx`, `Deriva/Ilustraciones.tsx`, `Cine`, `MillonHoyV2/Ilustraciones.tsx`, `BanoRoto/Ilustraciones.tsx`, `Bugs/Ilustraciones.tsx`, `Titanic/Ilustraciones.tsx`, `Napoleon/Ilustraciones.tsx`, `Titular`, `Anibal/Ilustraciones.tsx`, `Sahara/Ilustraciones.tsx`, `Arana3D.tsx`, `Escenarios3D.tsx`, `Millon/Ilustraciones.tsx`, `comun/tipos.ts`, `Zenitsu/Ilustraciones.tsx`, `Armada/Ilustraciones.tsx`, `muelle`, `lerp`, `Pizarro/Ilustraciones.tsx`, `MillonHoy/Ilustraciones.tsx`, `Pompeya/Ilustraciones.tsx`, `VueltaMundo/Ilustraciones.tsx`, `ReelBase.tsx`, `Creditos`, `Napoleon/Ilustraciones.tsx`, `tramo`?**
   _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Should `tarjetas.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.10358056265984655 - nodes in this community are weakly interconnected._
+- **Why does `Creditos()` connect `FlechaG` to `Pizarro/Ilustraciones.tsx`, `Globo.tsx`, `Mongoles/Ilustraciones.tsx`, `Cortes/Ilustraciones.tsx`, `Pompeya/Ilustraciones.tsx`, `Tierra.tsx`, `Deshielo/Ilustraciones.tsx`, `Creditos`, `Creditos`, `Armada/Ilustraciones.tsx`, `Titular`, `Anibal/Ilustraciones.tsx`, `Titanic/Ilustraciones.tsx`?**
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
   _Cohesion score 0.033879781420765025 - nodes in this community are weakly interconnected._
 - **Should `linea.ts` be split into smaller, more focused modules?**

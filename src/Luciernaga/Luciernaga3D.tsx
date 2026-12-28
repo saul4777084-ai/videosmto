@@ -124,7 +124,7 @@ export const Luciernaga: React.FC<{ f: number; pos?: V3; giro?: number; cabeceo?
   const rayos = 1 - piel;
   const dentro = c01(rayos * 1.4);
   const op = (o: number) => ({ transparent: piel < 1, opacity: lerp(o, 1, piel), depthWrite: piel > 0.98 });
-  const aleteo = Math.sin(f * 1.9) * 0.7 * vuelo;
+  const aleteo = Math.sin(f * 0.85) * 0.45 * vuelo;
   const piezas: React.ReactNode[] = [];
   if (dentro > 0.01) {
     RAMAS.forEach((_, i) =>
