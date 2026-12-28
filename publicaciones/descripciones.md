@@ -1212,3 +1212,62 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   Leninsk) la administra Rusia y usa el rublo; las etapas caen en zonas de la estepa (combustible tóxico, heptilo);
   de 2011 a 2020 todas las tripulaciones a la ISS salieron de allí en Soyuz, que aterrizan en la estepa kazaja;
   Rusia construyó Vostochni (región de Amur, primer lanzamiento en 2016). Las zonas de caída del mapa son aproximadas.
+
+## reel-roswell.mp4 — «Roswell y el Área 51: el platillo volante que el ejército anunció… y negó»
+> 🛸👽 En 1947 el ejército de Estados Unidos anunció que había capturado un PLATILLO VOLANTE… y horas después dijo que era un globo. 47 años más tarde confesó la verdad, y el Área 51 siguió sin existir oficialmente hasta 2013 😳 ¿Globo espía o algo más? Comenta 👇
+> #Roswell #Area51 #OVNI #Ovnis #Aliens #Conspiracion #Espacio #Historia #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), 91 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: a principios de julio de 1947 el ganadero Mac Brazel halló restos en el rancho Foster (cerca de Corona, al
+  noroeste de Roswell); el 8/7/1947 la base aérea de Roswell (509.º Grupo, la única unidad con bombas atómicas)
+  anunció que había recuperado un «disco volador»; esa tarde el general Roger Ramey, en Fort Worth (Texas), dijo que
+  era un globo meteorológico; en 1978 el comandante Jesse Marcel reavivó el caso; en 1994 la Fuerza Aérea lo atribuyó
+  al Proyecto Mogul (trenes de globos con micrófonos para detectar pruebas nucleares soviéticas; el vuelo 4 salió de
+  Alamogordo el 4/6/1947); la CIA reconoció el Área 51 (Groom Lake, Nevada) en 2013, donde probaba el avión espía U-2;
+  «Storm Area 51» (20/9/2019): más de 2 millones de apuntados en Facebook y unas 150 personas en la puerta.
+  La portada del periódico del vídeo es una recreación.
+
+## reel-paperclip.mp4 — «Operación Paperclip: el oficial de las SS que llevó al hombre a la Luna»
+> 🚀🌕 El cohete que llevó al hombre a la Luna lo diseñó un antiguo oficial de las SS. Sus cohetes V-2 bombardearon Londres, los fabricaron prisioneros de un campo de concentración… y después Estados Unidos se lo llevó en secreto junto a más de 1.600 científicos alemanes 😳 ¿Héroe o criminal? Comenta 👇
+> #OperacionPaperclip #VonBraun #V2 #Apolo11 #CarreraEspacial #SegundaGuerraMundial #Historia #Espacio #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), 82 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: Wernher von Braun (partido nazi desde 1937, SS desde 1940, Sturmbannführer en 1943) dirigía el V-2 en
+  Peenemünde; el 20/6/1944 el V-2 MW 18014 alcanzó unos 176 km, primer objeto humano en el espacio; se lanzaron más de
+  3.000 V-2 (Londres, Amberes, Lieja, París…) que mataron a unas 9.000 personas, mientras unos 12.000 prisioneros
+  murieron fabricándolos en los túneles de Mittelwerk (monte Kohnstein, Nordhausen; campo de Mittelbau-Dora); el
+  2/5/1945 se entregó al ejército de EE. UU. en el Tirol (Reutte, Austria); la Operación Paperclip llevó a EE. UU. a
+  más de 1.600 científicos alemanes con los expedientes «limpiados»; la URSS se llevó a más de 2.000 especialistas
+  en la noche del 22/10/1946 (Operación Osoaviajim); en Huntsville (Alabama) su equipo diseñó el Saturno V, que lanzó
+  el Apolo 11 desde Florida el 16/7/1969. El expediente del vídeo es una recreación.
+
+## reel-cuba-eeuu.mp4 — «¿Qué pasaría si Estados Unidos y Cuba se enfrentaran?»
+> 🇺🇸🇨🇺 Cuba está a solo 150 km de Estados Unidos… y ya estuvieron a punto dos veces: Bahía de Cochinos y la crisis de los misiles 😳 Hoy la diferencia es gigantesca, pero una guerra así costaría miles de vidas a los dos lados del estrecho. ¿Tú qué crees que pasaría? Comenta 👇
+> #Cuba #EstadosUnidos #QuePasariaSi #CrisisDeLosMisiles #BahiaDeCochinos #Guantanamo #Historia #Geopolitica #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), 95 s, mapa realista (satélite Sentinel-2), sin avatar. Escenario hipotético, tono neutral.
+- Datos: Cayo Hueso está a unos 145-150 km (90 millas) de la costa cubana; Bahía de Cochinos (17-19/4/1961): unos
+  1.400 exiliados de la Brigada 2506, entrenados por la CIA, derrotados en 3 días; crisis de los misiles (16-28/10/1962,
+  «13 días»): misiles soviéticos R-12 en San Cristóbal (Pinar del Río), ~2.000 km de alcance, y cuarentena naval de EE. UU.;
+  población: EE. UU. ~340 millones (2024), Cuba ~10 millones; fuerzas (IISS Military Balance 2024): EE. UU. ~1,3 millones
+  en activo y 11 portaaviones, Cuba ~49.000 en activo, sin portaaviones, y una Milicia de Tropas Territoriales de
+  ~1 millón; Guantánamo arrendada a EE. UU. desde 1903; éxodo del Mariel (abril-octubre 1980): ~125.000 cubanos.
+  El anillo del bloqueo naval y el del «dominio del mar» son ilustrativos.
+
+## reel-hubble.mp4 — «El Hubble: el telescopio de 1.500 millones que salió miope»
+> 🔭😅 La NASA lanzó un telescopio de 1.500 millones de dólares… y las primeras fotos salieron BORROSAS. El error: 2 micras, 50 veces más fino que un pelo. La solución: siete astronautas y unas «gafas» 👓 ¿Lo sabías? Comenta A o B 👇
+> #Hubble #NASA #Espacio #Telescopio #Astronomia #Universo #Curiosidades #SabiasQue
+- Voz de Gerardo (ElevenLabs), 80 s, en 3D con el avatar abajo a la derecha.
+- Datos (NASA/ESA): lanzado el 24/4/1990 en el Discovery (STS-31); ~1.500 millones de dólares; 13,2 m (como un
+  autobús); espejo de 2,4 m con un error de ~2,2 micras en los bordes (aberración esférica); causa: un corrector nulo
+  mal montado, con una lente desplazada ~1,3 mm; burlas incluso en el cine (1991); STS-61 en diciembre de 1993: 7
+  astronautas, 5 paseos espaciales, instalaron COSTAR («las gafas») y la WFPC2; el Campo Profundo (1995) mostró
+  ~3.000 galaxias; más de 35 años en órbita; ayudó a fijar la edad del universo en ~13.800 millones de años.
+  Los titulares de burla del vídeo son inventados.
+
+## reel-mordida.mp4 — «¿Puede un hipopótamo romperlo todo?»
+> 🦛💥 Lobo, león e hipopótamo contra una lata, una sandía, un coco, un ladrillo… y un METEORITO de hierro ☄️ ¿Quién rompe más? ¿Qué animal ponemos en la parte 2: cocodrilo 🐊, T. rex 🦖 o megalodón 🦈? Comenta 👇
+> #Animales #Hipopotamo #Leon #Lobo #FuerzaDeMordida #Meteorito #Simulacion #Curiosidades #SabiasQue
+- Sin voz (tono, crujidos y gruñidos sintetizados), 24,6 s, sin avatar. Es una SIMULACIÓN (lo pone en pantalla).
+- Datos: mordida estimada en los colmillos del lobo (593 N) y del león (1.768 N) según Wroe, McHenry y Thomason (2005) y
+  Christiansen y Wroe (2007); los ~8.100 N del hipopótamo son la cifra divulgada (hembra, medición de B. Barklow), no comprobada
+  en la fuente original. La sandía (~1.100 N) sale de ensayos de compresión de fruta entera; los límites de los demás objetos
+  (lata, nuez, calabaza, coco, ladrillo, meteorito) son aproximados, para la simulación.
+- Cabezas generadas con ElevenLabs (plan gratis: revisar su licencia antes de monetizar); objetos dibujados por código.

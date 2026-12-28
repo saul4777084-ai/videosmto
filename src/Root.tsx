@@ -1,3 +1,7 @@
+import { ReelMordida } from "./Mordida/Reel";
+import { DURACION_MORDIDA } from "./Mordida/tiempo";
+import { ReelHubble } from "./Hubble/Reel";
+import { DURACION_TOTAL as DURACION_HUBBLE } from "./Hubble/escenas";
 import { ReelLaika } from "./Laika/Reel";
 import { DURACION_TOTAL as DURACION_LAIKA } from "./Laika/escenas";
 import { ReelEstacion } from "./EstacionEspacial/Reel";
@@ -137,6 +141,12 @@ import { ReelKosmos } from "./Kosmos/Reel";
 import { DURACION_TOTAL as DURACION_KOSMOS } from "./Kosmos/escenas";
 import { ReelBaikonur } from "./Baikonur/Reel";
 import { DURACION_TOTAL as DURACION_BAIKONUR } from "./Baikonur/escenas";
+import { ReelRoswell } from "./Roswell/Reel";
+import { DURACION_TOTAL as DURACION_ROSWELL } from "./Roswell/escenas";
+import { ReelPaperclip } from "./Paperclip/Reel";
+import { DURACION_TOTAL as DURACION_PAPERCLIP } from "./Paperclip/escenas";
+import { ReelCubaEEUU } from "./CubaEEUU/Reel";
+import { DURACION_TOTAL as DURACION_CUBA_EEUU } from "./CubaEEUU/escenas";
 import { DURACION_TOTAL as DURACION_CHICXULUB } from "./Chicxulub/escenas";
 import { ReelEcuador } from "./Ecuador/Reel";
 import { DURACION_TOTAL as DURACION_ECUADOR } from "./Ecuador/escenas";
@@ -323,6 +333,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelTunguska" component={ReelTunguska} durationInFrames={DURACION_TUNGUSKA} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelKosmos" component={ReelKosmos} durationInFrames={DURACION_KOSMOS} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelBaikonur" component={ReelBaikonur} durationInFrames={DURACION_BAIKONUR} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelRoswell" component={ReelRoswell} durationInFrames={DURACION_ROSWELL} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelPaperclip" component={ReelPaperclip} durationInFrames={DURACION_PAPERCLIP} fps={FPS} width={1080} height={1920} />
+      <Composition id="ReelCubaEEUU" component={ReelCubaEEUU} durationInFrames={DURACION_CUBA_EEUU} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelEcuador" component={ReelEcuador} durationInFrames={DURACION_ECUADOR} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelGagarin" component={ReelGagarin} durationInFrames={DURACION_GAGARIN} fps={FPS} width={1080} height={1920} />
       <Composition id="ReelMeteorito" component={ReelMeteorito} durationInFrames={DURACION_METEORITO} fps={FPS} width={1080} height={1920} />
@@ -408,6 +421,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelMarte7" component={ReelMarte7} durationInFrames={DURACION_MARTE7} fps={30} width={1080} height={1920} />
       <Composition id="ReelEstacion" component={ReelEstacion} durationInFrames={DURACION_ESTACION} fps={30} width={1080} height={1920} />
       <Composition id="ReelLaika" component={ReelLaika} durationInFrames={DURACION_LAIKA} fps={30} width={1080} height={1920} />
+      <Composition id="ReelHubble" component={ReelHubble} durationInFrames={DURACION_HUBBLE} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMordida" component={ReelMordida} durationInFrames={DURACION_MORDIDA} fps={30} width={1080} height={1920} />
     </>
   );
 };

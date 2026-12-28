@@ -1,0 +1,28 @@
+{
+  "titulo": "¿PUEDE UN HIPOPÓTAMO ROMPERLO TODO?",
+  "animales": {
+    "lobo": { "nombre": "LOBO", "max": 593 },
+    "leon": { "nombre": "LEÓN", "max": 1768 },
+    "hipo": { "nombre": "HIPOPÓTAMO", "max": 8100 }
+  },
+  "objetos": {
+    "lata": { "nombre": "LATA DE REFRESCO", "limite": 200 },
+    "nuez": { "nombre": "NUEZ", "limite": 450 },
+    "sandia": { "nombre": "SANDÍA", "limite": 1100 },
+    "calabaza": { "nombre": "CALABAZA", "limite": 1600 },
+    "coco": { "nombre": "COCO", "limite": 3000 },
+    "ladrillo": { "nombre": "LADRILLO", "limite": 7000 },
+    "meteorito": { "nombre": "METEORITO DE HIERRO", "limite": 1000000 }
+  },
+  "pruebas": [
+    { "animal": "lobo", "objeto": "lata", "entra": 4, "aprieta": 20, "fin": 20, "sale": 0 },
+    { "animal": "lobo", "objeto": "nuez", "entra": 12, "aprieta": 20, "fin": 20, "sale": 0 },
+    { "animal": "lobo", "objeto": "sandia", "entra": 12, "aprieta": 28, "fin": 26, "sale": 14 },
+    { "animal": "leon", "objeto": "sandia", "entra": 14, "aprieta": 24, "fin": 20, "sale": 0 },
+    { "animal": "leon", "objeto": "calabaza", "entra": 12, "aprieta": 24, "fin": 20, "sale": 0 },
+    { "animal": "leon", "objeto": "coco", "entra": 12, "aprieta": 30, "fin": 26, "sale": 14 },
+    { "animal": "hipo", "objeto": "coco", "entra": 14, "aprieta": 26, "fin": 20, "sale": 0 },
+    { "animal": "hipo", "objeto": "ladrillo", "entra": 12, "aprieta": 32, "fin": 22, "sale": 0 },
+    { "animal": "hipo", "objeto": "meteorito", "entra": 12, "aprieta": 120, "fin": 108, "sale": 0 }
+  ]
+}

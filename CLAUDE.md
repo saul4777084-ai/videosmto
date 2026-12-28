@@ -7,7 +7,7 @@
   (`avatar="poses"`, `ladoAvatar="derecha"`); no la cambies salvo que el usuario lo pida. Deja libre esa esquina
   (x > 720, y > 1420) al colocar rótulos y dibujos.
   **Excepción: los videos de mapas (estilo Napoleón, Colón, vuelta al mundo…) van siempre SIN avatar**
-  (`mostrarAvatar={false}`), lo pidió el usuario.
+  (`mostrarAvatar={false}`), lo pidió el usuario. Los de «prueba de mordida» (`src/Mordida`), también sin avatar.
   Gestos disponibles: reposo, senalar, explicar, presentar, alarma, cruzar, negar, contar, saludar, leer.
   **NO uses el avatar 3D dentro de la escena** (`src/comun/Avatar3D.tsx`): el usuario lo probó en las Pirámides y lo
   canceló («sigue haciéndolo con mi avatar en la esquina de lado derecho»). Solo si lo vuelve a pedir.
@@ -61,6 +61,12 @@
   **Render de mapas (Tierra) SIEMPRE con `--concurrency=1`:** con varias pestañas Chromium mete fotogramas rotos y
   rutas/etiquetas que parpadean. No renderices nada más en paralelo. Comprueba el MP4 con
   `python3 scripts/parpadeo.py VIDEO.mp4` (detecta fotogramas que cambian y vuelven) antes de entregarlo.
+- **Prueba de mordida (vídeos de «¿puede X romperlo todo?», los pidió el usuario con un ejemplo de gatos):** `src/Mordida`
+  (composición `ReelMordida`). Los datos y tiempos de cada episodio van en `episodio1.json` (los leen el vídeo y el audio).
+  Animal nuevo: cabeza de perfil mirando a la derecha con la boca abierta y fondo transparente en
+  `public/mordida/originales/`, añadir bisagra, ángulos y colmillos en `scripts/mandibula.py` y en `CABEZAS` (`Piezas.tsx`).
+  Objetos: `scripts/objetos_mordida.mjs` (shader) + `FICHA`. Audio: `python3 scripts/audio_mordida.py`. Sin voz y **SIN avatar**
+  (lo pidió el usuario). ElevenLabs gratis solo deja generar 3 imágenes al día.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 
