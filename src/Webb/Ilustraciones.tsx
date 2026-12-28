@@ -78,7 +78,7 @@ const texCohete = () =>
   });
 
 // campo profundo: miles de galaxias, estrellas con las 6 puntas del Webb y arcos de lente gravitatoria
-const campoProfundo = () =>
+export const campoProfundo = () =>
   imagen("campo", 1080, 1920, (g) => {
     g.fillStyle = "#020309";
     g.fillRect(0, 0, 1080, 1920);
@@ -162,7 +162,7 @@ const campoProfundo = () =>
     }
   });
 // nebulosa: misma escena en luz visible (polvo opaco) e infrarrojo (polvo que brilla y deja ver las estrellas)
-const nebulosa = (ir: boolean) =>
+export const nebulosa = (ir: boolean) =>
   imagen(ir ? "neb_ir" : "neb_vis", 1080, 1920, (g) => {
     const fondo = g.createLinearGradient(0, 0, 0, 1920);
     fondo.addColorStop(0, ir ? "#0b1030" : "#0a0d1c");
