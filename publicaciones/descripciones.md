@@ -1283,3 +1283,9 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   Los límites de los objetos son aproximados, para la simulación.
 - Lobo, león e hipopótamo: imágenes de ElevenLabs (plan gratis: revisar licencia antes de monetizar). Cocodrilo, T. rex, megalodón
   y objetos: modelados por código.
+
+## reel-mordiscos-espaciales.mp4 — «Mordiscos espaciales» (dibujos animados, estilo propio)
+> 🚀😬 ¿Quién muerde más fuerte en el espacio? Astronauta, chimpancé, marciano, robot, tiburón cósmico… y un AGUJERO NEGRO que se lo come TODO 🕳️ ¿Qué le doy ahora? Comenta 👇
+> #Espacio #AgujeroNegro #Astronauta #Marciano #Robot #Tiburon #Animacion #Humor #DibujosAnimados #Satisfying
+- Sin voz y sin avatar, 52,3 s. Es humor: no lleva datos reales.
+- Personajes, objetos, música y efectos hechos por código (sin material de terceros, salvo la fuente Montserrat, licencia libre).

@@ -70,6 +70,11 @@
   (si es por código, con su `-dientes`), y luego `scripts/mandibula.py` (bisagra, ángulos), `CABEZAS` (`Piezas.tsx`), `PEN`
   (`Reel.tsx`) y `grunido`/`base` del audio. Objetos: `scripts/objetos_mordida.mjs` (shader) + `FICHA`.
   ElevenLabs gratis solo deja generar 3 imágenes al día.
+- **Mordiscos espaciales (estilo propio en dibujos animados, a partir de un ejemplo que mandó el usuario):** `src/Bocados`.
+  Personajes de perfil que muerden objetos servidos por un ovni; consola con dolorímetro y dientes perdidos; gana el agujero
+  negro. Sin voz ni avatar. `episodio1.json` lo leen el vídeo y `scripts/audio_bocados.py N`. Personaje nuevo: `FICHAS` en
+  `Personajes.tsx` (bisagra en 360,600), `COLORES` en `Reel.tsx` y `VOZ` en el audio. Objeto nuevo: `DIBUJOS`, `MEDIDAS` y `CARA`
+  en `Objetos.tsx`, y `MATERIAL` en el audio. Un grito por prueba en `GRITOS`. Síntesis compartida: `scripts/sintesis.py`.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 
