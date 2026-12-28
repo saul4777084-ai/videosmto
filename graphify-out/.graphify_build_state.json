@@ -1,9 +1,1 @@
-<<<<<<< HEAD
-{"ambiguous_scale": "", "code_only": false, "epoch": "v0.9.137-s72-gfc3ba660b3e4", "excludes": [], "follow_symlinks": false, "full_clean": false, "gitignore": true, "graph_mtime_ns": 1798498336937385389, "graph_size": 4576013, "html_present": true, "no_cluster": false, "rcfile": "", "scan_digest": "520a5d656c767df829d0e2cec4bed83b", "scan_root": "/home/user/videosmto", "viz_node_limit": ""}
-=======
-<<<<<<< HEAD
-{"ambiguous_scale": "", "code_only": false, "epoch": "v0.9.130-s67-g65ae2ecd6b46", "excludes": [], "follow_symlinks": false, "full_clean": false, "gitignore": true, "graph_mtime_ns": 1798496706778905318, "graph_size": 4429666, "html_present": true, "no_cluster": false, "rcfile": "", "scan_digest": "c4ce2d0c511817e67366620d352d648b", "scan_root": "/home/user/videosmto", "viz_node_limit": ""}
-=======
-{"ambiguous_scale": "", "code_only": false, "epoch": "v0.9.130-s67-g65ae2ecd6b46", "excludes": [], "follow_symlinks": false, "full_clean": false, "gitignore": true, "graph_mtime_ns": 1798495722784343875, "graph_size": 4560910, "html_present": true, "no_cluster": false, "rcfile": "", "scan_digest": "aaf85eed343eb4d151cfb43967a1068b", "scan_root": "/home/user/videosmto", "viz_node_limit": ""}
->>>>>>> origin/main
->>>>>>> origin/main
+{"ambiguous_scale": "", "code_only": false, "epoch": "v0.9.137-s72-gfc3ba660b3e4", "excludes": [], "follow_symlinks": false, "full_clean": false, "gitignore": true, "graph_mtime_ns": 1798498586397394311, "graph_size": 4664172, "html_present": true, "no_cluster": false, "rcfile": "", "scan_digest": "a712a6c25edf7fccb4759bfb6f41e3a3", "scan_root": "/home/user/videosmto", "viz_node_limit": ""}
