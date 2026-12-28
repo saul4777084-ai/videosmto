@@ -330,6 +330,74 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 28 · ¿Qué le pasa a tu cuerpo si comes despacio durante 30 días?
+
+Composición `ComerDespacio30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/comer-despacio-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/comer-despacio-30-dias-efectos.mp4` · solo imagen:
+`out/comer-despacio-30-dias.mp4` · subtítulos aparte: `out/comer-despacio-30-dias.srt` (también van grabados) · texto para
+publicar: `out/comer-despacio-30-dias.txt` · guion con tiempos: `guiones/comer-despacio-30-dias.md`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/despacio/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_despacio.py public/despacio/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_despacio.sh                                      # imagen por tramos → out/comer-despacio-30-dias.mp4
+python3 tools/sintetizar_despacio.py                          # música + efectos + voz → out/comer-despacio-30-dias-final.mp4
+node tools/fotos_despacio.mjs carpeta 15                      # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma sentada a la mesa con un bol de arroz, brócoli y zanahoria; cada bocado vuela a la boca y se mastica; dentro, boca, estómago, intestino y cerebro.
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (come deprisa y, al decir «masticar», pasa a comer sin prisa) · 1 día (la saliva empieza a digerir en la boca; la comida baja al estómago en trozos pequeños) · 1 semana (señal del intestino al cerebro: «ya estás lleno»; un reloj muestra que el aviso tarda unos minutos y, comiendo despacio, llega a tiempo) · 2 semanas (contador de 22 estudios: el bol queda con más comida; el hambre de después no sube) · 1 mes (casi 60.000 personas: la mitad de obesidad; menos burbujas de aire en el estómago) · final (deja el tenedor entre bocados, sin pantallas, unos 20 minutos por comida y «¿COMES RÁPIDO O DESPACIO?»).
+
+- Plazos orientativos. Fuentes: Robinson y otros, AJCN 2014 (22 estudios: se come menos sin más hambre después); Kokkinos y otros, JCEM 2010 (más PYY y GLP-1 al comer despacio); Hurst y Fukuda, BMJ Open 2018 (59.717 personas: obesidad 21,5 % frente a 44,8 %; asociación, no causa).
+- Pose de comer (sube el tenedor en cada bocado y mastica) y dónde están boca, estómago, intestino y cerebro: `src/videos/despacio/pose.ts`.
+- Música tranquila a 76 ppm; mordiscos sincronizados con cada masticación, tragos, tictac del reloj y efectos para cada dato.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_despacio.py` (luego vuelve a generar la voz y `tools/voz_despacio.py`) |
+| Qué tomas tiene cada escena | `src/videos/despacio/plan.json` |
+| Cámaras, luces y animación | `src/videos/despacio/tomas.tsx` |
+| Poses | `src/videos/despacio/pose.ts` |
+| Comida, bol, tenedor, reloj, señal, burbujas y colores | `src/videos/despacio/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/despacio/hud.tsx` |
+| Música y efectos | `tools/sintetizar_despacio.py` |
+
+# Vídeo 27 · ¿Qué le pasa a tus ojos si sigues la regla 20-20-20 durante 30 días?
+
+Composición `Ojos30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/regla-20-20-20-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/regla-20-20-20-30-dias-efectos.mp4` · solo imagen:
+`out/regla-20-20-20-30-dias.mp4` · subtítulos aparte: `out/regla-20-20-20-30-dias.srt` (también van grabados) · texto para
+publicar: `out/regla-20-20-20-30-dias.txt` · guion con tiempos: `guiones/regla-20-20-20-30-dias.md`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/ojos/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_ojos.py public/ojos/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_ojos.sh                                      # imagen por tramos → out/regla-20-20-20-30-dias.mp4
+python3 tools/sintetizar_ojos.py                          # música + efectos + voz → out/regla-20-20-20-30-dias-final.mp4
+node tools/fotos_ojos.mjs carpeta 15                      # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma sentada frente a su pantalla, tecleando; cada 20 minutos aparta la vista hacia una ventana lejana; dentro, el ojo en primer plano con el músculo que enfoca y la lágrima.
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (la regla: 20 minutos, 6 metros, 20 segundos) · 1 día (primer plano del ojo: parpadea la mitad; el anillo del músculo que enfoca de cerca se queda tenso en rojo) · 1 semana (mira por la ventana y el músculo se relaja en verde; vuelve a parpadear y la lágrima cubre el ojo) · 2 semanas (29 personas, día 14: bajan cansancio y sequedad; al final del día la vista descansa) · 1 mes (sin la regla, las molestias vuelven en una semana; la clave es el hábito de cada día) · final (aviso cada 20 minutos, pantalla a un brazo, ve al oculista si sigue y «¿CUÁNTAS HORAS DE PANTALLA?»).
+
+- Plazos orientativos. Fuentes: Talens-Estarelles y otros, Contact Lens & Anterior Eye 2023 (29 usuarios, 2 semanas: menos fatiga visual y ojo seco; los síntomas volvieron una semana después de dejar la regla); frente a una pantalla se parpadea aproximadamente la mitad.
+- Pose de teclear, cuándo mira lejos, parpadeos y posición de la pantalla: `src/videos/ojos/pose.ts`.
+- Música tranquila a 84 ppm; tecleo, parpadeos sincronizados, avisos y efectos para cada dato.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_ojos.py` (luego vuelve a generar la voz y `tools/voz_ojos.py`) |
+| Qué tomas tiene cada escena | `src/videos/ojos/plan.json` |
+| Cámaras, luces y animación | `src/videos/ojos/tomas.tsx` |
+| Poses | `src/videos/ojos/pose.ts` |
+| Mesa, pantalla, ventana, mirada, músculo, lágrimas, aviso y colores | `src/videos/ojos/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/ojos/hud.tsx` |
+| Música y efectos | `tools/sintetizar_ojos.py` |
+
 # Vídeo 26 · ¿Qué le pasa a tu cuerpo si comes un puñado de frutos secos al día durante 30 días?
 
 Composición `FrutosSecos30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
