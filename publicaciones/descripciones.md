@@ -1238,3 +1238,15 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   más de 1.600 científicos alemanes con los expedientes «limpiados»; la URSS se llevó a más de 2.000 especialistas
   en la noche del 22/10/1946 (Operación Osoaviajim); en Huntsville (Alabama) su equipo diseñó el Saturno V, que lanzó
   el Apolo 11 desde Florida el 16/7/1969. El expediente del vídeo es una recreación.
+
+## reel-cuba-eeuu.mp4 — «¿Qué pasaría si Estados Unidos y Cuba se enfrentaran?»
+> 🇺🇸🇨🇺 Cuba está a solo 150 km de Estados Unidos… y ya estuvieron a punto dos veces: Bahía de Cochinos y la crisis de los misiles 😳 Hoy la diferencia es gigantesca, pero una guerra así costaría miles de vidas a los dos lados del estrecho. ¿Tú qué crees que pasaría? Comenta 👇
+> #Cuba #EstadosUnidos #QuePasariaSi #CrisisDeLosMisiles #BahiaDeCochinos #Guantanamo #Historia #Geopolitica #Mapas #Curiosidades
+- Voz de Gerardo (ElevenLabs), ~88 s, mapa realista (satélite Sentinel-2), sin avatar. Escenario hipotético, tono neutral.
+- Datos: Cayo Hueso está a unos 145-150 km (90 millas) de la costa cubana; Bahía de Cochinos (17-19/4/1961): unos
+  1.400 exiliados de la Brigada 2506, entrenados por la CIA, derrotados en 3 días; crisis de los misiles (16-28/10/1962,
+  «13 días»): misiles soviéticos R-12 en San Cristóbal (Pinar del Río), ~2.000 km de alcance, y cuarentena naval de EE. UU.;
+  población: EE. UU. ~340 millones (2024), Cuba ~10 millones; fuerzas (IISS Military Balance 2024): EE. UU. ~1,3 millones
+  en activo y 11 portaaviones, Cuba ~49.000 en activo, sin portaaviones, y una Milicia de Tropas Territoriales de
+  ~1 millón; Guantánamo arrendada a EE. UU. desde 1903; éxodo del Mariel (abril-octubre 1980): ~125.000 cubanos.
+  El anillo del bloqueo naval y el del «dominio del mar» son ilustrativos.

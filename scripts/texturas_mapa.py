@@ -71,6 +71,7 @@ REGIONES = {
     "nuevo_mexico": (8, 51, 101, 6, 4),  # Roswell: el rancho Foster (Corona), Alamogordo, White Sands y El Paso
     "area51": (9, 90, 198, 4, 4),  # Área 51: Groom Lake, Rachel y Las Vegas (Nevada)
     "alemania": (8, 134, 81, 5, 5),  # Paperclip: Peenemünde (Usedom), Nordhausen (Mittelwerk) y Berlín
+    "cuba": (8, 67, 108, 9, 6),  # Cuba entera, Cayo Hueso y Miami: Bahía de Cochinos, Mariel, Guantánamo, Sierra Maestra
 }
 
 
