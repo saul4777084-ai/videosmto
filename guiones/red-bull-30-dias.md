@@ -6,8 +6,9 @@ El minuto:segundo indica cuándo empieza cada frase en el vídeo.
 
 > Plazos orientativos; cada persona es distinta. Una lata de 250 ml: 80 mg de cafeína y 27 g de azúcar (etiqueta del fabricante).
 > Fuentes: Grasser y col., Eur J Nutr 2014 (tras una lata, en jóvenes sanos subieron la tensión y el pulso);
-> Juliano y Griffiths, Psychopharmacology 2004 (abstinencia de cafeína: dolor de cabeza y cansancio; empieza a las 12-24 h y dura de 2 a 9 días);
+> Juliano y Griffiths, Psychopharmacology 2004 (abstinencia de cafeína: dolor de cabeza, cansancio y mal humor; empieza a las 12-24 h y dura de 2 a 9 días);
 > OMS, guía de azúcares 2015 (menos del 10 % de la energía y, idealmente, menos del 5 %: unos 25 g al día); vida media de la cafeína: unas 5 horas, según la persona.
+> Clark y Landolt, Sleep Med Rev 2017 (la cafeína acorta el sueño y lo hace más ligero).
 
 ## INTRODUCCIÓN  ·  0:00.0 – 0:11.9
 
