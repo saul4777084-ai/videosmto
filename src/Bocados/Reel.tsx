@@ -37,6 +37,12 @@ export const COLORES: Record<Quien, [string, string, string]> = {
   yeti: ["#ff9a76", "#cf3d55", "#ffd23f"],
   trex: ["#33d6b8", "#0c6a7c", "#ff5fa2"],
   sol: ["#6a58ea", "#281c80", "#ff8a1f"],
+  vampiro: ["#ff7a88", "#a81a44", "#ffd23f"],
+  pirata: ["#5cc8fa", "#1a6fc0", "#ffd23f"],
+  castor: ["#ffdf7a", "#e89a24", "#3b6bff"],
+  gorila: ["#a8e667", "#2f9444", "#ffd23f"],
+  cocodrilo: ["#ffb873", "#e2592c", "#ffd23f"],
+  inodoro: ["#6fe6da", "#128a9c", "#ff6f8d"],
 };
 
 const Fondo: React.FC<{ q: Quien; f: number }> = ({ q, f }) => {

@@ -23,6 +23,14 @@ export const MEDIDAS: Record<Cosa, { w: number; h: number; migas: string[]; dent
   diamante: { w: 310, h: 270, migas: ["#9ff0ff", "#fff", "#53c8f5"], dentro: "#eaffff" },
   marte: { w: 310, h: 300, migas: ["#e0623a", "#a83a22", "#ffb08a"], dentro: "#ffb35c" },
   jupiter: { w: 360, h: 340, migas: ["#e8b98a", "#fff0d9", "#b8653f"], dentro: "#fff0d9" },
+  hamburguesa: { w: 310, h: 250, migas: ["#f2b04e", "#6cc24a", "#e0303f"], dentro: "#ffe2a6" },
+  coco: { w: 280, h: 270, migas: ["#7a4a2a", "#fff", "#a3683c"], dentro: "#ffffff" },
+  tronco: { w: 390, h: 190, migas: ["#b9763c", "#ffdca0", "#7a4a2a"], dentro: "#ffdca0" },
+  ladrillo: { w: 350, h: 190, migas: ["#d9552f", "#a83a20", "#ff9a70"], dentro: "#ff9a70" },
+  candado: { w: 350, h: 240, migas: ["#ffc21f", "#d98f10", "#cfd8ea"], dentro: "#fff0b0" },
+  yunque: { w: 390, h: 230, migas: ["#5b6480", "#3b4260", "#cfd8ea"], dentro: "#cfd8ea" },
+  caja: { w: 310, h: 280, migas: ["#4a8f7a", "#cfd8ea", "#ffd23f"], dentro: "#cfd8ea" },
+  auto: { w: 420, h: 230, migas: ["#e0303f", "#9ff0ff", "#3b4666"], dentro: "#cfd8ea" },
 };
 
 const Carita: React.FC<{ x: number; y: number; s?: number; miedo: boolean | null }> = ({ x, y, s = 1, miedo }) => miedo === null ? null : (
@@ -202,6 +210,73 @@ const DIBUJOS: Record<Cosa, (miedo: boolean | null) => React.ReactNode> = {
       <circle r={168} fill="none" {...L} />
     </>
   ),
+  hamburguesa: () => (
+    <>
+      <path d="M-142 62 H142 Q148 120 100 122 H-100 Q-148 120 -142 62 Z" fill="#e39a3a" {...L} />
+      <path d="M-152 26 H152 Q162 70 138 72 H-138 Q-162 70 -152 26 Z" fill="#7a3f22" {...L} />
+      <path d="M-150 8 H150 L110 34 L84 60 L50 34 H-20 L-54 58 L-86 34 H-130 Z" fill="#ffd23f" {...L} strokeWidth={9} />
+      <path d="M-146 -16 H146 V8 H-146 Z" fill="#e0303f" {...L} strokeWidth={9} />
+      <path d="M-154 -30 Q-130 6 -104 -12 Q-78 10 -52 -10 Q-26 10 0 -10 Q26 10 52 -10 Q78 10 104 -12 Q130 6 154 -30 Z" fill="#6cc24a" {...L} strokeWidth={9} />
+      <path d="M-148 -28 Q-150 -122 0 -124 Q150 -122 148 -28 Z" fill="#f2b04e" {...L} /><path d="M-112 -62 Q-92 -96 -40 -102" stroke="#ffe2a6" strokeWidth={15} fill="none" strokeLinecap="round" />
+      {[[-30, -78, 20], [30, -96, -20], [70, -66, 40], [14, -56, 0], [108, -54, 60], [-76, -50, -30]].map(([x, y, a]) => <ellipse key={x} cx={x} cy={y} rx={12} ry={7} transform={`rotate(${a} ${x} ${y})`} fill="#fff3d0" stroke={TINTA} strokeWidth={4} />)}
+    </>
+  ),
+  coco: () => (
+    <>
+      <ellipse rx={138} ry={132} fill="#7a4a2a" {...L} /><path d="M-96 78 Q0 138 104 70 Q80 126 0 126 Q-70 124 -96 78" fill="#54301a" />
+      {[[-90, -40, 60], [-40, -80, 84], [-104, 20, 70], [-30, 90, 90], [30, 40, 60], [-60, 40, 60], [20, -106, 60]].map(([x, y, w]) => <path key={x} d={`M${x} ${y} q${w / 2} -16 ${w} 2`} fill="none" stroke="#a3683c" strokeWidth={9} strokeLinecap="round" />)}
+      {[[66, -46], [104, -8], [62, 6]].map(([x, y]) => <ellipse key={x} cx={x} cy={y} rx={15} ry={18} fill="#2e180c" />)}
+      {[[-60, -122, -20], [20, -136, 8], [92, -104, 30], [-126, 50, -100], [60, 122, 150]].map(([x, y, a]) => <path key={x} transform={`translate(${x} ${y}) rotate(${a})`} d="M-10 6 L-14 -14 M0 4 L2 -18 M10 6 L16 -12" {...l} strokeWidth={6} />)}
+    </>
+  ),
+  tronco: () => (
+    <>
+      <path d="M-160 -88 H160 Q196 -80 196 0 Q196 80 160 88 H-160 Z" fill="#8a5630" {...L} />
+      <path d="M-120 -50 H-10 M30 -56 H140 M-60 -12 H90 M124 -14 H170 M-116 30 H-30 M20 36 H150 M-60 62 H60" stroke="#5c3518" strokeWidth={11} strokeLinecap="round" />
+      <path d="M40 -86 Q46 -122 88 -124 L104 -92" fill="#8a5630" {...L} /><path d="M92 -118 Q130 -150 150 -116 Q124 -96 92 -118" fill="#6cc24a" {...L} strokeWidth={8} />
+      <ellipse cx={-160} rx={35} ry={88} fill="#ffdca0" {...L} /><ellipse cx={-160} rx={21} ry={58} fill="none" stroke="#c98a4b" strokeWidth={7} /><ellipse cx={-160} rx={8} ry={26} fill="none" stroke="#c98a4b" strokeWidth={7} />
+    </>
+  ),
+  ladrillo: () => (
+    <>
+      <path d="M-174 -50 L-130 -94 H174 V46 L132 92 H-174 Z" fill="#d9552f" {...L} />
+      <path d="M-174 -50 L-130 -94 H174 L132 -50 Z" fill="#ff7f55" {...L} strokeWidth={8} /><path d="M132 -50 L174 -94 V46 L132 92 Z" fill="#a83a20" {...L} strokeWidth={8} />
+      {[-88, -10, 68].map((x) => <ellipse key={x} cx={x + 20} cy={-72} rx={26} ry={10} fill="#7a2412" stroke={TINTA} strokeWidth={6} />)}
+      <path d="M-140 -16 H-60 M40 60 H100 M-120 56 h30" stroke="#ff9a70" strokeWidth={12} strokeLinecap="round" />{[[-20, 10], [60, -10], [-100, 24], [8, 54]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={8} fill="#a83a20" />)}
+    </>
+  ),
+  candado: () => (
+    <>
+      <path d="M40 -66 H100 Q152 -66 152 0 Q152 66 100 66 H40" fill="none" stroke={TINTA} strokeWidth={56} /><path d="M40 -66 H100 Q152 -66 152 0 Q152 66 100 66 H40" fill="none" stroke="#cfd8ea" strokeWidth={31} /><path d="M60 -74 H100 Q144 -74 150 -30" fill="none" stroke="#fff" strokeWidth={8} strokeLinecap="round" />
+      <rect x={-174} y={-118} width={236} height={236} rx={36} fill="#ffc21f" {...L} /><path d="M-166 60 H54 V84 Q52 110 30 110 H-140 Q-164 110 -166 84 Z" fill="#d98f10" />
+      <path d="M-144 -76 Q-140 -92 -120 -92 H-50" stroke="#fff0b0" strokeWidth={15} fill="none" strokeLinecap="round" />
+      <circle cx={-56} cy={-12} r={27} fill={TINTA} /><path d="M-68 -6 L-78 54 H-34 L-44 -6 Z" fill={TINTA} />
+    </>
+  ),
+  yunque: () => (
+    <>
+      <path d="M-184 -108 H100 Q160 -104 192 -84 Q160 -30 70 -24 Q44 10 66 44 Q120 56 128 108 H-130 Q-122 56 -70 44 Q-48 10 -74 -24 H-160 Q-184 -30 -184 -60 Z" fill="#5b6480" {...L} />
+      <path d="M-184 -108 H100 Q160 -104 192 -84 H-184 Z" fill="#8f9ab8" {...L} strokeWidth={8} /><path d="M-122 84 H122 L128 108 H-130 Z" fill="#3b4260" /><path d="M-150 -60 H-20" stroke="#aab4cc" strokeWidth={13} strokeLinecap="round" />
+      <path d="M-20 -10 Q-34 14 -28 40" stroke="#8f9ab8" strokeWidth={12} fill="none" strokeLinecap="round" />
+    </>
+  ),
+  caja: () => (
+    <>
+      <path d="M-124 116 h44 v26 h-44 z M80 116 h44 v26 h-44 z" fill="#3b4260" {...L} />
+      <rect x={-153} y={-138} width={306} height={262} rx={26} fill="#4a8f7a" {...L} /><rect x={-122} y={-108} width={244} height={202} rx={16} fill="#6fbfa5" {...L} strokeWidth={9} />
+      <path d="M-104 -70 Q-102 -90 -80 -90 H-20" stroke="#c4f0e0" strokeWidth={12} fill="none" strokeLinecap="round" />
+      <circle cx={26} cy={-8} r={62} fill="#cfd8ea" {...L} />{Array.from({ length: 12 }, (_, k) => <path key={k} transform={`translate(26 -8) rotate(${k * 30})`} d="M0 -50 V-40" {...l} strokeWidth={6} />)}<circle cx={26} cy={-8} r={26} fill="#ffd23f" {...L} strokeWidth={8} /><path d="M26 -8 L42 -26" {...l} />
+      <path d="M-86 -34 V20" stroke={TINTA} strokeWidth={34} strokeLinecap="round" /><path d="M-86 -34 V20" stroke="#ffd23f" strokeWidth={15} strokeLinecap="round" />
+    </>
+  ),
+  auto: () => (
+    <>
+      <path d="M-120 -14 Q-80 -104 -30 -108 H50 Q100 -104 134 -14 Z" fill="#e0303f" {...L} /><path d="M-86 -20 Q-60 -78 -24 -82 H0 V-20 Z M20 -82 H46 Q76 -78 98 -20 H20 Z" fill="#9ff0ff" {...L} strokeWidth={8} />
+      <path d="M-206 52 V6 Q-200 -14 -160 -18 H150 Q204 -10 206 30 V52 Q204 66 190 66 H-190 Q-206 66 -206 52 Z" fill="#e0303f" {...L} /><path d="M-200 40 H200 V52 Q200 60 190 60 H-190 Q-200 60 -200 52 Z" fill="#a31c30" />
+      <circle cx={-182} cy={14} r={17} fill="#ffe06b" {...L} strokeWidth={7} /><path d="M192 6 v22" stroke="#ffb020" strokeWidth={14} strokeLinecap="round" /><path d="M36 4 h28" {...l} />
+      {[-116, 116].map((x) => <g key={x}><circle cx={x} cy={62} r={48} fill="#2b2f45" {...L} /><circle cx={x} cy={62} r={22} fill="#cfd8ea" {...L} strokeWidth={7} /></g>)}
+    </>
+  ),
 };
 
 export const Objeto: React.FC<{ o: Cosa; miedo?: boolean | null }> = ({ o, miedo = false }) => <>{DIBUJOS[o](miedo)}</>;
@@ -216,4 +291,5 @@ export const GafasDeSol: React.FC<{ y: number }> = ({ y }) => (
 export const CARA: Record<Cosa, [number, number, number]> = {
   malvavisco: [88, -10, 0.8], galleta: [62, 8, 0.85], casco: [-20, -24, 0.9], satelite: [0, -16, 0.8], meteorito: [38, -14, 0.95], cohete: [18, -10, 0.75], luna: [36, 2, 1.1], saturno: [26, -28, 1],
   dona: [0, 0, 1], hueso: [0, 0, 1], telescopio: [0, 0, 1], rover: [0, 0, 1], ovni: [0, 0, 1], diamante: [0, 0, 1], marte: [0, 0, 1], jupiter: [0, 0, 1],
+  hamburguesa: [0, 0, 1], coco: [0, 0, 1], tronco: [0, 0, 1], ladrillo: [0, 0, 1], candado: [0, 0, 1], yunque: [0, 0, 1], caja: [0, 0, 1], auto: [0, 0, 1],
 };

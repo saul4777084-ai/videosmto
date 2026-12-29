@@ -3,15 +3,16 @@ import { random } from "remotion";
 import { TINTA } from "./Objetos";
 import { BocaMuelas, Dientes, Diente, Ficha, fila, L, l, Ojo, Pose, Sudor, Traje } from "./Partes";
 import { FICHAS2 } from "./Personajes2";
+import { FICHAS3 } from "./Personajes3";
 import { Quien } from "./tiempo";
 
 export type { Animo, Pose } from "./Partes";
 // los que comen de frente (agujero negro y Sol) no llevan ficha
-export type Gigante = "agujero" | "sol";
+export type Gigante = "agujero" | "sol" | "inodoro";
 export type DePerfil = Exclude<Quien, Gigante>;
-export const esGigante = (q: Quien): q is Gigante => q === "agujero" || q === "sol";
+export const esGigante = (q: Quien): q is Gigante => q === "agujero" || q === "sol" || q === "inodoro";
 
-const FICHAS1: Record<Exclude<DePerfil, keyof typeof FICHAS2>, Ficha> = {
+const FICHAS1: Record<Exclude<DePerfil, keyof typeof FICHAS2 | keyof typeof FICHAS3>, Ficha> = {
   astronauta: {
     morro: 700, piel: "#ffc79a", boca: "#7a1535", punta: false, sudor: [500, 330],
     sup: fila(424, 5, 52, 56), inf: fila(424, 5, 50, 50),
@@ -182,7 +183,8 @@ const FICHAS1: Record<Exclude<DePerfil, keyof typeof FICHAS2>, Ficha> = {
   },
 };
 
-const ficha = (q: DePerfil): Ficha => (q in FICHAS2 ? FICHAS2[q as keyof typeof FICHAS2] : FICHAS1[q as keyof typeof FICHAS1]);
+const FICHAS: Record<DePerfil, Ficha> = { ...FICHAS1, ...FICHAS2, ...FICHAS3 };
+const ficha = (q: DePerfil): Ficha => FICHAS[q];
 export const conColmillos = (q: Quien) => !esGigante(q) && ficha(q).punta;
 
 const BIS = [360, 600] as const;
@@ -213,7 +215,7 @@ export const Personaje: React.FC<{ quien: DePerfil; pose: Pose; children?: React
       const x1 = lista[lista.length - 1][0] + lista[lista.length - 1][1] + 8;
       return <path d={`M${x0} ${y - 14 * s} V${y + G * 0.7 * s} ${lista.map(([x, w]) => `L${x} ${y + (G + 5) * s} Q${x + w / 2} ${y + (G - 11) * s} ${x + w} ${y + (G + 5) * s}`).join(" ")} L${x1} ${y + G * 0.7 * s} V${y - 14 * s} Z`} fill={enc} {...L} strokeWidth={7} />;
     };
-    const baja = (lista: Diente[], extra: number): Diente[] => lista.map(([x, w, h]) => [x, w, h + extra]);
+    const baja = (lista: Diente[], extra: number): Diente[] => lista.map(([x, w, h, tipo]) => [x, w, h + extra, tipo]);
     return (
       <g>
         <F.Cuerpo pose={pose} />

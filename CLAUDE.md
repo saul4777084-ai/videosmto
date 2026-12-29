@@ -82,6 +82,8 @@
   Episodio 2 (`episodio2.json`, composición `ReelMuelas2`): abuela, perro, unicornio, yeti, T. rex y el Sol
   (`Personajes2.tsx`; piezas comunes en `Partes.tsx`). Episodio nuevo: JSON + `crearEpisodio` en `tiempo.ts` + `PULSOS` y final
   propio en `ReelMuelas.tsx` + `Root.tsx`. El campeón final come de frente (`esGigante`). Cada episodio, con personajes y objetos nuevos.
+  Episodio 3 (`ReelMuelas3`, `Personajes3.tsx`): el usuario lo pidió «que no tenga que ver con planetas ni nada del espacio»: vampiro,
+  pirata, castor, gorila, cocodrilo y un inodoro campeón; fondo de rayos (`FondoRayos`), mesa de madera y objetos cotidianos.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 

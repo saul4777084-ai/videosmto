@@ -53,6 +53,10 @@ if N == "2":  # episodio 2: más saltarín y en mayor
     PATRON = [0, None, 7, None, 12, None, 7, 4, 0, None, 7, None, 9, None, 7, 5]
     MELO = [16, None, 19, None, None, 16, None, 12, None, 14, None, 16, None, 19, 21, None]
     ACORDES = [0, 5, -3, 7]
+if N == "3":  # episodio 3: marcha cómica de circo
+    PATRON = [0, None, None, None, 7, None, None, 7, 0, None, None, None, 7, None, 11, None]
+    MELO = [12, None, 11, 12, 16, None, 12, None, 19, None, 18, 19, 16, None, 12, 7]
+    ACORDES = [0, 7, 5, 0]
 paso = 3.75
 for k in range(int(fin_juego / paso)):
     f = k * paso
@@ -72,7 +76,8 @@ for k in range(int(fin_juego / paso)):
 
 # ---------- voces inventadas ----------
 VOZ = {"astronauta": (190, (650, 1100, 2500)), "chimpance": (330, (800, 1500, 2900)), "marciano": (430, (500, 1900, 3300)), "robot": (150, (600, 1200, 2400)), "tiburon": (85, (380, 850, 1900)), "agujero": (48, (180, 420, 900)),
-       "abuela": (270, (750, 1700, 2900)), "perro": (210, (620, 1250, 2500)), "unicornio": (380, (900, 1800, 3100)), "yeti": (100, (420, 900, 2000)), "trex": (62, (320, 760, 1800)), "sol": (58, (240, 560, 1200))}
+       "abuela": (270, (750, 1700, 2900)), "perro": (210, (620, 1250, 2500)), "unicornio": (380, (900, 1800, 3100)), "yeti": (100, (420, 900, 2000)), "trex": (62, (320, 760, 1800)), "sol": (58, (240, 560, 1200)),
+       "vampiro": (165, (520, 1050, 2600)), "pirata": (120, (600, 1000, 2300)), "castor": (300, (560, 1800, 3000)), "gorila": (82, (460, 820, 1900)), "cocodrilo": (70, (360, 900, 2100)), "inodoro": (92, (260, 520, 1100))}
 
 
 def voz(q, d, curva_tono, fuerza=1.0):
@@ -93,10 +98,11 @@ def voz(q, d, curva_tono, fuerza=1.0):
 
 
 MATERIAL = {"malvavisco": (220, 1500), "galleta": (1300, 7000), "casco": (900, 6500), "satelite": (1500, 9000), "meteorito": (300, 4200), "cohete": (500, 7500), "luna": (260, 3600), "saturno": (400, 5000),
-            "dona": (240, 1800), "hueso": (1100, 6500), "telescopio": (1300, 8500), "rover": (700, 7500), "ovni": (900, 8500), "diamante": (3000, 12000), "marte": (260, 3800), "jupiter": (200, 2600)}
-METAL = {"casco", "satelite", "cohete", "telescopio", "rover", "ovni"}
-BLANDO = {"malvavisco", "dona"}
-GIGANTES = {"agujero", "sol"}
+            "dona": (240, 1800), "hueso": (1100, 6500), "telescopio": (1300, 8500), "rover": (700, 7500), "ovni": (900, 8500), "diamante": (3000, 12000), "marte": (260, 3800), "jupiter": (200, 2600),
+            "hamburguesa": (260, 1900), "coco": (700, 4800), "tronco": (350, 3600), "ladrillo": (420, 5200), "candado": (1300, 9000), "yunque": (600, 7000), "caja": (500, 6500), "auto": (400, 7000)}
+METAL = {"casco", "satelite", "cohete", "telescopio", "rover", "ovni", "candado", "yunque", "caja", "auto"}
+BLANDO = {"malvavisco", "dona", "hamburguesa"}
+GIGANTES = {"agujero", "sol", "inodoro"}
 
 
 def bocado(o):
@@ -164,6 +170,19 @@ def espiral(d):  # el agujero negro sorbe
     return norm(x + 0.9 * n) * np.minimum(1, (d - t) / 0.03)
 
 
+def cisterna(d):  # el inodoro: chorro que gira y gorgoteo final
+    t = t_(d)
+    u = t / d
+    agua = norm(filtro(ruido(d), "bandpass", [250, 3200])) * np.sin(np.pi * np.minimum(1, u * 0.62 + 0.1)) * (0.75 + 0.25 * np.sin(2 * np.pi * (5 + 9 * u) * t))
+    x = 0.9 * agua
+    for i0 in np.arange(d * 0.35, d - 0.1, 0.085):  # glu, glu, glu
+        tt = t_(0.09)
+        g = np.sin(2 * np.pi * np.cumsum(170 + 90 * rng.random() + 2600 * tt) / SR) * np.sin(np.pi * tt / 0.09)
+        i = int(i0 * SR)
+        x[i:i + len(g)] += 0.8 * g[: len(x) - i]
+    return norm(x) * np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.05)
+
+
 silencio = []  # tramos donde la música se aparta
 esc = [523, 587, 659, 784, 880, 1047]
 racha = 0
@@ -179,7 +198,7 @@ for i, p in enumerate(P):
             pon(efectos, mandibula() if MUELAS else silbido(0.4), a - (8 if MUELAS else 0), 0.95 if MUELAS else 0.42, 0 if MUELAS else -0.3)
         pon(efectos, voz(q, 0.42, [1, 1.25, 1.1]), a + 4, 0.3, -0.3)
     if q in GIGANTES:
-        pon(efectos, espiral(d), toque, 0.5)
+        pon(efectos, cisterna(d) if q == "inodoro" else espiral(d), toque, 0.5)
         pon(efectos, golpe(110, 30, 0.7), des, 0.95)
         pon(efectos, voz(q, 0.7, [1, 1.4, 0.9]), des + 6, 0.4)
         pon(efectos, campanita([523, 784, 1047]), des + 3, 0.16, 0.3)
@@ -215,7 +234,7 @@ for i, p in enumerate(P):
 
 # ---------- final ----------
 F = fin_juego
-pon(efectos, espiral(34 / 30), F, 0.7)
+pon(efectos, cisterna(1.5) if N == "3" else espiral(34 / 30), F, 0.7)
 pon(efectos, golpe(120, 26, 1.0), F + 34, 1.0)
 pon(efectos, campanita([523, 659, 784, 1047, 1319], 0.09), F + 40, 0.26)
 t = t_(0.62)  # ¡burp!

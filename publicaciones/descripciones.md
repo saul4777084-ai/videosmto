@@ -1313,6 +1313,12 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 - Sin voz y sin avatar, 50 s. Es humor; el único dato es real y aproximado: la superficie del Sol ronda los 5.500 °C.
 - Personajes, objetos, música y efectos hechos por código.
 
+## reel-mordiscos-muelas-3.mp4 — «¿Quién muerde más fuerte?» (sin nada de espacio): vampiro, pirata, castor, gorila, cocodrilo e inodoro
+> 🚽🦷 ¡Un INODORO con muelas les ganó a todos! 🧛🏴‍☠️🦫🦍🐊 El vampiro no pudo ni con un coco 🥥😂 ¿Qué le tiro ahora? Comenta 👇
+> #Muelas #Dientes #Vampiro #Pirata #Castor #Gorila #Cocodrilo #Inodoro #Animacion #Humor
+- Sin voz y sin avatar, 50 s. Es humor: no lleva datos reales.
+- Personajes, objetos, música y efectos hechos por código.
+
 ## reel-cuba_libre.mp4 — «¿Qué pasaría si Trump "liberara" Cuba?»
 > 🇨🇺🔓 ¿Y si se acabara el embargo y cayera el régimen? Ni siquiera Trump podría hacerlo solo… Vuelos de una hora desde Miami, turismo disparado, un millón de cubanos que podrían volver… y casi 6.000 propiedades reclamadas 😳 ¿Veremos una Cuba sin embargo? Comenta 👇
 > #Cuba #Trump #EstadosUnidos #Embargo #QuePasariaSi #Miami #LaHabana #Geopolitica #Mapas #Curiosidades

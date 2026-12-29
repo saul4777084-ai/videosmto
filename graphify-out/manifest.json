@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1798498534.5766678,
-    "seen": 1798498586.659412,
-    "ast_hash": "8d11a5c785ce30f7280abb4abae2caef",
+    "mtime": 1798502696.0439243,
+    "seen": 1798502825.7632558,
+    "ast_hash": "4defad73f78708c057ef09e2e4d6a7a6",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798498321.9848511,
-    "seen": 1798498338.1306007,
-    "ast_hash": "eea2b2a4d01dd474e2d267e86ae606dd",
+    "mtime": 1798502822.7955954,
+    "seen": 1798502825.7635655,
+    "ast_hash": "87aa849e070c4a7dfaf09e1496a4c76d",
     "semantic_hash": ""
   },
   "README.md": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1798498534.5733924,
-    "seen": 1798498586.6598027,
-    "ast_hash": "e59d6c7f67f1d7fb75c3a80860ce4f0a",
+    "mtime": 1798502822.7950845,
+    "seen": 1798502825.7635753,
+    "ast_hash": "19af7be1e1e2f32f1aa3571e7c4b940a",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -11670,9 +11670,9 @@
     "semantic_hash": ""
   },
   "scripts/audio_bocados.py": {
-    "mtime": 1798498177.5951366,
-    "seen": 1798498338.1294768,
-    "ast_hash": "3969b708c883162edc1a0ab953a02dff",
+    "mtime": 1798502696.044151,
+    "seen": 1798502825.7626104,
+    "ast_hash": "86ec18d6d0878466ed982fc2acdc6d93",
     "semantic_hash": ""
   },
   "scripts/sintesis.py": {
@@ -11682,21 +11682,21 @@
     "semantic_hash": ""
   },
   "src/Bocados/Objetos.tsx": {
-    "mtime": 1798498177.5928786,
-    "seen": 1798498338.1296103,
-    "ast_hash": "5da950721d92a5a02692d9c5190f5c0f",
+    "mtime": 1798502696.04235,
+    "seen": 1798502825.762735,
+    "ast_hash": "583e63ec4016c74bfcdbb51b300429ef",
     "semantic_hash": ""
   },
   "src/Bocados/Personajes.tsx": {
-    "mtime": 1798498203.4237034,
-    "seen": 1798498338.1296155,
-    "ast_hash": "b47ee2f43e859761eb7407e571470ab5",
+    "mtime": 1798502716.962011,
+    "seen": 1798502825.7627397,
+    "ast_hash": "d62921fa700f0d36eb3f99bf3d763550",
     "semantic_hash": ""
   },
   "src/Bocados/Reel.tsx": {
-    "mtime": 1798498274.3713636,
-    "seen": 1798498338.129621,
-    "ast_hash": "accb98c920d23b34eb7b83f3695d2e38",
+    "mtime": 1798502696.041639,
+    "seen": 1798502825.7627473,
+    "ast_hash": "93bc1dfff064aa51d9ab05fe4dfbf70d",
     "semantic_hash": ""
   },
   "src/Bocados/episodio1.json": {
@@ -11706,9 +11706,9 @@
     "semantic_hash": ""
   },
   "src/Bocados/tiempo.ts": {
-    "mtime": 1798498177.3493798,
-    "seen": 1798498338.1296282,
-    "ast_hash": "7e38bea3cf159eada87f2993091b075c",
+    "mtime": 1798502696.0406046,
+    "seen": 1798502825.7627556,
+    "ast_hash": "3d0c1cb3af1450a367febf366e852210",
     "semantic_hash": ""
   },
   "src/InventosJapon11/guion.json": {
@@ -11808,9 +11808,9 @@
     "semantic_hash": ""
   },
   "src/Bocados/ReelMuelas.tsx": {
-    "mtime": 1798498177.5944963,
-    "seen": 1798498338.129623,
-    "ast_hash": "6c5f6df4b05964fdc41d5d0c87823fa4",
+    "mtime": 1798502794.0093756,
+    "seen": 1798502825.7627492,
+    "ast_hash": "19af239b857c92ec0d3caffd879448a1",
     "semantic_hash": ""
   },
   "public/bocados/audio1-muelas.wav": {
@@ -11820,9 +11820,9 @@
     "semantic_hash": ""
   },
   "src/Bocados/Partes.tsx": {
-    "mtime": 1798498203.4238088,
-    "seen": 1798498338.1296124,
-    "ast_hash": "d133c8ac4b5ede11543894f6f2e137d9",
+    "mtime": 1798502696.0409198,
+    "seen": 1798502825.7627368,
+    "ast_hash": "7be6d6e530f4618b15dff050dd2d813c",
     "semantic_hash": ""
   },
   "src/Bocados/Personajes2.tsx": {
@@ -11925,6 +11925,30 @@
     "mtime": 1798498486.8493907,
     "seen": 1798498586.660872,
     "ast_hash": "4a3c8c72c622c9ffcc7f164e96b9995a",
+    "semantic_hash": ""
+  },
+  "src/Bocados/Personajes3.tsx": {
+    "mtime": 1798502767.939889,
+    "seen": 1798502825.762744,
+    "ast_hash": "5648a14578722a373b1f21ca460c8526",
+    "semantic_hash": ""
+  },
+  "src/Bocados/episodio3.json": {
+    "mtime": 1798502696.0259619,
+    "seen": 1798502825.762754,
+    "ast_hash": "f58a126de846b399d3c624730ce06fd4",
+    "semantic_hash": ""
+  },
+  "public/bocados/audio3-muelas.wav": {
+    "mtime": 1798502697.839553,
+    "seen": 1798502825.7642896,
+    "ast_hash": "e1096783c4f1e195990acac054b66259",
+    "semantic_hash": ""
+  },
+  "videos/reel-cuba_libre.mp4": {
+    "mtime": 1798502490.3835456,
+    "seen": 1798502825.7644873,
+    "ast_hash": "be583408b5cc2b45e5c496d1656f299c",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {

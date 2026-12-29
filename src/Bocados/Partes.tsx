@@ -47,10 +47,12 @@ export const Sudor: React.FC<{ x: number; y: number; pose: Pose }> = ({ x, y, po
 };
 
 // ---------- dientes ----------
-export type Diente = [number, number, number]; // x, ancho, alto
-export const Dientes: React.FC<{ lista: Diente[]; arriba: boolean; punta: boolean; color?: string; pose: Pose; y: number }> = ({ lista, arriba, punta, color = "#fff", pose, y }) => (
+export type Diente = [number, number, number, ("p" | "oro" | "miel")?]; // x, ancho, alto y tipo (colmillo, de oro, de castor)
+export const Dientes: React.FC<{ lista: Diente[]; arriba: boolean; punta: boolean; color?: string; pose: Pose; y: number }> = ({ lista, arriba, punta: picos, color: base = "#fff", pose, y }) => (
   <>
-    {lista.map(([x, w, h], i) => {
+    {lista.map(([x, w, h, tipo], i) => {
+      const punta = picos || tipo === "p";
+      const color = tipo === "oro" ? "#ffd23f" : tipo === "miel" ? "#ffe9b0" : base;
       const s = arriba ? 1 : -1;
       const roto = pose.rotos && i >= lista.length - (arriba ? 2 : 1);
       const delante = i >= lista.length - 3;

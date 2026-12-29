@@ -1,0 +1,24 @@
+{
+  "marca": "¿QUIÉN MUERDE MÁS FUERTE?",
+  "personajes": { "vampiro": "VAMPIRO", "pirata": "PIRATA", "castor": "CASTOR", "gorila": "GORILA", "cocodrilo": "COCODRILO", "inodoro": "INODORO" },
+  "objetos": { "hamburguesa": "HAMBURGUESA", "coco": "COCO", "tronco": "TRONCO", "ladrillo": "LADRILLO", "candado": "CANDADO", "yunque": "YUNQUE", "caja": "CAJA FUERTE", "auto": "AUTO" },
+  "pruebas": [
+    { "quien": "vampiro", "objeto": "hamburguesa", "ok": true, "entra": 16, "aprieta": 16, "fin": 26 },
+    { "quien": "vampiro", "objeto": "coco", "ok": false, "entra": 20, "aprieta": 44, "fin": 50 },
+    { "quien": "pirata", "objeto": "hamburguesa", "ok": true, "entra": 24, "aprieta": 10, "fin": 22 },
+    { "quien": "pirata", "objeto": "coco", "ok": true, "entra": 20, "aprieta": 22, "fin": 26 },
+    { "quien": "pirata", "objeto": "tronco", "ok": false, "entra": 20, "aprieta": 48, "fin": 46 },
+    { "quien": "castor", "objeto": "coco", "ok": true, "entra": 24, "aprieta": 12, "fin": 22 },
+    { "quien": "castor", "objeto": "tronco", "ok": true, "entra": 20, "aprieta": 22, "fin": 28 },
+    { "quien": "castor", "objeto": "ladrillo", "ok": false, "entra": 20, "aprieta": 50, "fin": 46 },
+    { "quien": "gorila", "objeto": "tronco", "ok": true, "entra": 24, "aprieta": 10, "fin": 22 },
+    { "quien": "gorila", "objeto": "ladrillo", "ok": true, "entra": 20, "aprieta": 24, "fin": 26 },
+    { "quien": "gorila", "objeto": "candado", "ok": false, "entra": 20, "aprieta": 52, "fin": 46 },
+    { "quien": "cocodrilo", "objeto": "candado", "ok": true, "entra": 24, "aprieta": 14, "fin": 24 },
+    { "quien": "cocodrilo", "objeto": "yunque", "ok": true, "entra": 20, "aprieta": 32, "fin": 26 },
+    { "quien": "cocodrilo", "objeto": "caja", "ok": false, "entra": 20, "aprieta": 60, "fin": 48 },
+    { "quien": "inodoro", "objeto": "caja", "ok": true, "entra": 30, "aprieta": 28, "fin": 26 },
+    { "quien": "inodoro", "objeto": "auto", "ok": true, "entra": 22, "aprieta": 34, "fin": 34 }
+  ],
+  "final": 150
+}

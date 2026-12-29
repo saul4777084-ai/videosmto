@@ -4,9 +4,10 @@ import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, random, spring, staticFile, useCurrentFrame } from "remotion";
 import { AgujeroNegro, Animo, boca, conColmillos, DePerfil, esGigante, Personaje, Pose } from "./Personajes";
 import { Sol } from "./Personajes2";
+import { Inodoro } from "./Personajes3";
 import { MEDIDAS, Objeto, TINTA } from "./Objetos";
 import { COLORES, estrella, FUENTE, Grietas, Mordido, tramo, useFuente } from "./Reel";
-import { Cosa, COSAS, EP1, EP2, Episodio, NOMBRES, PERDIDOS, Prueba, Quien } from "./tiempo";
+import { Cosa, COSAS, EP1, EP2, EP3, Episodio, NOMBRES, PERDIDOS, Prueba, Quien } from "./tiempo";
 
 // El personaje se dibuja mirando a la derecha y aquí se refleja: queda a la derecha de la pantalla, mirando a la izquierda.
 const E = 0.93;
@@ -22,7 +23,7 @@ const Y = (y: number) => TY + y * E;
 const contacto = (q: Quien, o: Cosa) => {
   const pico = conColmillos(q);
   const d = boca(q) - 360 - 80;
-  const medio = MEDIDAS[o].h * KO * ({ cohete: 0.33, satelite: 0.36, ovni: 0.27, telescopio: 0.45, hueso: 0.44, diamante: 0.34 }[o as string] ?? 0.4) + (pico ? 72 : 70) - (pico ? 56 : 64);
+  const medio = MEDIDAS[o].h * KO * ({ cohete: 0.33, satelite: 0.36, ovni: 0.27, telescopio: 0.45, hueso: 0.44, diamante: 0.34, tronco: 0.45, ladrillo: 0.47, candado: 0.48, caja: 0.45, yunque: 0.44 }[o as string] ?? 0.4) + (pico ? 72 : 70) - (pico ? 56 : 64);
   return 2 * Math.asin(Math.min(0.6, medio / d));
 };
 
@@ -76,7 +77,7 @@ const pulso = (ep: Episodio) => {
   let suma = 0;
   return { dolor, fase: dolor.map((d) => (suma += 0.026 + d * 0.085)) };
 };
-const PULSOS: Record<number, ReturnType<typeof pulso>> = { 1: pulso(EP1), 2: pulso(EP2) };
+const PULSOS: Record<number, ReturnType<typeof pulso>> = { 1: pulso(EP1), 2: pulso(EP2), 3: pulso(EP3) };
 const latido = (FASE: number[], t: number, d: number) => {
   const k = Math.floor(t);
   const a = k < 0 ? 5 + 0.027 * k : FASE[Math.min(k, FASE.length - 1)];
@@ -111,6 +112,22 @@ const Fondo: React.FC<{ q: Quien; frame: number }> = ({ q, frame }) => {
       {Array.from({ length: 16 }, (_, i) => (
         <path key={i} transform={`translate(${random(`x${n}${i}`) * 1080} ${random(`y${n}${i}`) * 1360}) scale(${0.5 + random(`z${i}`) * 0.6 + 0.2 * Math.sin(frame * 0.12 + i)})`} d="M0 -22 Q3 -3 22 0 Q3 3 0 22 Q-3 3 -22 0 Q-3 -3 0 -22 Z" fill="#fff" opacity={0.55} />
       ))}
+    </g>
+  );
+};
+
+// fondo del episodio 3: rayos de circo y confeti (nada de estrellas)
+const FondoRayos: React.FC<{ q: Quien; frame: number }> = ({ q, frame }) => {
+  const [c1, c2] = COLORES[q];
+  return (
+    <g>
+      <defs><radialGradient id="fondoR" cx="0.5" cy="0.47" r="0.68"><stop offset="0" stopColor={c1} /><stop offset="1" stopColor={c2} /></radialGradient></defs>
+      <rect width={1080} height={1920} fill="url(#fondoR)" />
+      <g transform={`translate(540 900) rotate(${frame * 0.25})`}>{Array.from({ length: 12 }, (_, i) => <path key={i} transform={`rotate(${i * 30})`} d="M0 0 L-190 -1500 H190 Z" fill="#fff" opacity={0.12} />)}</g>
+      {Array.from({ length: 18 }, (_, i) => {
+        const y = (random(`cy${i}`) * 1500 + frame * (1.2 + random(`cv${i}`) * 1.6)) % 1500;
+        return <g key={i} transform={`translate(${random(`cx${i}`) * 1080 + Math.sin(frame * 0.05 + i) * 18} ${y - 40}) rotate(${frame * 2 + i * 50})`} opacity={0.6}>{i % 3 ? <rect x={-15} y={-6} width={30} height={12} rx={6} fill={i % 2 ? "#fff" : c2} /> : <circle r={10} fill="none" stroke="#fff" strokeWidth={6} />}</g>;
+      })}
     </g>
   );
 };
@@ -174,7 +191,7 @@ const Radiografia: React.FC<{ ep: Episodio; e: Estado; frame: number }> = ({ ep,
         {hoyo ? (
           <g transform={`translate(${RAD.w / 2} 190)`}>
             {[0, 1, 2, 3].map((k) => <ellipse key={k} rx={(70 + k * 92 + frame * 2.2) % 400} ry={((70 + k * 92 + frame * 2.2) % 400) * 0.24} fill="none" stroke={c} strokeWidth={5} opacity={0.35} />)}
-            <text textAnchor="middle" y={24} fontFamily={FUENTE} fontWeight={900} fontSize={66} fill={c}>{frame % 20 < 14 ? (e.p.quien === "sol" ? "¡¡5.500 °C!!" : "¿¿QUÉ ES??") : ""}</text>
+            <text textAnchor="middle" y={24} fontFamily={FUENTE} fontWeight={900} fontSize={66} fill={c}>{frame % 20 < 14 ? ({ sol: "¡¡5.500 °C!!", inodoro: "¿¿TIENE MUELAS??" }[e.p.quien as string] ?? "¿¿QUÉ ES??") : ""}</text>
           </g>
         ) : (
           [1, -1].map((s) =>
@@ -291,7 +308,7 @@ const Volando: React.FC<{ s: number; x: number; y: number }> = ({ s, x, y }) => 
   );
 };
 
-const Gigantes: React.FC<{ q: Quien; f: number; come: number; feliz: boolean; mira: number }> = ({ q, ...r }) => (q === "sol" ? <Sol {...r} /> : <AgujeroNegro {...r} muelas />);
+const Gigantes: React.FC<{ q: Quien; f: number; come: number; feliz: boolean; mira: number }> = ({ q, ...r }) => (q === "sol" ? <Sol {...r} /> : q === "inodoro" ? <Inodoro {...r} /> : <AgujeroNegro {...r} muelas />);
 
 // a la abuela se le sale la dentadura postiza, que se va castañeteando
 const Dentadura: React.FC<{ s: number; x: number; y: number }> = ({ s, x, y }) => {
@@ -306,6 +323,25 @@ const Dentadura: React.FC<{ s: number; x: number; y: number }> = ({ s, x, y }) =
         </g>
       ))}
     </g>
+  );
+};
+
+// al vampiro le salen murciélagos mareados
+const Murcielagos: React.FC<{ s: number; x: number; y: number }> = ({ s, x, y }) => {
+  if (s < 2) return null;
+  const ala = Math.sin(s * 1.5);
+  return (
+    <>
+      {[0, 1, 2].map((k) => {
+        const v = s - 2 - k * 4;
+        return v > 0 && (
+          <g key={k} transform={`translate(${x + 40 - v * [13, 19, 9][k] + Math.sin(v * 0.35 + k) * 34} ${y - 60 - v * [15, 9, 21][k]}) scale(${Math.min(1, v / 6) * [1.25, 1, 0.85][k]}) rotate(${Math.sin(v * 0.4) * 14})`} stroke={TINTA} strokeWidth={8} strokeLinejoin="round">
+            <path d={`M-16 0 Q-60 ${-50 * ala - 10} -112 ${-44 * ala} Q-98 ${10 - 20 * ala} -84 ${26 - 26 * ala} Q-66 8 -54 26 Q-40 10 -16 22 Z M16 0 Q60 ${-50 * ala - 10} 112 ${-44 * ala} Q98 ${10 - 20 * ala} 84 ${26 - 26 * ala} Q66 8 54 26 Q40 10 16 22 Z`} fill="#5a3f94" />
+            <path d="M-26 -18 L-24 -48 L-8 -32 H8 L24 -48 L26 -18 Q30 32 0 34 Q-30 32 -26 -18 Z" fill="#7a59c2" /><circle cx={-10} cy={-6} r={7} fill="#fff" strokeWidth={4} /><circle cx={10} cy={-6} r={7} fill="#fff" strokeWidth={4} /><path d="M-8 12 l4 9 l4 -9 l4 9 l4 -9" fill="#fff" strokeWidth={4} />
+          </g>
+        );
+      })}
+    </>
   );
 };
 
@@ -338,6 +374,7 @@ const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
   const abreM = e.nuevo && i ? 1 - Easing.inOut(Easing.quad)(tramo(f, 2, 12)) : 0;
   const tapa = Math.max(cierra, abreM);
   const quienM = cierra ? sig.quien : p.quien;
+  const mesa = ep.numero === 3 ? ["#f0bf82", "#ffe6c2", "#d1935a", "#b97a45"] : ["#cfc4f2", "#f2edff", "#b3a4e6", ""];
   const objeto = (
     <>
       {e.mordido ? <Mordido o={p.objeto} quien={p.quien} cara={false} /> : <><Objeto o={p.objeto} miedo={null} />{(p.ok || s < 0) && <Grietas o={p.objeto} u={p.ok ? u : u * 0.6} />}</>}
@@ -345,7 +382,7 @@ const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
   );
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>
-      <Fondo q={p.quien} frame={frame} />
+      {ep.numero === 3 ? <FondoRayos q={p.quien} frame={frame} /> : <Fondo q={p.quien} frame={frame} />}
       <g transform={`translate(${bx + sx} ${by + sy}) scale(${z}) translate(${-bx} ${-by})`}>
         {hoyo ? (
           <>
@@ -359,7 +396,7 @@ const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
           <g transform={`translate(${MX - e.px * E} ${TY}) scale(${-E} ${E})`}>
             <Personaje quien={p.quien as DePerfil} pose={e.pose}>
               <g transform={`translate(${boca(p.quien) - HONDO + (m.w / 2) * KO + e.ox - e.px} 600) rotate(${s >= 0 && !p.ok ? Math.sin(s * 0.9) * 6 * Math.exp(-s / 8) : 0})`}>
-                <Brazo x={(m.w / 2) * KO} />
+                <Brazo x={(m.w / 2) * KO * (p.objeto === "yunque" ? 0.45 : 1)} />
                 <g transform={`scale(${KO})`}>{objeto}</g>
               </g>
             </Personaje>
@@ -372,11 +409,12 @@ const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
           </g>
         )}
       </g>
-      <rect y={MESA} width={1080} height={520} fill="#cfc4f2" /><rect y={MESA} width={1080} height={16} fill="#f2edff" /><rect y={1800} width={1080} height={140} fill="#b3a4e6" /><path d={`M0 ${MESA} H1080`} stroke={TINTA} strokeWidth={12} />
+      <rect y={MESA} width={1080} height={520} fill={mesa[0]} /><rect y={MESA} width={1080} height={16} fill={mesa[1]} /><rect y={1800} width={1080} height={140} fill={mesa[2]} />{ep.numero === 3 && <path d="M940 1500 q60 20 160 0 M960 1620 q50 -22 140 0 M950 1730 q60 18 150 -4 M40 1850 q200 -24 420 0 M620 1870 q180 20 420 -8" stroke={mesa[3]} strokeWidth={10} fill="none" strokeLinecap="round" />}<path d={`M0 ${MESA} H1080`} stroke={TINTA} strokeWidth={12} />
       <Frasco n={derrotas + caidos} salto={1 + 0.5 * Math.exp(-ultimo / 3)} />
       <Radiografia ep={ep} e={e} frame={frame} />
       {!p.ok && <Volando s={s} x={bx} y={by} />}
       {!p.ok && p.quien === "abuela" && <Dentadura s={s} x={bx} y={by} />}
+      {!p.ok && p.quien === "vampiro" && <Murcielagos s={s} x={bx} y={by} />}
       <Titulo ep={ep} e={e} frame={frame} />
       {!p.ok && s >= 0 && s < 3 && <rect width={1080} height={1920} fill={s < 1 ? "#fff" : "#ff3d54"} opacity={0.6 - s * 0.15} />}
       <Mandibula c={tapa} punta={conColmillos(quienM)} />
@@ -470,11 +508,56 @@ const FinalSol: React.FC<{ ep: Episodio; f: number; frame: number }> = ({ ep, f,
   );
 };
 
+// el inodoro tira de la cadena y la pantalla entera se va por el desagüe
+const FinalInodoro: React.FC<{ ep: Episodio; f: number; frame: number }> = ({ ep, f, frame }) => {
+  const t = Easing.in(Easing.cubic)(tramo(f, 0, 34));
+  const cx = HOYO.x - 40;
+  const cy = HOYO.y + 62;
+  const ap = (a: number, d = 11) => spring({ frame: f - a, fps: 30, config: { damping: d, stiffness: 190 }, durationInFrames: 18 });
+  const eructo = f >= 76 && f < 98;
+  const s = f - 76;
+  const mastica = f > 34 && f < 70 ? 0.3 * Math.abs(Math.sin((f - 34) * 0.42)) : 0;
+  const ola = (y: number, a: number, v: number, c: string) => <path d={`M-40 1960 V${y} ${Array.from({ length: 25 }, (_, k) => `L${k * 48} ${y + Math.sin(k * 0.55 + frame * v) * a}`).join(" ")} V1960 Z`} fill={c} stroke={TINTA} strokeWidth={11} strokeLinejoin="round" />;
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#2bb3c4" }}>
+      <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>
+        <defs><radialGradient id="bano" cx="0.5" cy="0.47" r="0.65"><stop offset="0" stopColor="#8ff0e6" /><stop offset="1" stopColor="#1593a8" /></radialGradient></defs>
+        <rect width={1080} height={1920} fill="url(#bano)" />
+        <g stroke="#fff" strokeWidth={7} opacity={0.3}>{Array.from({ length: 8 }, (_, i) => <path key={i} d={`M${i * 154} 0 V1920`} />)}{Array.from({ length: 13 }, (_, i) => <path key={`h${i}`} d={`M0 ${i * 154} H1080`} />)}</g>
+        {ola(1340, 22, 0.13, "#1fa7d8")}
+        {Array.from({ length: 22 }, (_, i) => <circle key={i} cx={random(`ba${i}`) * 1080 + Math.sin(f * 0.08 + i) * 16} cy={1920 - ((random(`bb${i}`) * 1920 + f * (4 + (i % 4) * 2)) % 1960)} r={14 + (i % 4) * 9} fill="#fff" fillOpacity={0.3} stroke="#fff" strokeWidth={6} opacity={0.8} />)}
+        {f > 30 && (
+          <g transform={`translate(${540 - 40} ${880 + Math.sin(f * 0.1) * 8}) scale(${1.02 * ap(30) * (eructo ? 1 + 0.05 * Math.sin(s * 1.5) : 1)})`}>
+            <Inodoro f={frame} come={eructo ? 0.95 * (1 - s / 22) : mastica} feliz={f < 70} mira={f > 112 ? 0 : 1} corona={Easing.out(Easing.bounce)(tramo(f, 102, 120))} />
+          </g>
+        )}
+        {ola(1410, 18, -0.17, "#0f7fb8")}
+        {eructo && [0, 1, 2, 3, 4].map((k) => <g key={k} transform={`translate(${600 + s * (24 - Math.abs(k - 2) * 4)} ${945 + s * (k - 2) * 17 + s * s * 0.5}) rotate(${s * (18 + k * 5)}) scale(0.95)`}><Muela raiz borde={9} /></g>)}
+        <g fontFamily={FUENTE} fontWeight={900} textAnchor="middle" strokeLinejoin="round" paintOrder="stroke" stroke={TINTA}>
+          {f > 40 && <g transform={`translate(540 200) scale(${ap(40)}) rotate(-3)`}><text fontSize={92} fill="#ffd23f" strokeWidth={22}>¡SE FUE TODO</text><text y={116} fontSize={106} fill="#fff" strokeWidth={24}>POR EL CAÑO!</text></g>}
+          {f > 92 && (
+            <g transform={`translate(540 1530) scale(${ap(92)})`}>
+              <rect x={-450} y={-110} width={900} height={230} rx={56} fill="#ff4d7e" stroke={TINTA} strokeWidth={14} />
+              <text y={-12} fontSize={62} fill="#fff" strokeWidth={14}>¿QUÉ LE TIRO AHORA?</text>
+              <text y={78} fontSize={66} fill="#ffd23f" strokeWidth={14}>COMENTA 👇</text>
+            </g>
+          )}
+        </g>
+      </svg>
+      {t < 1 && (
+        <AbsoluteFill style={{ transform: `translate(${t * (540 - cx)}px, ${t * (1000 - cy)}px) rotate(${-t * 540}deg) scale(${1 - t})`, transformOrigin: `${cx}px ${cy}px`, borderRadius: 540 * Math.min(1, t * 6), overflow: "hidden" }}>
+          <Escena ep={ep} frame={frame} />
+        </AbsoluteFill>
+      )}
+    </AbsoluteFill>
+  );
+};
+
 const Muelas: React.FC<{ ep: Episodio }> = ({ ep }) => {
   const frame = useCurrentFrame();
   useFuente();
   const f = frame - ep.inicioFinal;
-  const Fin = ep.pruebas[ep.pruebas.length - 1].quien === "sol" ? FinalSol : FinalAgujero;
+  const Fin = [FinalAgujero, FinalSol, FinalInodoro][ep.numero - 1];
   return (
     <AbsoluteFill style={{ backgroundColor: "#0a0418" }}>
       <Audio src={staticFile(`bocados/audio${ep.numero}-muelas.wav`)} />
@@ -485,3 +568,4 @@ const Muelas: React.FC<{ ep: Episodio }> = ({ ep }) => {
 
 export const ReelMuelas: React.FC = () => <Muelas ep={EP1} />;
 export const ReelMuelas2: React.FC = () => <Muelas ep={EP2} />;
+export const ReelMuelas3: React.FC = () => <Muelas ep={EP3} />;
