@@ -23,12 +23,19 @@ import {
   Subtitulos,
   Titulo,
   CadaDia,
+  Trago,
+  PanelSangre,
+  Insulina,
   Cafeina,
+  PanelReceptores,
   PanelCorazon,
   Tolerancia,
   PanelTarde,
+  Sueno,
   PanelAzucar,
+  Higado,
   Dientes,
+  Libres,
   Abstinencia,
   PanelDias,
   Consejos,
@@ -38,17 +45,25 @@ import tiempos from "./tiempos.json";
 import { C_AZUCAR, C_CAFEINA, C_CORAZON, C_SANO } from "./objetos";
 import {
   PropsToma,
-  TomaAbstinencia,
   TomaAzucar,
-  TomaCafeina,
+  TomaBoca,
+  TomaCabeza,
+  TomaCerebro,
   TomaConsejos,
-  TomaCorazon,
   TomaDias,
-  TomaDientes,
+  TomaEstomago,
   TomaFinal,
+  TomaHigado,
+  TomaInsulina,
   TomaIntro,
-  TomaTarde,
-  TomaTolerancia,
+  TomaLatido,
+  TomaLibres,
+  TomaNeuronas,
+  TomaNoche,
+  TomaReceptores,
+  TomaSueno,
+  TomaTrago,
+  TomaVaso,
 } from "./tomas";
 
 /**
@@ -94,42 +109,72 @@ export const M = {
     azucar: rel("intro", "Una lata", "azúcar"),
     dentro: rel("intro", "Una lata", "dentro"),
   },
-  cafeina: {
-    minutos: rel("cafeina", "1 día", "minutos"),
-    cerebro: rel("cafeina", "1 día", "cerebro"),
-    bloquea: rel("cafeina", "1 día", "bloquea"),
-    cansancio: rel("cafeina", "1 día", "cansancio"),
+  trago: {
+    esofago: rel("trago", "10 minutos", "esófago"),
+    estomago: rel("trago", "10 minutos", "estómago"),
   },
-  corazon: {
-    corazon: rel("corazon", "Y tu corazón", "corazón"),
-    rapido: rel("corazon", "Y tu corazón", "rápido"),
-    tension: rel("corazon", "Y tu corazón", "tensión"),
+  estomago: {
+    sangre: rel("estomago", "Desde ahí", "sangre"),
   },
-  tolerancia: {
-    acostumbra: rel("tolerancia", "1 semana", "acostumbra"),
-    receptores: rel("tolerancia", "1 semana", "receptores"),
-    menos: rel("tolerancia", "1 semana", "menos"),
+  vaso: {
+    sube: rel("vaso", "Tu azúcar", "sube"),
   },
-  tarde: {
-    tarde: rel("tarde", "Y si la", "tarde"),
-    horas: rel("tarde", "Y si la", "horas"),
-    mitad: rel("tarde", "Y si la", "mitad"),
-    sangre: rel("tarde", "Y si la", "sangre"),
+  insulina: {
+    insulina: rel("insulina", "Tu azúcar", "insulina"),
+    celulas: rel("insulina", "Tu azúcar", "células"),
+  },
+  cerebro: {
+    alto: rel("cerebro", "1 hora", "alto"),
+    cerebro: rel("cerebro", "1 hora", "cerebro"),
+  },
+  receptores: {
+    adenosina: rel("receptores", "Allí", "adenosina"),
+    cansado: rel("receptores", "Allí", "cansado"),
+    ocupa: rel("receptores", "La cafeína ocupa", "ocupa"),
+    notas: rel("receptores", "La cafeína ocupa", "notas"),
+  },
+  latido: {
+    adrenalina: rel("latido", "Además", "adrenalina"),
+    rapido: rel("latido", "Además", "rápido"),
+    tension: rel("latido", "Además", "tensión"),
+  },
+  neuronas: {
+    fabrica: rel("neuronas", "1 semana", "fabrica"),
+    encajar: rel("neuronas", "Así", "encajar"),
+    menos: rel("neuronas", "Así", "menos"),
+  },
+  noche: {
+    tarde: rel("noche", "Y si la", "tarde"),
+    horas: rel("noche", "Y si la", "horas"),
+    mitad: rel("noche", "Y si la", "mitad"),
+    sangre: rel("noche", "Y si la", "sangre"),
+  },
+  sueno: {
+    ligero: rel("sueno", "Por eso", "ligero"),
+    corto: rel("sueno", "Por eso", "corto"),
   },
   azucar: {
     gramos: rel("azucar", "2 semanas", "gramos"),
     ideal: rel("azucar", "2 semanas", "ideal"),
     n25: rel("azucar", "2 semanas", "25"),
   },
-  dientes: {
-    acidez: rel("dientes", "Y su acidez", "acidez"),
-    esmalte: rel("dientes", "Y su acidez", "esmalte"),
-    dientes: rel("dientes", "Y su acidez", "dientes"),
+  higado: {
+    higado: rel("higado", "Si no lo", "hígado"),
+    grasa: rel("higado", "Si no lo", "grasa"),
   },
-  abstinencia: {
-    dia: rel("abstinencia", "1 mes", "día"),
-    cabeza: rel("abstinencia", "1 mes", "cabeza"),
-    cansancio: rel("abstinencia", "1 mes", "cansancio"),
+  boca: {
+    bacterias: rel("boca", "Y en tu boca", "bacterias"),
+    acido: rel("boca", "Y en tu boca", "ácido"),
+    esmalte: rel("boca", "Y en tu boca", "esmalte"),
+  },
+  libres: {
+    no: rel("libres", "1 mes", "no"),
+    libres: rel("libres", "1 mes", "libres"),
+  },
+  cabeza: {
+    dolor: rel("cabeza", "Llegan", "dolor"),
+    cansancio: rel("cabeza", "Llegan", "cansancio"),
+    humor: rel("cabeza", "Llegan", "humor"),
   },
   dias: {
     abstinencia: rel("dias", "Es la", "abstinencia"),
@@ -150,13 +195,21 @@ export const M = {
 
 export const TOMAS: Record<string, React.FC<PropsToma>> = {
   intro: (p) => <TomaIntro {...p} marcas={M.intro} />,
-  cafeina: (p) => <TomaCafeina {...p} marcas={M.cafeina} />,
-  corazon: (p) => <TomaCorazon {...p} marcas={M.corazon} />,
-  tolerancia: (p) => <TomaTolerancia {...p} marcas={M.tolerancia} />,
-  tarde: (p) => <TomaTarde {...p} marcas={M.tarde} />,
+  trago: (p) => <TomaTrago {...p} marcas={M.trago} />,
+  estomago: (p) => <TomaEstomago {...p} marcas={M.estomago} />,
+  vaso: (p) => <TomaVaso {...p} marcas={M.vaso} />,
+  insulina: (p) => <TomaInsulina {...p} marcas={M.insulina} />,
+  cerebro: (p) => <TomaCerebro {...p} marcas={M.cerebro} />,
+  receptores: (p) => <TomaReceptores {...p} marcas={M.receptores} />,
+  latido: (p) => <TomaLatido {...p} marcas={M.latido} />,
+  neuronas: (p) => <TomaNeuronas {...p} marcas={M.neuronas} />,
+  noche: (p) => <TomaNoche {...p} marcas={M.noche} />,
+  sueno: (p) => <TomaSueno {...p} marcas={M.sueno} />,
   azucar: (p) => <TomaAzucar {...p} marcas={M.azucar} />,
-  dientes: (p) => <TomaDientes {...p} marcas={M.dientes} />,
-  abstinencia: (p) => <TomaAbstinencia {...p} marcas={M.abstinencia} />,
+  higado: (p) => <TomaHigado {...p} marcas={M.higado} />,
+  boca: (p) => <TomaBoca {...p} marcas={M.boca} />,
+  libres: (p) => <TomaLibres {...p} marcas={M.libres} />,
+  cabeza: (p) => <TomaCabeza {...p} marcas={M.cabeza} />,
   dias: (p) => <TomaDias {...p} marcas={M.dias} />,
   consejos: (p) => <TomaConsejos {...p} marcas={M.consejos} />,
   final: (p) => <TomaFinal {...p} marcas={M.final} />,
@@ -165,13 +218,21 @@ export const TOMAS: Record<string, React.FC<PropsToma>> = {
 /** Transición con la que entra cada toma. */
 /** Transición con la que entra cada toma. */
 const ENTRADA: Record<string, Transicion> = {
-  cafeina: "zoom",
-  corazon: "desenfoque",
-  tolerancia: "zoom",
-  tarde: "desenfoque",
+  trago: "zoom",
+  estomago: "desenfoque",
+  vaso: "zoom",
+  insulina: "desenfoque",
+  cerebro: "zoom",
+  receptores: "desenfoque",
+  latido: "zoom",
+  neuronas: "desenfoque",
+  noche: "zoom",
+  sueno: "desenfoque",
   azucar: "zoom",
-  dientes: "desenfoque",
-  abstinencia: "zoom",
+  higado: "desenfoque",
+  boca: "zoom",
+  libres: "desenfoque",
+  cabeza: "zoom",
   dias: "desenfoque",
   consejos: "zoom",
   final: "desenfoque",
@@ -179,13 +240,25 @@ const ENTRADA: Record<string, Transicion> = {
 
 /** Etiquetas de lo que se ve en cada toma (las tomas con chips a la izquierda no llevan). */
 const ETIQUETAS: Record<string, { titulo?: string; lista: Etiqueta[] }> = {
-  corazon: {
-    titulo: "Corazón",
-    lista: [{ texto: "Late más rápido", color: C_CORAZON }],
+  estomago: {
+    titulo: "Estómago",
+    lista: [{ texto: "Azúcar", color: C_AZUCAR }, { texto: "Cafeína", color: C_CAFEINA }],
   },
-  tarde: {
+  vaso: {
+    titulo: "Tu sangre",
+    lista: [{ texto: "Glucosa", color: "#9af0ff" }, { texto: "Fructosa", color: "#ffa23a" }, { texto: "Glóbulos rojos", color: C_CORAZON }],
+  },
+  receptores: {
+    titulo: "Neurona",
+    lista: [{ texto: "Adenosina (cansancio)", color: "#9a8aff" }, { texto: "Cafeína", color: "#ffb347" }],
+  },
+  latido: {
+    titulo: "Corazón",
+    lista: [{ texto: "Adrenalina", color: "#ff5a4a" }],
+  },
+  noche: {
     titulo: "Por la tarde",
-    lista: [{ texto: "Cafeína en sangre", color: C_CAFEINA }],
+    lista: [{ texto: "Cafeína en sangre", color: "#ffb347" }],
   },
   azucar: {
     titulo: "Azúcar",
@@ -233,12 +306,19 @@ const Global: React.FC<{ subtitulos: boolean }> = ({ subtitulos }) => {
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <CadaDia tAbs={t} />
+      <Trago tAbs={t} />
+      <PanelSangre tAbs={t} />
+      <Insulina tAbs={t} />
       <Cafeina tAbs={t} />
+      <PanelReceptores tAbs={t} />
       <PanelCorazon tAbs={t} />
       <Tolerancia tAbs={t} />
       <PanelTarde tAbs={t} />
+      <Sueno tAbs={t} />
       <PanelAzucar tAbs={t} />
+      <Higado tAbs={t} />
       <Dientes tAbs={t} />
+      <Libres tAbs={t} />
       <Abstinencia tAbs={t} />
       <PanelDias tAbs={t} />
       <Consejos tAbs={t} />

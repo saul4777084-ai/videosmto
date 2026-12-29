@@ -1,4 +1,22 @@
-import React from "react";
+import React, { useMemo } from "react";
+import * as THREE from "three";
+import { geoEstomago, geoGlucosa } from "../ayuno/anatomia";
+import { Enjambre, rnd } from "../ayuno/escena";
+import { animarMat, matOrgano } from "../ayuno/shaders";
+import {
+  TomaAbstinencia as AbstinenciaCafe,
+  TomaCerebro as CerebroCafe,
+  TomaCerebroNoche as CerebroNocheCafe,
+  TomaCorazon as CorazonCafe,
+  TomaReceptores as ReceptoresCafe,
+  TomaReceptoresLibres as LibresCafe,
+  TomaSangreNoche as SangreNocheCafe,
+  TomaTolerancia as ToleranciaCafe,
+} from "../cafe/tomas";
+import { TomaDientes as DientesAzucar } from "../azucar/tomas";
+import { geoCafeina } from "../cola/hombre";
+import { brillo } from "../cola/objetos";
+import { TomaHigadoGraso as HigadoGrasoCola, TomaInsulina as InsulinaCola, TomaVasoAzucar } from "../cola/tomas";
 import { Cam, entre, Haz, mano, orbita, Particulas, ruta, suma, V3 } from "../ayuno/escena";
 import { LienzoCola, Suelo } from "../cola/objetos";
 import { Atleta } from "../sentadillas/objetos";
@@ -349,3 +367,138 @@ export const TomaFinal: React.FC<PropsToma & { marcas: { ninos: number; corazon:
     </LienzoCola>
   );
 };
+
+/* ================================================================== versión «por dentro» */
+/* Tomas interiores, como en los vídeos del café y del agua: estómago, sangre, páncreas,
+ * neuronas, corazón, hígado y dientes. Las de órganos y células vienen de esos vídeos. */
+
+/** Diez minutos: un sorbo; la bebida baja por el esófago (cámara de la boca al estómago). */
+export const TomaTrago: React.FC<PropsToma & { marcas: { esofago: number; estomago: number } }> = ({ t, d, marcas }) => {
+  const k = entre(t, 0.4, Math.max(1.2, Math.min(d - 0.3, marcas.estomago)));
+  const mira: V3 = [BOCA[0] + (ESTOMAGO[0] - BOCA[0]) * k, BOCA[1] + (ESTOMAGO[1] - BOCA[1]) * k, BOCA[2] + (ESTOMAGO[2] - BOCA[2]) * k];
+  const pos = suma(mira, [0.62, 0.08, 0.95 - k * 0.15]);
+  const es = entre(t, marcas.esofago - 0.5, marcas.esofago + 0.4);
+  return (
+    <LienzoCola foco={dist(pos, mira)} rango={0.4} niebla={0.1} fondo="#0a0803" post={{ bokeh: 2.2, bloom: 1.1 }}>
+      <Cam pos={suma(pos, mano(t, 1.5))} mira={mira} fov={34} />
+      <Luces />
+      <Bebedor t={t + 0.2} digestivo={0.6 + es * 0.4} luzCerebro={0.15} cada={8} />
+      <pointLight position={suma(ESTOMAGO, [0, 0, 0.25])} intensity={0.2 + k * 0.8} distance={0.7} color={C_CAFEINA} />
+      <Ambiente t={t} />
+    </LienzoCola>
+  );
+};
+
+/** Estómago con la bebida: burbujas, azúcar que se disuelve y cafeína que sale hacia la sangre. */
+export const TomaEstomago: React.FC<PropsToma & { marcas: { sangre: number } }> = ({ t, d, marcas }) => {
+  const pos = orbita([0, 0.05, 0], 2.2 - (t / d) * 0.55, -0.55 + (t / d) * 0.75, 0.25);
+  const nivel = -0.22 + entre(t, 0, Math.min(d, 3) * 0.7) * 0.32;
+  const sale = entre(t, marcas.sangre - 0.6, marcas.sangre + 0.8);
+  const mats = useMemo(() => {
+    const pared = matOrgano({ color: "#d8907a", color2: "#f0bca0", vasos: "#a8384a", vasosEsc: 4.5, motas: 5, borde: "#ffb070", bordeInt: 1.2, ondula: 0.006, rug: 0.4, barniz: 1, opacidad: 0.38 });
+    pared.side = THREE.DoubleSide;
+    pared.depthWrite = false;
+    const plano = new THREE.Plane(new THREE.Vector3(0, -1, 0), 0);
+    const liquido = new THREE.MeshPhysicalMaterial({ color: "#5a3a04", emissive: "#c08a10", emissiveIntensity: 0.7, roughness: 0.15, clearcoat: 1, transparent: true, opacity: 0.9, clippingPlanes: [plano], side: THREE.DoubleSide });
+    return { pared, liquido, plano, burbuja: brillo("#fff0b0", 1.8), azucar: brillo("#ffffff", 2.2), glucosa: brillo("#9af0ff", 2.2), cafeina: brillo(C_CAFEINA, 2.6) };
+  }, []);
+  animarMat(mats.pared, t);
+  mats.plano.constant = nivel;
+  const { geo } = geoEstomago();
+  const ola = 1 + Math.sin(t * 1.4) * 0.015;
+  const cubo = useMemo(() => new THREE.BoxGeometry(1, 1, 1), []);
+  const esf = useMemo(() => new THREE.SphereGeometry(1, 10, 8), []);
+  return (
+    <LienzoCola foco={Math.hypot(...pos)} rango={0.6} niebla={0.22} post={{ bloom: 0.9, bokeh: 3 }}>
+      <Cam pos={suma(pos, mano(t, 2))} mira={[-0.04, 0.02, 0]} fov={34} />
+      <ambientLight intensity={0.12} color="#ffc880" />
+      <directionalLight position={[2, 2, 2]} intensity={1.3} color="#ffe2a8" />
+      <directionalLight position={[-2, 1, -2]} intensity={1.9} color="#ffa840" />
+      <pointLight position={[0, -0.05, 0.6]} intensity={1.0} distance={1.6} color="#ffc83a" />
+      <group scale={[ola, 1, ola]}>
+        <mesh geometry={geo} material={mats.liquido} scale={0.92} renderOrder={1} />
+        <mesh geometry={geo} material={mats.pared} renderOrder={2} />
+      </group>
+      {/* burbujas del gas */}
+      <Enjambre
+        geo={esf}
+        mat={mats.burbuja}
+        n={80}
+        f={(i, o) => {
+          const f = (t * (0.3 + rnd(i) * 0.3) + rnd(i + 1)) % 1;
+          const y = -0.2 + f * (nivel + 0.2);
+          o.position.set(-0.28 + rnd(i + 2) * 0.46 + Math.sin(t * 4 + i) * 0.01, y, 0.03 + (rnd(i + 3) - 0.5) * 0.12);
+          o.scale.setScalar(y < nivel ? 0.006 + rnd(i + 4) * 0.008 : 0);
+        }}
+      />
+      {/* azúcar que cae y se disuelve */}
+      <Enjambre
+        geo={cubo}
+        mat={mats.azucar}
+        n={27}
+        f={(i, o) => {
+          const f = (t * 0.22 + rnd(i + 7)) % 1;
+          o.position.set(-0.3 + rnd(i + 8) * 0.5, 0.45 - f * 0.6, 0.04 + (rnd(i + 9) - 0.5) * 0.1);
+          o.rotation.set(t + i, t * 0.7 + i, 0);
+          o.scale.setScalar(0.03 * Math.max(0, 1 - f * 1.3));
+        }}
+      />
+      {/* glucosa y cafeína que salen de la pared hacia la sangre */}
+      {(["glucosa", "cafeina"] as const).map((tipo, j) => (
+        <Enjambre
+          key={tipo}
+          geo={j ? geoCafeina() : geoGlucosa()}
+          mat={mats[tipo]}
+          n={30}
+          f={(i, o) => {
+            const f = (t * 0.28 + rnd(i + j * 40)) % 1;
+            const a = rnd(i + 1 + j * 40) * Math.PI * 2;
+            o.position.set(-0.05 + Math.cos(a) * (0.15 + f * 0.6), -0.1 + f * 0.25, Math.sin(a) * (0.12 + f * 0.5));
+            o.rotation.set(t + i, t * 0.6 + i, 0);
+            o.scale.setScalar((j ? 0.045 : 0.03) * Math.sin(f * Math.PI) * sale);
+          }}
+        />
+      ))}
+      <Particulas t={t} n={600} centro={[0, 0, 0]} tam={[3, 3, 3]} size={0.012} op={0.5} color="#ffd070" />
+      <Haz p={[0, 2.2, -0.8]} r={[0.4, 0, 0]} largo={3} ancho={1} color="#ffd070" int={0.045} />
+    </LienzoCola>
+  );
+};
+
+type MarcasLibres = { marcas: Record<string, number> };
+/** El azúcar (glucosa y fructosa) viaja por la sangre. */
+export const TomaVaso: React.FC<PropsToma & MarcasLibres> = ({ t, d }) => <TomaVasoAzucar t={t} d={d} />;
+/** El páncreas suelta insulina y la glucosa entra en las células. */
+export const TomaInsulina: React.FC<PropsToma & MarcasLibres> = ({ t, d }) => <InsulinaCola t={t} d={d} />;
+/** La cafeína sube por la sangre hasta el cerebro. */
+export const TomaCerebro: React.FC<PropsToma & MarcasLibres> = ({ t, d }) => <CerebroCafe t={t} d={d} />;
+/** Superficie de una neurona: la cafeína ocupa los receptores y la adenosina sale despedida. */
+export const TomaReceptores: React.FC<PropsToma & { marcas: { ocupa: number; notas: number } }> = ({ t, d, marcas }) => (
+  <ReceptoresCafe t={t} d={d} marcas={{ a: marcas.ocupa, b: marcas.ocupa, c: marcas.notas }} />
+);
+/** La adrenalina llega al corazón y lo acelera. */
+export const TomaLatido: React.FC<PropsToma & { marcas: { adrenalina: number; rapido: number } }> = ({ t, d, marcas }) => (
+  <CorazonCafe t={t} d={d} marcas={{ adrenalina: marcas.adrenalina, corazon: marcas.rapido }} />
+);
+/** Brotan receptores nuevos y la adenosina vuelve a encajar. */
+export const TomaNeuronas: React.FC<PropsToma & { marcas: { fabrica: number; encajar: number; menos: number } }> = ({ t, d, marcas }) => (
+  <ToleranciaCafe t={t} d={d} marcas={{ a: marcas.fabrica, b: marcas.encajar, c: marcas.menos }} />
+);
+/** Por la tarde: horas después aún queda cafeína en la sangre. */
+export const TomaNoche: React.FC<PropsToma & MarcasLibres> = ({ t, d }) => <SangreNocheCafe t={t} d={d} />;
+/** Cerebro de noche: el sueño profundo se interrumpe. */
+export const TomaSueno: React.FC<PropsToma & MarcasLibres> = ({ t, d }) => <CerebroNocheCafe t={t} d={d} />;
+/** Hígado: el azúcar que sobra se guarda como gotas de grasa. */
+export const TomaHigado: React.FC<PropsToma & MarcasLibres> = ({ t, d }) => <HigadoGrasoCola t={t} d={d} />;
+/** Muela: bacterias que comen azúcar y sueltan ácido sobre el esmalte (no se limpia). */
+export const TomaBoca: React.FC<PropsToma & { marcas: { bacterias: number; acido: number } }> = ({ t, d, marcas }) => (
+  <DientesAzucar t={t} d={d} marcas={{ dientes: 0, bacterias: marcas.bacterias, menos: 1e6, acido: 2e6 + marcas.acido }} />
+);
+/** Un día sin lata: la adenosina encaja en todos los receptores. */
+export const TomaLibres: React.FC<PropsToma & { marcas: { no: number; libres: number } }> = ({ t, d, marcas }) => (
+  <LibresCafe t={t} d={d} marcas={{ a: -10, b: marcas.no, c: marcas.libres + 0.8 }} />
+);
+/** Abstinencia: dolor de cabeza, cansancio y mal humor. */
+export const TomaCabeza: React.FC<PropsToma & { marcas: { dolor: number; cansancio: number; humor: number } }> = ({ t, d, marcas }) => (
+  <AbstinenciaCafe t={t} d={d} marcas={{ dolor: marcas.dolor, cansancio: marcas.cansancio, irrita: marcas.humor }} />
+);

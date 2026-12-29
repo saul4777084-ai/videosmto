@@ -220,9 +220,10 @@ export const TomaCerebro: React.FC<PropsToma> = ({t, d}) => {
  * Superficie de una neurona con receptores de adenosina.
  * - modo 'bloqueo' (día 1): la cafeína desplaza a la adenosina de sus receptores → te despejas.
  * - modo 'tolerancia' (día 7): aparecen receptores nuevos, libres, y la adenosina vuelve a encajar.
+ * - modo 'abstinencia': sin cafeína, la adenosina encaja en todos los receptores (los de siempre y los nuevos).
  */
 const R = 6;
-const Neurona: React.FC<PropsToma & {modo: 'bloqueo' | 'tolerancia'; marcas: {a: number; b: number; c: number}}> = ({t, d, modo, marcas}) => {
+const Neurona: React.FC<PropsToma & {modo: 'bloqueo' | 'tolerancia' | 'abstinencia'; marcas: {a: number; b: number; c: number}}> = ({t, d, modo, marcas}) => {
   const mats = useMemo(
     () => ({
       membrana: matOrgano({color: '#5a4a8a', color2: '#9a88d0', motas: 1.6, vasos: '#c8b0ff', vasosEsc: 0.5, borde: '#d0c0ff', bordeInt: 0.9, rug: 0.3, barniz: 0.9, ondula: 0.03, opacidad: 0.9}),
@@ -235,7 +236,7 @@ const Neurona: React.FC<PropsToma & {modo: 'bloqueo' | 'tolerancia'; marcas: {a:
   );
   // n receptores: los 14 primeros existen siempre; en "tolerancia" brotan 12 más
   const N0 = 14;
-  const N1 = modo === 'tolerancia' ? 12 : 0;
+  const N1 = modo !== 'bloqueo' ? 12 : 0;
   const sitios = useMemo(() => {
     const r: THREE.Vector3[] = [];
     for (let i = 0; i < N0 + N1; i++) {
@@ -253,7 +254,7 @@ const Neurona: React.FC<PropsToma & {modo: 'bloqueo' | 'tolerancia'; marcas: {a:
   // ocupación de cada receptor por cafeína (0..1) a lo largo de la toma
   const llegaCaf = (i: number) => (modo === 'bloqueo' ? entre(t, marcas.a + rnd(i + 7) * 1.6, marcas.a + 0.9 + rnd(i + 7) * 1.6) : 1);
   const despeja = modo === 'bloqueo' ? entre(t, marcas.c - 0.3, marcas.c + 0.5) : 0;
-  const cansado = modo === 'tolerancia' ? entre(t, marcas.b, marcas.c) : 0;
+  const cansado = modo !== 'bloqueo' ? entre(t, marcas.b, marcas.c) : 0;
   animarMat(mats.membrana, t, despeja * (0.6 + 0.4 * Math.sin(t * 8)) + cansado * 0.2);
   animarMat(mats.receptor, t, 0.3 + 0.3 * Math.sin(t * 3));
   animarMat(mats.nuevo, t, 0.5 + 0.5 * Math.sin(t * 5));
@@ -300,7 +301,7 @@ const Neurona: React.FC<PropsToma & {modo: 'bloqueo' | 'tolerancia'; marcas: {a:
           w.copy(s).multiplyScalar(R + 3).add(new THREE.Vector3(rnd(i + 1) - 0.5, 0.6, rnd(i + 2) - 0.5));
           o.position.copy(w.lerp(v, ll));
           o.rotation.set(t * 0.4 + i, t * 0.3 + (1 - ll) * 4, 0);
-          o.scale.setScalar(0.22);
+          o.scale.setScalar(modo === 'abstinencia' ? 0 : 0.22);
         }}
       />
       {/* adenosina: encaja en los receptores libres o rebota cuando la cafeína ocupa el sitio */}
@@ -321,8 +322,8 @@ const Neurona: React.FC<PropsToma & {modo: 'bloqueo' | 'tolerancia'; marcas: {a:
           }
           const s = sitios[i];
           v.copy(s).multiplyScalar(R + 0.6);
-          if (nuevos[i]) {
-            // receptor nuevo: la adenosina llega y encaja
+          if (nuevos[i] || modo === 'abstinencia') {
+            // receptor nuevo (o, sin cafeína, cualquiera): la adenosina llega y encaja
             const ll = entre(t, marcas.b + rnd(i) * 1.5, marcas.b + 1 + rnd(i) * 1.5);
             w.copy(s).multiplyScalar(R + 2.8).add(new THREE.Vector3(rnd(i + 3) - 0.5, 0.4, rnd(i + 4) - 0.5));
             o.position.copy(w.lerp(v, ll));
@@ -345,6 +346,7 @@ const Neurona: React.FC<PropsToma & {modo: 'bloqueo' | 'tolerancia'; marcas: {a:
 };
 export const TomaReceptores: React.FC<PropsToma & {marcas: {a: number; b: number; c: number}}> = (p) => <Neurona {...p} modo="bloqueo" />;
 export const TomaTolerancia: React.FC<PropsToma & {marcas: {a: number; b: number; c: number}}> = (p) => <Neurona {...p} modo="tolerancia" />;
+export const TomaReceptoresLibres: React.FC<PropsToma & {marcas: {a: number; b: number; c: number}}> = (p) => <Neurona {...p} modo="abstinencia" />;
 
 /** Tiempo deformado: el latido se acelera (ritmo × `extra`) a partir del instante `a`. */
 const acelera = (t: number, a: number, b: number, extra: number) => {

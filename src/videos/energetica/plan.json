@@ -1,64 +1,35 @@
 {
   "escenas": {
-    "intro": [
-      {
-        "toma": "intro"
-      }
+    "intro": [{"toma": "intro"}],
+    "min10": [
+      {"toma": "trago"},
+      {"toma": "estomago", "frase": "10 minutos", "palabra": "estómago", "adelanto": 0.7},
+      {"toma": "vaso", "frase": "Desde ahí", "palabra": "sangre", "adelanto": 0.5},
+      {"toma": "insulina", "frase": "Tu azúcar", "palabra": "páncreas", "adelanto": 0.6}
     ],
-    "dia1": [
-      {
-        "toma": "cafeina"
-      },
-      {
-        "toma": "corazon",
-        "frase": "Y tu corazón",
-        "palabra": "Y",
-        "adelanto": 0.35
-      }
+    "hora1": [
+      {"toma": "cerebro"},
+      {"toma": "receptores", "frase": "Allí", "palabra": "Allí", "adelanto": 0.35},
+      {"toma": "latido", "frase": "Además", "palabra": "Además", "adelanto": 0.35}
     ],
     "sem1": [
-      {
-        "toma": "tolerancia"
-      },
-      {
-        "toma": "tarde",
-        "frase": "Y si la",
-        "palabra": "Y",
-        "adelanto": 0.35
-      }
+      {"toma": "neuronas"},
+      {"toma": "noche", "frase": "Y si la", "palabra": "Y", "adelanto": 0.35},
+      {"toma": "sueno", "frase": "Por eso", "palabra": "Por", "adelanto": 0.35}
     ],
     "sem2": [
-      {
-        "toma": "azucar"
-      },
-      {
-        "toma": "dientes",
-        "frase": "Y su acidez",
-        "palabra": "Y",
-        "adelanto": 0.35
-      }
+      {"toma": "azucar"},
+      {"toma": "higado", "frase": "Si no lo", "palabra": "Si", "adelanto": 0.35},
+      {"toma": "boca", "frase": "Y en tu boca", "palabra": "Y", "adelanto": 0.35}
     ],
     "mes1": [
-      {
-        "toma": "abstinencia"
-      },
-      {
-        "toma": "dias",
-        "frase": "Es la",
-        "palabra": "Es",
-        "adelanto": 0.35
-      }
+      {"toma": "libres"},
+      {"toma": "cabeza", "frase": "Llegan", "palabra": "Llegan", "adelanto": 0.35},
+      {"toma": "dias", "frase": "Es la", "palabra": "Es", "adelanto": 0.35}
     ],
     "final": [
-      {
-        "toma": "consejos"
-      },
-      {
-        "toma": "final",
-        "frase": "No es para",
-        "palabra": "No",
-        "adelanto": 0.35
-      }
+      {"toma": "consejos"},
+      {"toma": "final", "frase": "No es para", "palabra": "No", "adelanto": 0.35}
     ]
   }
 }

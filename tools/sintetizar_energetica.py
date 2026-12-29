@@ -591,7 +591,8 @@ mus_d += dron * 0.17
 
 ACORDES = {
     'intro': [45, 57, 60, 64, 69],
-    'dia1': [50, 62, 65, 69, 72],
+    'min10': [48, 60, 63, 67, 70],
+    'hora1': [50, 62, 65, 69, 72],
     'sem1': [41, 53, 57, 60, 64],
     'sem2': [43, 55, 58, 62, 67],
     'mes1': [40, 52, 55, 59, 64],
@@ -679,10 +680,8 @@ def sorbos(toma, cada, g=1.0, hasta=None):
         poner(trago() * 0.4, x + 1.65, g, 0.5)
         k += 1
 
-for toma, cada in (('intro', 5), ('cafeina', 6), ('corazon', 7), ('tolerancia', 7), ('tarde', 8), ('azucar', 6),
-                   ('dientes', 8), ('consejos', 7), ('final', 6)):
+for toma, cada in (('intro', 5), ('azucar', 6), ('consejos', 7), ('final', 6)):
     sorbos(toma, cada)
-sorbos('abstinencia', 6, hasta=momento('1 mes', 'día'))
 
 poner(pop(None, 0.12), momento('¿Qué le pasa', 'Red'), 1, 0.4)
 x = momento('Una lata', 'cafeína') - 0.2
@@ -693,45 +692,77 @@ for k in range(6):
     poner(cristalitos(0.04), x + k * 0.08, 1, rng.uniform(0.3, 0.7))
 poner(escaner(3.2), momento('Una lata', 'dentro') - 0.6, 0.8, 0.5)
 
-# 1 día · la cafeína llega al cerebro y bloquea el cansancio; el corazón se acelera
-poner(barrido(1.4, 300, 1600, 0.05), momento('1 día', 'minutos') - 0.3, 1, 0.5)
-poner(brillo_sonoro(1700, 0.05), momento('1 día', 'cerebro') - 0.1, 1, 0.5)
-x = momento('1 día', 'bloquea') - 0.2
+# 10 minutos · trago, estómago con gas, sangre, insulina
+a = TOMA['trago'][2]
+poner(burbujeo(0.7, 40) * 0.25, a + 0.4, 1, 0.5)
+poner(trago() * 0.45, a + 1.45, 1, 0.5)
+poner(barrido(1.2, 900, 250, 0.05), momento('10 minutos', 'esófago') - 0.2, 1, 0.5)
+a, b = TOMA['estomago'][2], TOMA['estomago'][3]
+poner(burbujeo(b - a, 60) * 0.3, a, 1, 0.5)
 for k in range(8):
-    poner(tic(2200 + k * 60, 0.03), x + k * 0.09, 1, rng.uniform(0.3, 0.7))
-x = TOMA['corazon'][2] + 0.2
-per = 1 / 1.1
-while x < TOMA['corazon'][3]:
-    poner(latido() * 0.5, x, 1, 0.5)
-    if x > momento('Y tu corazón', 'rápido') - 0.4:
-        per = 1 / 1.8
-    x += per
-poner(ding(nota(72), 0.05), momento('Y tu corazón', 'tensión'), 1, 0.55)
+    poner(cristalitos(0.04), a + 0.4 + k * 0.25, 1, rng.uniform(0.3, 0.7))
+poner(barrido(1.4, 300, 1600, 0.05), momento('Desde ahí', 'sangre') - 0.6, 1, 0.5)
+a, b = TOMA['vaso'][2], TOMA['vaso'][3]
+x = a + 0.3
+while x < b:
+    poner(latido() * 0.3, x, 1, 0.5)
+    x += 1 / 1.1
+poner(brillo_sonoro(1500, 0.05), momento('Tu azúcar', 'rápido') - 0.1, 1, 0.5)
+x0 = momento('Tu azúcar', 'insulina') - 0.2
+for k in range(12):
+    poner(plip(None, 0.04), x0 + k * 0.1, 1, rng.uniform(0.3, 0.7))
+poner(ding(nota(76), 0.05), momento('Tu azúcar', 'células'), 1, 0.5)
 
-# 1 semana · más receptores; por la tarde, el reloj corre
-x0 = momento('1 semana', 'receptores') - 0.4
+# 1 hora · cerebro, receptores ocupados, adrenalina y corazón
+poner(barrido(1.4, 300, 1600, 0.05), momento('1 hora', 'alto') - 0.4, 1, 0.5)
+poner(brillo_sonoro(1700, 0.05), momento('1 hora', 'cerebro') - 0.1, 1, 0.5)
+x = momento('Allí', 'adenosina') - 0.1
+for k in range(5):
+    poner(plip(None, 0.035), x + k * 0.14, 1, rng.uniform(0.3, 0.7))
+x = momento('La cafeína ocupa', 'ocupa') - 0.2
+for k in range(10):
+    poner(tic(2200 + k * 60, 0.03), x + k * 0.16, 1, rng.uniform(0.3, 0.7))
+poner(ding(nota(79), 0.05), momento('La cafeína ocupa', 'notas'), 1, 0.5)
+x = TOMA['latido'][2] + 0.2
+per = 1 / 1.1
+while x < TOMA['latido'][3]:
+    poner(latido() * 0.5, x, 1, 0.5)
+    if x > momento('Además', 'adrenalina') - 0.2:
+        per = 1 / 1.7
+    x += per
+poner(ding(nota(72), 0.05), momento('Además', 'tensión'), 1, 0.55)
+
+# 1 semana · receptores nuevos; por la tarde, el reloj corre; sueño
+x0 = momento('1 semana', 'fabrica') - 0.3
 for k in range(18):
-    poner(plip(None, 0.04), x0 + k * 0.08, 1, rng.uniform(0.3, 0.7))
-poner(apagado() * 0.4, momento('1 semana', 'menos'), 1, 0.5)
+    poner(plip(None, 0.04), x0 + k * 0.1, 1, rng.uniform(0.3, 0.7))
+poner(apagado() * 0.4, momento('Así', 'menos'), 1, 0.5)
 x = momento('Y si la', 'tarde')
 while x < momento('Y si la', 'mitad'):
     poner(reloj(0.06), x, 1, 0.4)
     x += 0.14
 poner(ding(nota(76), 0.06), momento('Y si la', 'mitad'), 1, 0.5)
+poner(apagado() * 0.3, momento('Por eso', 'ligero'), 1, 0.5)
 
-# 2 semanas · 27 cubitos de azúcar; el ácido en los dientes
+# 2 semanas · 27 cubitos; hígado; bacterias y ácido
 x0 = momento('2 semanas', 'gramos') - 0.8
 paso_t = 2.2 / 27
 for k in range(27):
     poner(terron(0.08 if k < 25 else 0.14), x0 + k * paso_t + 0.05, 1, rng.uniform(0.35, 0.65))
 poner(acople() * 0.3, momento('2 semanas', '25'), 1, 0.6)
-poner(siseo(1.2) * 0.35, momento('Y su acidez', 'acidez') - 0.2, 1, 0.5)
-poner(crepitar(1.6, 14) * 0.5, momento('Y su acidez', 'esmalte'), 1, 0.5)
+x0 = momento('Si no lo', 'grasa') - 0.3
+for k in range(8):
+    poner(plip(None, 0.05), x0 + k * 0.12, 1, rng.uniform(0.3, 0.7))
+poner(siseo(1.2) * 0.35, momento('Y en tu boca', 'ácido') - 0.2, 1, 0.5)
+poner(crepitar(1.6, 14) * 0.5, momento('Y en tu boca', 'esmalte'), 1, 0.5)
 
-# 1 mes · dolor de cabeza; de 2 a 9 días
-poner(apagado() * 0.5, momento('1 mes', 'día'), 1, 0.5)
-x = momento('1 mes', 'cabeza') - 0.3
-while x < TOMA['abstinencia'][3]:
+# 1 mes · receptores libres; dolor de cabeza; de 2 a 9 días
+poner(apagado() * 0.5, momento('1 mes', 'no'), 1, 0.5)
+x0 = momento('1 mes', 'libres') - 0.6
+for k in range(14):
+    poner(plip(None, 0.04), x0 + k * 0.08, 1, rng.uniform(0.3, 0.7))
+x = momento('Llegan', 'dolor') - 0.3
+while x < TOMA['cabeza'][3]:
     poner(latido_cabeza() * 0.5, x, 1, 0.5)
     x += 1 / 0.9
 x0 = momento('Es la', '2') - 0.6

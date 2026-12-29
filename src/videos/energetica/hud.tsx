@@ -4,9 +4,9 @@ import { aparece } from "../cola/hud";
 import tiempos from "./tiempos.json";
 
 /**
- * Infografías del vídeo "¿Qué le pasa a tu cuerpo si tomas un Red Bull al día durante 30 días?":
- * título, hito de la línea de tiempo, cafeína, corazón, tolerancia, azúcar, abstinencia, consejos,
- * cierre y subtítulos palabra a palabra. Valores ilustrativos salvo los de la etiqueta y los estudios.
+ * Infografías del vídeo "¿Qué le pasa a tu cuerpo si tomas un Red Bull al día durante 30 días?" (versión por dentro):
+ * título, hitos, estómago y sangre, insulina, receptores de adenosina, corazón, tolerancia, sueño, azúcar,
+ * hígado, dientes, abstinencia, consejos, cierre y subtítulos palabra a palabra. Valores ilustrativos salvo los de la etiqueta y los estudios.
  */
 
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -248,7 +248,8 @@ export const AvisoInicial: React.FC<{ t: number }> = ({ t }) => {
 
 /* ------------------------------------------------------------------ hito de la línea de tiempo */
 const HITOS: { id: string; grande: string; corto: string }[] = [
-  { id: "dia1", grande: "1 DÍA", corto: "1 día" },
+  { id: "min10", grande: "10 MINUTOS", corto: "10 min" },
+  { id: "hora1", grande: "1 HORA", corto: "1 hora" },
   { id: "sem1", grande: "1 SEMANA", corto: "1 sem" },
   { id: "sem2", grande: "2 SEMANAS", corto: "2 sem" },
   { id: "mes1", grande: "1 MES", corto: "1 mes" },
@@ -478,6 +479,12 @@ const DOLOR = "#ff4a4a";
 const CALMA = "#5ad8ff";
 const SANO = "#5affb0";
 const NO = "#ff5a6a";
+const ADENOSINA = "#9a8aff";
+const ADRENALINA = "#ff5a4a";
+const GLUCOSA = "#9af0ff";
+const INSULINA = "#7dffa8";
+const GRASA = "#ffd868";
+const CAFE = "#ffb347";
 void AMBAR; void NARANJA; void VERDE; void ROJO; void CIAN; void ACENTO; void AMARILLO; void VERDE2; void ORO;
 
 /* ------------------------------------------------------------------ introducción */
@@ -497,33 +504,139 @@ export const CadaDia: React.FC<{ tAbs: number }> = ({ tAbs }) => {
   );
 };
 
-/* ------------------------------------------------------------------ 1 día */
-export const Cafeina: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+/* ------------------------------------------------------------------ 10 minutos */
+export const Trago: React.FC<{ tAbs: number }> = ({ tAbs }) => {
   const lista = [
-    { txt: "Cafeína → cerebro", col: CAFEINA, a: momento("1 día", "cerebro") },
-    { txt: "Bloquea el cansancio", col: CANSANCIO, a: momento("1 día", "bloquea") },
+    { txt: "Esófago", col: CAFEINA, a: momento("10 minutos", "esófago") },
+    { txt: "Estómago", col: CAFEINA, a: momento("10 minutos", "estómago") },
   ];
   return (
     <Chips
       tAbs={tAbs}
       lista={lista}
-      titulo="En unos 30 minutos"
-      desde={momento("1 día", "día") - 0.2}
-      hasta={momento("Y tu corazón", "Y") - 0.2}
+      titulo="Por dentro"
+      desde={momento("10 minutos", "minutos") - 0.3}
+      hasta={momento("10 minutos", "estómago") - 0.6}
     />
+  );
+};
+
+/** El azúcar y la cafeína pasan del estómago a la sangre; la glucosa sube rápido. */
+export const PanelSangre: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+  const o = aparece(tAbs, momento("Desde ahí", "Desde") - 0.2, momento("Tu azúcar", "páncreas") - 0.6, 0.4);
+  const filas = [
+    { txt: "Azúcar ", sub: "→ sangre", col: AZUCAR, a: momento("Desde ahí", "azúcar") },
+    { txt: "Cafeína ", sub: "→ sangre", col: CAFE, a: momento("Desde ahí", "cafeína") },
+    { txt: "Glucosa: ", sub: "sube rápido", col: GLUCOSA, a: momento("Tu azúcar", "rápido") },
+  ];
+  return (
+    <Caja o={o} color={FUEGO} ancho={420}>
+      <Cabecera>DEL ESTÓMAGO A LA SANGRE</Cabecera>
+      {filas.map((f) => {
+        const k = interpolate(tAbs, [f.a - 0.3, f.a + 0.2], [0, 1], cl);
+        return (
+          <div key={f.txt + f.sub} style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 12, opacity: 0.15 + k * 0.85 }}>
+            <div
+              style={{
+                width: 16,
+                height: 16,
+                borderRadius: 8,
+                background: f.col,
+                boxShadow: `0 0 ${4 + k * 12}px ${f.col}`,
+              }}
+            />
+            <div style={{ fontSize: 23, fontWeight: 700, color: "#fff" }}>
+              {f.txt}
+              {f.sub && <span style={{ color: f.col }}>{f.sub}</span>}
+            </div>
+          </div>
+        );
+      })}
+      
+    </Caja>
+  );
+};
+
+export const Insulina: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+  const lista = [
+    { txt: "Suelta insulina", col: INSULINA, a: momento("Tu azúcar", "insulina") },
+    { txt: "Glucosa → células", col: GLUCOSA, a: momento("Tu azúcar", "células") },
+  ];
+  return (
+    <Chips
+      tAbs={tAbs}
+      lista={lista}
+      titulo="Páncreas"
+      desde={momento("Tu azúcar", "páncreas") - 0.6}
+      hasta={escena("min10").fin + 0.1}
+    />
+  );
+};
+
+/* ------------------------------------------------------------------ 1 hora */
+export const Cafeina: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+  const lista = [
+    { txt: "Pico en tu sangre", col: CAFE, a: momento("1 hora", "alto") },
+    { txt: "Llega al cerebro", col: CAFE, a: momento("1 hora", "cerebro") },
+  ];
+  return (
+    <Chips
+      tAbs={tAbs}
+      lista={lista}
+      titulo="Hacia la hora"
+      desde={momento("1 hora", "hora") - 0.2}
+      hasta={momento("Allí", "Allí") - 0.3}
+    />
+  );
+};
+
+/** La adenosina se acumula y avisa del cansancio; la cafeína ocupa sus receptores. */
+export const PanelReceptores: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+  const o = aparece(tAbs, momento("Allí", "Allí") - 0.3, momento("Además", "Además") - 0.3, 0.4);
+  const filas = [
+    { txt: "Adenosina: ", sub: "avisa del cansancio", col: ADENOSINA, a: momento("Allí", "cansado") },
+    { txt: "Cafeína: ", sub: "ocupa su sitio", col: CAFE, a: momento("La cafeína ocupa", "ocupa") },
+    { txt: "No notas ", sub: "el cansancio", col: SANO, a: momento("La cafeína ocupa", "notas") },
+  ];
+  return (
+    <Caja o={o} color={FUEGO} ancho={440}>
+      <Cabecera>RECEPTORES DE ADENOSINA</Cabecera>
+      {filas.map((f) => {
+        const k = interpolate(tAbs, [f.a - 0.3, f.a + 0.2], [0, 1], cl);
+        return (
+          <div key={f.txt + f.sub} style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 12, opacity: 0.15 + k * 0.85 }}>
+            <div
+              style={{
+                width: 16,
+                height: 16,
+                borderRadius: 8,
+                background: f.col,
+                boxShadow: `0 0 ${4 + k * 12}px ${f.col}`,
+              }}
+            />
+            <div style={{ fontSize: 23, fontWeight: 700, color: "#fff" }}>
+              {f.txt}
+              {f.sub && <span style={{ color: f.col }}>{f.sub}</span>}
+            </div>
+          </div>
+        );
+      })}
+      
+    </Caja>
   );
 };
 
 /** Tras una lata: más pulso y algo más de tensión (Grasser y col., 2014). */
 export const PanelCorazon: React.FC<{ tAbs: number }> = ({ tAbs }) => {
-  const o = aparece(tAbs, momento("Y tu corazón", "Y") - 0.2, escena("dia1").fin + 0.1, 0.4);
+  const o = aparece(tAbs, momento("Además", "Además") - 0.3, escena("hora1").fin + 0.1, 0.4);
   const filas = [
-    { txt: "", sub: "Pulso más rápido", col: CORAZON, a: momento("Y tu corazón", "rápido") },
-    { txt: "", sub: "Tensión algo más alta", col: NO, a: momento("Y tu corazón", "tensión") },
+    { txt: "", sub: "Adrenalina en sangre", col: ADRENALINA, a: momento("Además", "adrenalina") },
+    { txt: "", sub: "Pulso más rápido", col: CORAZON, a: momento("Además", "rápido") },
+    { txt: "", sub: "Tensión algo más alta", col: NO, a: momento("Además", "tensión") },
   ];
   return (
-    <Caja o={o} color={FUEGO} ancho={400}>
-      <Cabecera>TRAS UNA LATA</Cabecera>
+    <Caja o={o} color={FUEGO} ancho={420}>
+      <Cabecera>ADRENALINA</Cabecera>
       {filas.map((f) => {
         const k = interpolate(tAbs, [f.a - 0.3, f.a + 0.2], [0, 1], cl);
         return (
@@ -552,23 +665,23 @@ export const PanelCorazon: React.FC<{ tAbs: number }> = ({ tAbs }) => {
 /* ------------------------------------------------------------------ 1 semana */
 export const Tolerancia: React.FC<{ tAbs: number }> = ({ tAbs }) => {
   const lista = [
-    { txt: "Más receptores", col: CANSANCIO, a: momento("1 semana", "receptores") },
-    { txt: "La lata despierta menos", col: CAFEINA, a: momento("1 semana", "menos") },
+    { txt: "Receptores nuevos", col: ADENOSINA, a: momento("1 semana", "fabrica") },
+    { txt: "La lata despierta menos", col: CAFEINA, a: momento("Así", "menos") },
   ];
   return (
     <Chips
       tAbs={tAbs}
       lista={lista}
-      titulo="Tu cerebro se acostumbra"
+      titulo="Tolerancia"
       desde={momento("1 semana", "semana") - 0.2}
-      hasta={momento("Y si la", "Y") - 0.2}
+      hasta={momento("Y si la", "Y") - 0.3}
     />
   );
 };
 
 /** La cafeína tarda unas 5 horas en bajar a la mitad (vida media; varía según la persona). */
 export const PanelTarde: React.FC<{ tAbs: number }> = ({ tAbs }) => {
-  const o = aparece(tAbs, momento("Y si la", "Y") - 0.2, escena("sem1").fin + 0.1, 0.4);
+  const o = aparece(tAbs, momento("Y si la", "Y") - 0.2, momento("Por eso", "Por") - 0.3, 0.4);
   const h = interpolate(tAbs, [momento("Y si la", "tarde"), momento("Y si la", "mitad")], [0, 5], cl);
   const k = interpolate(tAbs, [momento("Y si la", "tarde"), momento("Y si la", "mitad") + 0.4], [1, 0.5], cl);
   const ok = interpolate(tAbs, [momento("Y si la", "mitad") - 0.3, momento("Y si la", "mitad") + 0.3], [0, 1], cl);
@@ -587,10 +700,26 @@ export const PanelTarde: React.FC<{ tAbs: number }> = ({ tAbs }) => {
   );
 };
 
+export const Sueno: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+  const lista = [
+    { txt: "Sueño más ligero", col: CANSANCIO, a: momento("Por eso", "ligero") },
+    { txt: "Y más corto", col: CANSANCIO, a: momento("Por eso", "corto") },
+  ];
+  return (
+    <Chips
+      tAbs={tAbs}
+      lista={lista}
+      titulo="De noche"
+      desde={momento("Por eso", "Por") - 0.3}
+      hasta={escena("sem1").fin + 0.1}
+    />
+  );
+};
+
 /* ------------------------------------------------------------------ 2 semanas */
 /** 27 g de azúcar por lata frente a los 25 g al día que la OMS considera ideales (menos del 5 % de la energía). */
 export const PanelAzucar: React.FC<{ tAbs: number }> = ({ tAbs }) => {
-  const o = aparece(tAbs, momento("2 semanas", "semanas") - 0.2, momento("Y su acidez", "Y") - 0.2, 0.4);
+  const o = aparece(tAbs, momento("2 semanas", "semanas") - 0.2, momento("Si no lo", "Si") - 0.3, 0.4);
   const n = interpolate(tAbs, [momento("2 semanas", "gramos") - 0.8, momento("2 semanas", "gramos") + 1.4], [0, 27], cl);
   const id = interpolate(tAbs, [momento("2 semanas", "ideal") - 0.3, momento("2 semanas", "25") + 0.3], [0, 1], cl);
   return (
@@ -607,34 +736,68 @@ export const PanelAzucar: React.FC<{ tAbs: number }> = ({ tAbs }) => {
   );
 };
 
-export const Dientes: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+export const Higado: React.FC<{ tAbs: number }> = ({ tAbs }) => {
   const lista = [
-    { txt: "Desgasta el esmalte", col: ACIDO, a: momento("Y su acidez", "esmalte") },
+    { txt: "Azúcar que sobra → grasa", col: GRASA, a: momento("Si no lo", "grasa") },
   ];
   return (
     <Chips
       tAbs={tAbs}
       lista={lista}
-      titulo="Su acidez"
-      desde={momento("Y su acidez", "Y") - 0.2}
+      titulo="Hígado"
+      desde={momento("Si no lo", "Si") - 0.3}
+      hasta={momento("Y en tu boca", "Y") - 0.3}
+    />
+  );
+};
+
+export const Dientes: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+  const lista = [
+    { txt: "Bacterias", col: ADENOSINA, a: momento("Y en tu boca", "bacterias") },
+    { txt: "Ácido", col: ACIDO, a: momento("Y en tu boca", "ácido") },
+    { txt: "Desgasta el esmalte", col: ACIDO, a: momento("Y en tu boca", "esmalte") },
+  ];
+  return (
+    <Chips
+      tAbs={tAbs}
+      lista={lista}
+      titulo="Tu boca"
+      desde={momento("Y en tu boca", "Y") - 0.3}
       hasta={escena("sem2").fin + 0.1}
     />
   );
 };
 
 /* ------------------------------------------------------------------ 1 mes */
-export const Abstinencia: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+export const Libres: React.FC<{ tAbs: number }> = ({ tAbs }) => {
   const lista = [
-    { txt: "Dolor de cabeza", col: DOLOR, a: momento("1 mes", "cabeza") },
-    { txt: "Cansancio", col: CANSANCIO, a: momento("1 mes", "cansancio") },
+    { txt: "Sin cafeína", col: CAFEINA, a: momento("1 mes", "no") },
+    { txt: "Receptores libres", col: ADENOSINA, a: momento("1 mes", "libres") },
   ];
   return (
     <Chips
       tAbs={tAbs}
       lista={lista}
-      titulo="Un día sin tu lata"
+      titulo="Un día sin lata"
       desde={momento("1 mes", "mes") - 0.2}
-      hasta={momento("Es la", "Es") - 0.2}
+      hasta={momento("Llegan", "Llegan") - 0.3}
+    />
+  );
+};
+
+export const Abstinencia: React.FC<{ tAbs: number }> = ({ tAbs }) => {
+  const lista = [
+    { txt: "Dolor de cabeza", col: DOLOR, a: momento("Llegan", "dolor") },
+    { txt: "Cansancio", col: CANSANCIO, a: momento("Llegan", "cansancio") },
+    { txt: "Mal humor", col: NO, a: momento("Llegan", "humor") },
+  ];
+  return (
+    <Chips
+      tAbs={tAbs}
+      lista={lista}
+      titulo="Abstinencia"
+      desde={momento("Llegan", "Llegan") - 0.3}
+      hasta={momento("Es la", "Es") - 0.3}
     />
   );
 };
@@ -784,7 +947,7 @@ export const Cierre: React.FC<{ t: number; dur: number }> = ({ t, dur }) => {
 };
 
 const CLAVE =
-  /^(Red|Bull|30|días|80|miligramos|cafeína|27|gramos|azúcar|dentro|día|minutos|cerebro|bloquea|cansancio|corazón|rápido|tensión|semana|acostumbra|receptores|menos|tarde|5|horas|mitad|sangre|semanas|ideal|25|acidez|esmalte|dientes|mes|dolor|cabeza|abstinencia|2|9|alcohol|niños|embarazadas|latas)/i;
+  /^(Red|Bull|30|días|80|miligramos|cafeína|27|gramos|azúcar|dentro|minutos|esófago|estómago|sangre|páncreas|insulina|células|hora|cerebro|adenosina|cansado|receptores|cansancio|adrenalina|corazón|rápido|tensión|semana|fabrica|encajar|menos|tarde|5|horas|mitad|sueño|ligero|corto|semanas|ideal|25|hígado|grasa|boca|bacterias|ácido|acidez|esmalte|dientes|mes|libres|dolor|cabeza|humor|abstinencia|2|9|alcohol|niños|embarazadas|latas)/i;
 export const Subtitulos: React.FC<{ tAbs: number }> = ({ tAbs }) => {
   const s = tiempos.subtitulos.find(
     (x) => tAbs >= x.inicio - 0.05 && tAbs < x.fin + 0.1,

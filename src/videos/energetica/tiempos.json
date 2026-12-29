@@ -1,41 +1,47 @@
 {
- "duracion": 73.14,
+ "duracion": 119.15,
  "escenas": [
   {
    "id": "intro",
    "titulo": "INTRODUCCIÓN",
    "inicio": 0.0,
-   "fin": 11.93
+   "fin": 11.86
   },
   {
-   "id": "dia1",
-   "titulo": "1 DÍA",
-   "inicio": 11.93,
-   "fin": 23.15
+   "id": "min10",
+   "titulo": "10 MINUTOS",
+   "inicio": 11.86,
+   "fin": 26.32
+  },
+  {
+   "id": "hora1",
+   "titulo": "1 HORA",
+   "inicio": 26.32,
+   "fin": 50.65
   },
   {
    "id": "sem1",
    "titulo": "1 SEMANA",
-   "inicio": 23.15,
-   "fin": 37.59
+   "inicio": 50.65,
+   "fin": 69.89
   },
   {
    "id": "sem2",
    "titulo": "2 SEMANAS",
-   "inicio": 37.59,
-   "fin": 49.26
+   "inicio": 69.89,
+   "fin": 89.88
   },
   {
    "id": "mes1",
    "titulo": "1 MES",
-   "inicio": 49.26,
-   "fin": 59.77
+   "inicio": 89.88,
+   "fin": 105.8
   },
   {
    "id": "final",
    "titulo": "FINAL",
-   "inicio": 59.77,
-   "fin": 73.14
+   "inicio": 105.8,
+   "fin": 119.15
   }
  ],
  "frases": [
@@ -44,316 +50,545 @@
    "texto": "¿Qué le pasa a tu cuerpo si tomas un Red Bull al día durante 30 días?",
    "voz": "¿Qué le pasa a tu cuerpo si tomas un Red Bull al día durante treinta días?",
    "inicio": 0.6,
-   "fin": 4.34,
+   "fin": 4.62,
    "pausa": 0.5,
    "palabras": [
     0.6,
-    0.7,
-    0.8,
-    1.0,
-    1.14,
-    1.24,
-    1.52,
-    1.72,
-    2.0,
-    2.16,
-    2.4,
-    2.56,
-    2.84,
-    3.04,
-    3.34,
-    3.74
+    0.69,
+    0.81,
+    1.03,
+    1.17,
+    1.29,
+    1.63,
+    1.93,
+    2.21,
+    2.39,
+    2.65,
+    2.83,
+    3.13,
+    3.37,
+    3.67,
+    4.05
    ]
   },
   {
    "escena": "intro",
    "texto": "Una lata tiene 80 miligramos de cafeína y 27 gramos de azúcar. Vamos a verlo por dentro.",
    "voz": "Una lata tiene ochenta miligramos de cafeína y veintisiete gramos de azúcar. Vamos a verlo por dentro.",
-   "inicio": 4.84,
-   "fin": 11.03,
+   "inicio": 5.12,
+   "fin": 10.96,
    "pausa": 0.0,
    "palabras": [
-    4.88,
-    5.1,
-    5.36,
-    5.72,
-    6.18,
-    6.72,
-    6.92,
-    7.42,
-    7.8,
-    8.38,
-    8.8,
-    8.94,
-    9.82,
-    10.04,
-    10.24,
-    10.48,
-    10.64
+    5.15,
+    5.35,
+    5.61,
+    5.93,
+    6.35,
+    6.87,
+    7.05,
+    7.53,
+    7.83,
+    8.37,
+    8.81,
+    8.95,
+    9.85,
+    10.01,
+    10.19,
+    10.45,
+    10.59
    ]
   },
   {
-   "escena": "dia1",
-   "texto": "1 día. En unos 30 minutos, la cafeína llega a tu cerebro y bloquea la señal de cansancio.",
-   "voz": "Un día. En unos treinta minutos, la cafeína llega a tu cerebro y bloquea la señal de cansancio.",
-   "inicio": 12.53,
-   "fin": 18.8,
-   "pausa": 0.3,
+   "escena": "min10",
+   "texto": "10 minutos. La bebida baja por tu esófago y llega a tu estómago.",
+   "voz": "Diez minutos. La bebida baja por tu esófago y llega a tu estómago.",
+   "inicio": 12.46,
+   "fin": 16.76,
+   "pausa": 0.2,
    "palabras": [
-    12.56,
-    13.12,
-    14.0,
-    14.16,
-    14.32,
-    14.64,
-    15.54,
-    15.6,
-    16.06,
-    16.32,
-    16.5,
-    16.62,
-    17.04,
-    17.24,
-    17.62,
-    17.72,
-    18.08,
-    18.18
+    12.49,
+    12.89,
+    13.83,
+    14.09,
+    14.39,
+    14.63,
+    14.85,
+    14.99,
+    15.41,
+    15.77,
+    15.99,
+    16.17,
+    16.25
    ]
   },
   {
-   "escena": "dia1",
-   "texto": "Y tu corazón late más rápido y tu tensión sube un poco.",
-   "voz": "Y tu corazón late más rápido y tu tensión sube un poco.",
-   "inicio": 19.1,
-   "fin": 22.25,
+   "escena": "min10",
+   "texto": "Desde ahí, el azúcar y la cafeína pasan a tu sangre.",
+   "voz": "Desde ahí, el azúcar y la cafeína pasan a tu sangre.",
+   "inicio": 16.96,
+   "fin": 20.16,
+   "pausa": 0.2,
+   "palabras": [
+    16.99,
+    17.21,
+    17.87,
+    17.95,
+    18.31,
+    18.47,
+    18.57,
+    19.03,
+    19.55,
+    19.63,
+    19.73
+   ]
+  },
+  {
+   "escena": "min10",
+   "texto": "Tu azúcar en sangre sube rápido, y tu páncreas suelta insulina para meterlo en tus células.",
+   "voz": "Tu azúcar en sangre sube rápido, y tu páncreas suelta insulina para meterlo en tus células.",
+   "inicio": 20.36,
+   "fin": 25.42,
    "pausa": 0.0,
    "palabras": [
-    19.13,
-    19.27,
-    19.37,
-    19.69,
-    20.05,
-    20.29,
-    20.67,
-    20.91,
-    21.01,
-    21.41,
-    21.77,
-    21.89
+    20.39,
+    20.47,
+    20.75,
+    20.93,
+    21.23,
+    21.57,
+    21.93,
+    22.45,
+    22.59,
+    23.05,
+    23.41,
+    23.93,
+    24.15,
+    24.61,
+    24.71,
+    24.83
+   ]
+  },
+  {
+   "escena": "hora1",
+   "texto": "1 hora. La cafeína llega a su punto más alto en tu sangre y entra en tu cerebro.",
+   "voz": "Una hora. La cafeína llega a su punto más alto en tu sangre y entra en tu cerebro.",
+   "inicio": 26.92,
+   "fin": 32.66,
+   "pausa": 0.2,
+   "palabras": [
+    26.95,
+    27.55,
+    27.87,
+    28.49,
+    28.97,
+    29.23,
+    29.41,
+    29.55,
+    29.85,
+    30.17,
+    30.49,
+    30.65,
+    30.75,
+    31.05,
+    31.67,
+    31.95,
+    32.07,
+    32.19
+   ]
+  },
+  {
+   "escena": "hora1",
+   "texto": "Allí, una molécula llamada adenosina se va acumulando y te dice que estás cansado.",
+   "voz": "Allí, una molécula llamada adenosina se va acumulando y te dice que estás cansado.",
+   "inicio": 32.86,
+   "fin": 38.56,
+   "pausa": 0.2,
+   "palabras": [
+    32.89,
+    33.69,
+    33.89,
+    34.37,
+    34.71,
+    35.35,
+    35.63,
+    35.75,
+    36.65,
+    36.97,
+    37.09,
+    37.37,
+    37.69,
+    37.95
+   ]
+  },
+  {
+   "escena": "hora1",
+   "texto": "La cafeína ocupa su sitio en los receptores, y por eso no notas el cansancio.",
+   "voz": "La cafeína ocupa su sitio en los receptores, y por eso no notas el cansancio.",
+   "inicio": 38.76,
+   "fin": 43.45,
+   "pausa": 0.2,
+   "palabras": [
+    38.79,
+    38.95,
+    39.41,
+    39.77,
+    39.95,
+    40.23,
+    40.39,
+    40.49,
+    41.07,
+    41.61,
+    41.77,
+    41.99,
+    42.35,
+    42.73,
+    42.85
+   ]
+  },
+  {
+   "escena": "hora1",
+   "texto": "Además, tu cuerpo suelta adrenalina: tu corazón late más rápido y tu tensión sube un poco.",
+   "voz": "Además, tu cuerpo suelta adrenalina: tu corazón late más rápido y tu tensión sube un poco.",
+   "inicio": 43.65,
+   "fin": 49.75,
+   "pausa": 0.0,
+   "palabras": [
+    43.68,
+    44.48,
+    44.56,
+    44.86,
+    45.4,
+    46.54,
+    46.64,
+    47.0,
+    47.3,
+    47.54,
+    47.88,
+    48.3,
+    48.4,
+    48.86,
+    49.28,
+    49.44
    ]
   },
   {
    "escena": "sem1",
-   "texto": "1 semana. Tu cerebro se acostumbra: crea más receptores de cansancio y la misma lata te despierta menos.",
-   "voz": "Una semana. Tu cerebro se acostumbra: crea más receptores de cansancio y la misma lata te despierta menos.",
-   "inicio": 23.75,
-   "fin": 31.31,
-   "pausa": 0.3,
+   "texto": "1 semana. Tu cerebro se defiende y fabrica más receptores de adenosina.",
+   "voz": "Una semana. Tu cerebro se defiende y fabrica más receptores de adenosina.",
+   "inicio": 51.25,
+   "fin": 56.14,
+   "pausa": 0.2,
    "palabras": [
-    23.78,
-    24.34,
-    25.32,
-    25.54,
-    25.92,
-    26.08,
-    27.12,
-    27.4,
-    27.64,
-    28.2,
-    28.38,
-    28.98,
-    29.5,
-    29.62,
-    29.86,
-    30.18,
-    30.38,
-    30.88
+    51.28,
+    51.56,
+    52.62,
+    52.72,
+    53.1,
+    53.28,
+    53.82,
+    54.04,
+    54.46,
+    54.68,
+    55.26,
+    55.42
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Así, la adenosina vuelve a encajar, y la misma lata te despierta menos.",
+   "voz": "Así, la adenosina vuelve a encajar, y la misma lata te despierta menos.",
+   "inicio": 56.34,
+   "fin": 60.61,
+   "pausa": 0.2,
+   "palabras": [
+    56.34,
+    56.97,
+    57.07,
+    57.57,
+    57.97,
+    58.05,
+    58.47,
+    58.99,
+    59.11,
+    59.35,
+    59.65,
+    59.85,
+    60.33
    ]
   },
   {
    "escena": "sem1",
    "texto": "Y si la tomas por la tarde, 5 horas después la mitad de la cafeína sigue en tu sangre.",
    "voz": "Y si la tomas por la tarde, cinco horas después la mitad de la cafeína sigue en tu sangre.",
-   "inicio": 31.61,
-   "fin": 36.69,
+   "inicio": 60.81,
+   "fin": 65.59,
+   "pausa": 0.2,
+   "palabras": [
+    60.84,
+    60.96,
+    61.06,
+    61.18,
+    61.42,
+    61.58,
+    61.72,
+    62.4,
+    62.68,
+    62.94,
+    63.3,
+    63.62,
+    63.86,
+    64.02,
+    64.12,
+    64.58,
+    64.94,
+    65.08,
+    65.2
+   ]
+  },
+  {
+   "escena": "sem1",
+   "texto": "Por eso tu sueño puede ser más ligero y más corto.",
+   "voz": "Por eso tu sueño puede ser más ligero y más corto.",
+   "inicio": 65.79,
+   "fin": 68.99,
    "pausa": 0.0,
    "palabras": [
-    31.64,
-    31.8,
-    31.9,
-    32.02,
-    32.3,
-    32.46,
-    32.58,
-    33.42,
-    33.68,
-    33.92,
-    34.3,
-    34.6,
-    34.84,
-    35.0,
-    35.1,
-    35.56,
-    35.98,
-    36.18,
-    36.28
+    65.83,
+    66.03,
+    66.19,
+    66.37,
+    66.73,
+    66.97,
+    67.21,
+    67.39,
+    67.85,
+    68.21,
+    68.39
    ]
   },
   {
    "escena": "sem2",
-   "texto": "2 semanas. Cada lata tiene 27 gramos de azúcar, y lo ideal es no pasar de 25 al día.",
-   "voz": "Dos semanas. Cada lata tiene veintisiete gramos de azúcar, y lo ideal es no pasar de veinticinco al día.",
-   "inicio": 38.19,
-   "fin": 45.2,
-   "pausa": 0.3,
+   "texto": "2 semanas. Cada lata tiene 27 gramos de azúcar, y lo ideal es no pasar de 25 en todo el día.",
+   "voz": "Dos semanas. Cada lata tiene veintisiete gramos de azúcar, y lo ideal es no pasar de veinticinco en todo el día.",
+   "inicio": 70.49,
+   "fin": 77.84,
+   "pausa": 0.2,
    "palabras": [
-    38.22,
-    38.56,
-    39.48,
-    39.86,
-    40.14,
-    40.5,
-    41.04,
-    41.5,
-    41.62,
-    41.96,
-    42.58,
-    42.7,
-    42.98,
-    43.4,
-    43.62,
-    43.9,
-    44.1,
-    44.48,
-    44.82
+    70.52,
+    71.0,
+    71.84,
+    72.16,
+    72.44,
+    72.74,
+    73.5,
+    73.98,
+    74.1,
+    74.44,
+    75.04,
+    75.14,
+    75.4,
+    75.66,
+    75.86,
+    76.12,
+    76.32,
+    76.76,
+    77.08,
+    77.3,
+    77.5
    ]
   },
   {
    "escena": "sem2",
-   "texto": "Y su acidez va desgastando el esmalte de tus dientes.",
-   "voz": "Y su acidez va desgastando el esmalte de tus dientes.",
-   "inicio": 45.5,
-   "fin": 48.36,
+   "texto": "Si no lo gastas, tu hígado convierte parte de ese azúcar en grasa.",
+   "voz": "Si no lo gastas, tu hígado convierte parte de ese azúcar en grasa.",
+   "inicio": 78.04,
+   "fin": 81.85,
+   "pausa": 0.2,
+   "palabras": [
+    78.07,
+    78.27,
+    78.37,
+    78.49,
+    79.21,
+    79.29,
+    79.49,
+    79.97,
+    80.41,
+    80.65,
+    80.81,
+    81.15,
+    81.35
+   ]
+  },
+  {
+   "escena": "sem2",
+   "texto": "Y en tu boca, el azúcar alimenta a las bacterias: su ácido, junto a la acidez de la bebida, desgasta el esmalte de tus dientes.",
+   "voz": "Y en tu boca, el azúcar alimenta a las bacterias: su ácido, junto a la acidez de la bebida, desgasta el esmalte de tus dientes.",
+   "inicio": 82.05,
+   "fin": 88.98,
    "pausa": 0.0,
    "palabras": [
-    45.5,
-    45.57,
-    45.69,
-    46.01,
-    46.33,
-    46.95,
-    47.07,
-    47.49,
-    47.61,
-    47.75
+    82.05,
+    82.13,
+    82.23,
+    82.35,
+    82.59,
+    83.03,
+    83.33,
+    83.87,
+    83.97,
+    84.07,
+    84.61,
+    85.13,
+    85.69,
+    85.85,
+    86.05,
+    86.11,
+    86.39,
+    86.57,
+    86.67,
+    87.29,
+    87.67,
+    87.85,
+    88.29,
+    88.41,
+    88.57
    ]
   },
   {
    "escena": "mes1",
-   "texto": "1 mes. Si un día no la tomas, pueden aparecer dolor de cabeza y cansancio.",
-   "voz": "Un mes. Si un día no la tomas, pueden aparecer dolor de cabeza y cansancio.",
-   "inicio": 49.86,
-   "fin": 54.85,
-   "pausa": 0.3,
+   "texto": "1 mes. Tu cerebro ya cuenta con su lata. Si un día no la tomas, la adenosina encuentra todos esos receptores libres.",
+   "voz": "Un mes. Tu cerebro ya cuenta con su lata. Si un día no la tomas, la adenosina encuentra todos esos receptores libres.",
+   "inicio": 90.48,
+   "fin": 97.78,
+   "pausa": 0.2,
    "palabras": [
-    49.89,
-    50.49,
-    51.17,
-    51.39,
-    51.51,
-    51.65,
-    51.79,
-    51.87,
-    52.27,
-    52.61,
-    52.99,
-    53.37,
-    53.57,
-    53.95,
-    54.07
+    90.51,
+    90.73,
+    91.43,
+    91.63,
+    92.01,
+    92.17,
+    92.51,
+    92.73,
+    92.89,
+    93.55,
+    93.69,
+    93.83,
+    93.97,
+    94.13,
+    94.23,
+    94.87,
+    94.97,
+    95.47,
+    95.87,
+    96.35,
+    96.65,
+    97.23
+   ]
+  },
+  {
+   "escena": "mes1",
+   "texto": "Llegan el dolor de cabeza, el cansancio y el mal humor.",
+   "voz": "Llegan el dolor de cabeza, el cansancio y el mal humor.",
+   "inicio": 97.98,
+   "fin": 101.07,
+   "pausa": 0.2,
+   "palabras": [
+    98.03,
+    98.21,
+    98.37,
+    98.57,
+    98.71,
+    99.49,
+    99.53,
+    100.17,
+    100.47,
+    100.61,
+    100.73
    ]
   },
   {
    "escena": "mes1",
    "texto": "Es la abstinencia de cafeína, y puede durar de 2 a 9 días.",
    "voz": "Es la abstinencia de cafeína, y puede durar de dos a nueve días.",
-   "inicio": 55.15,
-   "fin": 58.87,
+   "inicio": 101.27,
+   "fin": 104.9,
    "pausa": 0.0,
    "palabras": [
-    55.15,
-    55.25,
-    55.41,
-    55.99,
-    56.11,
-    56.61,
-    56.99,
-    57.23,
-    57.57,
-    57.71,
-    57.93,
-    58.16,
-    58.39
+    101.3,
+    101.46,
+    101.6,
+    102.14,
+    102.28,
+    102.74,
+    103.06,
+    103.3,
+    103.62,
+    103.78,
+    104.0,
+    104.22,
+    104.44
    ]
   },
   {
    "escena": "final",
    "texto": "Si la tomas, que no sea por la tarde, y nunca con alcohol.",
    "voz": "Si la tomas, que no sea por la tarde, y nunca con alcohol.",
-   "inicio": 60.37,
-   "fin": 64.24,
+   "inicio": 106.4,
+   "fin": 110.0,
    "pausa": 0.4,
    "palabras": [
-    60.4,
-    60.98,
-    61.1,
-    61.52,
-    61.82,
-    61.94,
-    62.18,
-    62.36,
-    62.48,
-    62.74,
-    63.26,
-    63.52,
-    63.76
+    106.43,
+    106.87,
+    106.99,
+    107.63,
+    107.71,
+    107.83,
+    108.05,
+    108.23,
+    108.37,
+    108.59,
+    109.11,
+    109.37,
+    109.59
    ]
   },
   {
    "escena": "final",
    "texto": "No es para niños, embarazadas ni personas con problemas de corazón.",
    "voz": "No es para niños, embarazadas ni personas con problemas de corazón.",
-   "inicio": 64.64,
-   "fin": 68.42,
+   "inicio": 110.4,
+   "fin": 114.28,
    "pausa": 0.4,
    "palabras": [
-    64.67,
-    64.97,
-    65.15,
-    65.31,
-    65.99,
-    66.59,
-    66.77,
-    67.17,
-    67.39,
-    67.73,
-    67.91
+    110.43,
+    110.59,
+    110.73,
+    110.89,
+    111.21,
+    112.41,
+    112.61,
+    113.01,
+    113.25,
+    113.59,
+    113.77
    ]
   },
   {
    "escena": "final",
    "texto": "¿Cuántas latas tomas a la semana?",
    "voz": "¿Cuántas latas tomas a la semana?",
-   "inicio": 68.82,
-   "fin": 70.54,
+   "inicio": 114.68,
+   "fin": 116.55,
    "pausa": 0.0,
    "palabras": [
-    68.85,
-    69.25,
-    69.59,
-    69.89,
-    69.99,
-    70.05
+    114.71,
+    115.27,
+    115.63,
+    115.93,
+    115.97,
+    116.07
    ]
   }
  ],
@@ -361,447 +596,761 @@
   {
    "texto": "¿Qué le pasa a tu cuerpo",
    "inicio": 0.6,
-   "fin": 1.52,
+   "fin": 1.63,
    "palabras": [
     0.6,
-    0.7,
-    0.8,
-    1.0,
-    1.14,
-    1.24
+    0.69,
+    0.81,
+    1.03,
+    1.17,
+    1.29
    ]
   },
   {
    "texto": "si tomas un Red Bull",
-   "inicio": 1.52,
-   "fin": 2.56,
+   "inicio": 1.63,
+   "fin": 2.83,
    "palabras": [
-    1.52,
-    1.72,
-    2.0,
-    2.16,
-    2.4
+    1.63,
+    1.93,
+    2.21,
+    2.39,
+    2.65
    ]
   },
   {
    "texto": "al día durante 30 días?",
-   "inicio": 2.56,
-   "fin": 4.34,
+   "inicio": 2.83,
+   "fin": 4.62,
    "palabras": [
-    2.56,
-    2.84,
-    3.04,
-    3.34,
-    3.74
+    2.83,
+    3.13,
+    3.37,
+    3.67,
+    4.05
    ]
   },
   {
    "texto": "Una lata tiene 80 miligramos",
-   "inicio": 4.88,
-   "fin": 6.72,
+   "inicio": 5.15,
+   "fin": 6.87,
    "palabras": [
-    4.88,
-    5.1,
-    5.36,
-    5.72,
-    6.18
+    5.15,
+    5.35,
+    5.61,
+    5.93,
+    6.35
    ]
   },
   {
    "texto": "de cafeína y 27 gramos de azúcar.",
-   "inicio": 6.72,
-   "fin": 9.82,
+   "inicio": 6.87,
+   "fin": 9.85,
    "palabras": [
-    6.72,
-    6.92,
-    7.42,
-    7.8,
-    8.38,
-    8.8,
-    8.94
+    6.87,
+    7.05,
+    7.53,
+    7.83,
+    8.37,
+    8.81,
+    8.95
    ]
   },
   {
    "texto": "Vamos a verlo por dentro.",
-   "inicio": 9.82,
-   "fin": 11.03,
+   "inicio": 9.85,
+   "fin": 10.96,
    "palabras": [
-    9.82,
-    10.04,
-    10.24,
-    10.48,
-    10.64
+    9.85,
+    10.01,
+    10.19,
+    10.45,
+    10.59
    ]
   },
   {
-   "texto": "1 día.",
-   "inicio": 12.56,
-   "fin": 14.0,
+   "texto": "10 minutos.",
+   "inicio": 12.49,
+   "fin": 13.83,
    "palabras": [
-    12.56,
-    13.12
+    12.49,
+    12.89
    ]
   },
   {
-   "texto": "En unos 30 minutos,",
-   "inicio": 14.0,
-   "fin": 15.54,
+   "texto": "La bebida baja por tu esófago",
+   "inicio": 13.83,
+   "fin": 15.41,
    "palabras": [
-    14.0,
-    14.16,
-    14.32,
-    14.64
+    13.83,
+    14.09,
+    14.39,
+    14.63,
+    14.85,
+    14.99
    ]
   },
   {
-   "texto": "la cafeína llega a tu cerebro",
-   "inicio": 15.54,
-   "fin": 17.04,
+   "texto": "y llega a tu estómago.",
+   "inicio": 15.41,
+   "fin": 16.76,
    "palabras": [
-    15.54,
-    15.6,
-    16.06,
-    16.32,
-    16.5,
-    16.62
+    15.41,
+    15.77,
+    15.99,
+    16.17,
+    16.25
    ]
   },
   {
-   "texto": "y bloquea la señal de cansancio.",
-   "inicio": 17.04,
-   "fin": 18.8,
+   "texto": "Desde ahí, el azúcar y la cafeína",
+   "inicio": 16.99,
+   "fin": 19.03,
    "palabras": [
-    17.04,
-    17.24,
-    17.62,
-    17.72,
-    18.08,
-    18.18
+    16.99,
+    17.21,
+    17.87,
+    17.95,
+    18.31,
+    18.47,
+    18.57
    ]
   },
   {
-   "texto": "Y tu corazón late más rápido",
-   "inicio": 19.13,
-   "fin": 20.67,
+   "texto": "pasan a tu sangre.",
+   "inicio": 19.03,
+   "fin": 20.16,
    "palabras": [
-    19.13,
-    19.27,
-    19.37,
-    19.69,
-    20.05,
-    20.29
+    19.03,
+    19.55,
+    19.63,
+    19.73
+   ]
+  },
+  {
+   "texto": "Tu azúcar en sangre sube rápido,",
+   "inicio": 20.39,
+   "fin": 21.93,
+   "palabras": [
+    20.39,
+    20.47,
+    20.75,
+    20.93,
+    21.23,
+    21.57
+   ]
+  },
+  {
+   "texto": "y tu páncreas suelta insulina",
+   "inicio": 21.93,
+   "fin": 23.93,
+   "palabras": [
+    21.93,
+    22.45,
+    22.59,
+    23.05,
+    23.41
+   ]
+  },
+  {
+   "texto": "para meterlo en tus células.",
+   "inicio": 23.93,
+   "fin": 25.42,
+   "palabras": [
+    23.93,
+    24.15,
+    24.61,
+    24.71,
+    24.83
+   ]
+  },
+  {
+   "texto": "1 hora.",
+   "inicio": 26.95,
+   "fin": 27.87,
+   "palabras": [
+    26.95,
+    27.55
+   ]
+  },
+  {
+   "texto": "La cafeína llega a su punto",
+   "inicio": 27.87,
+   "fin": 29.85,
+   "palabras": [
+    27.87,
+    28.49,
+    28.97,
+    29.23,
+    29.41,
+    29.55
+   ]
+  },
+  {
+   "texto": "más alto en tu sangre",
+   "inicio": 29.85,
+   "fin": 31.05,
+   "palabras": [
+    29.85,
+    30.17,
+    30.49,
+    30.65,
+    30.75
+   ]
+  },
+  {
+   "texto": "y entra en tu cerebro.",
+   "inicio": 31.05,
+   "fin": 32.66,
+   "palabras": [
+    31.05,
+    31.67,
+    31.95,
+    32.07,
+    32.19
+   ]
+  },
+  {
+   "texto": "Allí, una molécula llamada adenosina se va",
+   "inicio": 32.89,
+   "fin": 35.75,
+   "palabras": [
+    32.89,
+    33.69,
+    33.89,
+    34.37,
+    34.71,
+    35.35,
+    35.63
+   ]
+  },
+  {
+   "texto": "acumulando y te dice que estás cansado.",
+   "inicio": 35.75,
+   "fin": 38.56,
+   "palabras": [
+    35.75,
+    36.65,
+    36.97,
+    37.09,
+    37.37,
+    37.69,
+    37.95
+   ]
+  },
+  {
+   "texto": "La cafeína ocupa",
+   "inicio": 38.79,
+   "fin": 39.77,
+   "palabras": [
+    38.79,
+    38.95,
+    39.41
+   ]
+  },
+  {
+   "texto": "su sitio en los receptores,",
+   "inicio": 39.77,
+   "fin": 41.07,
+   "palabras": [
+    39.77,
+    39.95,
+    40.23,
+    40.39,
+    40.49
+   ]
+  },
+  {
+   "texto": "y por eso no notas el cansancio.",
+   "inicio": 41.07,
+   "fin": 43.45,
+   "palabras": [
+    41.07,
+    41.61,
+    41.77,
+    41.99,
+    42.35,
+    42.73,
+    42.85
+   ]
+  },
+  {
+   "texto": "Además, tu cuerpo suelta adrenalina:",
+   "inicio": 43.68,
+   "fin": 46.54,
+   "palabras": [
+    43.68,
+    44.48,
+    44.56,
+    44.86,
+    45.4
+   ]
+  },
+  {
+   "texto": "tu corazón late más rápido",
+   "inicio": 46.54,
+   "fin": 47.88,
+   "palabras": [
+    46.54,
+    46.64,
+    47.0,
+    47.3,
+    47.54
    ]
   },
   {
    "texto": "y tu tensión sube un poco.",
-   "inicio": 20.67,
-   "fin": 22.25,
+   "inicio": 47.88,
+   "fin": 49.75,
    "palabras": [
-    20.67,
-    20.91,
-    21.01,
-    21.41,
-    21.77,
-    21.89
+    47.88,
+    48.3,
+    48.4,
+    48.86,
+    49.28,
+    49.44
    ]
   },
   {
    "texto": "1 semana.",
-   "inicio": 23.78,
-   "fin": 25.32,
+   "inicio": 51.28,
+   "fin": 52.62,
    "palabras": [
-    23.78,
-    24.34
+    51.28,
+    51.56
    ]
   },
   {
-   "texto": "Tu cerebro se acostumbra:",
-   "inicio": 25.32,
-   "fin": 27.12,
+   "texto": "Tu cerebro se defiende",
+   "inicio": 52.62,
+   "fin": 53.82,
    "palabras": [
-    25.32,
-    25.54,
-    25.92,
-    26.08
+    52.62,
+    52.72,
+    53.1,
+    53.28
    ]
   },
   {
-   "texto": "crea más receptores de cansancio",
-   "inicio": 27.12,
-   "fin": 28.98,
+   "texto": "y fabrica más receptores de adenosina.",
+   "inicio": 53.82,
+   "fin": 56.14,
    "palabras": [
-    27.12,
-    27.4,
-    27.64,
-    28.2,
-    28.38
+    53.82,
+    54.04,
+    54.46,
+    54.68,
+    55.26,
+    55.42
+   ]
+  },
+  {
+   "texto": "Así, la adenosina vuelve a encajar,",
+   "inicio": 56.34,
+   "fin": 58.47,
+   "palabras": [
+    56.34,
+    56.97,
+    57.07,
+    57.57,
+    57.97,
+    58.05
    ]
   },
   {
    "texto": "y la misma lata te despierta menos.",
-   "inicio": 28.98,
-   "fin": 31.31,
+   "inicio": 58.47,
+   "fin": 60.61,
    "palabras": [
-    28.98,
-    29.5,
-    29.62,
-    29.86,
-    30.18,
-    30.38,
-    30.88
+    58.47,
+    58.99,
+    59.11,
+    59.35,
+    59.65,
+    59.85,
+    60.33
    ]
   },
   {
    "texto": "Y si la tomas por la tarde,",
-   "inicio": 31.64,
-   "fin": 33.42,
+   "inicio": 60.84,
+   "fin": 62.4,
    "palabras": [
-    31.64,
-    31.8,
-    31.9,
-    32.02,
-    32.3,
-    32.46,
-    32.58
+    60.84,
+    60.96,
+    61.06,
+    61.18,
+    61.42,
+    61.58,
+    61.72
    ]
   },
   {
    "texto": "5 horas después la mitad",
-   "inicio": 33.42,
-   "fin": 34.84,
+   "inicio": 62.4,
+   "fin": 63.86,
    "palabras": [
-    33.42,
-    33.68,
-    33.92,
-    34.3,
-    34.6
+    62.4,
+    62.68,
+    62.94,
+    63.3,
+    63.62
    ]
   },
   {
    "texto": "de la cafeína sigue en tu sangre.",
-   "inicio": 34.84,
-   "fin": 36.69,
+   "inicio": 63.86,
+   "fin": 65.59,
    "palabras": [
-    34.84,
-    35.0,
-    35.1,
-    35.56,
-    35.98,
-    36.18,
-    36.28
+    63.86,
+    64.02,
+    64.12,
+    64.58,
+    64.94,
+    65.08,
+    65.2
+   ]
+  },
+  {
+   "texto": "Por eso tu sueño puede ser",
+   "inicio": 65.83,
+   "fin": 67.21,
+   "palabras": [
+    65.83,
+    66.03,
+    66.19,
+    66.37,
+    66.73,
+    66.97
+   ]
+  },
+  {
+   "texto": "más ligero y más corto.",
+   "inicio": 67.21,
+   "fin": 68.99,
+   "palabras": [
+    67.21,
+    67.39,
+    67.85,
+    68.21,
+    68.39
    ]
   },
   {
    "texto": "2 semanas.",
-   "inicio": 38.22,
-   "fin": 39.48,
+   "inicio": 70.52,
+   "fin": 71.84,
    "palabras": [
-    38.22,
-    38.56
+    70.52,
+    71.0
    ]
   },
   {
    "texto": "Cada lata tiene 27 gramos de azúcar,",
-   "inicio": 39.48,
-   "fin": 41.96,
+   "inicio": 71.84,
+   "fin": 74.44,
    "palabras": [
-    39.48,
-    39.86,
-    40.14,
-    40.5,
-    41.04,
-    41.5,
-    41.62
+    71.84,
+    72.16,
+    72.44,
+    72.74,
+    73.5,
+    73.98,
+    74.1
    ]
   },
   {
-   "texto": "y lo ideal es",
-   "inicio": 41.96,
-   "fin": 43.4,
+   "texto": "y lo ideal es no pasar",
+   "inicio": 74.44,
+   "fin": 76.12,
    "palabras": [
-    41.96,
-    42.58,
-    42.7,
-    42.98
+    74.44,
+    75.04,
+    75.14,
+    75.4,
+    75.66,
+    75.86
    ]
   },
   {
-   "texto": "no pasar de 25 al día.",
-   "inicio": 43.4,
-   "fin": 45.2,
+   "texto": "de 25 en todo el día.",
+   "inicio": 76.12,
+   "fin": 77.84,
    "palabras": [
-    43.4,
-    43.62,
-    43.9,
-    44.1,
-    44.48,
-    44.82
+    76.12,
+    76.32,
+    76.76,
+    77.08,
+    77.3,
+    77.5
    ]
   },
   {
-   "texto": "Y su acidez va desgastando",
-   "inicio": 45.5,
-   "fin": 46.95,
+   "texto": "Si no lo gastas,",
+   "inicio": 78.07,
+   "fin": 79.21,
    "palabras": [
-    45.5,
-    45.57,
-    45.69,
-    46.01,
-    46.33
+    78.07,
+    78.27,
+    78.37,
+    78.49
    ]
   },
   {
-   "texto": "el esmalte de tus dientes.",
-   "inicio": 46.95,
-   "fin": 48.36,
+   "texto": "tu hígado convierte parte",
+   "inicio": 79.21,
+   "fin": 80.41,
    "palabras": [
-    46.95,
-    47.07,
-    47.49,
-    47.61,
-    47.75
+    79.21,
+    79.29,
+    79.49,
+    79.97
+   ]
+  },
+  {
+   "texto": "de ese azúcar en grasa.",
+   "inicio": 80.41,
+   "fin": 81.85,
+   "palabras": [
+    80.41,
+    80.65,
+    80.81,
+    81.15,
+    81.35
+   ]
+  },
+  {
+   "texto": "Y en tu boca,",
+   "inicio": 82.05,
+   "fin": 82.59,
+   "palabras": [
+    82.05,
+    82.13,
+    82.23,
+    82.35
+   ]
+  },
+  {
+   "texto": "el azúcar alimenta a las bacterias: su ácido,",
+   "inicio": 82.59,
+   "fin": 85.69,
+   "palabras": [
+    82.59,
+    83.03,
+    83.33,
+    83.87,
+    83.97,
+    84.07,
+    84.61,
+    85.13
+   ]
+  },
+  {
+   "texto": "junto a la acidez de la bebida,",
+   "inicio": 85.69,
+   "fin": 87.29,
+   "palabras": [
+    85.69,
+    85.85,
+    86.05,
+    86.11,
+    86.39,
+    86.57,
+    86.67
+   ]
+  },
+  {
+   "texto": "desgasta el esmalte de tus dientes.",
+   "inicio": 87.29,
+   "fin": 88.98,
+   "palabras": [
+    87.29,
+    87.67,
+    87.85,
+    88.29,
+    88.41,
+    88.57
    ]
   },
   {
    "texto": "1 mes.",
-   "inicio": 49.89,
-   "fin": 51.17,
+   "inicio": 90.51,
+   "fin": 91.43,
    "palabras": [
-    49.89,
-    50.49
+    90.51,
+    90.73
+   ]
+  },
+  {
+   "texto": "Tu cerebro ya cuenta con su lata.",
+   "inicio": 91.43,
+   "fin": 93.55,
+   "palabras": [
+    91.43,
+    91.63,
+    92.01,
+    92.17,
+    92.51,
+    92.73,
+    92.89
    ]
   },
   {
    "texto": "Si un día no la tomas,",
-   "inicio": 51.17,
-   "fin": 52.27,
+   "inicio": 93.55,
+   "fin": 94.87,
    "palabras": [
-    51.17,
-    51.39,
-    51.51,
-    51.65,
-    51.79,
-    51.87
+    93.55,
+    93.69,
+    93.83,
+    93.97,
+    94.13,
+    94.23
    ]
   },
   {
-   "texto": "pueden aparecer dolor de cabeza y cansancio.",
-   "inicio": 52.27,
-   "fin": 54.85,
+   "texto": "la adenosina encuentra todos esos receptores libres.",
+   "inicio": 94.87,
+   "fin": 97.78,
    "palabras": [
-    52.27,
-    52.61,
-    52.99,
-    53.37,
-    53.57,
-    53.95,
-    54.07
+    94.87,
+    94.97,
+    95.47,
+    95.87,
+    96.35,
+    96.65,
+    97.23
+   ]
+  },
+  {
+   "texto": "Llegan el dolor de cabeza,",
+   "inicio": 98.03,
+   "fin": 99.49,
+   "palabras": [
+    98.03,
+    98.21,
+    98.37,
+    98.57,
+    98.71
+   ]
+  },
+  {
+   "texto": "el cansancio y el mal humor.",
+   "inicio": 99.49,
+   "fin": 101.07,
+   "palabras": [
+    99.49,
+    99.53,
+    100.17,
+    100.47,
+    100.61,
+    100.73
    ]
   },
   {
    "texto": "Es la abstinencia de cafeína,",
-   "inicio": 55.15,
-   "fin": 56.61,
+   "inicio": 101.3,
+   "fin": 102.74,
    "palabras": [
-    55.15,
-    55.25,
-    55.41,
-    55.99,
-    56.11
+    101.3,
+    101.46,
+    101.6,
+    102.14,
+    102.28
    ]
   },
   {
    "texto": "y puede durar",
-   "inicio": 56.61,
-   "fin": 57.57,
+   "inicio": 102.74,
+   "fin": 103.62,
    "palabras": [
-    56.61,
-    56.99,
-    57.23
+    102.74,
+    103.06,
+    103.3
    ]
   },
   {
    "texto": "de 2 a 9 días.",
-   "inicio": 57.57,
-   "fin": 58.87,
+   "inicio": 103.62,
+   "fin": 104.9,
    "palabras": [
-    57.57,
-    57.71,
-    57.93,
-    58.16,
-    58.39
+    103.62,
+    103.78,
+    104.0,
+    104.22,
+    104.44
    ]
   },
   {
    "texto": "Si la tomas,",
-   "inicio": 60.4,
-   "fin": 61.52,
+   "inicio": 106.43,
+   "fin": 107.63,
    "palabras": [
-    60.4,
-    60.98,
-    61.1
+    106.43,
+    106.87,
+    106.99
    ]
   },
   {
    "texto": "que no sea por la tarde,",
-   "inicio": 61.52,
-   "fin": 62.74,
+   "inicio": 107.63,
+   "fin": 108.59,
    "palabras": [
-    61.52,
-    61.82,
-    61.94,
-    62.18,
-    62.36,
-    62.48
+    107.63,
+    107.71,
+    107.83,
+    108.05,
+    108.23,
+    108.37
    ]
   },
   {
    "texto": "y nunca con alcohol.",
-   "inicio": 62.74,
-   "fin": 64.24,
+   "inicio": 108.59,
+   "fin": 110.0,
    "palabras": [
-    62.74,
-    63.26,
-    63.52,
-    63.76
+    108.59,
+    109.11,
+    109.37,
+    109.59
    ]
   },
   {
    "texto": "No es para niños,",
-   "inicio": 64.67,
-   "fin": 65.99,
+   "inicio": 110.43,
+   "fin": 111.21,
    "palabras": [
-    64.67,
-    64.97,
-    65.15,
-    65.31
+    110.43,
+    110.59,
+    110.73,
+    110.89
    ]
   },
   {
    "texto": "embarazadas ni personas con problemas de corazón.",
-   "inicio": 65.99,
-   "fin": 68.42,
+   "inicio": 111.21,
+   "fin": 114.28,
    "palabras": [
-    65.99,
-    66.59,
-    66.77,
-    67.17,
-    67.39,
-    67.73,
-    67.91
+    111.21,
+    112.41,
+    112.61,
+    113.01,
+    113.25,
+    113.59,
+    113.77
    ]
   },
   {
    "texto": "¿Cuántas latas tomas a la semana?",
-   "inicio": 68.85,
-   "fin": 70.54,
+   "inicio": 114.71,
+   "fin": 116.55,
    "palabras": [
-    68.85,
-    69.25,
-    69.59,
-    69.89,
-    69.99,
-    70.05
+    114.71,
+    115.27,
+    115.63,
+    115.93,
+    115.97,
+    116.07
    ]
   }
  ]
