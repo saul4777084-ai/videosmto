@@ -1,22 +1,18 @@
-# Reglas del proyecto (videos para redes)
+# Hugitv — reglas del proyecto (videos para redes)
 
 - **Idioma:** responde siempre en español.
-- **Avatar:** todos los videos con avatar lo muestran **SIEMPRE en la esquina inferior DERECHA, pequeño y de la
-  cintura hacia arriba** (lo pidió el usuario: «mi avatar que siempre salga en la esquina derecha»), usando las poses
-  de `public/poses/` (componente `src/comun/AvatarPoses.tsx`). Es la opción por defecto de `ReelBase`
-  (`avatar="poses"`, `ladoAvatar="derecha"`); no la cambies salvo que el usuario lo pida. Deja libre esa esquina
-  (x > 720, y > 1420) al colocar rótulos y dibujos.
-  **Excepción: los videos de mapas (estilo Napoleón, Colón, vuelta al mundo…) van siempre SIN avatar**
-  (`mostrarAvatar={false}`), lo pidió el usuario. Los de «prueba de mordida» (`src/Mordida`), también sin avatar.
-  Gestos disponibles: reposo, senalar, explicar, presentar, alarma, cruzar, negar, contar, saludar, leer.
-  **NO uses el avatar 3D dentro de la escena** (`src/comun/Avatar3D.tsx`): el usuario lo probó en las Pirámides y lo
-  canceló («sigue haciéndolo con mi avatar en la esquina de lado derecho»). Solo si lo vuelve a pedir.
+- **Avatar: los proyectos NUEVOS van SIN avatar** (lo pidió el usuario: «en mis nuevos proyectos dejaremos de usar
+  el avatar»). Pasa siempre `mostrarAvatar={false}` a `ReelBase` y aprovecha toda la pantalla para rótulos y dibujos.
+  Solo vuelve a ponerlo si el usuario lo pide. (Los videos antiguos lo siguen teniendo por defecto en `ReelBase`:
+  `avatar="poses"`, `ladoAvatar="derecha"`, esquina inferior derecha con `src/comun/AvatarPoses.tsx`; no cambies ese
+  valor por defecto para no alterar los videos ya hechos. Gestos: reposo, senalar, explicar, presentar, alarma, cruzar,
+  negar, contar, saludar, leer.) Nunca uses el avatar 3D dentro de la escena (`src/comun/Avatar3D.tsx`).
 - **Nicho del usuario: el ESPACIO** (lo pidió: «mi nicho será todo lo que tenga que ver con el espacio i naves»).
   Los videos nuevos que no especifique tema van de espacio, naves, astronautas y misiones, al estilo del Apolo 11
-  (`src/Apolo`): 3D realista, voz de Gerardo, datos reales comprobados y el avatar abajo a la derecha.
+  (`src/Apolo`): 3D realista, voz de Gerardo, datos reales comprobados y sin avatar.
   Piezas 3D reutilizables en `src/Apolo/Ilustraciones.tsx` (módulo lunar LM, Tierra, estrellas, superficie lunar,
   sala de control de Houston, panel DSKY) y `src/Apolo13/Ilustraciones.tsx` (nave Apolo CSM, Luna, cápsula de reentrada).
-- **Plantilla:** cada video nuevo se hace con `src/comun/ReelBase.tsx` (escenas + subtítulos + avatar + sonidos)
+- **Plantilla:** cada video nuevo se hace con `src/comun/ReelBase.tsx` (escenas + subtítulos + sonidos; sin avatar en los nuevos)
   en su propia carpeta `src/<Video>/` (escenas.ts, Ilustraciones.tsx, efectos.ts, Reel.tsx) y se registra en `src/Root.tsx`.
 - **Formato:** vertical 1080×1920, 30 fps.
 - **Voz de Gerardo:** cuando el usuario pida «la voz de Gerardo» es la de ElevenLabs **«Gerardo - Cool Latin American voice»**
