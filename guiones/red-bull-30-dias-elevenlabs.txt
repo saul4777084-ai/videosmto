@@ -1,0 +1,11 @@
+¿Qué le pasa a tu cuerpo si tomas un Red Bull al día durante treinta días? <break time="0.5s" /> Una lata tiene ochenta miligramos de cafeína y veintisiete gramos de azúcar. Vamos a verlo por dentro.
+<break time="1.5s" />
+Un día. En unos treinta minutos, la cafeína llega a tu cerebro y bloquea la señal de cansancio. <break time="0.3s" /> Y tu corazón late más rápido y tu tensión sube un poco.
+<break time="1.5s" />
+Una semana. Tu cerebro se acostumbra: crea más receptores de cansancio y la misma lata te despierta menos. <break time="0.3s" /> Y si la tomas por la tarde, cinco horas después la mitad de la cafeína sigue en tu sangre.
+<break time="1.5s" />
+Dos semanas. Cada lata tiene veintisiete gramos de azúcar, y lo ideal es no pasar de veinticinco al día. <break time="0.3s" /> Y su acidez va desgastando el esmalte de tus dientes.
+<break time="1.5s" />
+Un mes. Si un día no la tomas, pueden aparecer dolor de cabeza y cansancio. <break time="0.3s" /> Es la abstinencia de cafeína, y puede durar de dos a nueve días.
+<break time="1.5s" />
+Si la tomas, que no sea por la tarde, y nunca con alcohol. <break time="0.4s" /> No es para niños, embarazadas ni personas con problemas de corazón. <break time="0.4s" /> ¿Cuántas latas tomas a la semana?

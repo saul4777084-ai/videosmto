@@ -1,0 +1,64 @@
+{
+  "escenas": {
+    "intro": [
+      {
+        "toma": "intro"
+      }
+    ],
+    "dia1": [
+      {
+        "toma": "cafeina"
+      },
+      {
+        "toma": "corazon",
+        "frase": "Y tu corazón",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "sem1": [
+      {
+        "toma": "tolerancia"
+      },
+      {
+        "toma": "tarde",
+        "frase": "Y si la",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "sem2": [
+      {
+        "toma": "azucar"
+      },
+      {
+        "toma": "dientes",
+        "frase": "Y su acidez",
+        "palabra": "Y",
+        "adelanto": 0.35
+      }
+    ],
+    "mes1": [
+      {
+        "toma": "abstinencia"
+      },
+      {
+        "toma": "dias",
+        "frase": "Es la",
+        "palabra": "Es",
+        "adelanto": 0.35
+      }
+    ],
+    "final": [
+      {
+        "toma": "consejos"
+      },
+      {
+        "toma": "final",
+        "frase": "No es para",
+        "palabra": "No",
+        "adelanto": 0.35
+      }
+    ]
+  }
+}
