@@ -330,6 +330,40 @@ con `<Cielo>`, `<Luces>`, `<Suelo>` y objetos, y regístralo en `ESCENARIOS_3D`.
 
 ---
 
+# Vídeo 29 · ¿Qué le pasa a tu cuerpo si tomas un Red Bull al día durante 30 días?
+
+Composición `RedBull30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
+`out/red-bull-30-dias-final.mp4`** (−14 LUFS) · sin voz: `out/red-bull-30-dias-efectos.mp4` · solo imagen:
+`out/red-bull-30-dias.mp4` · subtítulos aparte: `out/red-bull-30-dias.srt` (también van grabados) · texto para
+publicar: `out/red-bull-30-dias.txt` · guion con tiempos: `guiones/red-bull-30-dias.md`.
+
+La voz es de ElevenLabs (voz «Rodrigo», modelo `eleven_multilingual_v2`): `public/energetica/voz_elevenlabs.mp3`.
+
+```bash
+python3 tools/voz_energetica.py public/energetica/voz_elevenlabs.mp3   # encaja la voz: tiempos de escenas, frases y palabras
+tools/render_energetica.sh                                          # imagen por tramos → out/red-bull-30-dias.mp4
+python3 tools/sintetizar_energetica.py                              # música + efectos + voz → out/red-bull-30-dias-final.mp4
+node tools/fotos_energetica.mjs carpeta 15                          # fotogramas de prueba
+```
+
+**Pocos objetos y un solo personaje:** la persona holograma sentada con una lata genérica (sin logotipo ni colores de la marca) de la que da sorbos; la bebida sube a la boca y baja al estómago. Dentro: cerebro con receptores de cansancio, corazón, la cafeína en la sangre y, ampliados, unos dientes.
+
+Escenas (línea de tiempo 1 día · 1 semana · 2 semanas · 1 mes): introducción (80 mg de cafeína y 27 g de azúcar brillan alrededor de la lata; se vuelve holograma) · 1 día (la cafeína sube al cerebro y tapa los receptores: la señal de cansancio, en azul, ya no entra; el corazón late más rápido y un anillo rojo marca la tensión) · 1 semana (aparecen más receptores y la misma cafeína tapa menos; por la tarde anochece, el reloj corre 5 horas y en la sangre queda la mitad) · 2 semanas (27 cubitos de azúcar caen al suelo y los 2 que pasan de 25 se encienden en rojo; el ácido apaga el brillo de los dientes) · 1 mes (un día sin lata: la cabeza late en rojo y el cansancio llena los receptores; 9 marcas en el suelo y la cabeza se calma) · final (no por la tarde, nunca con alcohol, ni niños, embarazadas o problemas de corazón y «¿CUÁNTAS LATAS A LA SEMANA?»).
+
+- Plazos orientativos. Datos de la lata: etiqueta del fabricante (250 ml). Fuentes: Grasser y otros, Eur J Nutr 2014 (más tensión y pulso tras la bebida en jóvenes sanos); Juliano y Griffiths, Psychopharmacology 2004 (abstinencia: dolor de cabeza y cansancio, de 2 a 9 días); OMS 2015 (azúcares: idealmente menos de unos 25 g al día); vida media de la cafeína: unas 5 h.
+- Pose sentada con la lata, sorbos (la lata sube, la bebida va a la boca y se traga) y dónde están boca, estómago, corazón y cerebro: `src/videos/energetica/pose.ts`.
+- Música a 96 ppm; la lata se abre al empezar, sorbos y tragos sincronizados, latidos que se aceleran, tictac del reloj, cubitos que caen y latidos en la cabeza.
+
+| Quieres cambiar… | Archivo |
+|---|---|
+| Texto de la narración y pausas | `tools/tiempos_energetica.py` (luego vuelve a generar la voz y `tools/voz_energetica.py`) |
+| Qué tomas tiene cada escena | `src/videos/energetica/plan.json` |
+| Cámaras, luces y animación | `src/videos/energetica/tomas.tsx` |
+| Poses | `src/videos/energetica/pose.ts` |
+| Lata, receptores, cubitos, dientes, copa y colores | `src/videos/energetica/objetos.tsx` |
+| Título, hitos, paneles, cierre, subtítulos | `src/videos/energetica/hud.tsx` |
+| Música y efectos | `tools/sintetizar_energetica.py` |
+
 # Vídeo 28 · ¿Qué le pasa a tu cuerpo si comes despacio durante 30 días?
 
 Composición `ComerDespacio30Dias` (1080×1920, 30 fps) · **vídeo final con voz, música y efectos:
