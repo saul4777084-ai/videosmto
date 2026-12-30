@@ -1,3 +1,4 @@
+import { DURACION_VOLVISTE, Volviste } from "./VolvisteConEl/Reel";
 import { ReelMuelas, ReelMuelas2, ReelMuelas3, ReelMuelas4, ReelMuelas5, ReelMuelas6 } from "./Bocados/ReelMuelas";
 import { ReelBocados } from "./Bocados/Reel";
 import { DURACION_BOCADOS, EP2, EP3, EP4, EP5, EP6 } from "./Bocados/tiempo";
@@ -440,6 +441,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelLaika" component={ReelLaika} durationInFrames={DURACION_LAIKA} fps={30} width={1080} height={1920} />
       <Composition id="ReelHubble" component={ReelHubble} durationInFrames={DURACION_HUBBLE} fps={30} width={1080} height={1920} />
       <Composition id="ReelMuelas6" component={ReelMuelas6} durationInFrames={EP6.duracion} fps={30} width={1080} height={1920} />
+      <Composition id="Volviste" component={Volviste} durationInFrames={DURACION_VOLVISTE} fps={30} width={1080} height={1920} />
       <Composition id="ReelMuelas5" component={ReelMuelas5} durationInFrames={EP5.duracion} fps={30} width={1080} height={1920} />
       <Composition id="ReelMuelas4" component={ReelMuelas4} durationInFrames={EP4.duracion} fps={30} width={1080} height={1920} />
       <Composition id="ReelMuelas3" component={ReelMuelas3} durationInFrames={EP3.duracion} fps={30} width={1080} height={1920} />

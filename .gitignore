@@ -19,3 +19,6 @@ voces/tio2/
 publicador/config.json
 publicador/estado.json
 publicador/*.tmp
+
+# tomas animadas de «Volviste con él» (se regeneran con scripts/animar_imagen.py)
+public/volviste/tomas/
