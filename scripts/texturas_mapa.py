@@ -72,6 +72,10 @@ REGIONES = {
     "area51": (9, 90, 198, 4, 4),  # Área 51: Groom Lake, Rachel y Las Vegas (Nevada)
     "alemania": (8, 134, 81, 5, 5),  # Paperclip: Peenemünde (Usedom), Nordhausen (Mittelwerk) y Berlín
     "cuba": (8, 67, 108, 9, 6),  # Cuba entera, Cayo Hueso y Miami: Bahía de Cochinos, Mariel, Guantánamo, Sierra Maestra
+    "canaveral": (9, 139, 211, 5, 5),  # Cabo Cañaveral y el Centro Espacial Kennedy (Florida), de Orlando al Atlántico
+    "golfo_mx": (8, 56, 106, 6, 5),  # sur de Texas y Tamaulipas: Corpus Christi, Brownsville, Matamoros y el golfo
+    "starbase": (10, 233, 433, 5, 5),  # Starbase (Boca Chica), Brownsville, Matamoros, Port Isabel y Playa Bagdad
+    "bocachica": (13, 1881, 3481, 6, 5),  # primer plano de Starbase: rampa de lanzamiento, el pueblo y la desembocadura del río Bravo
 }
 
 
@@ -302,7 +306,8 @@ def s2_en(z, x0, y0, nx, ny):
     lat = lat_de_fila(z, y0, ny * 256)
     dlon = 360 / (256 * 2**z)
     lat_max = min(80.0, float(np.abs(lat).max()))
-    R = int(min(1500, math.ceil(1.2 / (dlon * math.cos(math.radians(lat_max))))))
+    tope = 6000 if z >= 12 else 1500  # primeros planos (zoom 12+): más resolución, la región es pequeña
+    R = int(min(tope, math.ceil(1.2 / (dlon * math.cos(math.radians(lat_max))))))
     la0, la1 = int(math.floor(lat.min())), int(math.ceil(lat.max()))
     lo0, lo1 = int(math.floor(lon.min())), int(math.ceil(lon.max()))
     lista = s2_lista()
