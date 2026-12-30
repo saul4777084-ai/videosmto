@@ -38,17 +38,17 @@ export const Neon: React.FC<{ f: number; fin?: number; x: number; y: number; tex
 };
 
 export const Dia: React.FC<{ f: number; fin: number; dia: string; n: string }> = ({ f, fin, dia, n }) => (
-  <Pop f={f} fin={fin} x={540} y={300} giro={-3}>
-    <div style={{ width: 430, borderRadius: 34, overflow: "hidden", background: "#fff", boxShadow: "0 24px 60px rgba(0,0,0,.55)", textAlign: "center" }}>
-      <div style={{ background: "#e8287b", color: "#fff", font: `400 74px ${ANTON}`, letterSpacing: 4, padding: "6px 0 12px" }}>{dia}</div>
-      <div style={{ font: `400 150px ${ANTON}`, color: "#2b0f33", lineHeight: 1.12 }}>{n}</div>
+  <Pop f={f} fin={fin} x={235} y={285} giro={-4}>
+    <div style={{ width: 340, borderRadius: 34, overflow: "hidden", background: "#fff", boxShadow: "0 24px 60px rgba(0,0,0,.55)", textAlign: "center" }}>
+      <div style={{ background: "#e8287b", color: "#fff", font: `400 62px ${ANTON}`, letterSpacing: 2, padding: "4px 0 10px" }}>{dia}</div>
+      <div style={{ font: `400 118px ${ANTON}`, color: "#2b0f33", lineHeight: 1.15 }}>{n}</div>
     </div>
   </Pop>
 );
 
 export const Chat: React.FC<{ f: number; fin?: number; x: number; y: number; texto: React.ReactNode; hora: string; mio?: boolean; visto?: number; tam?: number }> = ({ f, fin, x, y, texto, hora, mio = true, visto, tam = 58 }) => (
   <Pop f={f} fin={fin} x={x} y={y} origen={mio ? "100% 100%" : "0% 100%"}>
-    <div style={{ padding: `${tam * 0.42}px ${tam * 0.62}px`, borderRadius: tam * 0.75, borderBottomRightRadius: mio ? 10 : undefined, borderBottomLeftRadius: mio ? undefined : 10, background: mio ? "linear-gradient(135deg,#8b3df0,#e040a8)" : "#fff", color: mio ? "#fff" : "#2b0f33", font: `800 ${tam}px ${MONT}`, boxShadow: "0 20px 50px rgba(0,0,0,.5)", textAlign: "left" }}>
+    <div style={{ padding: `${tam * 0.42}px ${tam * 0.62}px`, borderRadius: mio ? `${tam * 0.75}px ${tam * 0.75}px 10px ${tam * 0.75}px` : `${tam * 0.75}px ${tam * 0.75}px ${tam * 0.75}px 10px`, background: mio ? "linear-gradient(135deg,#8b3df0,#e040a8)" : "#fff", color: mio ? "#fff" : "#2b0f33", font: `800 ${tam}px ${MONT}`, boxShadow: "0 20px 50px rgba(0,0,0,.5)", textAlign: "left" }}>
       {texto}
       <div style={{ font: `700 ${tam * 0.54}px ${MONT}`, textAlign: "right", marginTop: 4, opacity: 0.95 }}>
         <span style={{ opacity: 0.75 }}>{hora}</span>
@@ -72,7 +72,7 @@ export const Monedas: React.FC<{ f: number; n?: number; desde?: number; fuente?:
       {Array.from({ length: n }, (_, i) => {
         const q = i + semilla * 100, t = f - az(q) * (fuente ? 26 : 40), cerca = 0.45 + az(q + 7) ** 2 * 1.5;
         if (t < 0) return null;
-        const x = fuente ? fuente[0] + (az(q + 1) - 0.5) * 34 * t * (0.5 + cerca * 0.5) : az(q + 1) * 1160 - 40 + Math.sin(t * 0.05 + q) * 20;
+        const x = fuente ? fuente[0] + (az(q + 1) * 24 - 8) * t * (0.5 + cerca * 0.5) : az(q + 1) * 1160 - 40 + Math.sin(t * 0.05 + q) * 20;
         const y = fuente ? fuente[1] - (30 + az(q + 2) * 30) * t * 0.95 + 1.25 * t * t : -200 + t * (15 + cerca * 14) + 0.25 * t * t;
         if (y > 2100) return null;
         const k = Math.floor(t * (0.6 + az(q + 3)) + az(q + 4) * 24) % 24, w = 150 * cerca;
@@ -102,6 +102,6 @@ export const Barras: React.FC<{ f: number; fin?: number; x: number; y: number }>
     <div style={{ display: "flex", alignItems: "flex-end", gap: 16, height: 190, justifyContent: "center" }}>
       {[1, 0.86, 0.7, 0.54, 0.4, 0.3, 0.24].map((h, i) => <div key={i} style={{ width: 52, height: 180 * h * muelle(f - 6 - i * 5, 14), borderRadius: 12, background: `linear-gradient(#${["ff5a3c", "ff7a3c", "ffa63c", "ffd23f", "9fe07a", "6fd6b8", "7fc8ff"][i]}, rgba(255,255,255,.35))` }} />)}
     </div>
-    <div style={{ marginTop: 14 }}>días sin verlo →</div>
+    <div style={{ marginTop: 14 }}>días desde la ruptura →</div>
   </Ficha>
 );

@@ -1372,3 +1372,13 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
   Estatua de la Libertad con pedestal: 93 m. Vuelo 1 (20-4-2023) explotó a los ~4 min; vuelo 5 (13-10-2024): la torre
   atrapó el propulsor. Restos en Playa Bagdad (Tamaulipas) en 2025 (Mexico News Daily, Al Jazeera). La NASA usa Starship
   como módulo lunar del programa Artemis. La trayectoria y los restos del mapa son ilustrativos.
+
+## reel-volviste-con-el.mp4 — «Felicidades, volviste con él» (desamor, con sarcasmo)
+> 👑 Felicidades, reina: volviste con él. Por quinta vez. No es que seas tonta: tu ex funciona como una tragamonedas 🎰 Lunes: visto. Martes: visto. Miércoles: «mi vida, te extraño». ¡Premio! Se llama refuerzo intermitente… y en el casino siempre gana la casa. Etiqueta a la amiga que dice que esta vez sí es diferente 👇
+> #Desamor #Relaciones #Ex #AmorPropio #Mujeres #RefuerzoIntermitente #Psicologia #Humor
+- Voz de mujer gratuita (edge-tts, es-MX-DaliaNeural; sin licencia comercial explícita, ver voces/README.md), 73 s, sin avatar.
+- Imágenes hechas con IA (FLUX.2 klein, Apache 2.0) y animadas con scripts/animar_imagen.py: al publicar, marca «contenido generado por IA».
+- Datos: 44 % de jóvenes que habían vuelto con un ex (Halpern-Meekin y otros, 2013, encuesta de Toledo, Ohio, EE. UU.).
+  Resonancia a 15 personas recién dejadas (Fisher y otros, 2010): al ver la foto del ex se activan zonas ligadas a la adicción, y parte
+  de la respuesta baja con los días. La tragamonedas es una comparación: el refuerzo intermitente es un concepto de psicología del
+  aprendizaje, no un diagnóstico de nadie.

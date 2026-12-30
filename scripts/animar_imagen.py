@@ -83,6 +83,23 @@ def toma(k, t, dimg, dsal):
             pz = 1 + dz * t.get("dolly", .05) * (e - .5)
             qx = ((bx - .5) / pz + .5 + kx * dz).astype(np.float32); qy = ((by - .5) / pz + .5 + ky * dz).astype(np.float32)
         base = im
+        for r in t.get("rodillos", []):  # rodillos de tragamonedas que giran (con desenfoque) y paran en su sitio
+            xa, xb, ya, yb = [int(round(v)) for v in (r["x"][0] * 1440, r["x"][1] * 1440, r["y"][0] * 2560, r["y"][1] * 2560)]
+            va = lambda s: next((min(1, (s - a) / .18, max(0, (b - s) / .3)) for a, b in r["gira"] if a <= s <= b), 0)
+            if va(s) > 0:
+                if base is im: base = im.copy()
+                h = yb - ya; fase = 0  # lo que falta por girar hasta parar
+                b = next(b for a, b in r["gira"] if a <= s <= b); q = b - s; fase = h * 3.2 * (q - .15 if q > .3 else q * q / .6)
+                franja = im[ya:yb, xa:xb]; n_ = 12; paso = h * 3.2 * va(s) / FPS / n_ * 1.7
+                if "_lisa" not in r:  # quita la sombra fija del cilindro para que no gire con el dibujo
+                    pr = np.percentile(franja.astype(np.float32), 72, axis=1); pr = np.stack([np.convolve(np.pad(pr[:, c], 30, "edge"), np.ones(61) / 61, "valid") for c in range(3)], 1)
+                    r["_lisa"] = np.clip(franja / np.maximum(pr, 12)[:, None] * np.array([222, 226, 240], np.float32), 0, 255)
+                    r["_luz"] = (pr / pr.max(0))[:, None].astype(np.float32)
+                ac = np.zeros(franja.shape, np.float32)
+                for j in range(n_): ac += np.roll(r["_lisa"], int(-(fase + j * paso)) % h, axis=0)
+                ac /= n_; luz = r["_luz"]
+                m = np.clip(np.minimum(np.arange(h), h - 1 - np.arange(h)) / 60, 0, 1)[:, None, None]; ho = np.clip(np.minimum(np.arange(xb - xa) + (99 if xa == 0 else 1), xb - xa - np.arange(xb - xa) + (99 if xb >= 1440 else 0)) / 14, 0, 1)[None, :, None]; mix = m * ho * min(1, va(s) * 1.6)
+                base[ya:yb, xa:xb] = np.clip(franja * (1 - mix) + ac * luz * mix, 0, 255).astype(np.uint8)
         for g, v, mk in gs:
             q = np.clip(min((s - g["de"]) / .07, (g["a"] - s) / .09), 0, 1)
             if q > 0: base = (base * (1 - mk * q) + v * (mk * q)).astype(np.uint8)

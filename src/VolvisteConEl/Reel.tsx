@@ -54,10 +54,10 @@ const Subs: React.FC<{ f: number }> = ({ f }) => {
   const b = BLOQUES[i], sig = BLOQUES[i + 1]?.[0].t ?? 99, ult = b[b.length - 1].t + 1.1; if (s > Math.min(sig, ult)) return null;
   const e = muelle(f - F(b[0].t), 13, 0.45);
   return (
-    <div style={{ position: "absolute", left: 60, right: 60, top: 1395, textAlign: "center", transform: `translateY(${(1 - e) * 26}px) scale(${0.86 + 0.14 * e})`, font: `400 104px ${ANTON}`, lineHeight: 1.16, textTransform: "uppercase", letterSpacing: 1 }}>
+    <div style={{ position: "absolute", left: 60, right: 60, top: s >= 65.08 && s < 68.62 ? 250 : 1395, textAlign: "center", transform: `translateY(${(1 - e) * 26}px) scale(${0.86 + 0.14 * e})`, font: `400 104px ${ANTON}`, lineHeight: 1.16, textTransform: "uppercase", letterSpacing: 1 }}>
       {b.map((p, k) => {
         const on = s >= p.t - 0.04, m = muelle(f - F(p.t), 9, 0.4), txt = p.w.replace(/[«»]/g, "");
-        return <span key={k} style={{ display: "inline-block", margin: "0 13px", color: p.oro ? "#ffd23f" : "#fff", opacity: on ? 1 : 0.0, WebkitTextStroke: "18px #1c0626", paintOrder: "stroke fill", transform: `scale(${on ? 0.8 + 0.2 * m : 0.8}) rotate(${p.oro ? -2 * m : 0}deg)`, filter: p.oro ? "drop-shadow(0 0 18px rgba(255,190,40,.55))" : undefined }}>{txt}</span>;
+        return <span key={k} style={{ display: "inline-block", margin: "0 13px", color: p.oro ? "#ffd23f" : "#fff", opacity: on ? 1 : 0.38, WebkitTextStroke: "18px #1c0626", paintOrder: "stroke fill", transform: `scale(${on ? 0.9 + 0.1 * m : 0.9}) rotate(${p.oro ? -2 * m : 0}deg)`, filter: p.oro ? "drop-shadow(0 0 18px rgba(255,190,40,.55))" : undefined }}>{txt}</span>;
       })}
     </div>
   );
@@ -76,7 +76,7 @@ const Encima: React.FC<{ f: number }> = ({ f }) => {
       <Pop f={d(11.44)} fin={dur(11.44, 13.86)} x={540} y={470}><div style={{ font: `400 470px ${ANTON}`, color: "#ffd23f", WebkitTextStroke: "26px #1c0626", paintOrder: "stroke fill", lineHeight: 1, filter: "drop-shadow(0 0 50px rgba(255,170,40,.6))" }}>{Math.round(interpolate(d(11.44), [0, 16], [0, 44], ap))}%</div></Pop>
       <Ficha f={d(11.9)} fin={dur(11.9, 13.86)} x={540} y={805} tam={34}>Encuesta a jóvenes, EE. UU. (Halpern-Meekin, 2013)</Ficha>
       {/* 3 · tragamonedas */}
-      <Neon f={d(18.9)} fin={dur(18.9, 21.3)} x={540} y={270} texto="MI EX" tam={210} />
+      <Neon f={d(18.9)} fin={dur(18.9, 21.3)} x={215} y={330} texto="MI EX" tam={118} />
       {/* 4 · lunes, martes, miércoles */}
       <Dia f={d(21.42)} fin={dur(21.42, 23.2)} dia="LUNES" n="1" />
       <Chat f={d(21.75)} fin={dur(21.75, 23.2)} x={650} y={1215} texto="¿Llegaste bien? 🥰" hora="8:15 p. m." visto={F(22.45) - F(21.75)} />
@@ -84,31 +84,31 @@ const Encima: React.FC<{ f: number }> = ({ f }) => {
       <Chat f={d(23.55)} fin={dur(23.55, 24.9)} x={700} y={1215} texto="¿Hola? 🙂" hora="9:50 p. m." visto={F(24.22) - F(23.55)} />
       <Dia f={d(25.02)} fin={dur(25.02, 27.88)} dia="MIÉRCOLES" n="3" />
       <Chat f={d(26.02)} fin={dur(26.02, 27.88)} x={470} y={1200} mio={false} texto="mi vida, te extraño 🥺" hora="2:07 a. m." tam={64} />
-      <Pop f={d(27.92)} fin={dur(27.92, 29.5)} x={540} y={330} giro={-5}><div style={{ font: `400 250px ${ANTON}`, color: "#ffe14d", WebkitTextStroke: "30px #b3125c", paintOrder: "stroke fill", transform: `scale(${1 + 0.04 * Math.sin(f * 0.9)})`, filter: "drop-shadow(0 0 40px rgba(255,80,160,.9))" }}>¡PREMIO!</div></Pop>
-      {f > F(27.88) && f < F(29.6) && <Monedas f={d(27.9)} n={46} fuente={[540, 1250]} dur={60} />}
-      <Ficha f={d(29.95)} fin={dur(29.95, 31.05)} x={540} y={300} tam={54}>Dignidad: <Oro>{f < F(30.45) ? "2 monedas" : "1 moneda"}</Oro> 🪙</Ficha>
+      <Pop f={d(27.92)} fin={dur(27.92, 29.5)} x={540} y={215} giro={-4}><div style={{ font: `400 215px ${ANTON}`, color: "#ffe14d", WebkitTextStroke: "30px #b3125c", paintOrder: "stroke fill", transform: `scale(${1 + 0.04 * Math.sin(f * 0.9)})`, filter: "drop-shadow(0 0 40px rgba(255,80,160,.9))" }}>¡PREMIO!</div></Pop>
+      {f > F(27.88) && f < F(29.6) && <Monedas f={d(27.9)} n={34} fuente={[210, 1000]} dur={60} />}
+      <Ficha f={d(29.95)} fin={dur(29.95, 31.05)} x={540} y={170} tam={54}>Dignidad: <Oro>{f < F(30.45) ? "2 monedas" : "1 moneda"}</Oro> 🪙</Ficha>
       {/* 5 · refuerzo intermitente */}
       <Neon f={d(31.76)} fin={dur(31.76, 37.3)} x={540} y={235} texto="REFUERZO" tam={150} marco={false} color="#38c8ff" />
       <Neon f={d(32.32)} fin={dur(32.32, 37.3)} x={540} y={405} texto="INTERMITENTE" tam={150} marco={false} />
       {/* 6 · aburrido / misterioso */}
-      <Chat f={d(37.7)} fin={dur(37.7, 40.05)} x={420} y={250} mio={false} texto="¡Buenos días! ¿Ya comiste? 😊" hora="8:00 a. m." tam={48} />
-      <Chat f={d(38.5)} fin={dur(38.5, 40.05)} x={400} y={430} mio={false} texto="Te llevo sopa 🍲" hora="8:01 a. m." tam={48} />
+      <Chat f={d(37.7)} fin={dur(37.7, 40.05)} x={420} y={215} mio={false} texto="¡Buenos días! ¿Ya comiste? 😊" hora="8:00 a. m." tam={42} />
+      <Chat f={d(38.5)} fin={dur(38.5, 40.05)} x={330} y={372} mio={false} texto="Te llevo sopa 🍲" hora="8:01 a. m." tam={42} />
       <Sello f={d(39.55)} fin={dur(39.55, 40.05)} x={540} y={1190} texto="ABURRIDO" color="#dfe6f2" tam={130} giro={6} />
       <Chat f={d(40.5)} fin={dur(40.5, 42.7)} x={690} y={270} texto="¿Estás ahí?" hora="11:40 p. m." visto={F(41.05) - F(40.5)} tam={52} />
       <Sello f={d(41.72)} fin={dur(41.72, 45.05)} x={540} y={1190} texto="MISTERIOSO" color="#b98cff" tam={130} tachado={F(43.0) - F(41.72)} />
-      {f > F(45.05) && f < F(46.75) && <Zetas f={d(45.1)} x={700} y={620} />}
+      {f > F(45.05) && f < F(46.75) && <Zetas f={d(45.1)} x={720} y={760} />}
       {/* 7 · cerebro */}
       <Ficha f={d(49.8)} fin={dur(49.8, 52.2)} x={540} y={250} tam={52}>Zonas de la adicción: <Oro>ENCENDIDAS</Oro></Ficha>
       <Ficha f={d(50.4)} fin={dur(50.4, 52.2)} x={540} y={360} tam={32}>Resonancia a 15 personas (Fisher y otros, 2010)</Ficha>
       <Pop f={d(52.6)} fin={dur(52.6, 55.28)} x={540} y={290} giro={-2}><div style={{ background: "#fff8e6", color: "#2b0f33", borderRadius: 26, padding: "20px 54px 28px", textAlign: "center", boxShadow: "0 24px 60px rgba(0,0,0,.5)", border: "8px solid #e8287b" }}><div style={{ font: `400 104px ${ANTON}`, letterSpacing: 2, lineHeight: 1.15 }}>EX ANÓNIMAS</div><div style={{ font: "800 42px Mont" }}>Grupo de apoyo · hoy 7 p. m.</div></div></Pop>
       {/* 8 · buena noticia */}
-      <Barras f={d(56.75)} fin={dur(56.75, 59.92)} x={540} y={330} />
-      <Ficha f={d(60.6)} fin={dur(60.6, 62.55)} x={540} y={290} tam={54}>Monedas gastadas hoy: <Oro>0</Oro> 👑</Ficha>
+      <Barras f={d(56.75)} fin={dur(56.75, 59.92)} x={540} y={262} />
+      <Ficha f={d(60.6)} fin={dur(60.6, 62.55)} x={540} y={170} tam={54}>Monedas gastadas hoy: <Oro>0</Oro> 👑</Ficha>
       {/* 9 · la casa */}
       <Neon f={d(64.16)} fin={dur(64.16, 65.08)} x={540} y={280} texto="GANA LA CASA" tam={140} color="#ffb52e" />
-      <Chat f={d(65.7)} fin={dur(65.7, 68.62)} x={620} y={520} texto="¿Y entonces? 🥺" hora="3:12 a. m." visto={F(67.1) - F(65.7)} tam={64} />
+      <Chat f={d(65.7)} fin={dur(65.7, 68.62)} x={600} y={1130} texto="¿Y entonces? 🥺" hora="3:12 a. m." visto={F(67.1) - F(65.7)} tam={64} />
       {/* 10 · etiqueta */}
-      <Pop f={d(69.6)} x={540} y={300} giro={-3}><div style={{ font: `400 118px ${ANTON}`, color: "#fff", background: "linear-gradient(120deg,#e8287b,#8b3df0)", borderRadius: 40, padding: "14px 56px 24px", boxShadow: "0 24px 60px rgba(0,0,0,.45)", textAlign: "center", lineHeight: 1.12, transform: `scale(${1 + 0.02 * Math.sin(f * 0.25)})` }}>ETIQUETA A ESA AMIGA 👇</div></Pop>
+      <Pop f={d(69.6)} x={540} y={1215} giro={-3}><div style={{ font: `400 88px ${ANTON}`, color: "#fff", background: "linear-gradient(120deg,#e8287b,#8b3df0)", borderRadius: 40, padding: "14px 56px 24px", boxShadow: "0 24px 60px rgba(0,0,0,.45)", textAlign: "center", lineHeight: 1.12, transform: `scale(${1 + 0.02 * Math.sin(f * 0.25)})` }}>ETIQUETA A ESA AMIGA 👇</div></Pop>
     </AbsoluteFill>
   );
 };
@@ -118,7 +118,7 @@ const SONIDOS: [number, string, number][] = [
   [0, "exito", 0.4], [0.05, "puff", 0.4], [3.2, "golpe", 0.6], [4.22, "swoosh", 0.4], [5.55, "puff", 0.35], [6.6, "brillo", 0.35], [7.52, "whoosh", 0.35], [9.68, "camara", 0.2],
   [11.44, "subida", 0.22], [11.9, "ding", 0.35], [13.86, "whoosh", 0.35], [18.34, "metal", 0.35], [18.9, "rayo", 0.18], [21.26, "swoosh", 0.35], [21.75, "pop", 0.45], [22.45, "tic", 0.6],
   [23.16, "swoosh", 0.35], [23.55, "pop", 0.45], [24.22, "tic", 0.6], [24.86, "swoosh", 0.35], [26.0, "notificacion", 0.55], [27.9, "exito", 0.55], [27.95, "caja_registradora", 0.45], [28.2, "moneda", 0.5], [28.55, "moneda", 0.4], [28.9, "moneda", 0.35],
-  [29.5, "whoosh", 0.3], [30.45, "moneda", 0.6], [31.02, "swoosh", 0.35], [31.76, "rayo", 0.14], [32.32, "rayo", 0.14], [33.02, "proyector", 0.22], [33.28, "ding", 0.25], [34.3, "tic", 0.4], [34.7, "tic", 0.4], [35.1, "ding", 0.25], [36.7, "metal", 0.25],
+  [29.5, "whoosh", 0.3], [30.45, "moneda", 0.6], [31.02, "swoosh", 0.35], [31.1, "proyector", 0.3], [31.76, "rayo", 0.14], [32.32, "rayo", 0.14], [33.95, "proyector", 0.3], [33.28, "ding", 0.25], [36.25, "metal", 0.2], [36.6, "ding", 0.3],
   [37.32, "swoosh", 0.35], [37.7, "notificacion", 0.4], [38.5, "notificacion", 0.35], [39.55, "golpe", 0.5], [40.02, "viento", 0.25], [40.5, "pop", 0.4], [41.05, "tic", 0.6], [41.72, "golpe", 0.55], [43.0, "lapiz", 0.6], [45.02, "camara", 0.25], [45.15, "ronquido", 0.75],
   [46.66, "whoosh", 0.35], [48.1, "latido", 0.5], [49.4, "latido", 0.5], [49.8, "alarma", 0.13], [52.16, "swoosh", 0.35], [52.6, "campana", 0.2], [55.24, "magia", 0.35], [56.8, "burbujas", 0.18], [59.88, "swoosh", 0.35], [60.6, "ding", 0.3], [61.8, "moneda", 0.35],
   [62.5, "whoosh", 0.3], [62.7, "caja_registradora", 0.35], [64.16, "rayo", 0.16], [65.05, "caida", 0.25], [65.7, "pop", 0.45], [67.1, "tic", 0.75], [68.6, "brillo", 0.4], [69.6, "pop", 0.5], [72.3, "exito", 0.25],
@@ -131,7 +131,7 @@ export const Volviste: React.FC = () => {
     <AbsoluteFill style={{ background: "#12041c" }}>
       {TOMAS.map((t, i) => {
         const a = F(t.t), b = i + 1 < TOMAS.length ? F(TOMAS[i + 1].t) + (TOMAS[i + 1].entra === "corte" || TOMAS[i + 1].entra === "flash" ? 0 : SOLAPE) : DURACION_VOLVISTE;
-        return <Sequence key={t.id} from={a} durationInFrames={b - a}><Plano id={t.id} entra={i ? t.entra : "zoom"} signo={i % 2 ? 1 : -1} /></Sequence>;
+        return <Sequence key={t.id} from={a} durationInFrames={b - a}><Plano id={t.id} entra={i ? t.entra : undefined} signo={i % 2 ? 1 : -1} /></Sequence>;
       })}
       <AbsoluteFill style={{ background: "linear-gradient(rgba(12,2,22,.42), rgba(12,2,22,0) 24%, rgba(12,2,22,0) 62%, rgba(12,2,22,.55))" }} />
       <Encima f={f} />
