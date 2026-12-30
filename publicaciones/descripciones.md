@@ -1339,3 +1339,21 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 - Imagen 1080×1350, mapa realista. Datos del 28/12/2026 (CNBC, ABC, Axios, Al Jazeera, CBS); primeras informaciones,
   pueden cambiar: revisa las noticias antes de publicar. Tono neutral (las dos versiones). Sin respuesta correcta:
   es una pregunta de opinión.
+
+## reel-canaveral.mp4 — «¿Por qué los cohetes despegan desde Florida?»
+> 🚀 ¿Por qué casi todos los cohetes de EE. UU. despegan desde Florida? La Tierra gira, y cerca del ecuador el suelo va más rápido: en Cabo Cañaveral te da un empujón gratis de unos 1.470 km/h hacia el este… y si algo falla, los restos caen al Atlántico. ¿Lo sabías? 👇
+> #Espacio #CaboCañaveral #NASA #SpaceX #Cohetes #Florida #Ciencia #Mapas #SabiasQue
+- Voz de Gerardo (ElevenLabs), 78 s, mapa realista (satélite Sentinel-2), sin avatar.
+- Datos: récord de 93 lanzamientos desde la costa espacial de Florida en 2024 (Space Launch Delta 45 / SpaceNews).
+  Velocidad del suelo = 1.674 km/h × cos(latitud): ecuador ~1.670, Cabo Cañaveral (28,5°) ~1.470, Kourou (5,2°) ~1.665,
+  Baikonur (46°) ~1.160. Vandenberg lanza hacia el sur (órbitas polares). Las estelas de las 93 salidas son ilustrativas.
+
+## reel-starbase.mp4 — «Starbase: la ciudad de Elon Musk para ir a Marte»
+> 🚀 En la punta sur de Texas, a unos 3 km de México, Elon Musk tiene su propia ciudad: Starbase. Allí nace Starship, el cohete más grande de la historia (123 m y 33 motores). Una torre lo atrapó en el aire… pero sus restos han llegado a playas de Tamaulipas. ¿Llegará a Marte? 👇
+> #Starship #SpaceX #ElonMusk #Starbase #Texas #Mexico #Tamaulipas #Marte #Espacio #Cohetes
+- Voz de Gerardo (ElevenLabs), 85 s, mapa realista (satélite Sentinel-2, primer plano de Boca Chica), sin avatar.
+- Datos: votación de mayo de 2025, 212 a favor y 6 en contra (Bloomberg, Texas Tribune). Zona de lanzamiento a ~3,5 km
+  de la frontera (FAA). Starship ~123 m, 33 Raptor, empuje más del doble que el Saturno V (~7,6 millones de libras).
+  Estatua de la Libertad con pedestal: 93 m. Vuelo 1 (20-4-2023) explotó a los ~4 min; vuelo 5 (13-10-2024): la torre
+  atrapó el propulsor. Restos en Playa Bagdad (Tamaulipas) en 2025 (Mexico News Daily, Al Jazeera). La NASA usa Starship
+  como módulo lunar del programa Artemis. La trayectoria y los restos del mapa son ilustrativos.
