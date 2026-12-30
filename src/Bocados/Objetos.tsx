@@ -1,12 +1,13 @@
 import React from "react";
+import { DIBUJOS2, Medida, MEDIDAS2 } from "./Objetos2";
 import { Cosa } from "./tiempo";
+import { L, l, TINTA } from "./Tinta";
 
-export const TINTA = "#1c1033";
-const L = { stroke: TINTA, strokeWidth: 11, strokeLinejoin: "round", strokeLinecap: "round" } as const;
-const l = { stroke: TINTA, strokeWidth: 7, strokeLinejoin: "round", strokeLinecap: "round", fill: "none" } as const;
+export { TINTA };
 
 // Tamaño visible (ancho × alto) de cada objeto, centrado en 0,0. El lado izquierdo es el que se muerde.
-export const MEDIDAS: Record<Cosa, { w: number; h: number; migas: string[]; dentro: string }> = {
+export const MEDIDAS: Record<Cosa, Medida> = {
+  ...MEDIDAS2,
   malvavisco: { w: 300, h: 200, migas: ["#fff", "#ffc4dd", "#ff9ec6"], dentro: "#fff" },
   galleta: { w: 290, h: 270, migas: ["#d99a4e", "#b8732f", "#5a2c14"], dentro: "#f3c98a" },
   casco: { w: 300, h: 270, migas: ["#fff", "#ffb020", "#cfd8ea"], dentro: "#8fa0c4" },
@@ -43,6 +44,7 @@ const Carita: React.FC<{ x: number; y: number; s?: number; miedo: boolean | null
 );
 
 const DIBUJOS: Record<Cosa, (miedo: boolean | null) => React.ReactNode> = {
+  ...DIBUJOS2,
   malvavisco: (m) => (
     <>
       <path d="M150 0 H230" stroke="#c98a4a" strokeWidth={20} strokeLinecap="round" />
@@ -288,8 +290,6 @@ export const GafasDeSol: React.FC<{ y: number }> = ({ y }) => (
   </g>
 );
 // dónde lleva cada objeto la cara (para las gafas de sol)
-export const CARA: Record<Cosa, [number, number, number]> = {
+export const CARA: Partial<Record<Cosa, [number, number, number]>> = {
   malvavisco: [88, -10, 0.8], galleta: [62, 8, 0.85], casco: [-20, -24, 0.9], satelite: [0, -16, 0.8], meteorito: [38, -14, 0.95], cohete: [18, -10, 0.75], luna: [36, 2, 1.1], saturno: [26, -28, 1],
-  dona: [0, 0, 1], hueso: [0, 0, 1], telescopio: [0, 0, 1], rover: [0, 0, 1], ovni: [0, 0, 1], diamante: [0, 0, 1], marte: [0, 0, 1], jupiter: [0, 0, 1],
-  hamburguesa: [0, 0, 1], coco: [0, 0, 1], tronco: [0, 0, 1], ladrillo: [0, 0, 1], candado: [0, 0, 1], yunque: [0, 0, 1], caja: [0, 0, 1], auto: [0, 0, 1],
 };

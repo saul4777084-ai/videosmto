@@ -43,6 +43,9 @@ export const COLORES: Record<Quien, [string, string, string]> = {
   gorila: ["#a8e667", "#2f9444", "#ffd23f"],
   cocodrilo: ["#ffb873", "#e2592c", "#ffd23f"],
   inodoro: ["#6fe6da", "#128a9c", "#ff6f8d"],
+  zombi: ["#b98cf0", "#5a2f9c", "#ffd23f"], momia: ["#5fd0c0", "#14707a", "#ffd23f"], bruja: ["#ffb257", "#d4561e", "#7b3ff2"], frank: ["#f58ab5", "#a32a63", "#ffd23f"], lobo: ["#7fa4ff", "#2f459e", "#ffd23f"], calabaza: ["#a67bf0", "#3b1f7a", "#ff8a1f"],
+  gato: ["#7fd4f7", "#2b8fc9", "#ff9d3b"], conejo: ["#b4e88a", "#4aa64a", "#ff7f9b"], cabra: ["#ffd980", "#e39a2e", "#e0303f"], cerdo: ["#8be0d0", "#279a8f", "#ff9fb8"], toro: ["#ffc08a", "#d96a2f", "#7a4330"], lavadora: ["#ffb3cd", "#d9588f", "#53d8ff"],
+  payaso: ["#7ee0f5", "#1f8fc4", "#ff4d5e"], chef: ["#ff9d7a", "#cf4030", "#fff"], rey: ["#b592ff", "#5b35c0", "#ffc92e"], luchador: ["#ffe07a", "#e8951f", "#3b2fc9"], vikingo: ["#8fd6a0", "#2a7f5a", "#ffb52e"], volcan: ["#8ac6ff", "#2f5fb8", "#ff5a2b"],
 };
 
 const Fondo: React.FC<{ q: Quien; f: number }> = ({ q, f }) => {
@@ -358,7 +361,7 @@ const Escena: React.FC<{ frame: number }> = ({ frame }) => {
   const cuerpo = (
     <>
       {e.mordido ? <Mordido o={p.objeto} quien={p.quien} /> : <><Objeto o={p.objeto} miedo={f > p.entra - 7 && (p.ok || e.s < 0)} />{p.ok && <Grietas o={p.objeto} u={e.presion} />}</>}
-      {!p.ok && e.s > 9 && <g transform={`translate(${CARA[p.objeto][0]} ${CARA[p.objeto][1]}) scale(${CARA[p.objeto][2]})`}><GafasDeSol y={-260 * (1 - Easing.out(Easing.bounce)(tramo(e.s, 9, 21)))} /></g>}
+      {!p.ok && e.s > 9 && <g transform={`translate(${(CARA[p.objeto] ?? [0, 0, 1])[0]} ${(CARA[p.objeto] ?? [0, 0, 1])[1]}) scale(${(CARA[p.objeto] ?? [0, 0, 1])[2]})`}><GafasDeSol y={-260 * (1 - Easing.out(Easing.bounce)(tramo(e.s, 9, 21)))} /></g>}
     </>
   );
   return (

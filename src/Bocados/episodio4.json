@@ -1,0 +1,22 @@
+{
+  "marca": "¿QUIÉN MUERDE MÁS FUERTE? MONSTRUOS",
+  "personajes": {"zombi": "ZOMBI", "momia": "MOMIA", "bruja": "BRUJA", "frank": "FRANKENSTEIN", "lobo": "HOMBRE LOBO", "calabaza": "CALABAZA"},
+  "objetos": {"paleta": "PALETA", "manzana": "MANZANA", "escoba": "ESCOBA", "ataud": "ATAÚD", "lapida": "LÁPIDA", "caldero": "CALDERO", "campana": "CAMPANA", "castillo": "CASTILLO"},
+  "pruebas": [
+    {"quien": "zombi", "objeto": "paleta", "ok": false, "entra": 18, "aprieta": 42, "fin": 48},
+    {"quien": "momia", "objeto": "paleta", "ok": true, "entra": 24, "aprieta": 14, "fin": 24},
+    {"quien": "momia", "objeto": "manzana", "ok": false, "entra": 20, "aprieta": 46, "fin": 46},
+    {"quien": "bruja", "objeto": "manzana", "ok": true, "entra": 24, "aprieta": 12, "fin": 22},
+    {"quien": "bruja", "objeto": "escoba", "ok": true, "entra": 20, "aprieta": 22, "fin": 26},
+    {"quien": "bruja", "objeto": "ataud", "ok": false, "entra": 20, "aprieta": 48, "fin": 46},
+    {"quien": "frank", "objeto": "escoba", "ok": true, "entra": 24, "aprieta": 10, "fin": 22},
+    {"quien": "frank", "objeto": "ataud", "ok": true, "entra": 20, "aprieta": 24, "fin": 26},
+    {"quien": "frank", "objeto": "lapida", "ok": false, "entra": 20, "aprieta": 50, "fin": 46},
+    {"quien": "lobo", "objeto": "lapida", "ok": true, "entra": 24, "aprieta": 14, "fin": 24},
+    {"quien": "lobo", "objeto": "caldero", "ok": true, "entra": 20, "aprieta": 30, "fin": 26},
+    {"quien": "lobo", "objeto": "campana", "ok": false, "entra": 20, "aprieta": 58, "fin": 48},
+    {"quien": "calabaza", "objeto": "campana", "ok": true, "entra": 30, "aprieta": 28, "fin": 26},
+    {"quien": "calabaza", "objeto": "castillo", "ok": true, "entra": 22, "aprieta": 34, "fin": 34}
+  ],
+  "final": 150
+}

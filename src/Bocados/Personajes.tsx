@@ -1,18 +1,23 @@
 import React from "react";
 import { random } from "remotion";
-import { TINTA } from "./Objetos";
+import { TINTA } from "./Tinta";
 import { BocaMuelas, Dientes, Diente, Ficha, fila, L, l, Ojo, Pose, Sudor, Traje } from "./Partes";
 import { FICHAS2 } from "./Personajes2";
 import { FICHAS3 } from "./Personajes3";
+import { FICHAS4 } from "./Personajes4";
+import { FICHAS5 } from "./Personajes5";
+import { FICHAS6 } from "./Personajes6";
 import { Quien } from "./tiempo";
 
 export type { Animo, Pose } from "./Partes";
 // los que comen de frente (agujero negro y Sol) no llevan ficha
-export type Gigante = "agujero" | "sol" | "inodoro";
+const GIGANTES = ["agujero", "sol", "inodoro", "calabaza", "lavadora", "volcan"] as const;
+export type Gigante = (typeof GIGANTES)[number];
 export type DePerfil = Exclude<Quien, Gigante>;
-export const esGigante = (q: Quien): q is Gigante => q === "agujero" || q === "sol" || q === "inodoro";
+export const esGigante = (q: Quien): q is Gigante => (GIGANTES as readonly string[]).includes(q);
 
-const FICHAS1: Record<Exclude<DePerfil, keyof typeof FICHAS2 | keyof typeof FICHAS3>, Ficha> = {
+const OTRAS = { ...FICHAS2, ...FICHAS3, ...FICHAS4, ...FICHAS5, ...FICHAS6 };
+const FICHAS1: Record<Exclude<DePerfil, keyof typeof OTRAS>, Ficha> = {
   astronauta: {
     morro: 700, piel: "#ffc79a", boca: "#7a1535", punta: false, sudor: [500, 330],
     sup: fila(424, 5, 52, 56), inf: fila(424, 5, 50, 50),
@@ -183,7 +188,7 @@ const FICHAS1: Record<Exclude<DePerfil, keyof typeof FICHAS2 | keyof typeof FICH
   },
 };
 
-const FICHAS: Record<DePerfil, Ficha> = { ...FICHAS1, ...FICHAS2, ...FICHAS3 };
+const FICHAS: Record<DePerfil, Ficha> = { ...FICHAS1, ...OTRAS };
 const ficha = (q: DePerfil): Ficha => FICHAS[q];
 export const conColmillos = (q: Quien) => !esGigante(q) && ficha(q).punta;
 

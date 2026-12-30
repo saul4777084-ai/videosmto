@@ -5,9 +5,10 @@ import { AbsoluteFill, Audio, Easing, interpolate, random, spring, staticFile, u
 import { AgujeroNegro, Animo, boca, conColmillos, DePerfil, esGigante, Personaje, Pose } from "./Personajes";
 import { Sol } from "./Personajes2";
 import { Inodoro } from "./Personajes3";
+import { Gag, TEMAS } from "./Temas";
 import { MEDIDAS, Objeto, TINTA } from "./Objetos";
 import { COLORES, estrella, FUENTE, Grietas, Mordido, tramo, useFuente } from "./Reel";
-import { Cosa, COSAS, EP1, EP2, EP3, Episodio, NOMBRES, PERDIDOS, Prueba, Quien } from "./tiempo";
+import { Cosa, COSAS, EP1, EP2, EP3, EP4, EP5, EP6, Episodio, NOMBRES, PERDIDOS, Prueba, Quien } from "./tiempo";
 
 // El personaje se dibuja mirando a la derecha y aquí se refleja: queda a la derecha de la pantalla, mirando a la izquierda.
 const E = 0.93;
@@ -23,7 +24,7 @@ const Y = (y: number) => TY + y * E;
 const contacto = (q: Quien, o: Cosa) => {
   const pico = conColmillos(q);
   const d = boca(q) - 360 - 80;
-  const medio = MEDIDAS[o].h * KO * ({ cohete: 0.33, satelite: 0.36, ovni: 0.27, telescopio: 0.45, hueso: 0.44, diamante: 0.34, tronco: 0.45, ladrillo: 0.47, candado: 0.48, caja: 0.45, yunque: 0.44 }[o as string] ?? 0.4) + (pico ? 72 : 70) - (pico ? 56 : 64);
+  const medio = MEDIDAS[o].h * KO * (MEDIDAS[o].alto ?? { cohete: 0.33, satelite: 0.36, ovni: 0.27, telescopio: 0.45, hueso: 0.44, diamante: 0.34, tronco: 0.45, ladrillo: 0.47, candado: 0.48, caja: 0.45, yunque: 0.44 }[o as string] ?? 0.4) + (pico ? 72 : 70) - (pico ? 56 : 64);
   return 2 * Math.asin(Math.min(0.6, medio / d));
 };
 
@@ -77,7 +78,7 @@ const pulso = (ep: Episodio) => {
   let suma = 0;
   return { dolor, fase: dolor.map((d) => (suma += 0.026 + d * 0.085)) };
 };
-const PULSOS: Record<number, ReturnType<typeof pulso>> = { 1: pulso(EP1), 2: pulso(EP2), 3: pulso(EP3) };
+const PULSOS: Record<number, ReturnType<typeof pulso>> = { 1: pulso(EP1), 2: pulso(EP2), 3: pulso(EP3), 4: pulso(EP4), 5: pulso(EP5), 6: pulso(EP6) };
 const latido = (FASE: number[], t: number, d: number) => {
   const k = Math.floor(t);
   const a = k < 0 ? 5 + 0.027 * k : FASE[Math.min(k, FASE.length - 1)];
@@ -191,7 +192,7 @@ const Radiografia: React.FC<{ ep: Episodio; e: Estado; frame: number }> = ({ ep,
         {hoyo ? (
           <g transform={`translate(${RAD.w / 2} 190)`}>
             {[0, 1, 2, 3].map((k) => <ellipse key={k} rx={(70 + k * 92 + frame * 2.2) % 400} ry={((70 + k * 92 + frame * 2.2) % 400) * 0.24} fill="none" stroke={c} strokeWidth={5} opacity={0.35} />)}
-            <text textAnchor="middle" y={24} fontFamily={FUENTE} fontWeight={900} fontSize={66} fill={c}>{frame % 20 < 14 ? ({ sol: "¡¡5.500 °C!!", inodoro: "¿¿TIENE MUELAS??" }[e.p.quien as string] ?? "¿¿QUÉ ES??") : ""}</text>
+            <text textAnchor="middle" y={24} fontFamily={FUENTE} fontWeight={900} fontSize={66} fill={c}>{frame % 20 < 14 ? ({ sol: "¡¡5.500 °C!!", inodoro: "¿¿TIENE MUELAS??" }[e.p.quien as string] ?? TEMAS[ep.numero]?.pantalla ?? "¿¿QUÉ ES??") : ""}</text>
           </g>
         ) : (
           [1, -1].map((s) =>
@@ -308,7 +309,8 @@ const Volando: React.FC<{ s: number; x: number; y: number }> = ({ s, x, y }) => 
   );
 };
 
-const Gigantes: React.FC<{ q: Quien; f: number; come: number; feliz: boolean; mira: number }> = ({ q, ...r }) => (q === "sol" ? <Sol {...r} /> : q === "inodoro" ? <Inodoro {...r} /> : <AgujeroNegro {...r} muelas />);
+const CAMPEONES: Record<string, (typeof TEMAS)[number]["Campeon"]> = { calabaza: TEMAS[4].Campeon, lavadora: TEMAS[5].Campeon, volcan: TEMAS[6].Campeon };
+const Gigantes: React.FC<{ q: Quien; f: number; come: number; feliz: boolean; mira: number }> = ({ q, ...r }) => (q === "sol" ? <Sol {...r} /> : q === "inodoro" ? <Inodoro {...r} /> : q in CAMPEONES ? React.createElement(CAMPEONES[q as string], r) : <AgujeroNegro {...r} muelas />);
 
 // a la abuela se le sale la dentadura postiza, que se va castañeteando
 const Dentadura: React.FC<{ s: number; x: number; y: number }> = ({ s, x, y }) => {
@@ -374,7 +376,8 @@ const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
   const abreM = e.nuevo && i ? 1 - Easing.inOut(Easing.quad)(tramo(f, 2, 12)) : 0;
   const tapa = Math.max(cierra, abreM);
   const quienM = cierra ? sig.quien : p.quien;
-  const mesa = ep.numero === 3 ? ["#f0bf82", "#ffe6c2", "#d1935a", "#b97a45"] : ["#cfc4f2", "#f2edff", "#b3a4e6", ""];
+  const tema = TEMAS[ep.numero];
+  const mesa = tema ? tema.mesa : ep.numero === 3 ? ["#f0bf82", "#ffe6c2", "#d1935a", "#b97a45"] : ["#cfc4f2", "#f2edff", "#b3a4e6", ""];
   const objeto = (
     <>
       {e.mordido ? <Mordido o={p.objeto} quien={p.quien} cara={false} /> : <><Objeto o={p.objeto} miedo={null} />{(p.ok || s < 0) && <Grietas o={p.objeto} u={p.ok ? u : u * 0.6} />}</>}
@@ -382,7 +385,7 @@ const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
   );
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>
-      {ep.numero === 3 ? <FondoRayos q={p.quien} frame={frame} /> : <Fondo q={p.quien} frame={frame} />}
+      {tema ? <tema.Fondo c1={COLORES[p.quien][0]} c2={COLORES[p.quien][1]} frame={frame} /> : ep.numero === 3 ? <FondoRayos q={p.quien} frame={frame} /> : <Fondo q={p.quien} frame={frame} />}
       <g transform={`translate(${bx + sx} ${by + sy}) scale(${z}) translate(${-bx} ${-by})`}>
         {hoyo ? (
           <>
@@ -396,7 +399,7 @@ const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
           <g transform={`translate(${MX - e.px * E} ${TY}) scale(${-E} ${E})`}>
             <Personaje quien={p.quien as DePerfil} pose={e.pose}>
               <g transform={`translate(${boca(p.quien) - HONDO + (m.w / 2) * KO + e.ox - e.px} 600) rotate(${s >= 0 && !p.ok ? Math.sin(s * 0.9) * 6 * Math.exp(-s / 8) : 0})`}>
-                <Brazo x={(m.w / 2) * KO * (p.objeto === "yunque" ? 0.45 : 1)} />
+                <Brazo x={(m.w / 2) * KO * (m.brazo ?? (p.objeto === "yunque" ? 0.45 : 1))} />
                 <g transform={`scale(${KO})`}>{objeto}</g>
               </g>
             </Personaje>
@@ -409,12 +412,13 @@ const Escena: React.FC<{ ep: Episodio; frame: number }> = ({ ep, frame }) => {
           </g>
         )}
       </g>
-      <rect y={MESA} width={1080} height={520} fill={mesa[0]} /><rect y={MESA} width={1080} height={16} fill={mesa[1]} /><rect y={1800} width={1080} height={140} fill={mesa[2]} />{ep.numero === 3 && <path d="M940 1500 q60 20 160 0 M960 1620 q50 -22 140 0 M950 1730 q60 18 150 -4 M40 1850 q200 -24 420 0 M620 1870 q180 20 420 -8" stroke={mesa[3]} strokeWidth={10} fill="none" strokeLinecap="round" />}<path d={`M0 ${MESA} H1080`} stroke={TINTA} strokeWidth={12} />
+      <rect y={MESA} width={1080} height={520} fill={mesa[0]} /><rect y={MESA} width={1080} height={16} fill={mesa[1]} /><rect y={1800} width={1080} height={140} fill={mesa[2]} />{ep.numero >= 3 && <path d="M940 1500 q60 20 160 0 M960 1620 q50 -22 140 0 M950 1730 q60 18 150 -4 M40 1850 q200 -24 420 0 M620 1870 q180 20 420 -8" stroke={mesa[3]} strokeWidth={10} fill="none" strokeLinecap="round" />}<path d={`M0 ${MESA} H1080`} stroke={TINTA} strokeWidth={12} />
       <Frasco n={derrotas + caidos} salto={1 + 0.5 * Math.exp(-ultimo / 3)} />
       <Radiografia ep={ep} e={e} frame={frame} />
       {!p.ok && <Volando s={s} x={bx} y={by} />}
       {!p.ok && p.quien === "abuela" && <Dentadura s={s} x={bx} y={by} />}
       {!p.ok && p.quien === "vampiro" && <Murcielagos s={s} x={bx} y={by} />}
+      {!p.ok && <Gag quien={p.quien} s={s} x={bx} y={by} />}
       <Titulo ep={ep} e={e} frame={frame} />
       {!p.ok && s >= 0 && s < 3 && <rect width={1080} height={1920} fill={s < 1 ? "#fff" : "#ff3d54"} opacity={0.6 - s * 0.15} />}
       <Mandibula c={tapa} punta={conColmillos(quienM)} />
@@ -553,11 +557,69 @@ const FinalInodoro: React.FC<{ ep: Episodio; f: number; frame: number }> = ({ ep
   );
 };
 
+// final de los episodios 4 a 6: cambia cómo se traga la pantalla y lo que suelta en el eructo
+const FinalTema: React.FC<{ ep: Episodio; f: number; frame: number }> = ({ ep, f, frame }) => {
+  const { final: T, Campeon, Fondo: Decorado } = TEMAS[ep.numero];
+  const ap = (a: number, d = 11) => spring({ frame: f - a, fps: 30, config: { damping: d, stiffness: 190 }, durationInFrames: 18 });
+  const t = Easing.in(Easing.cubic)(tramo(f, 0, T.entra === "gira" ? 34 : 30));
+  const calma = Easing.out(Easing.cubic)(tramo(f, 30, 46));
+  const eructo = f >= 76 && f < 98;
+  const s = f - 76;
+  const mastica = f > 44 && f < 70 ? 0.3 * Math.abs(Math.sin((f - 44) * 0.42)) : 0;
+  const tam = (x: string) => Math.min(128, 960 / (x.length * 0.74));
+  const bocaY = HOYO.y + 62;
+  const escala = T.escala * (T.entra === "crece" ? interpolate(calma, [0, 1], [6, 1]) : ap(30)) * (eructo ? 1 + 0.05 * Math.sin(s * 1.5) : 1);
+  const lava = T.entra === "lava" ? (f < 30 ? 1980 - 2160 * Easing.inOut(Easing.quad)(tramo(f, 2, 28)) : -180 + 2200 * Easing.inOut(Easing.quad)(tramo(f, 32, 54))) : 3000;
+  const nuevo = f > 30 || T.entra === "gira";
+  return (
+    <AbsoluteFill style={{ backgroundColor: T.c2 }}>
+      {!nuevo && <Escena ep={ep} frame={frame} />}
+      <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>
+        {nuevo && (
+          <>
+            <Decorado c1={T.c1} c2={T.c2} frame={frame} />
+            <rect y={MESA} width={1080} height={500} fill={TEMAS[ep.numero].mesa[0]} /><path d={`M0 ${MESA} H1080`} stroke={TINTA} strokeWidth={12} />
+          </>
+        )}
+        {T.entra === "crece" && f <= 30 && <g transform={`translate(${interpolate(t, [0, 1], [HOYO.x, 540])} ${interpolate(t, [0, 1], [HOYO.y, 900])}) scale(${-1 - t * 5} ${1 + t * 5})`}><Campeon f={frame} come={t} feliz={false} mira={1} /></g>}
+        {f > 30 && (
+          <g transform={`translate(${540 - 40 * T.escala} ${900 + Math.sin(f * 0.1) * 8}) scale(${escala})`}>
+            <Campeon f={frame} come={T.entra === "crece" && f < 44 ? 1 - calma : eructo ? 0.95 * (1 - s / 22) : mastica} feliz={f >= 44 && f < 70} mira={f > 112 ? 0 : 1} gala={Easing.out(Easing.bounce)(tramo(f, 104, 122))} />
+          </g>
+        )}
+        {f >= 76 && f < 112 && Array.from({ length: 11 }, (_, k) => {
+          const v = s - k * 0.7;
+          if (v <= 0) return null;
+          const a = T.sube ? -Math.PI / 2 + (random(`ta${k}`) - 0.5) * 1.9 : (random(`ta${k}`) - 0.5) * 1.7 - 0.2;
+          const r = v * (19 + random(`tr${k}`) * 17);
+          return <g key={k} transform={`translate(${(T.sube ? 540 : 610) + Math.cos(a) * r} ${(T.sube ? 640 : 960) + Math.sin(a) * r + (T.sube ? 0.75 * v * v : 0)}) rotate(${v * (k % 2 ? 8 : -6)}) scale(${Math.min(1, 0.35 + v / 9)})`}>{T.suelta(k, s)}</g>;
+        })}
+        <g fontFamily={FUENTE} fontWeight={900} textAnchor="middle" strokeLinejoin="round" paintOrder="stroke" stroke={TINTA}>
+          {f > 46 && <g transform={`translate(540 ${ep.numero === 6 ? 230 : 190}) scale(${ap(46)}) rotate(-3)`}><text fontSize={tam(T.l1) * 0.86} fill={T.color} strokeWidth={22}>{T.l1}</text><text y={118} fontSize={tam(T.l2)} fill="#fff" strokeWidth={24}>{T.l2}</text></g>}
+          {f > 92 && (
+            <g transform={`translate(540 1550) scale(${ap(92)})`}>
+              <rect x={-450} y={-110} width={900} height={230} rx={56} fill={T.boton} stroke={TINTA} strokeWidth={14} />
+              <text y={-12} fontSize={58} fill="#fff" strokeWidth={14}>{T.pregunta}</text>
+              <text y={78} fontSize={66} fill="#ffd23f" strokeWidth={14}>COMENTA 👇</text>
+            </g>
+          )}
+        </g>
+        {lava < 1980 && [0, 1].map((k) => <path key={k} d={`M-40 2000 V${lava + k * 90} ${Array.from({ length: 25 }, (_, i) => `L${i * 48} ${lava + k * 90 + Math.sin(i * 0.6 + frame * 0.3 + k * 2) * 34}`).join(" ")} V2000 Z`} fill={k ? "#ff5a2b" : "#ffb020"} stroke={TINTA} strokeWidth={13} strokeLinejoin="round" />)}
+      </svg>
+      {T.entra === "gira" && t < 1 && (
+        <AbsoluteFill style={{ transform: `translate(${t * (540 - HOYO.x + 40)}px, ${t * (960 - bocaY)}px) rotate(${-t * 720}deg) scale(${1 - t})`, transformOrigin: `${HOYO.x - 40}px ${bocaY}px`, borderRadius: 540 * Math.min(1, t * 6), overflow: "hidden" }}>
+          <Escena ep={ep} frame={frame} />
+        </AbsoluteFill>
+      )}
+    </AbsoluteFill>
+  );
+};
+
 const Muelas: React.FC<{ ep: Episodio }> = ({ ep }) => {
   const frame = useCurrentFrame();
   useFuente();
   const f = frame - ep.inicioFinal;
-  const Fin = [FinalAgujero, FinalSol, FinalInodoro][ep.numero - 1];
+  const Fin = [FinalAgujero, FinalSol, FinalInodoro][ep.numero - 1] ?? FinalTema;
   return (
     <AbsoluteFill style={{ backgroundColor: "#0a0418" }}>
       <Audio src={staticFile(`bocados/audio${ep.numero}-muelas.wav`)} />
@@ -569,3 +631,6 @@ const Muelas: React.FC<{ ep: Episodio }> = ({ ep }) => {
 export const ReelMuelas: React.FC = () => <Muelas ep={EP1} />;
 export const ReelMuelas2: React.FC = () => <Muelas ep={EP2} />;
 export const ReelMuelas3: React.FC = () => <Muelas ep={EP3} />;
+export const ReelMuelas4: React.FC = () => <Muelas ep={EP4} />;
+export const ReelMuelas5: React.FC = () => <Muelas ep={EP5} />;
+export const ReelMuelas6: React.FC = () => <Muelas ep={EP6} />;

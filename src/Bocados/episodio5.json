@@ -1,0 +1,23 @@
+{
+  "marca": "¿QUIÉN MUERDE MÁS FUERTE? GRANJA",
+  "personajes": {"gato": "GATO", "conejo": "CONEJO", "cabra": "CABRA", "cerdo": "CERDO", "toro": "TORO", "lavadora": "LAVADORA"},
+  "objetos": {"zanahoria": "ZANAHORIA", "maiz": "MAZORCA", "bota": "BOTA", "celular": "CELULAR", "cubeta": "CUBETA", "sarten": "SARTÉN", "bici": "BICICLETA", "tractor": "TRACTOR"},
+  "pruebas": [
+    {"quien": "gato", "objeto": "zanahoria", "ok": true, "entra": 16, "aprieta": 18, "fin": 26},
+    {"quien": "gato", "objeto": "maiz", "ok": false, "entra": 20, "aprieta": 44, "fin": 48},
+    {"quien": "conejo", "objeto": "zanahoria", "ok": true, "entra": 24, "aprieta": 10, "fin": 22},
+    {"quien": "conejo", "objeto": "maiz", "ok": true, "entra": 20, "aprieta": 22, "fin": 26},
+    {"quien": "conejo", "objeto": "bota", "ok": false, "entra": 20, "aprieta": 46, "fin": 46},
+    {"quien": "cabra", "objeto": "bota", "ok": true, "entra": 24, "aprieta": 12, "fin": 22},
+    {"quien": "cabra", "objeto": "celular", "ok": true, "entra": 20, "aprieta": 22, "fin": 26},
+    {"quien": "cabra", "objeto": "cubeta", "ok": false, "entra": 20, "aprieta": 50, "fin": 46},
+    {"quien": "cerdo", "objeto": "celular", "ok": true, "entra": 24, "aprieta": 10, "fin": 22},
+    {"quien": "cerdo", "objeto": "cubeta", "ok": true, "entra": 20, "aprieta": 24, "fin": 26},
+    {"quien": "cerdo", "objeto": "sarten", "ok": false, "entra": 20, "aprieta": 50, "fin": 46},
+    {"quien": "toro", "objeto": "sarten", "ok": true, "entra": 24, "aprieta": 16, "fin": 24},
+    {"quien": "toro", "objeto": "bici", "ok": false, "entra": 20, "aprieta": 58, "fin": 48},
+    {"quien": "lavadora", "objeto": "bici", "ok": true, "entra": 30, "aprieta": 28, "fin": 26},
+    {"quien": "lavadora", "objeto": "tractor", "ok": true, "entra": 22, "aprieta": 34, "fin": 34}
+  ],
+  "final": 150
+}

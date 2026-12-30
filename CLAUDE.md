@@ -80,6 +80,10 @@
   propio en `ReelMuelas.tsx` + `Root.tsx`. El campeón final come de frente (`esGigante`). Cada episodio, con personajes y objetos nuevos.
   Episodio 3 (`ReelMuelas3`, `Personajes3.tsx`): el usuario lo pidió «que no tenga que ver con planetas ni nada del espacio»: vampiro,
   pirata, castor, gorila, cocodrilo y un inodoro campeón; fondo de rayos (`FondoRayos`), mesa de madera y objetos cotidianos.
+  Episodios 4 a 6 (`ReelMuelas4/5/6`: monstruos con calabaza, granja con lavadora, fiesta con volcán): fichas en
+  `Personajes4/5/6.tsx`, campeones en `Campeones.tsx`, objetos en `Objetos2.tsx` y **todo el tema en `Temas.tsx`** (`TEMAS`: fondo,
+  mesa, texto de la pantalla y final común `FinalTema`; `GAGS`: lo que sale volando al perder). Un episodio nuevo = JSON + fichas +
+  campeón + una entrada en `TEMAS` + `COLORES` + `VOZ`/`MATERIAL`/`PATRON` del audio + `tiempo.ts` + `Root.tsx`.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 

@@ -1,6 +1,6 @@
 // Personajes del episodio 2. Mismas reglas que Personajes.tsx: bisagra en (360,600), labios en y = 600, miran a la derecha.
 import React from "react";
-import { TINTA } from "./Objetos";
+import { TINTA } from "./Tinta";
 import { BocaMuelas, Ficha, fila, L, l, Ojo, Traje } from "./Partes";
 
 type Bola = [number, number, number];

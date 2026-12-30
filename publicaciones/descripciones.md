@@ -1319,6 +1319,21 @@ Pensadas para que la gente comente. **La respuesta NO va en la imagen:** publíc
 - Sin voz y sin avatar, 50 s. Es humor: no lleva datos reales.
 - Personajes, objetos, música y efectos hechos por código.
 
+## reel-mordiscos-muelas-4.mp4 — «¿Quién muerde más fuerte?» Monstruos: zombi, momia, bruja, Frankenstein, hombre lobo y calabaza
+> 🎃🦷 ¡Una CALABAZA se comió un castillo entero! 🧟🧙🐺 Al zombi se le salió el ojo con una paleta 🍭😂 ¿Quién da más miedo? Comenta 👇
+> #Muelas #Dientes #Zombi #Momia #Bruja #Frankenstein #HombreLobo #Calabaza #Animacion #Humor
+- Sin voz y sin avatar, 45 s. Es humor: no lleva datos reales.
+
+## reel-mordiscos-muelas-5.mp4 — «¿Quién muerde más fuerte?» Granja: gato, conejo, cabra, cerdo, toro y lavadora
+> 🐮🦷 ¡La LAVADORA se tragó un tractor y eructó calcetines! 🧦 🐱🐰🐐🐷 Ni el toro pudo con la bicicleta 🚲😂 ¿Qué lavo ahora? Comenta 👇
+> #Muelas #Dientes #Granja #Gato #Conejo #Cabra #Cerdo #Toro #Lavadora #Animacion #Humor
+- Sin voz y sin avatar, 47 s. Es humor: no lleva datos reales.
+
+## reel-mordiscos-muelas-6.mp4 — «¿Quién muerde más fuerte?» Fiesta: payaso, chef, rey, luchador, vikingo y volcán
+> 🌋🦷 ¡Un VOLCÁN con muelas se comió un barco! 🤡👑🤼 Al rey le voló la corona por morder una guitarra 🎸😂 ¿Quién sigue? Comenta 👇
+> #Muelas #Dientes #Payaso #Chef #Rey #Luchador #Vikingo #Volcan #Animacion #Humor
+- Sin voz y sin avatar, 47 s. Es humor: no lleva datos reales.
+
 ## reel-cuba_libre.mp4 — «¿Qué pasaría si Trump "liberara" Cuba?»
 > 🇨🇺🔓 ¿Y si se acabara el embargo y cayera el régimen? Ni siquiera Trump podría hacerlo solo… Vuelos de una hora desde Miami, turismo disparado, un millón de cubanos que podrían volver… y casi 6.000 propiedades reclamadas 😳 ¿Veremos una Cuba sin embargo? Comenta 👇
 > #Cuba #Trump #EstadosUnidos #Embargo #QuePasariaSi #Miami #LaHabana #Geopolitica #Mapas #Curiosidades

@@ -1,6 +1,6 @@
-import { ReelMuelas, ReelMuelas2, ReelMuelas3 } from "./Bocados/ReelMuelas";
+import { ReelMuelas, ReelMuelas2, ReelMuelas3, ReelMuelas4, ReelMuelas5, ReelMuelas6 } from "./Bocados/ReelMuelas";
 import { ReelBocados } from "./Bocados/Reel";
-import { DURACION_BOCADOS, EP2, EP3 } from "./Bocados/tiempo";
+import { DURACION_BOCADOS, EP2, EP3, EP4, EP5, EP6 } from "./Bocados/tiempo";
 import { ReelMordida, ReelMordida2 } from "./Mordida/Reel";
 import { EPISODIO_1, EPISODIO_2 } from "./Mordida/tiempo";
 import { ReelHubble } from "./Hubble/Reel";
@@ -439,6 +439,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ReelEstacion" component={ReelEstacion} durationInFrames={DURACION_ESTACION} fps={30} width={1080} height={1920} />
       <Composition id="ReelLaika" component={ReelLaika} durationInFrames={DURACION_LAIKA} fps={30} width={1080} height={1920} />
       <Composition id="ReelHubble" component={ReelHubble} durationInFrames={DURACION_HUBBLE} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMuelas6" component={ReelMuelas6} durationInFrames={EP6.duracion} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMuelas5" component={ReelMuelas5} durationInFrames={EP5.duracion} fps={30} width={1080} height={1920} />
+      <Composition id="ReelMuelas4" component={ReelMuelas4} durationInFrames={EP4.duracion} fps={30} width={1080} height={1920} />
       <Composition id="ReelMuelas3" component={ReelMuelas3} durationInFrames={EP3.duracion} fps={30} width={1080} height={1920} />
       <Composition id="ReelMuelas2" component={ReelMuelas2} durationInFrames={EP2.duracion} fps={30} width={1080} height={1920} />
       <Composition id="ReelMuelas" component={ReelMuelas} durationInFrames={DURACION_BOCADOS} fps={30} width={1080} height={1920} />

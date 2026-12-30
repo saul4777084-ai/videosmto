@@ -1,6 +1,6 @@
 // Piezas comunes de los personajes (ojos, sudor, dientes, traje, boca de frente).
 import React from "react";
-import { TINTA } from "./Objetos";
+import { TINTA } from "./Tinta";
 
 export const L = { stroke: TINTA, strokeWidth: 13, strokeLinejoin: "round", strokeLinecap: "round" } as const;
 export const l = { stroke: TINTA, strokeWidth: 8, strokeLinejoin: "round", strokeLinecap: "round", fill: "none" } as const;
@@ -134,3 +134,34 @@ export const BocaMuelas: React.FC<{ come: number; f: number; fondo?: string; bor
     </g>
   );
 };
+
+// ---------- piezas de los episodios 4 a 6 ----------
+export type Bola = [number, number, number];
+// unión de círculos con un solo contorno (pelo, lana, humo, llamas)
+export const Nube: React.FC<{ b: Bola[]; color: string; borde?: number }> = ({ b, color, borde = 13 }) => (
+  <g>
+    {b.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill={color} stroke={TINTA} strokeWidth={borde} />)}
+    {b.map(([x, y, r], i) => <circle key={`f${i}`} cx={x} cy={y} r={r - borde * 0.4} fill={color} />)}
+  </g>
+);
+export const Ceja: React.FC<{ pose: Pose; enfado: string; normal: string; color: string; w?: number; borde?: boolean }> = ({ pose, enfado, normal, color, w = 24, borde }) => {
+  const d = pose.animo === "esfuerzo" ? enfado : normal;
+  return <>{borde && <path d={d} stroke={TINTA} strokeWidth={w + 23} strokeLinecap="round" fill="none" />}<path d={d} stroke={color} strokeWidth={w} strokeLinecap="round" fill="none" /></>;
+};
+export const TORSO = "M-260 1300 Q-230 960 60 900 H470 Q640 940 690 1300 Z";
+export const Torso: React.FC<{ color: string; sombra: string; cuello?: string }> = ({ color, sombra, cuello }) => (
+  <>
+    <path d={TORSO} fill={color} {...L} /><path d="M430 915 Q600 960 640 1300 H500 Q500 1040 380 925 Z" fill={sombra} />
+    {cuello && <path d="M160 640 H420 V884 Q290 930 160 884 Z" fill={cuello} {...L} />}
+  </>
+);
+// ojos de los campeones que comen de frente
+export const OjosFrente: React.FC<{ f: number; feliz: boolean; mira: number; iris: string; y: number }> = ({ f, feliz, mira, iris, y }) => (
+  <g transform={`translate(0 ${y})`}>
+    {[[-26, 1], [102, 1.08]].map(([x, s]) =>
+      feliz ? <path key={x} d={`M${x - 42} 14 Q${x} -50 ${x + 42} 14`} {...l} strokeWidth={17} /> : f % 83 < 4 ? <path key={x} d={`M${x - 38} 0 H${x + 38}`} {...l} strokeWidth={15} /> : (
+        <g key={x}><circle cx={x} r={48 * s} fill="#fff" stroke={TINTA} strokeWidth={11} /><circle cx={x + 15 * mira} cy={6} r={25 * s} fill={iris} /><circle cx={x + 17 * mira} cy={6} r={14 * s} fill={TINTA} /><circle cx={x + 8 * mira} cy={-8} r={7} fill="#fff" /></g>
+      ),
+    )}
+  </g>
+);

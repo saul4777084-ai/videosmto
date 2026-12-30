@@ -756,9 +756,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1798488154.336478,
-    "seen": 1798495342.4562206,
-    "ast_hash": "6818a35276e5a692951b999f93606f96",
+    "mtime": 1798603902.0502183,
+    "seen": 1798604720.8356252,
+    "ast_hash": "2909e37e292c67d10da294fa0637b2b1",
     "semantic_hash": ""
   },
   "public/marioneta/articulaciones.json": {
@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1798502696.0439243,
-    "seen": 1798502825.7632558,
-    "ast_hash": "4defad73f78708c057ef09e2e4d6a7a6",
+    "mtime": 1798604411.5982692,
+    "seen": 1798604720.836518,
+    "ast_hash": "ccc25f4c765ef295ffb286ac8689120e",
     "semantic_hash": ""
   },
   "src/Vaginosis/Ilustraciones.tsx": {
@@ -2256,9 +2256,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798502822.7955954,
-    "seen": 1798502825.7635655,
-    "ast_hash": "87aa849e070c4a7dfaf09e1496a4c76d",
+    "mtime": 1798604706.7230408,
+    "seen": 1798604720.8370535,
+    "ast_hash": "e6df15f66b0b7c33ed890a908bf5ef5b",
     "semantic_hash": ""
   },
   "README.md": {
@@ -2268,9 +2268,9 @@
     "semantic_hash": ""
   },
   "publicaciones/descripciones.md": {
-    "mtime": 1798502822.7950845,
-    "seen": 1798502825.7635753,
-    "ast_hash": "19af7be1e1e2f32f1aa3571e7c4b940a",
+    "mtime": 1798604706.7158072,
+    "seen": 1798604720.8370697,
+    "ast_hash": "f2e128ab4e0732cc00eed6059e27564a",
     "semantic_hash": ""
   },
   ".agents/skills/becario-reels/assets/plantilla/public/texturas/causticas.png": {
@@ -4086,9 +4086,9 @@
     "semantic_hash": ""
   },
   "scripts/texturas_mapa.py": {
-    "mtime": 1798488155.8652518,
-    "seen": 1798495342.4563198,
-    "ast_hash": "3b80862e904f30f70ee6ae84be85590c",
+    "mtime": 1798603902.1077592,
+    "seen": 1798604720.835687,
+    "ast_hash": "e2ecfbd80db9002345557dcc7c58f6c1",
     "semantic_hash": ""
   },
   "src/MuestrasMapas/Muestras.tsx": {
@@ -4104,9 +4104,9 @@
     "semantic_hash": ""
   },
   "src/comun/tierra_fuentes.json": {
-    "mtime": 1798488155.8872528,
-    "seen": 1798495342.4573398,
-    "ast_hash": "d6284132ab79967c77913bdad86f9aa0",
+    "mtime": 1798603902.1151614,
+    "seen": 1798604720.8367295,
+    "ast_hash": "b73131205c698bef504b3d34d1fe47d8",
     "semantic_hash": ""
   },
   "public/mapas/asia_alt.png": {
@@ -11670,9 +11670,9 @@
     "semantic_hash": ""
   },
   "scripts/audio_bocados.py": {
-    "mtime": 1798502696.044151,
-    "seen": 1798502825.7626104,
-    "ast_hash": "86ec18d6d0878466ed982fc2acdc6d93",
+    "mtime": 1798604411.5993,
+    "seen": 1798604720.8356442,
+    "ast_hash": "d239df34cc3de60e2dac3197bf067f71",
     "semantic_hash": ""
   },
   "scripts/sintesis.py": {
@@ -11682,21 +11682,21 @@
     "semantic_hash": ""
   },
   "src/Bocados/Objetos.tsx": {
-    "mtime": 1798502696.04235,
-    "seen": 1798502825.762735,
-    "ast_hash": "583e63ec4016c74bfcdbb51b300429ef",
+    "mtime": 1798604078.223404,
+    "seen": 1798604720.8358004,
+    "ast_hash": "50d94beaaeeaffdbf33a51d5375b7864",
     "semantic_hash": ""
   },
   "src/Bocados/Personajes.tsx": {
-    "mtime": 1798502716.962011,
-    "seen": 1798502825.7627397,
-    "ast_hash": "d62921fa700f0d36eb3f99bf3d763550",
+    "mtime": 1798604411.595247,
+    "seen": 1798604720.8358088,
+    "ast_hash": "67b4e715364fbfa112e05e1a18a5c06e",
     "semantic_hash": ""
   },
   "src/Bocados/Reel.tsx": {
-    "mtime": 1798502696.041639,
-    "seen": 1798502825.7627473,
-    "ast_hash": "93bc1dfff064aa51d9ab05fe4dfbf70d",
+    "mtime": 1798604411.5958164,
+    "seen": 1798604720.8358214,
+    "ast_hash": "9e411f1df01b406343245700467852b5",
     "semantic_hash": ""
   },
   "src/Bocados/episodio1.json": {
@@ -11706,9 +11706,9 @@
     "semantic_hash": ""
   },
   "src/Bocados/tiempo.ts": {
-    "mtime": 1798502696.0406046,
-    "seen": 1798502825.7627556,
-    "ast_hash": "3d0c1cb3af1450a367febf366e852210",
+    "mtime": 1798604078.225994,
+    "seen": 1798604720.8358498,
+    "ast_hash": "86c6dc78ab9edeef76d027c39602b06e",
     "semantic_hash": ""
   },
   "src/InventosJapon11/guion.json": {
@@ -11808,27 +11808,27 @@
     "semantic_hash": ""
   },
   "src/Bocados/ReelMuelas.tsx": {
-    "mtime": 1798502794.0093756,
-    "seen": 1798502825.7627492,
-    "ast_hash": "19af239b857c92ec0d3caffd879448a1",
+    "mtime": 1798604411.5976188,
+    "seen": 1798604720.8358238,
+    "ast_hash": "cef688708c119fc15221cd50e9a530ce",
     "semantic_hash": ""
   },
   "public/bocados/audio1-muelas.wav": {
-    "mtime": 1798498327.977385,
-    "seen": 1798498338.1314814,
+    "mtime": 1798604588.2798002,
+    "seen": 1798604720.8380811,
     "ast_hash": "6948166c756ba35270e2b4ff1cac34ce",
     "semantic_hash": ""
   },
   "src/Bocados/Partes.tsx": {
-    "mtime": 1798502696.0409198,
-    "seen": 1798502825.7627368,
-    "ast_hash": "7be6d6e530f4618b15dff050dd2d813c",
+    "mtime": 1798604278.8538485,
+    "seen": 1798604720.8358045,
+    "ast_hash": "a195739ec593e2b4b258ed5044b5be4c",
     "semantic_hash": ""
   },
   "src/Bocados/Personajes2.tsx": {
-    "mtime": 1798498274.3709958,
-    "seen": 1798498338.1296184,
-    "ast_hash": "1864581aeae677dd7a38577897bd3ef5",
+    "mtime": 1798604078.2253313,
+    "seen": 1798604720.8358123,
+    "ast_hash": "4d9590e93c4a22ad83369205f51fcde9",
     "semantic_hash": ""
   },
   "src/Bocados/episodio2.json": {
@@ -11838,8 +11838,8 @@
     "semantic_hash": ""
   },
   "public/bocados/audio2-muelas.wav": {
-    "mtime": 1798498179.6093798,
-    "seen": 1798498338.1314843,
+    "mtime": 1798604588.2358,
+    "seen": 1798604720.8380835,
     "ast_hash": "aee00a5f31d1e4fb585b400735a0e7be",
     "semantic_hash": ""
   },
@@ -11928,9 +11928,9 @@
     "semantic_hash": ""
   },
   "src/Bocados/Personajes3.tsx": {
-    "mtime": 1798502767.939889,
-    "seen": 1798502825.762744,
-    "ast_hash": "5648a14578722a373b1f21ca460c8526",
+    "mtime": 1798604078.2257175,
+    "seen": 1798604720.8358152,
+    "ast_hash": "6d3e986ecf7b13fb4154917e897aef10",
     "semantic_hash": ""
   },
   "src/Bocados/episodio3.json": {
@@ -11940,8 +11940,8 @@
     "semantic_hash": ""
   },
   "public/bocados/audio3-muelas.wav": {
-    "mtime": 1798502697.839553,
-    "seen": 1798502825.7642896,
+    "mtime": 1798604588.3078,
+    "seen": 1798604720.8380854,
     "ast_hash": "e1096783c4f1e195990acac054b66259",
     "semantic_hash": ""
   },
@@ -11951,6 +11951,324 @@
     "ast_hash": "be583408b5cc2b45e5c496d1656f299c",
     "semantic_hash": ""
   },
+  "src/Bocados/Campeones.tsx": {
+    "mtime": 1798604529.3340328,
+    "seen": 1798604720.8357975,
+    "ast_hash": "f5c2d3464f050ed27451a0d92c18881f",
+    "semantic_hash": ""
+  },
+  "src/Bocados/Objetos2.tsx": {
+    "mtime": 1798604078.2036805,
+    "seen": 1798604720.8358014,
+    "ast_hash": "b5e4311cedec8c2a88ae2c6a1dbb3d01",
+    "semantic_hash": ""
+  },
+  "src/Bocados/Personajes4.tsx": {
+    "mtime": 1798604411.5737834,
+    "seen": 1798604720.8358164,
+    "ast_hash": "39b8b1f3012e3091f0a717bd9ca2c849",
+    "semantic_hash": ""
+  },
+  "src/Bocados/Personajes5.tsx": {
+    "mtime": 1798604411.5744872,
+    "seen": 1798604720.835818,
+    "ast_hash": "7f9d7ecf43e138637db78f55ab4aae5c",
+    "semantic_hash": ""
+  },
+  "src/Bocados/Personajes6.tsx": {
+    "mtime": 1798604278.8613489,
+    "seen": 1798604720.8358188,
+    "ast_hash": "929aa1cac8d4036e511c94174dc93253",
+    "semantic_hash": ""
+  },
+  "src/Bocados/Temas.tsx": {
+    "mtime": 1798604529.3343155,
+    "seen": 1798604720.8358252,
+    "ast_hash": "52557d6fde98c76a4b605bef6697f4df",
+    "semantic_hash": ""
+  },
+  "src/Bocados/Tinta.ts": {
+    "mtime": 1798604078.2018166,
+    "seen": 1798604720.8358274,
+    "ast_hash": "9d6a3b0472ec4178564d3ccb83f14f58",
+    "semantic_hash": ""
+  },
+  "src/Bocados/episodio4.json": {
+    "mtime": 1798604078.1917698,
+    "seen": 1798604720.8358448,
+    "ast_hash": "24b8fe0959936ed47b5d56b45ca5793b",
+    "semantic_hash": ""
+  },
+  "src/Bocados/episodio5.json": {
+    "mtime": 1798604078.1953404,
+    "seen": 1798604720.8358462,
+    "ast_hash": "c3ecb84e6a84276a331bea0df35b9f6c",
+    "semantic_hash": ""
+  },
+  "src/Bocados/episodio6.json": {
+    "mtime": 1798604078.1954904,
+    "seen": 1798604720.8358474,
+    "ast_hash": "cb9b01f435b8acaba1511915918c096f",
+    "semantic_hash": ""
+  },
+  "src/Canaveral/Ilustraciones.tsx": {
+    "mtime": 1798603902.1077592,
+    "seen": 1798604720.835872,
+    "ast_hash": "533d585f8ce10d7e65e7ae83d5b8d6a5",
+    "semantic_hash": ""
+  },
+  "src/Canaveral/Reel.tsx": {
+    "mtime": 1798603902.1143892,
+    "seen": 1798604720.835874,
+    "ast_hash": "d4bfb42a9efc0663a67c751d422a1cae",
+    "semantic_hash": ""
+  },
+  "src/Canaveral/efectos.ts": {
+    "mtime": 1798603902.1143892,
+    "seen": 1798604720.8358757,
+    "ast_hash": "a1b1bfd9fb61ea3a50ca2f79bb67b92f",
+    "semantic_hash": ""
+  },
+  "src/Canaveral/escenas.ts": {
+    "mtime": 1798603902.1143892,
+    "seen": 1798604720.8358774,
+    "ast_hash": "e3337a8496f300fd532c2564eff7783f",
+    "semantic_hash": ""
+  },
+  "src/Canaveral/guion.json": {
+    "mtime": 1798603902.1143892,
+    "seen": 1798604720.8358786,
+    "ast_hash": "66689230b833fa9fbeca309f727ee37b",
+    "semantic_hash": ""
+  },
+  "src/Canaveral/tiempos.json": {
+    "mtime": 1798603902.1145506,
+    "seen": 1798604720.8358796,
+    "ast_hash": "c8e52f198016a1bcd760c1151962cbcf",
+    "semantic_hash": ""
+  },
+  "src/Starbase/Ilustraciones.tsx": {
+    "mtime": 1798603902.1145506,
+    "seen": 1798604720.8365583,
+    "ast_hash": "e7767ede1d17be3b8fe94c8e4a4bddf7",
+    "semantic_hash": ""
+  },
+  "src/Starbase/Reel.tsx": {
+    "mtime": 1798603902.1151614,
+    "seen": 1798604720.8365595,
+    "ast_hash": "bcbdb5d8d2ed95296c75bea4e4bd4d03",
+    "semantic_hash": ""
+  },
+  "src/Starbase/efectos.ts": {
+    "mtime": 1798603902.1151614,
+    "seen": 1798604720.836561,
+    "ast_hash": "4edaf7b8612e3bf0d600eb8175f8de07",
+    "semantic_hash": ""
+  },
+  "src/Starbase/escenas.ts": {
+    "mtime": 1798603902.1151614,
+    "seen": 1798604720.8365624,
+    "ast_hash": "d89bda6cc74596c1cf2c67c99a97ef28",
+    "semantic_hash": ""
+  },
+  "src/Starbase/guion.json": {
+    "mtime": 1798603902.1151614,
+    "seen": 1798604720.8365638,
+    "ast_hash": "773a814fc4c9a2a557d2bbac6c794a09",
+    "semantic_hash": ""
+  },
+  "src/Starbase/tiempos.json": {
+    "mtime": 1798603902.1151614,
+    "seen": 1798604720.8365653,
+    "ast_hash": "626ba89d4f71f468f6dbd984a925759c",
+    "semantic_hash": ""
+  },
+  "src/comun/PiezasCohetes.tsx": {
+    "mtime": 1798603902.1151614,
+    "seen": 1798604720.836716,
+    "ast_hash": "785fec4f7cee75c258c464ceeb95797d",
+    "semantic_hash": ""
+  },
+  "src/Canaveral/voz_texto.txt": {
+    "mtime": 1798603902.1145506,
+    "seen": 1798604720.8370953,
+    "ast_hash": "918013320cfc051917c659720d670b31",
+    "semantic_hash": ""
+  },
+  "src/Starbase/voz_texto.txt": {
+    "mtime": 1798603902.1151614,
+    "seen": 1798604720.837188,
+    "ast_hash": "fdcf94dab0da4b6bcdce37127e36ae3f",
+    "semantic_hash": ""
+  },
+  "public/mapas/bocachica_alt.png": {
+    "mtime": 1798603902.0536213,
+    "seen": 1798604720.8373585,
+    "ast_hash": "36d518ff01eab01bc8d7dc5fa5a94cd0",
+    "semantic_hash": ""
+  },
+  "public/mapas/bocachica_dibujo.jpg": {
+    "mtime": 1798603902.054459,
+    "seen": 1798604720.83736,
+    "ast_hash": "8dac0ee10bcf13ae10868f07d10c1d4b",
+    "semantic_hash": ""
+  },
+  "public/mapas/bocachica_mapa.jpg": {
+    "mtime": 1798603902.055846,
+    "seen": 1798604720.837361,
+    "ast_hash": "87af4936a06223e56fd0bdedd2bf6422",
+    "semantic_hash": ""
+  },
+  "public/mapas/bocachica_relieve.jpg": {
+    "mtime": 1798603902.055846,
+    "seen": 1798604720.8373628,
+    "ast_hash": "5167c7b42303d61e16c4b2a3336d496f",
+    "semantic_hash": ""
+  },
+  "public/mapas/bocachica_satelite.jpg": {
+    "mtime": 1798603902.055846,
+    "seen": 1798604720.8373637,
+    "ast_hash": "1a742f72fad8a93c6903ad24f265db89",
+    "semantic_hash": ""
+  },
+  "public/mapas/canaveral_alt.png": {
+    "mtime": 1798603902.055846,
+    "seen": 1798604720.8373735,
+    "ast_hash": "53ab9bdda779ab36f7aa1e54529eb719",
+    "semantic_hash": ""
+  },
+  "public/mapas/canaveral_dibujo.jpg": {
+    "mtime": 1798603902.0597594,
+    "seen": 1798604720.8373752,
+    "ast_hash": "7981b7ab53b8ee9aff5ebf407c640d49",
+    "semantic_hash": ""
+  },
+  "public/mapas/canaveral_mapa.jpg": {
+    "mtime": 1798603902.0658658,
+    "seen": 1798604720.8373766,
+    "ast_hash": "a0937126577738b2228e91aa0c04d470",
+    "semantic_hash": ""
+  },
+  "public/mapas/canaveral_relieve.jpg": {
+    "mtime": 1798603902.0665214,
+    "seen": 1798604720.8373775,
+    "ast_hash": "0e21505cd692bc33f2e9dc4355f00ece",
+    "semantic_hash": ""
+  },
+  "public/mapas/canaveral_satelite.jpg": {
+    "mtime": 1798603902.0675192,
+    "seen": 1798604720.8373785,
+    "ast_hash": "0aba8f140bd2e0bd634ec057b560255b",
+    "semantic_hash": ""
+  },
+  "public/mapas/golfo_mx_alt.png": {
+    "mtime": 1798603902.0694692,
+    "seen": 1798604720.837421,
+    "ast_hash": "d43b73f4cfc1f09033935518584a3c83",
+    "semantic_hash": ""
+  },
+  "public/mapas/golfo_mx_dibujo.jpg": {
+    "mtime": 1798603902.0728018,
+    "seen": 1798604720.8374224,
+    "ast_hash": "1a10b45659a3640721e1c50aea4e5e67",
+    "semantic_hash": ""
+  },
+  "public/mapas/golfo_mx_mapa.jpg": {
+    "mtime": 1798603902.0743876,
+    "seen": 1798604720.837424,
+    "ast_hash": "a36f05c5ac09c7d90036fc823313377e",
+    "semantic_hash": ""
+  },
+  "public/mapas/golfo_mx_relieve.jpg": {
+    "mtime": 1798603902.0757594,
+    "seen": 1798604720.837426,
+    "ast_hash": "ae5ff6e6af0cfbd02d7b346d76fa6dda",
+    "semantic_hash": ""
+  },
+  "public/mapas/golfo_mx_satelite.jpg": {
+    "mtime": 1798603902.0807135,
+    "seen": 1798604720.8374271,
+    "ast_hash": "e46ff321f019d496803b68675d85c4e3",
+    "semantic_hash": ""
+  },
+  "public/mapas/starbase_alt.png": {
+    "mtime": 1798603902.0826788,
+    "seen": 1798604720.8374984,
+    "ast_hash": "2908fc7aff46c952ea10949130b7ec0d",
+    "semantic_hash": ""
+  },
+  "public/mapas/starbase_dibujo.jpg": {
+    "mtime": 1798603902.0831122,
+    "seen": 1798604720.8374999,
+    "ast_hash": "23876595f7f299fe3db653759cfecb8b",
+    "semantic_hash": ""
+  },
+  "public/mapas/starbase_mapa.jpg": {
+    "mtime": 1798603902.0841122,
+    "seen": 1798604720.8375013,
+    "ast_hash": "45faa3e2de2c65aa9f233b7795e83e3f",
+    "semantic_hash": ""
+  },
+  "public/mapas/starbase_relieve.jpg": {
+    "mtime": 1798603902.086305,
+    "seen": 1798604720.8375025,
+    "ast_hash": "10741dfc9008085a1bf37927155ab2ed",
+    "semantic_hash": ""
+  },
+  "public/mapas/starbase_satelite.jpg": {
+    "mtime": 1798603902.086991,
+    "seen": 1798604720.8375037,
+    "ast_hash": "43988a7a776b0cf99c03e75785eaaa8b",
+    "semantic_hash": ""
+  },
+  "public/bocados/audio4-muelas.wav": {
+    "mtime": 1798604418.23979,
+    "seen": 1798604720.8380864,
+    "ast_hash": "ac8fb4215ba61500f02855b483ece84e",
+    "semantic_hash": ""
+  },
+  "public/bocados/audio5-muelas.wav": {
+    "mtime": 1798604418.23579,
+    "seen": 1798604720.8380878,
+    "ast_hash": "6dca471c27655c499dea4430c8773f5c",
+    "semantic_hash": ""
+  },
+  "public/bocados/audio6-muelas.wav": {
+    "mtime": 1798604418.22779,
+    "seen": 1798604720.8380888,
+    "ast_hash": "c22708f378980684682588cf5bdde2d3",
+    "semantic_hash": ""
+  },
+  "public/voz/canaveral.mp3": {
+    "mtime": 1798603902.0917594,
+    "seen": 1798604720.8382256,
+    "ast_hash": "28d6164728c966ebaa40f51b5cc44de2",
+    "semantic_hash": ""
+  },
+  "public/voz/starbase.mp3": {
+    "mtime": 1798603902.1077592,
+    "seen": 1798604720.8382983,
+    "ast_hash": "1cf6cbaa936b5af4fa7432b7426ab56a",
+    "semantic_hash": ""
+  },
+  "videos/reel-canaveral.mp4": {
+    "mtime": 1798603902.1877594,
+    "seen": 1798604720.8383358,
+    "ast_hash": "8db4e373a5c4599ec800e3b997e3da44",
+    "semantic_hash": ""
+  },
+  "videos/reel-mordiscos-muelas-3.mp4": {
+    "mtime": 1798502975.459567,
+    "seen": 1798604720.8384066,
+    "ast_hash": "7e085dc81494158c95d43d6961b31db7",
+    "semantic_hash": ""
+  },
+  "videos/reel-starbase.mp4": {
+    "mtime": 1798603902.2477593,
+    "seen": 1798604720.838433,
+    "ast_hash": "c2b3b064032271cf05a7179a2484cd88",
+    "semantic_hash": ""
+  },
   ".agents/skills/becario-reels/assets/plantilla/package-lock.json": {
     "mtime": 1798488154.274586,
     "seen": 1798495342.4587805,
@@ -11958,9 +12276,9 @@
     "semantic_hash": ""
   },
   "package-lock.json": {
-    "mtime": 1798488177.0884788,
-    "seen": 1798495342.4587817,
-    "ast_hash": "2c9071ba057cf1c8e387d7f252d2d662",
+    "mtime": 1798603902.0502183,
+    "seen": 1798604720.838528,
+    "ast_hash": "ceb3c47193817b84da6bb8e3c9ab8639",
     "semantic_hash": ""
   }
 }

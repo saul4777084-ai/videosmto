@@ -1,6 +1,6 @@
 // Personajes del episodio 3 (sin nada de espacio). Mismas reglas: bisagra en (360,600), labios en y = 600, miran a la derecha.
 import React from "react";
-import { TINTA } from "./Objetos";
+import { TINTA } from "./Tinta";
 import { BocaMuelas, Ficha, fila, L, l, Ojo } from "./Partes";
 
 const ceja = (enfado: boolean, a: string, b: string) => (enfado ? a : b);

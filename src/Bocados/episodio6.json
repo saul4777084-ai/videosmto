@@ -1,0 +1,23 @@
+{
+  "marca": "¿QUIÉN MUERDE MÁS FUERTE? FIESTA",
+  "personajes": {"payaso": "PAYASO", "chef": "CHEF", "rey": "REY", "luchador": "LUCHADOR", "vikingo": "VIKINGO", "volcan": "VOLCÁN"},
+  "objetos": {"taco": "TACO", "sandia": "SANDÍA", "balon": "BALÓN", "guitarra": "GUITARRA", "tele": "TELEVISOR", "ancla": "ANCLA", "refri": "REFRIGERADOR", "barco": "BARCO"},
+  "pruebas": [
+    {"quien": "payaso", "objeto": "taco", "ok": true, "entra": 16, "aprieta": 16, "fin": 26},
+    {"quien": "payaso", "objeto": "sandia", "ok": false, "entra": 20, "aprieta": 42, "fin": 48},
+    {"quien": "chef", "objeto": "taco", "ok": true, "entra": 24, "aprieta": 10, "fin": 22},
+    {"quien": "chef", "objeto": "sandia", "ok": true, "entra": 20, "aprieta": 20, "fin": 26},
+    {"quien": "chef", "objeto": "balon", "ok": false, "entra": 20, "aprieta": 46, "fin": 46},
+    {"quien": "rey", "objeto": "balon", "ok": true, "entra": 24, "aprieta": 14, "fin": 24},
+    {"quien": "rey", "objeto": "guitarra", "ok": false, "entra": 20, "aprieta": 48, "fin": 46},
+    {"quien": "luchador", "objeto": "guitarra", "ok": true, "entra": 24, "aprieta": 12, "fin": 22},
+    {"quien": "luchador", "objeto": "tele", "ok": true, "entra": 20, "aprieta": 24, "fin": 26},
+    {"quien": "luchador", "objeto": "ancla", "ok": false, "entra": 20, "aprieta": 50, "fin": 46},
+    {"quien": "vikingo", "objeto": "tele", "ok": true, "entra": 24, "aprieta": 12, "fin": 22},
+    {"quien": "vikingo", "objeto": "ancla", "ok": true, "entra": 20, "aprieta": 30, "fin": 26},
+    {"quien": "vikingo", "objeto": "refri", "ok": false, "entra": 20, "aprieta": 58, "fin": 48},
+    {"quien": "volcan", "objeto": "refri", "ok": true, "entra": 30, "aprieta": 28, "fin": 26},
+    {"quien": "volcan", "objeto": "barco", "ok": true, "entra": 22, "aprieta": 34, "fin": 34}
+  ],
+  "final": 150
+}
