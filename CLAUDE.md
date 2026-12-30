@@ -84,6 +84,10 @@
   `Personajes4/5/6.tsx`, campeones en `Campeones.tsx`, objetos en `Objetos2.tsx` y **todo el tema en `Temas.tsx`** (`TEMAS`: fondo,
   mesa, texto de la pantalla y final común `FinalTema`; `GAGS`: lo que sale volando al perder). Un episodio nuevo = JSON + fichas +
   campeón + una entrada en `TEMAS` + `COLORES` + `VOZ`/`MATERIAL`/`PATRON` del audio + `tiempo.ts` + `Root.tsx`.
+- **Estilo «película 3D» animado (el usuario lo eligió: «Me gusta este»; ejemplo: `src/VolvisteConEl`, desamor con sarcasmo):**
+  imágenes gratis con IA (`scripts/imagen_ia.py`, FLUX.2 klein) guardadas en `src/<Video>/imagenes/`, animadas con
+  `scripts/animar_imagen.py` a partir de un `tomas.json` (profundidad, respiración, cabeza, luces, gestos, rodillos) en
+  `public/volviste/tomas/` (fuera de git; se rehacen con el script), y montadas con `scripts/render_volviste.mjs`.
 - **Entrega:** copia cada video terminado a `videos/`, envíaselo al usuario y haz commit y push a `main`.
 - **Publicar:** descripciones y hashtags en `publicaciones/descripciones.md`. Nunca publiques en redes sin el OK del usuario.
 
